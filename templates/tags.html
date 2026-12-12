@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% import "_bits.html" as bits with context %}
+{% block title %}Sections and tags · {{ site.title }}{% endblock %}
+{% block description %}Browse {{ site.title }} by section or tag.{% endblock %}
+
+{% block dateline %}
+<span>{{ bits.icon('tags') }} Sections and tags</span>
+<span>By {{ bits.authors() }}</span>
+{% endblock %}
+
+{% block content %}
+<div class="page">
+  <h1 class="title">Sections and tags</h1>
+  <p class="lede">Pick a drawer. Some are fuller than others.</p>
+
+  <ul class="sections">
+    {% for t in sections %}
+    <li><a class="section-card{% if not t.count %} empty{% endif %}" href="{{ root }}{{ t.url }}">
+      <span class="badge">{{ bits.tag_icon(t.name) }}</span>
+      <span class="name">{{ t.name }}</span>
+      <small>{% if t.count %}{{ t.count }} stor{{ 'y' if t.count == 1 else 'ies' }}{% else %}Nothing yet{% endif %}</small>
+    </a></li>
+    {% endfor %}
+  </ul>
+
+  {% if other_tags %}
+  {{ bits.heading('Other tags', 2) }}
+  <ul class="chips big center">
+    {% for t in other_tags %}<li><a class="chip" href="{{ root }}{{ t.url }}">{{ t.name }} <b>{{ t.count }}</b></a></li>{% endfor %}
+  </ul>
+  {% endif %}
+</div>
+{% endblock %}

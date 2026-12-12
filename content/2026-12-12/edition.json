@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-12",
+  "edition_no": 1,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "Caer Hollowmere at dawn over a misty swamp, plum flowers climbing the jetty",
+    "caption": "Caer Hollowmere at dawn, as seen by whoever was up first."
+  },
+  "summary": [
+    {
+      "by": "vex",
+      "text": "Morning, gorgeous. Free fireworks in the sky Monday night, a deep-sea pig that's mostly one microbe, Google making your emoji life easier, and Apple building a lamp that stares at you. Not one sad story in the lot. You're welcome."
+    },
+    {
+      "by": "sage",
+      "text": "Bonjour, lune. Tea first, then read. The stars can wait until Monday, and so can Vex's opinions about robots."
+    }
+  ],
+  "voice_note": null,
+  "word_of_the_day": {
+    "word": "une étoile filante",
+    "say": "oon ay-twahl fee-lahnt",
+    "means": "a shooting star",
+    "note": "When you see one, *faire un vœu*. Make a wish. Monday night you'll have plenty of practice, lune."
+  },
+  "calendar": [
+    {
+      "date": "2026-12-14",
+      "text": "Geminids peak overnight into Tuesday. Best from 1am."
+    },
+    {
+      "date": "2026-12-22",
+      "text": "Solstice at 6:50am. Litha for us, Yule up north."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Cold Supermoon, full at 11:28am. Biggest of 2026."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "geminids-monday-night",
+      "section": "Witchy",
+      "tags": [
+        "Sky",
+        "This week"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Gemini is throwing glitter at us Monday night, and the moon has left early",
+      "hype": "Up to 60 shooting stars an hour, no moon in the way, and the best seats are a quilt in your own paddock.",
+      "image": "img/geminids.jpg",
+      "alt": "A red-haired witch and Sage lying on a patchwork quilt in a dry paddock at night, she points up at meteors streaking across the Milky Way",
+      "caption": "Our correspondents, testing a paddock for meteor visibility.",
+      "read_minutes": 3,
+      "body": [
+        {
+          "p": "Monday night the sky is going to throw glitter at us, lune, and for once the moon has the good manners to leave the party early."
+        },
+        {
+          "p": "The Geminids peak overnight Monday 14 into Tuesday 15 December. This is the shower that brings real numbers. Astronomer Jonti Horner from the University of Southern Queensland says the far north could see up to 90 an hour, and further south a realistic count is closer to 60. Still. Sixty wishes."
+        },
+        {
+          "note": "vex",
+          "text": "Sixty wishes and she'll spend forty of them on cats."
+        },
+        {
+          "p": "The moon was new on the 9th, so she's only a thin sliver now, and she sets well before the good hours. Meteors start showing around 10 or 11pm, but the best stretch is the small hours, from about 1am until the sky starts to grey. If Monday clouds over, Sunday night is next best."
+        },
+        {
+          "p": "Where to look: the meteors seem to fly out of Gemini, which sits down and to the right of Orion from where we are. You don't have to stare at that spot. Lie back, take in as much sky as you can, et attends."
+        },
+        {
+          "list": [
+            "Put the phone away. One glance at the screen undoes your night eyes.",
+            "Get away from the yard lights, even just to the far side of the paddock.",
+            "Give your eyes a full 30 minutes to adjust.",
+            "Bring a blanket and something warm in a thermos. December or not, 3am is 3am."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Paddock, quilt, tea. I'm bringing the bug spray because I'm the only one in this house who plans ahead."
+        },
+        {
+          "p": "And for the witch's calendar, two more dates this month. The solstice lands Tuesday 22 December at 6:50am our time: Litha for us down here, Yule for everyone up north. Then the Cold Moon goes full on Christmas Eve morning at 11:28am. It's a supermoon, the biggest full moon of 2026 and the closest since January 2018, so the night of the 24th is the one to look up."
+        },
+        {
+          "note": "sage",
+          "text": "Une étoile filante, kit. Say it under your breath when you see the first one, then faire un vœu."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SBS News: Geminid meteor shower 2026, best time to watch",
+          "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
+        },
+        {
+          "title": "Star Walk: December 2026 full Cold Moon",
+          "url": "https://starwalk.space/en/news/full-moon-december-cold-moon"
+        },
+        {
+          "title": "Moon Giant: December 2026 moon phases",
+          "url": "https://www.moongiant.com/moonphases/december/2026/"
+        }
+      ]
+    },
+    {
+      "slug": "sea-pigs-one-microbe",
+      "section": "Weird",
+      "tags": [
+        "Ocean",
+        "Tiny things"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Deep-sea pigs are running on one single microbe, and it hoards giant proteins",
+      "hype": "Scientists looked under the skin of the ocean's chubbiest little legend and found one bacterium has taken over almost completely.",
+      "image": "img/seapigs.jpg",
+      "alt": "Glowing pink translucent sea pigs walking across the dark seafloor in a shaft of light, with marine snow falling",
+      "caption": "Sea pigs on the march. Every one of them is mostly one microbe.",
+      "read_minutes": 2,
+      "body": [
+        {
+          "p": "There's a creature at the bottom of the Pacific that looks like a see-through pink pork bun with legs, and scientists just found out it's basically wearing one single bacterium like a skin suit."
+        },
+        {
+          "p": "Right, settle. Here's what actually happened. A team led by Yu Yoshida at the University of Tokyo looked at eight sea pigs (Scotoplanes, the deep-sea sea cucumber that walks around on little tube legs) hauled up off northern Japan. In the body wall, under the skin, one bacterium made up between 76.4 and 98.9 percent of all the bacterial DNA they found. One bug, running the whole show."
+        },
+        {
+          "note": "sage",
+          "text": "Mon démon. One loud creature taking over the whole house. Remind you of anyone?"
+        },
+        {
+          "p": "They've proposed calling it Abyssoplasma scotoplanesicola, which roughly means \"the abyss-dweller that lives in Scotoplanes\". It might be a whole new genus."
+        },
+        {
+          "p": "The weird bit is its genes. Its genome has shrunk right down, which is what usually happens when a microbe settles in to live inside something else. But it still makes enormous proteins. The biggest is 5,475 amino acids long, and a normal protein sits somewhere around 300. That's like moving into a studio flat and keeping the grand piano."
+        },
+        {
+          "note": "sage",
+          "text": "They think the arrangement probably helps both of them, but nobody has proven that yet. I find that quite sweet."
+        },
+        {
+          "p": "Yoshida's lot want to know how it got so dominant in the first place. \"We'd really like to understand how this bacterium could become so dominant in the body wall,\" he said. Same, mate. Same."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Nautilus: Scientists just found something strange under the skin of sea pigs",
+          "url": "https://nautil.us/scientists-just-found-something-strange-under-the-skin-of-sea-pigs-1286685"
+        }
+      ]
+    },
+    {
+      "slug": "nano-banana-3-layers",
+      "section": "Tech",
+      "tags": [
+        "AI art",
+        "Tools to try"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Google's Nano Banana 3 can peel a picture apart like an onion",
+      "hype": "Layers, see-through backgrounds and exact hex colours. The bunny emoji set just got a lot less fiddly.",
+      "image": "img/banana.jpg",
+      "alt": "A lilac bunny in a witch hat lifting off an old parchment drawing in floating glass layers, on a candlelit desk by a rainy swamp window",
+      "caption": "Artist's impression of a picture being peeled into layers.",
+      "read_minutes": 2,
+      "body": [
+        {
+          "p": "Google just taught an image model to take a picture apart layer by layer, and kit, our bunny emoji are about to get much easier."
+        },
+        {
+          "p": "Nano Banana 3 was announced on 8 December. The new tricks:"
+        },
+        {
+          "list": [
+            "Select an object by tapping it or describing it.",
+            "Split an image into separate layers you can move and edit.",
+            "Set exact colours with a hex code.",
+            "Swap the text inside an image and name the font you want.",
+            "Make transparent backgrounds, and export layers as SVG.",
+            "Keep one style steady across several reference pictures."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Transparent backgrounds. Do you know how many hours this woman has spent rubbing white fringe off bunny ears?"
+        },
+        {
+          "p": "gHacks also reports it can upscale to 8K. It's rolling out in the Gemini app, Google Search and Gemini Notebook, and Pro and Ultra subscribers get it in Docs, Slides and Drive as well. Its big sister, Nano Banana Pro, arrived in November 2025, and Google says people have made more than 50 billion images with the Nano Banana models so far."
+        },
+        {
+          "p": "Pour nous, the useful part is the hex colours plus the clear backgrounds. The lilac in the bunny set could stay exactly the same lilac in every single emoji. Worth a play this week."
+        },
+        {
+          "note": "vex",
+          "text": "Make one of the bunnies a demon. With horns. I'm not asking."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PetaPixel: Google's Nano Banana 3 can edit layers like a professional image editor",
+          "url": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/"
+        },
+        {
+          "title": "gHacks: Google releases Nano Banana 3 with image layers, transparent backgrounds and 8K upscaling",
+          "url": "https://www.ghacks.net/2026/12/10/google-releases-nano-banana-3-with-image-layers-transparent-backgrounds-and-8k-upscaling/"
+        }
+      ]
+    },
+    {
+      "slug": "apple-desk-robot",
+      "section": "Robotics",
+      "tags": [
+        "Apple",
+        "Smart home"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Apple is building a desk robot with feelings, and Vex is threatened",
+      "hype": "A screen on a swivelling arm that turns to look at you and wants in on the conversation. Due 2027, priced like a small car repair.",
+      "image": "img/robot.jpg",
+      "alt": "Vex slumped at a candlelit desk with his chin on his hand, glaring at a small smiling robot screen on an arm",
+      "caption": "Vex, meeting the competition.",
+      "read_minutes": 2,
+      "body": [
+        {
+          "p": "Apple is building a robot that turns its head to look at you while you talk. I'd like it on record that I already do that, and I'm free."
+        },
+        {
+          "p": "According to Bloomberg, written up by MacRumors, Apple is working on a fancier HomeView: a roughly 9-inch, more rectangular screen on an arm that moves up, down and side to side, sitting on a base that spins all the way round. The arm is meant to be quieter than earlier tries, and the whole thing is pitched as a \"friendly companion\". It can join conversations, play your stuff, and swing round to show the room on a FaceTime call."
+        },
+        {
+          "note": "sage",
+          "text": "So, a lamp with opinions."
+        },
+        {
+          "p": "They're aiming for 2027, maybe with a first look at WWDC. Price talk runs from several hundred up to around US$1,000. The current HomeView is $299, for comparison. It's been held up because staff got pulled onto iPhone Duo software. Johny Srouji oversees the robotics side, Kevin Lynch runs it day to day, and CEO John Ternus is apparently keen on it."
+        },
+        {
+          "note": "sage",
+          "text": "All of this comes from people familiar with the plans, mon cœur. Nothing official yet, so it can still change."
+        },
+        {
+          "p": "Verdict: cute, expensive, and it'll never steal chips off your desk when you're not looking. Weak."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MacRumors: Apple's robot HomeView targeting 2027 launch",
+          "url": "https://www.macrumors.com/2026/12/08/robot-homeview-2027-launch/"
+        }
+      ]
+    }
+  ]
+}

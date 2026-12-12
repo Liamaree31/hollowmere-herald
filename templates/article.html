@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% import "_bits.html" as bits with context %}
+{% block title %}{{ article.title }} · {{ site.title }}{% endblock %}
+{% block description %}{{ article.hype | plain }}{% endblock %}
+{% block og_type %}article{% endblock %}
+{% block og_image %}{% if article.image_url %}<meta property="og:image" content="{{ site.base_url }}{{ article.image_url }}">{% endif %}{% endblock %}
+
+{% block dateline %}
+<span>{{ bits.icon('calendar') }} <a href="{{ root }}{{ edition.url }}"><time datetime="{{ edition.date }}">{{ edition.title_date }}</time></a></span>
+<span class="no">{{ article.section }}</span>
+<span>By {{ bits.authors() }}</span>
+{% endblock %}
+
+{% block content %}
+<article class="article">
+  <p class="back"><a class="btn" href="{{ root }}{{ edition.url }}">{{ bits.icon('left') }} Front page<span class="wide-only">, {{ edition.date | date('short') }}</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+      {% for t in article.tag_links %}<li><a class="chip{% if loop.first %} on{% endif %}" href="{{ root }}{{ t.url }}">{% if loop.first %}{{ bits.tag_icon(t.name) }} {% endif %}{{ t.name }}</a></li>{% endfor %}
+    </ul>
+    <h1 class="title">{{ article.title }}</h1>
+    <p class="standfirst">{{ article.hype | md }}</p>
+    <p class="meta">
+      <span>{{ bits.icon('pen') }} {{ bits.byline(article) }}</span>
+      <span>{{ bits.icon('clock') }} {{ article.read_minutes }} min read</span>
+    </p>
+  </header>
+
+  {% if article.image_url %}{{ bits.plate(article.image_url, article.alt | default(''), article.caption | default(none), 'hero', lazy=false) }}{% endif %}
+
+  <div class="text">
+    {% set ns = namespace(opened=false) %}
+    {% for b in article.body %}
+      {% if b.p is defined %}<p{% if not ns.opened %} class="open"{% set ns.opened = true %}{% endif %}>{{ b.p | md }}</p>
+      {% elif b.h is defined %}<h2>{{ b.h | md }}</h2>
+      {% elif b.list is defined %}<ul>{% for li in b.list %}<li>{{ li | md }}</li>{% endfor %}</ul>
+      {% elif b.quote is defined %}<blockquote><p>{{ b.quote | md }}</p>{% if b.cite is defined and b.cite %}<cite>{{ b.cite }}</cite>{% endif %}</blockquote>
+      {% elif b.image is defined %}{{ bits.plate(b.url, b.alt | default(''), b.caption | default(none), 'inline') }}
+      {% elif b.note is defined %}<aside class="note {{ writers[b.note].class }}" aria-label="{{ writers[b.note].name }} scribbles in the margin"><p>{{ b.text | md }}</p><cite>{{ writers[b.note].name }} <span class="mark">{{ writers[b.note].mark }}</span></cite></aside>
+      {% endif %}
+    {% endfor %}
+  </div>
+
+  {% if article.sources is defined and article.sources %}
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h">{{ bits.icon('link') }} Where we read it</h2>
+    <ul>
+      {% for s in article.sources %}<li><a href="{{ s.url }}" rel="noopener" target="_blank">{{ bits.icon('doc') }}<span>{{ s.title }}<small>{{ s.url | domain }}</small></span>{{ bits.icon('out', 'out') }}</a></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  <nav class="pager" aria-label="More from this edition">
+    {% if article.prev %}<a class="btn" href="{{ root }}{{ article.prev.url }}">{{ bits.icon('left') }}<span><small>Previous · {{ article.prev.section }}</small>{{ article.prev.title }}</span></a>
+    {% else %}<a class="btn" href="{{ root }}{{ edition.url }}">{{ bits.icon('left') }}<span><small>Back to</small>The front page</span></a>{% endif %}
+    {% if article.next %}<a class="btn primary" href="{{ root }}{{ article.next.url }}"><span><small>Next · {{ article.next.section }}</small>{{ article.next.title }}</span>{{ bits.icon('right') }}</a>
+    {% else %}<a class="btn primary" href="{{ root }}archive/"><span><small>All read?</small>Open the archive</span>{{ bits.icon('right') }}</a>{% endif %}
+  </nav>
+</article>
+{% endblock %}

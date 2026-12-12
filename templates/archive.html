@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% import "_bits.html" as bits with context %}
+{% block title %}Archive · {{ site.title }}{% endblock %}
+{% block description %}Every edition of {{ site.title }}, by date.{% endblock %}
+
+{% block dateline %}
+<span>{{ bits.icon('archive') }} The archive</span>
+<span class="no">{{ editions | length }} edition{{ '' if editions | length == 1 else 's' }} so far</span>
+<span>By {{ bits.authors() }}</span>
+{% endblock %}
+
+{% block content %}
+<div class="page">
+  <h1 class="title">The archive</h1>
+  <p class="lede">Newspaper people call this room the morgue. Ours has better flowers.</p>
+
+  <nav class="filter" aria-label="Jump to a section">
+    <ul class="chips big">
+      {% for t in sections %}{% if t.count %}<li><a class="chip" href="{{ root }}{{ t.url }}">{{ bits.tag_icon(t.name) }} {{ t.name }} <b>{{ t.count }}</b></a></li>{% endif %}{% endfor %}
+      <li><a class="chip" href="{{ root }}tags/">{{ bits.icon('tags') }} All tags</a></li>
+    </ul>
+  </nav>
+
+  {% for month, eds in months.items() %}
+  <section class="month">
+    {{ bits.heading(month, 3 if loop.index is odd else 1) }}
+    {% for ed in eds %}
+    <div class="day">
+      <a class="date" href="{{ root }}{{ ed.url }}"><time class="d" datetime="{{ ed.date }}">{{ ed.date | date('dow') }}<b>{{ ed.date | date('day') }}</b></time><span>{{ ed.title_date }}<small>{{ ed.articles | length }} stor{{ 'y' if ed.articles | length == 1 else 'ies' }} · open the front page</small></span>{{ bits.icon('right') }}</a>
+      <ul class="rows">
+        {% for a in ed.articles %}{{ bits.row(a) }}{% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

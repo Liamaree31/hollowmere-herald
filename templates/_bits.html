@@ -1,0 +1,55 @@
+{# Shared pieces for every page. Import with:  {% import "_bits.html" as bits with context %}  #}
+{% set section_icons = ['tech', 'robotics', 'hardware', 'weird', 'witchy', 'french', 'world', 'wildcard'] %}
+
+{% macro icon(name, cls='') %}<svg class="ic{% if cls %} {{ cls }}{% endif %}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="{{ root }}assets/icons.svg#{{ name }}"/></svg>{% endmacro %}
+
+{# icon for a section or tag name: sections have their own, other tags get the plain tag #}
+{% macro tag_icon(name) %}{{ icon(name | lower if (name | lower) in section_icons else 'hash') }}{% endmacro %}
+
+{% macro who(w) %}<span class="who-{{ w.class }}">{{ w.name }}&nbsp;{{ w.mark }}</span>{% endmacro %}
+
+{% macro authors(sep=' & ') %}{% for w in writers.values() %}{{ who(w) }}{% if not loop.last %}{{ sep }}{% endif %}{% endfor %}{% endmacro %}
+
+{% macro byline(a) %}{{ who(a.lead_writer) }} leads{% if a.with != a.lead %}, {{ who(a.with_writer) }} interrupts{% endif %}{% endmacro %}
+
+{% macro chips(tag_links) %}<ul class="chips">{% for t in tag_links %}<li><a class="chip" href="{{ root }}{{ t.url }}">{{ t.name }}</a></li>{% endfor %}</ul>{% endmacro %}
+
+{# a printed picture: the image is inked onto the paper, with a thin rule round it #}
+{% macro plate(url, alt, caption=none, cls='', lazy=true) %}
+<figure class="plate{% if cls %} {{ cls }}{% endif %}"><div class="pic"><img src="{{ root }}{{ url }}" alt="{{ alt }}"{% if lazy %} loading="lazy"{% endif %} decoding="async"></div>{% if caption %}<figcaption>{{ caption | md }}</figcaption>{% endif %}</figure>
+{% endmacro %}
+
+{# story card for a front page. The title link stretches over the whole card; tag chips sit above it. #}
+{% macro teaser(a, lead=false) %}
+<article class="story{% if lead %} lead{% endif %}">
+  <p class="kick"><a href="{{ root }}{{ a.tag_links[0].url }}">{{ tag_icon(a.section) }} {{ a.section }}</a><span class="mins">{{ a.read_minutes }} min</span></p>
+  {% if a.image_url %}{{ plate(a.image_url, a.alt | default(''), lazy=not lead) }}{% endif %}
+  <h3><a class="stretch" href="{{ root }}{{ a.url }}">{{ a.title }}</a></h3>
+  <p class="hype">{{ a.hype | md }}</p>
+  {% if a.tag_links[1:] %}{{ chips(a.tag_links[1:]) }}{% endif %}
+  <p class="by"><span>{{ byline(a) }}</span><span class="go" aria-hidden="true">Read it {{ icon('right') }}</span></p>
+</article>
+{% endmacro %}
+
+{# one story in a list (archive, tag pages) #}
+{% macro row(a, show_date=false) %}
+<li class="row">
+  {% if a.image_url %}<figure class="plate thumb"><div class="pic"><img src="{{ root }}{{ a.image_url }}" alt="" loading="lazy" decoding="async"></div></figure>{% else %}<span class="thumb blank" aria-hidden="true">{{ tag_icon(a.section) }}</span>{% endif %}
+  <div>
+    <a class="stretch" href="{{ root }}{{ a.url }}">{{ a.title }}</a>
+    <small>{% if show_date %}{{ a.date | date('short') }} · {% endif %}{{ a.section }} · {{ a.lead_writer.name }} {{ a.lead_writer.mark }} leads</small>
+  </div>
+</li>
+{% endmacro %}
+
+{# a section heading with a sprig of vine either side #}
+{% macro heading(text, n=1) %}
+<div class="sprig">{{ sprig(n) }}<h2>{{ text }}</h2>{{ sprig(n, true) }}</div>
+{% endmacro %}
+
+{% macro sprig(n=1, flip=false) %}{% if n == 2 %}{{ sprig2(flip) }}{% elif n == 3 %}{{ sprig3(flip) }}{% else %}{{ sprig1(flip) }}{% endif %}{% endmacro %}
+
+{# The sprigs are fixed drawings, made once with the same vine code as tools/gen_tex.py. #}
+{% macro sprig1(flip=false) %}<svg class="sprig-art{% if flip %} flip{% endif %}" viewBox="0 0 150 34" aria-hidden="true"><path class="st2" d="M4.0 16.8C6.3 16.4 13.3 15.0 18.0 14.4C22.7 13.8 27.3 13.2 32.0 13.1C36.7 12.9 41.3 13.1 46.0 13.4C50.7 13.8 55.3 14.6 60.0 15.3C64.7 16.1 69.3 17.2 74.0 18.0C78.7 18.8 83.3 19.6 88.0 20.2C92.7 20.7 97.3 21.0 102.0 21.0C106.7 21.0 111.3 20.6 116.0 20.1C120.7 19.6 125.3 18.7 130.0 17.9C134.7 17.1 141.7 15.8 144.0 15.3"/><use href="#leaf" transform="translate(18.0 14.4) rotate(144.7) scale(0.58)" style="color:#56602f"/><use href="#leaf" transform="translate(32.0 13.1) rotate(-39.9) scale(0.61)" style="color:#3f4a22"/><use href="#leaf" transform="translate(46.0 13.4) rotate(-143.2) scale(0.57)" style="color:#4d5a2a"/><use href="#leaf" transform="translate(60.0 15.3) rotate(45.8) scale(0.63)" style="color:#4d5a2a"/><use href="#leaf" transform="translate(74.0 18.0) rotate(151.7) scale(0.57)" style="color:#6f7a3d"/><use href="#leaf" transform="translate(88.0 20.2) rotate(-43.7) scale(0.66)" style="color:#56602f"/><use href="#leaf" transform="translate(116.0 20.1) rotate(43.9) scale(0.50)" style="color:#4d5a2a"/><use href="#leaf" transform="translate(130.0 17.9) rotate(146.3) scale(0.60)" style="color:#56602f"/><use href="#bud" transform="translate(130.0 15.9) rotate(60)"/><use href="#flower" transform="translate(74.0 15.0) rotate(42.1) scale(.78)"/></svg>{% endmacro %}
+{% macro sprig2(flip=false) %}<svg class="sprig-art{% if flip %} flip{% endif %}" viewBox="0 0 150 34" aria-hidden="true"><path class="st2" d="M4.0 13.1C6.3 13.3 13.3 13.8 18.0 14.4C22.7 15.0 27.3 16.0 32.0 16.8C36.7 17.7 41.3 18.7 46.0 19.3C50.7 20.0 55.3 20.6 60.0 20.8C64.7 21.1 69.3 21.0 74.0 20.7C78.7 20.4 83.3 19.7 88.0 19.0C92.7 18.3 97.3 17.2 102.0 16.4C106.7 15.6 111.3 14.7 116.0 14.1C120.7 13.5 125.3 13.1 130.0 13.0C134.7 12.9 141.7 13.5 144.0 13.7"/><use href="#leaf" transform="translate(18.0 14.4) rotate(150.0) scale(0.54)" style="color:#6f7a3d"/><use href="#leaf" transform="translate(32.0 16.8) rotate(-41.0) scale(0.73)" style="color:#4d5a2a"/><use href="#leaf" transform="translate(46.0 19.3) rotate(-142.6) scale(0.61)" style="color:#56602f"/><use href="#leaf" transform="translate(60.0 20.8) rotate(45.4) scale(0.63)" style="color:#6f7a3d"/><use href="#leaf" transform="translate(88.0 19.0) rotate(-43.5) scale(0.53)" style="color:#5f6b33"/><use href="#leaf" transform="translate(116.0 14.1) rotate(48.2) scale(0.70)" style="color:#6f7a3d"/><use href="#leaf" transform="translate(130.0 13.0) rotate(159.6) scale(0.46)" style="color:#5f6b33"/><use href="#bud" transform="translate(130.0 11.0) rotate(60)"/><use href="#flower" transform="translate(74.0 17.7) rotate(34.8) scale(.78)"/></svg>{% endmacro %}
+{% macro sprig3(flip=false) %}<svg class="sprig-art{% if flip %} flip{% endif %}" viewBox="0 0 150 34" aria-hidden="true"><path class="st2" d="M4.0 13.4C6.3 13.8 13.3 14.6 18.0 15.3C22.7 16.1 27.3 17.2 32.0 18.0C36.7 18.8 41.3 19.6 46.0 20.2C50.7 20.7 55.3 21.0 60.0 21.0C64.7 21.0 69.3 20.6 74.0 20.1C78.7 19.6 83.3 18.7 88.0 17.9C92.7 17.1 97.3 16.1 102.0 15.3C106.7 14.6 111.3 13.8 116.0 13.4C120.7 13.1 125.3 12.9 130.0 13.1C134.7 13.2 141.7 14.2 144.0 14.4"/><use href="#leaf" transform="translate(32.0 18.0) rotate(-54.2) scale(0.63)" style="color:#6f7a3d"/><use href="#leaf" transform="translate(46.0 20.2) rotate(-147.7) scale(0.50)" style="color:#5f6b33"/><use href="#leaf" transform="translate(60.0 21.0) rotate(38.9) scale(0.51)" style="color:#4d5a2a"/><use href="#leaf" transform="translate(88.0 17.9) rotate(-42.7) scale(0.61)" style="color:#56602f"/><use href="#leaf" transform="translate(116.0 13.4) rotate(56.0) scale(0.71)" style="color:#4d5a2a"/><use href="#leaf" transform="translate(130.0 13.1) rotate(153.5) scale(0.43)" style="color:#5f6b33"/><use href="#bud" transform="translate(130.0 11.1) rotate(60)"/><use href="#flower" transform="translate(74.0 17.1) rotate(40.0) scale(.78)"/></svg>{% endmacro %}

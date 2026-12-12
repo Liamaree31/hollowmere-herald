@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% import "_bits.html" as bits with context %}
+{% block title %}{{ tag.name }} · {{ site.title }}{% endblock %}
+{% block description %}Every {{ site.title }} story tagged {{ tag.name }}.{% endblock %}
+
+{% block dateline %}
+<span>{{ bits.tag_icon(tag.name) }} {{ 'Section' if tag.section else 'Tag' }}: {{ tag.name }}</span>
+<span class="no">{{ tag.count }} stor{{ 'y' if tag.count == 1 else 'ies' }}</span>
+<span>By {{ bits.authors() }}</span>
+{% endblock %}
+
+{% block content %}
+<div class="page">
+  <p class="back"><a class="btn" href="{{ root }}tags/">{{ bits.icon('left') }} All sections and tags</a></p>
+  <h1 class="title">{{ tag.name }}</h1>
+  <p class="lede">{% if tag.articles %}{{ tag.count }} stor{{ 'y' if tag.count == 1 else 'ies' }}{{ ' filed under this section' if tag.section else ' with this tag' }}, newest first.{% else %}An empty drawer, for now.{% endif %}</p>
+
+  {% if tag.articles %}
+  <ul class="rows">
+    {% for a in tag.articles %}{{ bits.row(a, true) }}{% endfor %}
+  </ul>
+  {% else %}
+  <div class="nothing">
+    {{ bits.sprig(1) }}
+    <p class="hand vex">Nothing in {{ tag.name }} yet. Give us a day or two, we're only two people and one of us keeps stopping for tea.</p>
+    <p class="hand sage">It is called pacing oneself, mon démon.</p>
+    <p><a class="btn primary" href="{{ root }}">{{ bits.icon('today') }} Read today's edition</a></p>
+  </div>
+  {% endif %}
+
+  <nav class="filter" aria-label="Other sections">
+    <h2 class="label">{{ bits.icon('tags') }} Other sections</h2>
+    <ul class="chips big">
+      {% for t in sections %}<li><a class="chip{% if t.slug == tag.slug %} on{% endif %}" href="{{ root }}{{ t.url }}"{% if t.slug == tag.slug %} aria-current="page"{% endif %}>{{ bits.tag_icon(t.name) }} {{ t.name }}</a></li>{% endfor %}
+    </ul>
+  </nav>
+</div>
+{% endblock %}

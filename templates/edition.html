@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% import "_bits.html" as bits with context %}
+{% block title %}{{ site.title }}, {{ edition.title_date }}{% endblock %}
+{% block description %}{% for s in edition.summary[:1] %}{{ s.text | plain }}{% endfor %}{% endblock %}
+{% block og_image %}{% if edition.masthead and edition.masthead.url %}<meta property="og:image" content="{{ site.base_url }}{{ edition.masthead.url }}">{% endif %}{% endblock %}
+
+{% block dateline %}
+<span>{{ bits.icon('calendar') }} <time datetime="{{ edition.date }}">{{ edition.title_date }}</time></span>
+<span class="no">{% if edition.edition_no is defined and edition.edition_no %}No. {{ edition.edition_no }}{% else %}Morning edition{% endif %}{% if not is_latest %} · From the archive{% endif %}</span>
+<span>By {{ bits.authors() }}</span>
+{% endblock %}
+
+{% block content %}
+{% set lead = edition.articles[0] %}
+{% set rest = edition.articles[1:] %}
+
+{% if edition.masthead and edition.masthead.url %}
+{{ bits.plate(edition.masthead.url, edition.masthead.alt | default(''), edition.masthead.caption | default(none), 'wide', lazy=false) }}
+{% endif %}
+
+<div class="front-top">
+  <section class="brief" aria-labelledby="brief-h">
+    <svg class="tea" viewBox="0 0 160 160" aria-hidden="true"><g filter="url(#rough)" fill="none" stroke="#6b431c"><circle cx="80" cy="80" r="58" stroke-width="5" opacity=".5"/><circle cx="80" cy="80" r="54.5" stroke-width="1.4" opacity=".75"/><path d="M26 64A58 58 0 0 1 118 36" stroke-width="9" opacity=".22"/></g><circle cx="80" cy="80" r="55" fill="#8a5a22" opacity=".07"/></svg>
+    <h2 class="label" id="brief-h">{{ bits.icon('cup') }} This morning, in brief</h2>
+    {% for s in edition.summary | default([]) %}
+    <div class="say {{ writers[s.by].class }}">
+      <p>{{ s.text | md }}</p>
+      <p class="sig">{{ writers[s.by].name }} <span class="mark">{{ writers[s.by].mark }}</span></p>
+    </div>
+    {% endfor %}
+
+    {% if edition.voice_url %}
+    <div class="listen ready">
+      <p class="label">{{ bits.icon('listen') }} Hear it read aloud</p>
+      <audio controls preload="none" src="{{ root }}{{ edition.voice_url }}">Your browser can't play this here. <a href="{{ root }}{{ edition.voice_url }}">Download the voice note</a>.</audio>
+    </div>
+    {% else %}
+    <div class="listen soon" role="note">
+      <span class="play" aria-hidden="true">{{ bits.icon('play') }}</span>
+      <span>Voice note coming soon<small>{{ bits.authors(' and ') }} are still warming up.</small></span>
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    {% endif %}
+  </section>
+
+  {{ bits.teaser(lead, true) }}
+</div>
+
+{% if rest %}
+{{ bits.heading('More inside', 1) }}
+<div class="cols stories n{{ [rest | length, 3] | min }}">
+  {% for a in rest %}{{ bits.teaser(a) }}{% endfor %}
+</div>
+{% endif %}
+
+{{ bits.heading('Notices', 2) }}
+{% set has_word = edition.word_of_the_day is defined and edition.word_of_the_day %}
+{% set has_cal = edition.calendar is defined and edition.calendar %}
+<div class="cols notices n{{ 1 + (1 if has_word else 0) + (1 if has_cal else 0) }}">
+  {% if has_word %}{% set w = edition.word_of_the_day %}
+  <section class="notice sage">
+    <h3 class="label">{{ bits.icon('word') }} Sage's word of the day</h3>
+    <p class="fr" lang="fr">{{ w.word }}</p>
+    <p class="sayit">{% if w.say is defined and w.say %}{{ w.say }} · {% endif %}{{ w.means | default('') }}</p>
+    {% if w.note is defined and w.note %}<p class="hand">{{ w.note | md }}</p>{% endif %}
+  </section>
+  {% endif %}
+  {% if has_cal %}
+  <section class="notice">
+    <h3 class="label">{{ bits.icon('moon') }} The witch's calendar</h3>
+    <ul class="cal">
+      {% for c in edition.calendar %}<li><time class="d" datetime="{{ c.date }}">{{ c.dow }}<b>{{ c.day }}</b></time><span>{{ c.text | md }}</span></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  <section class="notice">
+    <h3 class="label">{{ bits.icon('tags') }} Browse by section</h3>
+    <ul class="chips big">
+      {% for t in sections %}<li><a class="chip" href="{{ root }}{{ t.url }}">{{ bits.tag_icon(t.name) }} {{ t.name }}</a></li>{% endfor %}
+    </ul>
+  </section>
+</div>
+
+<nav class="pager" aria-label="Other editions">
+  {% if edition.older %}<a class="btn" href="{{ root }}{{ edition.older.url }}">{{ bits.icon('left') }}<span><small>Older</small>{{ edition.older.date | date('short') }}</span></a>{% else %}<a class="btn" href="{{ root }}archive/">{{ bits.icon('archive') }}<span><small>Every edition</small>The archive</span></a>{% endif %}
+  {% if edition.newer %}<a class="btn primary" href="{{ root }}{{ edition.newer.url }}"><span><small>Newer</small>{{ edition.newer.date | date('short') }}</span>{{ bits.icon('right') }}</a>{% elif edition.older %}<a class="btn" href="{{ root }}archive/"><span><small>Every edition</small>The archive</span>{{ bits.icon('archive') }}</a>{% endif %}
+</nav>
+{% endblock %}

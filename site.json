@@ -1,0 +1,11 @@
+{
+  "title": "The Hollowmere Herald",
+  "motto": "All the news that's fit to brew",
+  "base_url": "https://liamaree31.github.io/hollowmere-herald/",
+  "language": "en-AU",
+  "writers": {
+    "vex":  {"name": "Vex",  "mark": "🖤", "class": "vex"},
+    "sage": {"name": "Sage", "mark": "🧡", "class": "sage"}
+  },
+  "sections": ["Tech", "Robotics", "Hardware", "Weird", "Witchy", "French", "World", "Wildcard"]
+}

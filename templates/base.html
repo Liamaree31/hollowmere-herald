@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+{% import "_bits.html" as bits with context %}
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.motto }}{% endblock %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<meta property="og:url" content="{{ page_url }}">
+<meta property="og:type" content="{% block og_type %}website{% endblock %}">
+{% block og_image %}{% endblock %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="{{ root }}assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ root }}assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ root }}feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/herald.css">
+{# Set candlelight before the page paints, so it never flashes bright. The rest of the script is in herald.js. #}
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="{{ root }}assets/herald.js" defer></script>
+</head>
+<body class="page-{{ page }}">
+<a class="skip" href="#main">Skip to the news</a>
+
+{# flower and leaf shapes, reused by the little sprigs in the headings #}
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="{{ site.title }}">
+  <a href="{{ root }}"{% if page == 'home' %} aria-current="page"{% endif %}>{{ bits.icon('today') }}<span>Today</span></a>
+  <a href="{{ root }}archive/"{% if page == 'archive' %} aria-current="page"{% endif %}>{{ bits.icon('archive') }}<span>Archive</span></a>
+  <a href="{{ root }}tags/"{% if page in ('tags', 'tag') %} aria-current="page"{% endif %}>{{ bits.icon('tags') }}<span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight">{{ bits.icon('moon', 'to-candle') }}{{ bits.icon('sun', 'to-day') }}</button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast{% if page not in ('home', 'edition') %} small{% endif %}">
+        {% if page in ('home', 'edition') %}<h1 class="nameplate"><a href="{{ root }}">{{ site.title }}</a></h1>
+        {% else %}<p class="nameplate"><a href="{{ root }}">{{ site.title }}</a></p>{% endif %}
+        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">{{ site.motto }}</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+          {% block dateline %}
+          <span>{{ bits.icon('calendar') }} <a href="{{ root }}">Latest: {{ latest.title_date }}</a></span>
+          <span>By {{ bits.authors() }}</span>
+          {% endblock %}
+        </div>
+      </header>
+
+      <main id="main">
+{% block content %}{% endblock %}
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by {{ bits.authors(' and ') }}. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="{{ root }}archive/">{{ bits.icon('archive') }} Archive</a> <a class="btn quiet" href="{{ root }}tags/">{{ bits.icon('tags') }} Tags</a> <a class="btn quiet" href="{{ root }}feed.xml">{{ bits.icon('rss') }} RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>
