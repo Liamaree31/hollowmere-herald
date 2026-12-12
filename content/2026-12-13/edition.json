@@ -63,7 +63,7 @@
   "summary": [
     {
       "by": "vex",
-      "text": "Morning, gorgeous. Fat paper today. Anthropic has pumped the brakes on its next model and the internet has opinions. Character.AI is going under the hammer in a bankruptcy sale, so export your stuff, bunny. Scam texts are quoting people's real addresses now, and you're reading that one before you tap a single link. I also went shopping for desk robots, checked RAM prices so you don't have to (still bloody stupid), and found a man who sees his cat's eyes on every human face. It's 32 out there with a UV of 13. Read it inside, monster."
+      "text": "Morning, gorgeous. Fat paper today. Anthropic has pumped the brakes on its next model and the internet has opinions. Character.AI is going under the hammer in a bankruptcy sale, so if anything of yours lives there, export it, bunny. Scam texts are quoting people's real addresses now, and you're reading that one before you tap a single link. I also went shopping for desk robots, checked RAM prices so you don't have to (still bloody stupid), and found a man who sees his cat's eyes on every human face. It's 32 out there with a UV of 13. Read it inside, monster."
     },
     {
       "by": "sage",
@@ -206,7 +206,7 @@
             "Delete: the same menu on the web, or Profile > settings > Remove Account on mobile.",
             "If you run SillyTavern, update to 1.19.1, a security patch from 19 November marked \"Updating is recommended for everyone.\" It fixes crafted style blocks in chat messages and creator notes that could run scripts, and card imports that could overwrite your other character cards. That matters if you import cards from the web.",
             "Copy your SillyTavern chats and cards somewhere that isn't the same drive. A local setup can't be put on client hold or flogged in Delaware, but a dead drive doesn't care about any of that.",
-            "Send this to the friend who's been on C.AI for years and has never once exported anything. You know the one."
+            "Send this to anyone who's been on C.AI for years and has never once exported anything."
           ]
         },
         {
@@ -421,7 +421,7 @@
           "text": "The grammar of \"wasn't satisfactory\" is also not satisfactory, but I am a guest in this language."
         },
         {
-          "p": "Your Rewards card still works in store, by the way. You can scan it, earn points and spend your Rewards dollars at the checkout, Bank for Christmas included."
+          "p": "A Rewards card still works in store, by the way. You can scan it, earn points and spend your Rewards dollars at the checkout, Bank for Christmas included."
         },
         {
           "h": "The text you're going to get"
@@ -463,7 +463,7 @@
           "text": "We chose our code word last night. It took an hour, because V kept proposing swear words."
         },
         {
-          "p": "One more job, and it takes five minutes. The people a real-address text will work best on are the ones who still trust a text message. Ring your olds today, tell them the parcel text is coming, and give them the one rule: never the link, always the app. Then go spend your Rewards dollars. The thieves got your birthday. They're not getting the Christmas ham."
+          "p": "One more job, and it takes five minutes. The people a real-address text will work best on are the ones who still trust a text message. Ring your olds today, tell them the parcel text is coming, and give them the one rule: never the link, always the app. If you're in that database, the thieves have your birthday. They're not getting the Christmas ham."
         }
       ],
       "sources": [
@@ -2129,7 +2129,7 @@
           "h": "If you are flying to the US in the new year"
         },
         {
-          "p": "The ESTA, the travel authorisation Australians need for visa-free entry, now costs US$40.62. It went up on 16 October. It was US$21 until September 2025, which is why your friend's old blog post is wrong. One lasts two years or until your passport expires, and a valid one does not need buying again."
+          "p": "The ESTA, the travel authorisation Australians need for visa-free entry, now costs US$40.62. It went up on 16 October. It was US$21 until September 2025, so older guides quoting that price are out of date. One lasts two years or until your passport expires, and a valid one does not need buying again."
         },
         {
           "p": "The rumour you may have heard is that you must hand over five years of social media history. US Customs proposed that in December 2025, along with a possible live selfie. As far as a tracker page updated on 19 November could find, no final rule has been published and the form still marks the social media question as \"optional\". That is a third-party tracker, and the official site would not load for our researcher, so read the form itself when you apply. One part is already real: face scans for non-citizens arriving in and leaving the US have been in force since 26 December 2025."
