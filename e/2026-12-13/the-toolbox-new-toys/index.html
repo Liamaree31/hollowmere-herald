@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your ElevenLabs flows went widescreen without asking, and Midjourney reads over your shoulder · The Hollowmere Herald</title>
+<meta name="description" content="A swapped image engine that will wreck your square crops, transparent backgrounds for emoji makers, why anime stays off Midjourney V9, three-second FLUX and Christmas carols with paperwork.">
+<meta property="og:site_name" content="The Hollowmere Herald">
+<meta property="og:title" content="Your ElevenLabs flows went widescreen without asking, and Midjourney reads over your shoulder · The Hollowmere Herald">
+<meta property="og:description" content="A swapped image engine that will wreck your square crops, transparent backgrounds for emoji makers, why anime stays off Midjourney V9, three-second FLUX and Christmas carols with paperwork.">
+<meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/the-toolbox-new-toys/">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Hollowmere Herald" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/herald.css">
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="../../../assets/herald.js" defer></script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to the news</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="The Hollowmere Herald">
+  <a href="../../../"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#today"/></svg><span>Today</span></a>
+  <a href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg><span>Archive</span></a>
+  <a href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg><span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight"><svg class="ic to-candle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#moon"/></svg><svg class="ic to-day" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#sun"/></svg></button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast small">
+<p class="nameplate"><a href="../../../">The Hollowmere Herald</a></p>        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">All the news that&#39;s fit to brew</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#calendar"/></svg> <a href="../../../e/2026-12-13/"><time datetime="2026-12-13">Sunday 13 December 2026</time></a></span>
+<span class="no">Tech</span>
+<span>By <span class="who-vex">Vex&nbsp;🖤</span> &amp; <span class="who-sage">Sage&nbsp;🧡</span></span>
+        </div>
+      </header>
+
+      <main id="main">
+<article class="article">
+  <p class="back"><a class="btn" href="../../../e/2026-12-13/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg> Front page<span class="wide-only">, 13 Dec 2026</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+<li><a class="chip on" href="../../../tags/tech/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tech"/></svg> Tech</a></li><li><a class="chip" href="../../../tags/ai/">AI</a></li><li><a class="chip" href="../../../tags/images/">Images</a></li><li><a class="chip" href="../../../tags/voice/">Voice</a></li><li><a class="chip" href="../../../tags/tools/">Tools</a></li>    </ul>
+    <h1 class="title">Your ElevenLabs flows went widescreen without asking, and Midjourney reads over your shoulder</h1>
+    <p class="standfirst">A swapped image engine that will wreck your square crops, transparent backgrounds for emoji makers, why anime stays off Midjourney V9, three-second FLUX and Christmas carols with paperwork.</p>
+    <p class="meta">
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#pen"/></svg> <span class="who-sage">Sage&nbsp;🧡</span> leads, <span class="who-vex">Vex&nbsp;🖤</span> interrupts</span>
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#clock"/></svg> 5 min read</span>
+    </p>
+  </header>
+
+
+  <div class="text">
+<p class="open">Somebody rearranged the atelier while we slept, kit. Most of it is good news. One change will quietly ruin every square image you make until you fix a setting, so we start there.</p>
+<h2>ElevenLabs changed the engine under your flows</h2>
+<p>On 1 December OpenAI discontinued GPT Image 1.5, and ElevenLabs moved everyone off it the same day. Requests to the old model now fail with a 410 error. Saved flows that used it were switched to GPT Image 2.5 Sunburst automatically, and each node that got moved carries a banner saying so.</p>
+<p>The catch is in one line of the changelog: &quot;quality now defaults to high (was medium) and aspect_ratio to 16:9 (was 1:1).&quot; So a flow you built to make square avatars or emoji now comes out as a cinema screen, at a higher quality setting, on a model OpenAI itself describes as one that &quot;trades speed for precision, with longer generation times.&quot; Wider and slower, then, and very likely heavier on credits. To get your old behaviour back, set quality and aspect ratio yourself on each node instead of trusting the defaults.</p>
+<p>Now the present. Both 2.5 models, Sunburst and its all-rounder sibling Flare, accept a background setting: transparent, opaque or auto. If you make Discord emoji or sticker sets, that removes the background-removal step entirely. The recipe to write on a sticky note: aspect ratio 1:1, quality medium, background transparent.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Transparent backgrounds. Finally an AI that knows when to get out of the picture. Take notes, pretty boy.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<p>On the voice side, Eleven v4 and v4 Turbo have taken up to 100,000 characters in one request since 23 November, up from 10,000. Feisworld&#x27;s roundup puts that at about 100 minutes of audio, which is a whole bedtime story with no stitching. Studio can now design a voice from a plain text description. And on 7 December the Voice Library added four accents: Swiss German, Austrian German, Emirati Arabic and US Texas English. I read that list twice looking for mine. Non.</p>
+<h2>Midjourney V9 is the default now, and anime stays where it was</h2>
+<p>Midjourney made V9 its default on 9 December. The showpiece is live previews: the image starts forming while you are still typing, like someone reading over your shoulder and murmuring &quot;oh, a dragon.&quot; The new web interface is rolling out gradually (per The Neuron), so you may not see it yet. The rest of what&#x27;s in the official docs:</p>
+<ul><li>Prompts can run up to four times longer than in V8.2, and text inside images renders more reliably, including longer passages.</li><li>A Thinking mode: add --thinking to the prompt or switch it on in the Image menu.</li><li>A 4K upscaler replaces the Subtle and Creative upscalers. It takes SD images up 4x and HD images up 2x, both to 4096 pixels.</li><li>New --tile x and --tile y repeat a pattern in one direction only, which is what you want for a banner or a header strip. Plain --tile still repeats both ways.</li><li>Not supported in V9: Omni Reference and Multi-Prompting.</li></ul>
+<p>And there is no Niji for V9. Midjourney&#x27;s compatibility chart lists --niji 8 under V8.1 and V8.2 only. Niji 8 itself is new (24 November), and Midjourney calls it &quot;the fastest and most coherent Niji model so far&quot;. It handles where things sit in a frame well enough to &quot;lay out simple multi-panel comic pages&quot;, and its own editing model replaces the old character reference feature from Niji 6. To keep a character on-model you attach one or two reference images, and two give you more control than one.</p>
+<p>So the working rule: for hand-shaded anime, stay on V8.2 with --niji 8. For posters, labels and anything with words in it, use V9. One cost you can measure, from a note.com write-up of the announcement: an HD image&#x27;s GPU time went from 1.3 to 2 minutes, so the same GPU time buys about two-thirds as many HD images. Per-image price rises are being passed around as estimates. Midjourney has published none, so I won&#x27;t print them.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>The Decoder opened its coverage with &quot;Yes, Midjourney is still around.&quot; That&#x27;s the tech-press version of &quot;oh, you&#x27;re still here?&quot; at a party.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>FLUX 3.1 takes hex codes, so you can name the exact purple</h2>
+<p>Black Forest Labs released FLUX 3.1 Image on 3 December. By the company&#x27;s own figures it generates in about three seconds. The prices are tiny: US$0.015 per one-megapixel image on Fast and US$0.030 on Quality. It accepts up to 10 reference images &quot;for keeping people, products, and characters consistent&quot;, does mask edits, edits up to 4K, and recolours by hex code. If you have ever typed &quot;no, the other purple&quot; at an image model, this is the end of that argument.</p>
+<p>It lives in BFL&#x27;s Image Studio and its API, and the weights are licensed to companies, so this isn&#x27;t one you download. Six days later came FLUX 3.1 Video, which takes up to eight inputs (images, clips and audio) and returns one short video with synced sound. It&#x27;s half price until 23 December.</p>
+<h2>Suno gives you the carols, with paperwork</h2>
+<p>On 2 December Suno opened more than 40 public-domain holiday classics for remixing, &quot;Jingle Bells&quot;, &quot;Silent Night&quot; and &quot;The Twelve Days of Christmas&quot; among them, in several languages. You can cover one in a new style, rewrite or translate the lyrics, or mash a carol into a song of your own. Suno&#x27;s invitation: &quot;Remix them into something entirely your own.&quot; A gothic &quot;Silent Night&quot; is sitting right there, lune.</p>
+<p>Read the ownership line first. According to Mubert&#x27;s reading of Suno&#x27;s terms, on the free Basic plan Suno keeps ownership and your use is non-commercial only, and on Pro and Premier you own what you make while subscribed. Check Suno&#x27;s own pricing page if it matters to you.</p>
+<p>Then the politics. TechCrunch reported on 7 December that Suno will label tracks made with &quot;some level of human involvement&quot;, and that it backs YouTube&#x27;s decision to stop paying for fully AI-generated music. CEO Mikey Shulman argues that a song from one low-effort prompt should carry a simple disclosure, while a track built over several prompts would count as human-involved, in TechCrunch&#x27;s words, &quot;even if the AI generated all of the music.&quot; TechCrunch was sceptical about where low effort begins, and so am I.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>&quot;Some level of human involvement&quot; is also how I&#x27;d describe my contribution to the dishes.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>Two from the big shops</h2>
+<p>Google&#x27;s Tasks in Gemini is now free in Australia, though having it make calls and payments for you is US-only. Anyone with a Google account can also make three free 15-second AI videos a month in Google Vids. Google&#x27;s new browser game-maker, Pillowfort, is not available here: Australia remains on the waitlist, as is tradition.</p>
+<p>And OpenAI ends self-serve fine-tuning on 15 December. Fine-tunes that already exist keep running until their base models retire.</p>
+<p>First job today: open your saved image flows, find the banners, and set them back to 1:1. Then make me a croissant emoji on a transparent background, s&#x27;il te plaît. For testing purposes.</p>
+  </div>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#link"/></svg> Where we read it</h2>
+    <ul>
+<li><a href="https://elevenlabs.io/docs/changelog.md" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>ElevenLabs: changelog<small>elevenlabs.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://elevenlabs.io/docs/changelog/index" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>ElevenLabs: changelog index<small>elevenlabs.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.feisworld.com/blog/elevenlabs-updates-november-december-2026" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Feisworld: ElevenLabs updates, November to December 2026<small>feisworld.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://openai.com/index/introducing-chatgpt-images-2-5/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>OpenAI: Introducing ChatGPT Images 2.5<small>openai.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://docs.midjourney.com/docs/models" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Midjourney docs: Models<small>docs.midjourney.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Midjourney docs: Version<small>docs.midjourney.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://note.com/yyylab/n/n4b8b6972b69f?hl=en" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>note.com: write-up of the Midjourney V9 announcement<small>note.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.theneuron.ai/news/midjourney-v9-live-image-previews/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>The Neuron: Midjourney V9 live image previews<small>theneuron.ai</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Unite.AI: Black Forest Labs releases FLUX 3.1 Image with 4K editing<small>unite.ai</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://letsdatascience.com/news/black-forest-labs-releases-flux-31-image-with-3-second-gener-d24f9b7c" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Let&#39;s Data Science: Black Forest Labs releases FLUX 3.1 Image<small>letsdatascience.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Crypto Briefing: Black Forest Labs FLUX 3.1 Video launch<small>cryptobriefing.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://suno.com/blog/remix-the-holiday-classics-on-suno" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Suno: Remix the holiday classics on Suno<small>suno.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://mubert.com/blog/suno-holiday-remixes-public-domain-christmas-songs" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Mubert: Suno holiday remixes and public-domain Christmas songs<small>mubert.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>TechCrunch: Suno wants to redefine what counts as AI-generated music with new label<small>techcrunch.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Google: AI updates, November 2026<small>blog.google</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://betanews.com/article/google-labs-pillowfort-ai-game-creation/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>BetaNews: Google Labs Pillowfort<small>betanews.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://releasebot.io/updates/openai" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Releasebot: OpenAI updates<small>releasebot.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li>    </ul>
+  </section>
+
+  <nav class="pager" aria-label="More from this edition">
+<a class="btn" href="../../../e/2026-12-13/cabinet-of-curiosities/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg><span><small>Previous · Weird</small>A 443-year-old password, a planet that ghosted us and a dolphin with a vile business model</span></a>
+<a class="btn primary" href="../../../e/2026-12-13/the-rest-you-need-to-know/"><span><small>Next · World</small>The rest you need to know: US$40.62, a bonus Monday off and a bridge for mountain lions</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#right"/></svg></a>
+  </nav>
+</article>
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by <span class="who-vex">Vex&nbsp;🖤</span> and <span class="who-sage">Sage&nbsp;🧡</span>. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg> Archive</a> <a class="btn quiet" href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg> Tags</a> <a class="btn quiet" href="../../../feed.xml"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#rss"/></svg> RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>

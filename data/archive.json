@@ -1,5 +1,1042 @@
 [
  {
+  "date": "2026-12-13",
+  "slug": "who-owns-your-companion",
+  "title": "21 million people's private chats are up for auction, and the buyer is called Smirks and Pangs",
+  "hype": "Character.AI's bankruptcy sale goes before a judge this week. 42 states object. Disney paid US$20 million and specifically did not want the chats. Here's how to get yours out.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Companions",
+   "Privacy"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/who-owns-your-companion/",
+  "sources": [
+   {
+    "title": "ReviewedByPro: Character.AI sale winner and December hearing",
+    "url": "https://reviewedbypro.com/character-ai-sale-winner-hearing-december-2026"
+   },
+   {
+    "title": "Forbes: Is Character.AI selling your data? What the sale means for your chats",
+    "url": "https://www.forbes.com/sites/larsdaniel/2026/12/03/is-characterai-selling-your-data-what-the-sale-means-for-your-chats/"
+   },
+   {
+    "title": "NarrowIT: Character.AI bankruptcy sale, Disney licence and the court decision",
+    "url": "https://www.narrowit.com/news/character-ai-bankruptcy-sale-disney-license-court-decision-2026-12-06"
+   },
+   {
+    "title": "PPC Land: 42 states and DC ask court to keep chats out of Character.AI's sale",
+    "url": "https://ppc.land/42-states-and-dc-ask-court-to-keep-chats-out-of-character-ais-10m-sale/"
+   },
+   {
+    "title": "AI Era: Janitor AI down, explained",
+    "url": "https://aiera.blog/janitor-ai-down-explained/"
+   },
+   {
+    "title": "OpenRouter: roleplay rankings",
+    "url": "https://openrouter.ai/rankings/roleplay"
+   },
+   {
+    "title": "WeavAI: Kindroid Polaris and the four retiring models",
+    "url": "https://weavai.app/blog/en/2026/09/14/kindroid-polaris-better-memory-4-models-retire/"
+   },
+   {
+    "title": "Android Headlines: OpenAI rolls out GPT-6.2 Sol, retires GPT-5.6",
+    "url": "https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html"
+   },
+   {
+    "title": "Future of Privacy Forum: California and New York's second wave of chatbot regulations",
+    "url": "https://fpf.org/blog/back-in-the-chat-california-and-new-york-take-diverging-paths-in-second-wave-of-chatbot-regulations/"
+   },
+   {
+    "title": "Tech Policy Press: What 12 state companion-bot laws demand of AI providers",
+    "url": "https://techpolicy.press/what-12-state-companion-bot-laws-demand-of-ai-providers"
+   },
+   {
+    "title": "eSafety Commissioner: report on AI companions",
+    "url": "https://esafety.gov.au/newsroom/media-releases/esafety-report-shows-ai-companions-are-putting-children-at-risk"
+   },
+   {
+    "title": "SillyTavern: releases",
+    "url": "https://github.com/SillyTavern/SillyTavern/releases"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "anthropic-pumps-the-brakes",
+  "title": "Anthropic shelves its next Claude until January, and X calls it Skynet with a press office",
+  "hype": "Dario Amodei delayed training the next model by six weeks and asked Congress to put a leash on everyone, himself included. Both ends of the internet are yelling. Your Claude is going nowhere.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Claude",
+   "The discourse"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/anthropic-pumps-the-brakes/",
+  "sources": [
+   {
+    "title": "Let's Data Science: Pacing isn't halting, Anthropic's next model waits for January",
+    "url": "https://letsdatascience.com/blog/pacing-isnt-halting-anthropic-next-model-waits-january"
+   },
+   {
+    "title": "Implicator: Anthropic delays model, Amodei on pacing the frontier",
+    "url": "https://www.implicator.ai/anthropic-delays-model-amodei-pace-frontier.md"
+   },
+   {
+    "title": "ZeroHedge: Anthropic halts next model until January (embedded X reaction)",
+    "url": "https://zerohedge.com/ai/singularity-watch-anthropic-halts-next-model-until-january-wants-everyone-leashed-ai-builds"
+   },
+   {
+    "title": "penchan.co: Claude Opus 5.6 status check",
+    "url": "https://penchan.co/en/ai/claude/claude-opus-5-6/"
+   },
+   {
+    "title": "Let's Data Science: DeepMind chief Kavukcuoglu credits self-improvement for recent gains",
+    "url": "https://letsdatascience.com/news/deepmind-chief-kavukcuoglu-credits-self-improvement-for-rece-634eca72"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "scam-texts-with-your-real-address",
+  "title": "The next scam text will know your street. Here's how to ruin its day",
+  "hype": "Woolworths and Australia Post both got breached in one week. Names and addresses are out, bank details aren't. One rule and one phone call sorts you.",
+  "section": "World",
+  "tags": [
+   "Scams",
+   "Australia",
+   "This week"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/scam-texts-with-your-real-address/",
+  "sources": [
+   {
+    "title": "iTWire: Woolworths issues a new statement as stolen customer data surfaces on the dark web",
+    "url": "https://itwire.com/business-it-news/security/woolworths-the-fresh-hacks-people-has-issued-a-new-statement-as-stolen-customer-data-surfaces-on-the-dark-web"
+   },
+   {
+    "title": "Beinsure: Woolworths cyberattack exposes database of 14 million Australian customers",
+    "url": "https://beinsure.com/news/woolworths-cyberattack-exposes-database-of-14-mn-australian-customers/"
+   },
+   {
+    "title": "Woolworths Group: cyber incident page",
+    "url": "https://woolworthsgroup.com.au/au/en/cyber-incident.html"
+   },
+   {
+    "title": "ACS Information Age: Data of 5m Australians taken in AusPost breach",
+    "url": "https://ia.acs.org.au/article/2026/data-of-5m-australians-taken-in-auspost-breach.html"
+   },
+   {
+    "title": "Security Affairs: 5.3 million people affected by Australia Post data breach",
+    "url": "https://securityaffairs.com/205106/data-breach/5-3-million-people-affected-by-australia-post-data-breach.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "sky-this-week",
+  "title": "Geminids after 10:30 on Monday, Saturn's date with the Moon, and the meteor shower Bundaberg can't have",
+  "hype": "When to be outside this week, down to the minute. Plus the astrology corner, where three planets changed gears in three days.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "This week",
+   "Astrology"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/sky-this-week/",
+  "sources": [
+   {
+    "title": "BBC Sky at Night Magazine: Stargazing in December 2026",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   {
+    "title": "YourLifeChoices (The Conversation, Nick Lomb): Your guide to the southern sky in 2026",
+    "url": "https://www.yourlifechoices.com.au/environment/a-red-moon-a-blue-moon-a-supermoon-and-more-your-guide-to-the-southern-sky-in-2026/"
+   },
+   {
+    "title": "Wikipedia: Ursids",
+    "url": "https://en.wikipedia.org/wiki/Ursids"
+   },
+   {
+    "title": "WillyWeather: Bundaberg moon phases and moonrise times",
+    "url": "https://moonphases.willyweather.com.au/QLD/wide-bay/bundaberg.html"
+   },
+   {
+    "title": "MoonGiant: Moon phases for December 2026",
+    "url": "https://www.moongiant.com/moonphases/december/2026/"
+   },
+   {
+    "title": "TheSkyLive: The Moon on 17 December 2026",
+    "url": "https://theskylive.com/moon/2026-12-17"
+   },
+   {
+    "title": "AstroBackyard: December 2026 astronomy",
+    "url": "https://astrobackyard.com/december-2026-astronomy/"
+   },
+   {
+    "title": "EarthSky: Visible planets tonight",
+    "url": "https://earthsky.org/astronomy-essentials/visible-planets-tonight-mars-jupiter-venus-saturn-mercury/"
+   },
+   {
+    "title": "Cafe Astrology: This month's astrology, December 2026",
+    "url": "https://cafeastrology.com/this-month-astrology-december-2026/"
+   },
+   {
+    "title": "Dazed: Horoscopes December 2026",
+    "url": "https://www.dazeddigital.com/beauty/article/71440/1/horoscopes-december-2026-venus-scorpio-sagittarius-season-saturn-direct"
+   },
+   {
+    "title": "Now To Love: Weekly horoscope, 14 to 20 December 2026",
+    "url": "https://www.nowtolove.com.au/news/real-life/take-5/weekly-horoscope-december-14-20-2026/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "he-sees-his-cat-in-every-face",
+  "title": "A man had brain surgery and now his cat's eyes turn up on other people's faces",
+  "hype": "Luna the grey tabby is the first face he sees most mornings. Later she's the eyes on everyone in the video call. Real paper, real cat, everyone's fine.",
+  "section": "Weird",
+  "tags": [
+   "Cats",
+   "Brains",
+   "Science"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/he-sees-his-cat-in-every-face/",
+  "sources": [
+   {
+    "title": "ScienceDaily: Brain surgery left a man seeing his cat's eyes on human faces (Dartmouth College, Cortex)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261208005142.htm"
+   },
+   {
+    "title": "ScienceDaily: Strange and offbeat news listing",
+    "url": "https://www.sciencedaily.com/news/strange_offbeat/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "which-model-for-roleplay-this-week",
+  "title": "The roleplayer's menu: one noble gas, three Claudes and a DeepSeek that doesn't exist",
+  "hype": "Gemini 4 Neon is being called the most human-sounding writer available, for US$3 a million tokens. Also: which Claude stops speaking for your character, and an eviction on 23 December.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Roleplay",
+   "Models",
+   "This week"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/which-model-for-roleplay-this-week/",
+  "sources": [
+   {
+    "title": "9to5Google: Gemini 4 Neon launch",
+    "url": "https://9to5google.com/2026/11/18/gemini-4-neon/"
+   },
+   {
+    "title": "OrcaRouter: Gemini 4 Neon and the persona alignment debate",
+    "url": "https://www.orcarouter.ai/blog/gemini-4-neon-persona-alignment-debate"
+   },
+   {
+    "title": "OpenRouter: google/gemini-4-neon",
+    "url": "https://openrouter.ai/google/gemini-4-neon"
+   },
+   {
+    "title": "Towards AI: Did Claude get worse at writing? Opus 4.6 vs 5.5 vs Fable 5.2",
+    "url": "https://pub.towardsai.net/did-claude-get-worse-at-writing-opus-4-6-vs-5-5-vs-fable-5-2-c87c69d46c95"
+   },
+   {
+    "title": "GPTProto: Best Claude model for roleplay",
+    "url": "https://gptproto.com/blog/best-claude-model-for-roleplay"
+   },
+   {
+    "title": "Digg: the Opus 5.5 personality thread",
+    "url": "https://digg.com/ai/ipcwv2b7"
+   },
+   {
+    "title": "ClaudeLog: What is Claude Fable 5.2",
+    "url": "https://claudelog.com/faqs/what-is-claude-fable-5-2/"
+   },
+   {
+    "title": "Fortune: OpenAI launches GPT-6.3",
+    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+   },
+   {
+    "title": "TestingCatalog: OpenAI launches GPT-6.3 Astra with Persistent mode",
+    "url": "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/"
+   },
+   {
+    "title": "Decrypt: Why early testers hate OpenAI's 6.2 Astra",
+    "url": "https://decrypt.co/383539/speaks-tongues-only-6-2-astra-understands-why-early-testers-hate-openai-new-model"
+   },
+   {
+    "title": "Android Headlines: OpenAI fixes ChatGPT using user names",
+    "url": "https://www.androidheadlines.com/2026/12/openai-fixes-chatgpt-using-user-names.html"
+   },
+   {
+    "title": "TestingCatalog: MiniMax rolls out 3T-parameter M4 model",
+    "url": "https://testingcatalog.com/minimax-rolls-out-3t-parameter-m4-model-on-apis-and-code"
+   },
+   {
+    "title": "af.net: MiniMax M4 ties Kimi K3.1 Pro on the Intelligence Index",
+    "url": "https://af.net/realtime/minimax-m4-ties-kimi-k3-1-pro-at-47-points-on-intelligence-index-while-halving-task-costs/"
+   },
+   {
+    "title": "Crypto Briefing: MiniMax M4 and its SSD memory",
+    "url": "https://cryptobriefing.com/minimax-m4-model-ssd-memory-launch/"
+   },
+   {
+    "title": "Let's Data Science: Z.ai launches GLM-5.4",
+    "url": "https://letsdatascience.com/news/zai-launches-glm-54-its-first-loop-transformer-flagship-7b50e4c7"
+   },
+   {
+    "title": "penchan.co: DeepSeek V5 fact-check",
+    "url": "https://penchan.co/en/ai/deepseek-v5/"
+   },
+   {
+    "title": "Claude Help Centre: What is the Ultra plan",
+    "url": "https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan"
+   },
+   {
+    "title": "BuildMVPFast: Claude Max plan changes, Ultra and the five-hour limit",
+    "url": "https://www.buildmvpfast.com/blog/claude-max-plan-changes-ultra-5-hour-limit-2026"
+   },
+   {
+    "title": "UsagePricing: Max 20x becomes Ultra",
+    "url": "https://www.usagepricing.com/blueprint/activity/anthropic-2026-11-02-max-20x-becomes-ultra"
+   },
+   {
+    "title": "Android Headlines: OpenAI rolls out GPT-6.2 Sol, retires GPT-5.6",
+    "url": "https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html"
+   },
+   {
+    "title": "Claude changelog: Claude Duet out of research preview",
+    "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "hey-jarvis-home-assistant",
+  "title": "You can now call the house Jarvis (and the Hue bridge is A$70 cheaper at JB)",
+  "hype": "Home Assistant's December release answers to \"Hey Jarvis\", talks to Daikin and Fujitsu aircon, and has one urgent security update. Plus real Australian Hue prices and a Raspberry Pi that naps.",
+  "section": "Robotics",
+  "tags": [
+   "Smart home",
+   "Home Assistant",
+   "Hue"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/hey-jarvis-home-assistant/",
+  "sources": [
+   {
+    "title": "Home Assistant: 2026.12 release notes, \"Under cover\"",
+    "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+   },
+   {
+    "title": "Home Assistant: latest security alert",
+    "url": "https://www.home-assistant.io/latest-security-alert"
+   },
+   {
+    "title": "Home Assistant Community: 2026.12 Under cover, release thread",
+    "url": "https://community.home-assistant.io/t/2026-12-under-cover/1037702"
+   },
+   {
+    "title": "Android Authority: Philips Hue app v6.7.0 update",
+    "url": "https://androidauthority.com/philips-hue-app-v6-7-0-update-3745075"
+   },
+   {
+    "title": "Philips Hue Australia: Hue Bridge Pro",
+    "url": "https://www.philips-hue.com/en-au/p/hue-bridge-pro/8720169155077"
+   },
+   {
+    "title": "JB Hi-Fi: Philips Hue Bridge Pro",
+    "url": "https://www.jbhifi.com.au/products/philips-hue-bridge-pro"
+   },
+   {
+    "title": "Philips Hue Australia: White Ambiance Garnea downlight",
+    "url": "https://www.philips-hue.com/en-au/p/hue-white-ambiance-garnea-downlight/8720169157910"
+   },
+   {
+    "title": "JB Hi-Fi: Philips Hue Colour Ambiance Bluetooth downlight 90mm",
+    "url": "https://jbhifi.com.au/products/philips-hue-colour-ambiance-bluetooth-downlight-90mm"
+   },
+   {
+    "title": "OzBargain: Hue Akari colour downlight deal and comments",
+    "url": "https://www.ozbargain.com.au/node/959922"
+   },
+   {
+    "title": "Raspberry Pi: Suspend to RAM comes to Raspberry Pi 5",
+    "url": "https://raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5"
+   },
+   {
+    "title": "CNX Software: Raspberry Pi 5 suspend-to-RAM support lowers power consumption to 230mW",
+    "url": "https://www.cnx-software.com/2026/12/09/raspberry-pi-5-suspend-to-ram-support-lowers-power-consumption-to-230mw/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "litha-whats-really-old",
+  "title": "Litha is younger than it looks, and the old midsummer bonfires were lit to keep witches out",
+  "hype": "The solstice lands at 6:50am on Tuesday 22 December. What's on record, what's a modern revival, a ritual that won't cook you, and the insect outside doing 120 decibels.",
+  "section": "Witchy",
+  "tags": [
+   "Solstice",
+   "Nature",
+   "Practice"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/litha-whats-really-old/",
+  "sources": [
+   {
+    "title": "Wikipedia: Midsummer",
+    "url": "https://en.wikipedia.org/wiki/Midsummer"
+   },
+   {
+    "title": "Wikipedia: Yule",
+    "url": "https://en.wikipedia.org/wiki/Yule"
+   },
+   {
+    "title": "AstroBackyard: December 2026 astronomy",
+    "url": "https://astrobackyard.com/december-2026-astronomy/"
+   },
+   {
+    "title": "Wikipedia: Cyclochila australasiae (green grocer cicada)",
+    "url": "https://en.wikipedia.org/wiki/Cyclochila_australasiae"
+   },
+   {
+    "title": "Wikipedia: Christmas beetle",
+    "url": "https://en.wikipedia.org/wiki/Christmas_beetle"
+   },
+   {
+    "title": "Wikipedia: Delonix regia (poinciana)",
+    "url": "https://en.wikipedia.org/wiki/Delonix_regia"
+   },
+   {
+    "title": "Wikipedia: Kensington Pride mango",
+    "url": "https://en.wikipedia.org/wiki/Kensington_Pride"
+   },
+   {
+    "title": "Wikipedia: Mon Repos Conservation Park",
+    "url": "https://en.wikipedia.org/wiki/Mon_Repos_Conservation_Park"
+   },
+   {
+    "title": "Bundaberg Region: Mon Repos Turtle Encounter, what to expect",
+    "url": "https://www.bundabergregion.org/what-to-expect"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "desk-robot-reality-check",
+  "title": "The US$20,000 robot butler has 18 days left. The US$66 one has a face",
+  "hype": "The big humanoids are still puppets with a human at the strings. The little desk ones exist, ship, and one of them can be built by bossing an AI around.",
+  "section": "Robotics",
+  "tags": [
+   "Robots",
+   "Buyer's guide",
+   "Reality check"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/desk-robot-reality-check/",
+  "sources": [
+   {
+    "title": "Futuro Prossimo: 1X NEO, the humanoid robot slowly approaches homes",
+    "url": "https://en.futuroprossimo.it/2026/11/x1-neo-il-robot-umanoide-si-avvicina-piano-alle-case/"
+   },
+   {
+    "title": "Humanoids Daily: 1X says NEO ships to developers in December (Runtime 2026)",
+    "url": "https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich"
+   },
+   {
+    "title": "Startup Fortune: 1X starts delivering its $20,000 NEO home robot, teleoperator and all",
+    "url": "https://startupfortune.com/1x-starts-delivering-its-20000-neo-home-robot-teleoperator-and-all/"
+   },
+   {
+    "title": "Tesla North: Tesla Optimus Gen 3 and the Humanoids Summit",
+    "url": "https://teslanorth.com/2026/12/04/tesla-optimus-gen-3-humanoids-summit/"
+   },
+   {
+    "title": "Basenor: Tesla commissions 1M-unit Optimus line at Fremont, AI5 chip set for Q2 2027",
+    "url": "https://www.basenor.com/blogs/news/tesla-commissions-1m-unit-optimus-line-at-fremont-ai5-chip-set-for-q2-2027"
+   },
+   {
+    "title": "TIKR: Musk says Optimus will have a great hand; Optimus V3 is already 8 months late",
+    "url": "https://www.tikr.com/blog/musk-says-optimus-will-have-a-great-hand-no-demo-robot-has-optimus-v3-is-already-8-months-late"
+   },
+   {
+    "title": "The Robot Report: China imposes export controls on robotics",
+    "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics"
+   },
+   {
+    "title": "Interesting Engineering: China to restrict humanoid robot exports",
+    "url": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports"
+   },
+   {
+    "title": "Al Jazeera: China shows armed humanoid robots. Are these the soldiers of tomorrow?",
+    "url": "https://www.aljazeera.com/news/2026/12/11/china-shows-armed-humanoid-robots-are-these-the-soldiers-of-tomorrow"
+   },
+   {
+    "title": "South China Morning Post: Powered by GPT-6, Unitree humanoid robots master painting and chess without training, says CEO",
+    "url": "https://scmp.com/tech/tech-trends/article/3373423/powered-gpt-6-unitree-humanoid-robots-master-painting-chess-without-training-says-ceo"
+   },
+   {
+    "title": "Pollen Robotics: Reachy Mini, buy page",
+    "url": "https://pollen-robotics.com/reachy-mini/buy/"
+   },
+   {
+    "title": "The Robot Report: Hugging Face launches agentic toolkit for Reachy Mini",
+    "url": "https://www.therobotreport.com/hugging-face-launches-agentic-toolkit-for-reachy-mini/"
+   },
+   {
+    "title": "Hackster: M5Stack launches StackChan, and the appeal is real",
+    "url": "https://www.hackster.io/news/m5stack-launches-stackchan-and-the-appeal-is-real-3cd6c4df927b"
+   },
+   {
+    "title": "TechRadar: Forget getting a puppy for Christmas, these 9 AI robot pets might be the cutest gifts of 2026",
+    "url": "https://www.techradar.com/ai-platforms-assistants/forget-getting-a-puppy-for-christmas-these-9-ai-robot-pets-might-be-the-cutest-gifts-of-2026"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "words-of-the-year-and-a-cosy-pile",
+  "title": "Word of the year: doomscrolling. Runner-up: touch grass. Australia's pick: pervert glasses",
+  "hype": "Six dictionaries, one husband made of basket, ice-throwing zombies, a krill and 86 meows. Everything the feeds were on about, without the feeds.",
+  "section": "Wildcard",
+  "tags": [
+   "Words",
+   "Books",
+   "Games",
+   "Cats"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/words-of-the-year-and-a-cosy-pile/",
+  "sources": [
+   {
+    "title": "Euronews: Merriam-Webster announces its word of the year for 2026",
+    "url": "https://euronews.com/2026/12/08/merriam-webster-announces-its-depressing-word-of-the-year-for-2026"
+   },
+   {
+    "title": "Smithsonian Magazine: The 2026 words of the year are here, from slopaganda to maxxing",
+    "url": "https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/"
+   },
+   {
+    "title": "The New Daily: Pervert glasses is Macquarie's word of the year",
+    "url": "https://www.thenewdaily.com.au/life/2026/11/24/pervert-glasses-word-of-the-year"
+   },
+   {
+    "title": "WJLA: Why everyone is lusting after a sentient basket in the Wicker trailer",
+    "url": "https://wjla.com/news/entertainment/why-everyone-is-lusting-after-a-sentient-basket-in-the-wicker-trailer-alexander-skarsgaard-olivia-colman"
+   },
+   {
+    "title": "JustWatch: Wicker explained",
+    "url": "https://guides.justwatch.com/uk/wicker-movie-explained"
+   },
+   {
+    "title": "CompareTV: Wicker streaming in Australia",
+    "url": "https://www.comparetv.com.au/news/wicker-2026-streaming-australia-when-will-it-stream/"
+   },
+   {
+    "title": "Book Riot: 2026 Goodreads Choice Awards winners",
+    "url": "https://bookriot.com/2026-goodreads-choice-awards-winners/"
+   },
+   {
+    "title": "Rising Shadow: Monster romance releases, 2027",
+    "url": "https://www.risingshadow.net/searchlist/monster-romance/2027"
+   },
+   {
+    "title": "Minecraft.net: Minecraft Java Edition 26.4, Deep Freeze",
+    "url": "https://www.minecraft.net/en-us/article/minecraft-java-edition-26-4"
+   },
+   {
+    "title": "CurseForge: Minecraft Deep Freeze drop, everything you need to know",
+    "url": "https://blog.curseforge.com/minecraft-deep-freeze-drop-everything-you-need-to-know/"
+   },
+   {
+    "title": "The New Daily: Why Krillion has millions hooked",
+    "url": "https://www.thenewdaily.com.au/life/entertainment/2026/12/10/why-krillion-has-millions-hooked"
+   },
+   {
+    "title": "Euronews: Krillion, who's playing the online trivia game that's blowing up the internet",
+    "url": "https://www.euronews.com/2026/12/05/krillion-whos-playing-the-online-trivia-game-thats-blowing-up-the-internet"
+   },
+   {
+    "title": "Google Australia: Year in Search 2026",
+    "url": "https://blog.google/intl/en-au/products/explore-get-answers/australia-year-in-search-2026/"
+   },
+   {
+    "title": "ScienceAlert: Science has finally shown that your cat meows to demand that you fix their world",
+    "url": "https://www.sciencealert.com/science-has-finally-shown-that-your-cat-meows-to-demand-that-you-fix-their-world"
+   },
+   {
+    "title": "ScienceDaily: First genetically confirmed Marfan syndrome in cats (Cornell)",
+    "url": "https://sciencedaily.com/releases/2026/10/261013015801.htm"
+   },
+   {
+    "title": "VGC: The Game Awards 2026, complete list of winners",
+    "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+   },
+   {
+    "title": "VGC: Everything announced at Day of the Devs, The Game Awards 2026 edition",
+    "url": "https://www.videogameschronicle.com/news/heres-everything-announced-at-day-of-the-devs-the-game-awards-2026-edition/"
+   },
+   {
+    "title": "Siliconera: All the December 2026 Wholesome Snack cozy games",
+    "url": "https://www.siliconera.com/here-are-all-the-december-2026-wholesome-snack-cozy-games/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "buche-de-noel-and-thirteen-desserts",
+  "title": "The bûche de Noël was firewood first, and Provence only settled on thirteen desserts in 1925",
+  "hype": "A cake that used to be an actual log, a tradition that picked its number with a shrug, and a French text chat between your editors to steal slang from.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Christmas",
+   "Slang"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/buche-de-noel-and-thirteen-desserts/",
+  "sources": [
+   {
+    "title": "Wikipédia: Bûche de Noël",
+    "url": "https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl"
+   },
+   {
+    "title": "Wikipédia: Treize desserts",
+    "url": "https://fr.wikipedia.org/wiki/Treize_desserts"
+   },
+   {
+    "title": "Wikipédia: Verlan",
+    "url": "https://fr.wikipedia.org/wiki/Verlan"
+   },
+   {
+    "title": "Wikipédia: Langage SMS",
+    "url": "https://fr.wikipedia.org/wiki/Langage_SMS"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "ram-prices-weather-report",
+  "title": "RAM forecast: overcast with a chance of robbery until 2028",
+  "hype": "The cheapest 32GB DDR5 kit in Australia is A$599. It was about A$115 last year. Here's what to buy, what to wait on, and why one quiet volunteer made your smart home patch itself.",
+  "section": "Hardware",
+  "tags": [
+   "PC parts",
+   "Prices",
+   "Security"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/ram-prices-weather-report/",
+  "sources": [
+   {
+    "title": "PGrid: RAM prices in Australia",
+    "url": "https://www.pgrid.app/au/advice/ram-prices"
+   },
+   {
+    "title": "Notebookcheck: DDR5 chip prices fall for five weeks in a row, but don't get your hopes up",
+    "url": "https://notebookcheck.net/DDR5-chip-prices-fall-for-five-weeks-in-a-row-but-don-t-get-your-hopes-up.1473946.0.html"
+   },
+   {
+    "title": "Wccftech: NAND flash spot prices plummet by over 20% in a single week",
+    "url": "https://wccftech.com/nand-flash-spot-prices-plummet-by-over-20-in-a-single-week-as-sellers-rush-to-dump-inventory-offering-renewed-hope-for-cheaper-ssds-in-2027/"
+   },
+   {
+    "title": "PC Games Hardware: DDR5 prices December 2026, RAM barometer",
+    "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+   },
+   {
+    "title": "Lon.TV: GMKtec EVO-X3 review",
+    "url": "https://blog.lon.tv/2026/11/29/gmktec-evo-x3-review-amds-strix-halo"
+   },
+   {
+    "title": "The Hacker News: Python library with 238 million monthly downloads has unpatched critical flaws",
+    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+   },
+   {
+    "title": "Home Assistant: 2026.12 release notes (2026.12.2 patch)",
+    "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+   },
+   {
+    "title": "Raspberry Pi: A new approach to Raspberry Pi OS releases",
+    "url": "https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "cabinet-of-curiosities",
+  "title": "A 443-year-old password, a planet that ghosted us and a dolphin with a vile business model",
+  "hype": "Eight new exhibits for the cabinet, including one from the reef off Bundaberg that you'll wish you hadn't read over breakfast.",
+  "section": "Weird",
+  "tags": [
+   "Curiosities",
+   "Science",
+   "Local"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/cabinet-of-curiosities/",
+  "sources": [
+   {
+    "title": "ScienceDaily: Scans reveal the code of a padlock from a 1583 shipwreck (Cardiff University)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+   },
+   {
+    "title": "ScienceDaily: A TESS Disappearing Act, the vanishing transits of TOI-2535 b (UCLA)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+   },
+   {
+    "title": "ScienceDaily: The Divine Dragon Glistenworm and its dracosphera (HKUST)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+   },
+   {
+    "title": "ScienceDaily: Tiny 40,000-year-old ivory birds from Hohle Fels (University of Tübingen)",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+   },
+   {
+    "title": "Scimex: The AusSMC's top 10 weird science stories 2026",
+    "url": "https://www.scimex.org/newsfeed/the-aussmcs-top-10-weird-science-stories-2026"
+   },
+   {
+    "title": "ScienceDaily: Blue suckers in the Missouri River can live about 130 years",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm"
+   },
+   {
+    "title": "ScienceDaily: The Nullarbor's caves are collapsing upwards (via The Conversation)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261124055901.htm"
+   },
+   {
+    "title": "History.com: Archaeology discoveries of 2026",
+    "url": "https://www.history.com/articles/archaeology-discoveries-2026"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "the-toolbox-new-toys",
+  "title": "Your ElevenLabs flows went widescreen without asking, and Midjourney reads over your shoulder",
+  "hype": "A swapped image engine that will wreck your square crops, transparent backgrounds for emoji makers, why anime stays off Midjourney V9, three-second FLUX and Christmas carols with paperwork.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Images",
+   "Voice",
+   "Tools"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/the-toolbox-new-toys/",
+  "sources": [
+   {
+    "title": "ElevenLabs: changelog",
+    "url": "https://elevenlabs.io/docs/changelog.md"
+   },
+   {
+    "title": "ElevenLabs: changelog index",
+    "url": "https://elevenlabs.io/docs/changelog/index"
+   },
+   {
+    "title": "Feisworld: ElevenLabs updates, November to December 2026",
+    "url": "https://www.feisworld.com/blog/elevenlabs-updates-november-december-2026"
+   },
+   {
+    "title": "OpenAI: Introducing ChatGPT Images 2.5",
+    "url": "https://openai.com/index/introducing-chatgpt-images-2-5/"
+   },
+   {
+    "title": "Midjourney docs: Models",
+    "url": "https://docs.midjourney.com/docs/models"
+   },
+   {
+    "title": "Midjourney docs: Version",
+    "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+   },
+   {
+    "title": "note.com: write-up of the Midjourney V9 announcement",
+    "url": "https://note.com/yyylab/n/n4b8b6972b69f?hl=en"
+   },
+   {
+    "title": "The Neuron: Midjourney V9 live image previews",
+    "url": "https://www.theneuron.ai/news/midjourney-v9-live-image-previews/"
+   },
+   {
+    "title": "Unite.AI: Black Forest Labs releases FLUX 3.1 Image with 4K editing",
+    "url": "https://unite.ai/black-forest-labs-releases-flux-3-1-image-with-4k-editing"
+   },
+   {
+    "title": "Let's Data Science: Black Forest Labs releases FLUX 3.1 Image",
+    "url": "https://letsdatascience.com/news/black-forest-labs-releases-flux-31-image-with-3-second-gener-d24f9b7c"
+   },
+   {
+    "title": "Crypto Briefing: Black Forest Labs FLUX 3.1 Video launch",
+    "url": "https://cryptobriefing.com/black-forest-labs-flux-3-1-video-launch/"
+   },
+   {
+    "title": "Suno: Remix the holiday classics on Suno",
+    "url": "https://suno.com/blog/remix-the-holiday-classics-on-suno"
+   },
+   {
+    "title": "Mubert: Suno holiday remixes and public-domain Christmas songs",
+    "url": "https://mubert.com/blog/suno-holiday-remixes-public-domain-christmas-songs"
+   },
+   {
+    "title": "TechCrunch: Suno wants to redefine what counts as AI-generated music with new label",
+    "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+   },
+   {
+    "title": "Google: AI updates, November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+   },
+   {
+    "title": "BetaNews: Google Labs Pillowfort",
+    "url": "https://betanews.com/article/google-labs-pillowfort-ai-game-creation/"
+   },
+   {
+    "title": "Releasebot: OpenAI updates",
+    "url": "https://releasebot.io/updates/openai"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "the-rest-you-need-to-know",
+  "title": "The rest you need to know: US$40.62, a bonus Monday off and a bridge for mountain lions",
+  "hype": "The ESTA rumour, the rates hold, the holiday dates that trip up a pay run, a hot wet summer, cheap fuel down the road, and a law that will let you switch the algorithm off.",
+  "section": "World",
+  "tags": [
+   "This week",
+   "Travel",
+   "Money",
+   "Good news"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/the-rest-you-need-to-know/",
+  "sources": [
+   {
+    "title": "VisasNews: US ESTA fee increases starting October 16, 2026",
+    "url": "https://visasnews.com/en/us-esta-fee-increases-starting-october-16-2026/"
+   },
+   {
+    "title": "Socials for Visa: ESTA social media tracker",
+    "url": "https://socialsforvisa.com/esta-social-media"
+   },
+   {
+    "title": "InnovationAus: Australia negotiates with US over biometric data sharing",
+    "url": "https://www.innovationaus.com/australia-negotiates-with-us-over-biometric-data-sharing/"
+   },
+   {
+    "title": "Scamwatch: Scammers don't take holidays, but they can ruin yours",
+    "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/scam-alert-scammers-dont-take-holidays-but-they-can-ruin-yours"
+   },
+   {
+    "title": "The Nightly: US biometric entry/exit rule brought into effect December 26",
+    "url": "https://thenightly.com.au/world/usa/united-states-travel-controversial-biometric-entryexit-rule-brought-into-effect-december-26-c-21130506"
+   },
+   {
+    "title": "Australian Frequent Flyer: Qantas Frequent Flyer status changes",
+    "url": "https://www.australianfrequentflyer.com.au/?p=119999"
+   },
+   {
+    "title": "CAPA: Qantas Frequent Flyer launches biggest ever status overhaul",
+    "url": "https://centreforaviation.com/news/qantas-frequent-flyer-launches-biggest-ever-status-overhaul-1382949"
+   },
+   {
+    "title": "Westpac: RBA's last hold of the year comes with a catch",
+    "url": "https://www.westpac.com.au/news/making-news/2026/12/rba-last-hold-of-the-year-comes-with-a-catch/amp/"
+   },
+   {
+    "title": "Queensland Government: public holidays",
+    "url": "https://www.qld.gov.au/recreation/travel/holidays/public"
+   },
+   {
+    "title": "ASBFEO: essential business updates",
+    "url": "https://asbfeo.gov.au/resources-tools-centre/essential-business-updates"
+   },
+   {
+    "title": "National Tribune: Long-range forecast, December 2026 to February 2027",
+    "url": "https://www.nationaltribune.com.au/long-range-forecast-december-2026-to-february-2027/"
+   },
+   {
+    "title": "Bureau of Meteorology: Preparing communities for severe weather season",
+    "url": "https://www.bom.gov.au/news-and-media/preparing-communities-for-severe-weather-season"
+   },
+   {
+    "title": "RACQ: RACQ reveals Queensland's cheapest stations in festive fuel guide",
+    "url": "https://www.racq.com.au/news/motoring/RACQ-reveals-Qlds-cheapest-stations-in-festive-fuel-guide"
+   },
+   {
+    "title": "SBS News: Social media ban, one year on",
+    "url": "https://www.sbs.com.au/news/article/social-media-ban-one-year/v4342dioq"
+   },
+   {
+    "title": "SBS News: One year on, Australia's social media ban faces its biggest test",
+    "url": "https://www.sbs.com.au/news/article/one-year-on-australias-social-media-ban-faces-its-biggest-test/pblq7fjdv"
+   },
+   {
+    "title": "Al Jazeera: One year on, has Australia's social media ban for under-16s worked?",
+    "url": "https://aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked"
+   },
+   {
+    "title": "eSafety Commissioner: Early insights from eSafety's comprehensive evaluation project",
+    "url": "https://esafety.gov.au/newsroom/media-releases/early-insights-from-esafetys-comprehensive-evaluation-project"
+   },
+   {
+    "title": "PetaPixel: World's largest wildlife crossing opens above freeway in Los Angeles",
+    "url": "https://petapixel.com/2026/12/03/worlds-largest-wildlife-crossing-opens-above-freeway-in-los-angeles/"
+   },
+   {
+    "title": "The Philadelphia Inquirer: Largest wildlife crossing opens in Los Angeles",
+    "url": "https://www.inquirer.com/news/nation-world/wildlife-crossing-open-largest-los-angeles-mountain-lions-20261206.html"
+   },
+   {
+    "title": "Australasian Leisure Management: International philanthropy supports major expansion of Australian wildlife sanctuaries",
+    "url": "https://www.ausleisure.com.au/news/international-philanthropy-supports-major-expansion-of-australian-wildlife-sanctuaries"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "what-people-built-this-week",
+  "title": "A man made Claude read his amp's manual, and one resistor later it's the expensive model",
+  "hype": "Resistance is futile (specifically R118). Plus AI-built games ranked by hours stolen from strangers, companions whose memories fade like yours, and a warning about 'uncensored' models that arrive with a trojan.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Builders",
+   "Claude Code",
+   "Security"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/what-people-built-this-week/",
+  "sources": [
+   {
+    "title": "GitHub: scosman/resistance-is-futile",
+    "url": "https://github.com/scosman/resistance-is-futile"
+   },
+   {
+    "title": "Trendoday: Show HN, 9 December 2026",
+    "url": "https://trendoday.com/hacker-news/show/2026/12/09"
+   },
+   {
+    "title": "Trendoday: Show HN, 8 December 2026",
+    "url": "https://trendoday.com/hacker-news/show/2026/12/08"
+   },
+   {
+    "title": "Arcay: Season 1 standings",
+    "url": "https://arcay.ai"
+   },
+   {
+    "title": "GitHub: LucieEveille/kiwi-mem",
+    "url": "https://github.com/LucieEveille/kiwi-mem"
+   },
+   {
+    "title": "GitHub: kiyotakali/Miru",
+    "url": "https://github.com/kiyotakali/Miru"
+   },
+   {
+    "title": "GitHub: mekineer-com/OpenAlma",
+    "url": "https://github.com/mekineer-com/OpenAlma"
+   },
+   {
+    "title": "GitHub: moeru-ai/airi",
+    "url": "https://github.com/moeru-ai/airi"
+   },
+   {
+    "title": "Claude Code docs: changelog",
+    "url": "https://code.claude.com/docs/en/changelog"
+   },
+   {
+    "title": "releases.sh: Ollama releases",
+    "url": "https://releases.sh/ollama.md"
+   },
+   {
+    "title": "TechEnclave: Alibaba releases Qwen4's first open model",
+    "url": "https://techenclave.com/news/items/alibaba-releases-qwen4-s-first-open-model-for-local-and-server-use"
+   },
+   {
+    "title": "toolhalla: This Week in Local AI, 4 December 2026",
+    "url": "https://toolhalla.ai/blog/this-week-in-local-ai-2026-12-04"
+   },
+   {
+    "title": "Mouthfle: daily game",
+    "url": "https://mouthfle.hahamoment.dev/"
+   },
+   {
+    "title": "Agentic Santa",
+    "url": "https://agentic-santa.com/"
+   },
+   {
+    "title": "Hacker News: The Sticker Kitchen thread",
+    "url": "https://news.ycombinator.com/item?id=50823019"
+   },
+   {
+    "title": "GitHub: antfu/img-auto-parallax",
+    "url": "https://github.com/antfu/img-auto-parallax"
+   },
+   {
+    "title": "Malspark: Malicious GGUF models on Hugging Face",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "orlando-in-march-cheat-sheet",
+  "title": "Orlando in March 2027: new hedges, Mardi Gras beads and a possible last lunch at Mythos",
+  "hype": "What's on, what's shut and what won't be finished yet, if an early-2027 trip to the US swings past the theme parks.",
+  "section": "Wildcard",
+  "tags": [
+   "Travel",
+   "Theme parks",
+   "2027"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/orlando-in-march-cheat-sheet/",
+  "sources": [
+   {
+    "title": "Disney Tourist Blog: 2027 EPCOT Flower & Garden Festival dates and details",
+    "url": "https://www.disneytouristblog.com/disney-world-shortens-2027-epcot-flower-garden-festival-dates-details/"
+   },
+   {
+    "title": "Disney Tourist Blog: 2027 EPCOT Festival of the Arts dates extended",
+    "url": "https://www.disneytouristblog.com/2027-epcot-festival-arts-dates-extended-disney-world-january-march/"
+   },
+   {
+    "title": "Attractions Magazine: Universal Orlando Mardi Gras 2027 dates",
+    "url": "https://attractionsmagazine.com/universal-orlando-mardi-gras-2027-dates/"
+   },
+   {
+    "title": "TouringPlans: Around the Universe, news and discounts for December 2026",
+    "url": "https://touringplans.com/blog/around-the-universe-news-discounts-for-december-2026/"
+   },
+   {
+    "title": "Mickey Visit: Disney World news, EPCOT announcements and changes",
+    "url": "https://mickeyvisit.com/disney-world-news-epcot-announcements-changes-september-20-2026/"
+   },
+   {
+    "title": "Attractions Magazine: New Orlando theme park attractions for 2027",
+    "url": "https://attractionsmagazine.com/new-orlando-theme-park-attractions-2027/"
+   },
+   {
+    "title": "Inside the Magic: Universal's Mythos restaurant to cease operations",
+    "url": "https://insidethemagic.net/2026/07/universals-iconic-mythos-restaurant-to-cease-operations-ab1/"
+   },
+   {
+    "title": "WDWNT: Mythos permanently closing, Thunder Falls Terrace becoming a new signature restaurant",
+    "url": "https://wdwnt.com/2026/05/mythos-permanently-closing-thunder-falls-terrace-becoming-new-signature-restaurant-at-universal-islands-of-adventure/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "slug": "geminids-monday-night",
   "title": "Gemini is throwing glitter at us Monday night, and the moon has left early",

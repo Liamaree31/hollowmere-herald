@@ -130,6 +130,26 @@ def check_edition(ed, folder):
         need((folder / m["image"]).exists(), f"missing masthead image {m['image']}")
     if ed.get("voice_note"):
         need((folder / ed["voice_note"]).exists(), f"missing voice note {ed['voice_note']}")
+    if ed.get("weather"):
+        check_weather(ed["weather"])
+
+
+def check_weather(w):
+    """Light check of the optional weather box: text is text, temperatures are numbers."""
+    def day(d, where, texts):
+        need(isinstance(d, dict) and d.get("label"), f"{where} needs a 'label'")
+        for k in texts:
+            need(isinstance(d.get(k, ""), str), f"{where}: '{k}' must be text")
+        for k in ("min", "max"):
+            need(k not in d or (isinstance(d[k], (int, float)) and not isinstance(d[k], bool)), f"{where}: '{k}' must be a number")
+    need(isinstance(w, dict) and w.get("place") and w.get("today"), "weather needs 'place' and 'today'")
+    for k in ("place", "source", "flag"):
+        need(isinstance(w.get(k, ""), str), f"weather: '{k}' must be text")
+    day(w["today"], "weather today", ("label", "summary", "rain", "wind", "uv", "sun", "note"))
+    need(w["today"].get("by", "vex") in WRITERS, f"weather today: 'by' must be one of {list(WRITERS)}")
+    need(isinstance(w.get("next", []), list), "weather: 'next' must be a list")
+    for d in w.get("next", []):
+        day(d, "weather next", ("label", "summary"))
 
 
 def enrich(editions):

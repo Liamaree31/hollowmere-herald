@@ -18,6 +18,32 @@
 {{ bits.plate(edition.masthead.url, edition.masthead.alt | default(''), edition.masthead.caption | default(none), 'wide', lazy=false) }}
 {% endif %}
 
+{% if edition.weather is defined and edition.weather %}{% set wx = edition.weather %}{% set t = wx.today %}
+<section class="wx" aria-labelledby="wx-h">
+  {% if wx.flag is defined and wx.flag %}<p class="wx-flag">{{ bits.icon('sun') }}<span>{{ wx.flag | md }}</span></p>{% endif %}
+  <div class="wx-top">
+    <div class="wx-now">
+      <h2 class="label" id="wx-h">{{ bits.icon('sun') }} The weather, {{ wx.place }}</h2>
+      <p class="wx-temp">{% if t.max is defined %}<b>{{ t.max }}°</b>{% endif %}<span>{{ t.label }}{% if t.min is defined %}<small>overnight low {{ t.min }}°</small>{% endif %}</span></p>
+      {% if t.summary is defined and t.summary %}<p class="wx-sum">{{ t.summary }}</p>{% endif %}
+    </div>
+    {% if t.rain is defined or t.wind is defined or t.uv is defined or t.sun is defined %}
+    <dl class="wx-facts">
+      {% for k, name in [('rain', 'Rain'), ('wind', 'Wind'), ('uv', 'UV'), ('sun', 'Sun')] %}{% if t[k] is defined and t[k] %}<div><dt>{{ name }}</dt><dd>{{ t[k] }}</dd></div>{% endif %}{% endfor %}
+    </dl>
+    {% endif %}
+    {% if t.note is defined and t.note %}{% set by = writers[t.by | default('vex')] %}
+    <div class="wx-note {{ by.class }}"><p class="hand">{{ t.note | md }}</p><p class="sig">{{ by.name }} <span class="mark">{{ by.mark }}</span></p></div>
+    {% endif %}
+  </div>
+  {% if wx.next is defined and wx.next %}
+  <ol class="wx-next" aria-label="The days ahead">
+    {% for d in wx.next %}<li><b>{{ d.label }}</b><span class="s">{{ d.summary | default('') }}</span><span class="t">{% if d.min is defined %}<small>{{ d.min }}°</small> {% endif %}{% if d.max is defined %}{{ d.max }}°{% endif %}</span></li>{% endfor %}
+  </ol>
+  {% endif %}
+  {% if wx.source is defined and wx.source %}<p class="wx-src">{{ wx.source }}</p>{% endif %}
+</section>
+{% endif %}
 <div class="front-top">
   <section class="brief" aria-labelledby="brief-h">
     <svg class="tea" viewBox="0 0 160 160" aria-hidden="true"><g filter="url(#rough)" fill="none" stroke="#6b431c"><circle cx="80" cy="80" r="58" stroke-width="5" opacity=".5"/><circle cx="80" cy="80" r="54.5" stroke-width="1.4" opacity=".75"/><path d="M26 64A58 58 0 0 1 118 36" stroke-width="9" opacity=".22"/></g><circle cx="80" cy="80" r="55" fill="#8a5a22" opacity=".07"/></svg>

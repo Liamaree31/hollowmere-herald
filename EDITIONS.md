@@ -51,7 +51,22 @@ One folder per day: `content/YYYY-MM-DD/`. Inside it, `edition.json` and any fil
 - Each body block has exactly one of `p`, `h`, `list`, `note`, `quote`, `image`.
 - Every referenced file exists. Source links are `https`.
 
-Optional: `edition_no`, `masthead`, `summary`, `voice_note`, `word_of_the_day`, `calendar`, and per article `with` (defaults to the lead), `tags`, `image`, `alt`, `caption`, `read_minutes` (worked out from the text if left out), `sources`.
+Optional: `edition_no`, `masthead`, `weather`, `summary`, `voice_note`, `word_of_the_day`, `calendar`, and per article `with` (defaults to the lead), `tags`, `image`, `alt`, `caption`, `read_minutes` (worked out from the text if left out), `sources`.
+
+## Weather box
+
+`weather` puts a weather box under the masthead picture. Only `place` and `today` (with its `label`) are needed; leave out anything else you don't have. `min` and `max` are plain numbers (°C), the rest is text. `today` also takes an optional `wind` line. `note` is a handwritten line, from Vex unless `today` has `"by": "sage"`. `flag` is a short warning shown in a band across the top of the box, so only set it when there's something to warn about.
+
+```json
+"weather": {
+  "place": "Bundaberg",
+  "source": "Bureau of Meteorology forecast, issued 4pm Saturday",
+  "flag": "Extreme UV from 7:30am.",
+  "today": {"label": "Sunday", "min": 23, "max": 32, "summary": "Mostly sunny", "rain": "90% chance of no rain",
+            "uv": "13, extreme. Sun protection 7:30am to 3:50pm", "sun": "Sunrise 4:54am, sunset 6:34pm", "note": "Hat. Water. Shade."},
+  "next": [{"label": "Mon", "min": 22, "max": 32, "summary": "Mostly sunny"}]
+}
+```
 
 ## Text formatting
 
