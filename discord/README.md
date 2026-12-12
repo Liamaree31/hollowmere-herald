@@ -14,8 +14,12 @@ Try it first with `--dry-run`, which prints the post and sends nothing:
 
 If an edition has a voice note, fetch it before posting so the post can attach it:
 
-    python tools/fetch_voice.py 2026-12-13      (needs ELEVENLABS_API_KEY set)
+    git pull
+    python tools/fetch_voice.py 2026-12-13
     python tools/build.py
     git add -A && git commit -m "Voice note for 2026-12-13" && git push
 
+No API key needed. The download links live in `tools/voice/<date>.urls.json`;
+they're signed and expire a few hours after Claude makes them (time in the file).
+If the script says a segment failed with HTTP 403, ask Claude for fresh links.
 The segment list lives in `tools/voice/<date>.json`.

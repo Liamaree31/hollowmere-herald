@@ -3,10 +3,14 @@
 
 Run on the home PC (the cloud session can't reach ElevenLabs' file host).
 
-    set ELEVENLABS_API_KEY=...          (PowerShell: $env:ELEVENLABS_API_KEY="...")
+No API key needed when tools/voice/<date>.urls.json exists (signed links
+Claude commits; they expire after a few hours):
+
     python tools/fetch_voice.py 2026-12-13
     python tools/build.py
     git add -A && git commit -m "Voice note for 2026-12-13" && git push
+
+Without a urls file it falls back to the ElevenLabs API with ELEVENLABS_API_KEY set.
 
 The API key is read from the environment only. Never commit it.
 Segments are listed in tools/voice/<date>.json (ElevenLabs history item ids).
@@ -18,6 +22,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -31,16 +36,26 @@ def fetch(item_id: str, key: str) -> bytes:
         return r.read()
 
 
+def fetch_url(url: str) -> bytes:
+    if not url.startswith("https://elevenlabsusercontent.com/"):
+        raise SystemExit(f"Refusing unexpected host: {url[:60]}")
+    req = urllib.request.Request(url, headers={"User-Agent": "hollowmere-herald"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        return r.read()
+
+
 def main() -> int:
     if len(sys.argv) != 2:
         print("Usage: python tools/fetch_voice.py YYYY-MM-DD")
         return 2
     date = sys.argv[1]
-    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
-    if not key:
-        print("Set ELEVENLABS_API_KEY first (from elevenlabs.io > Developers > API keys).")
-        return 2
+    urls_file = ROOT / "tools" / "voice" / f"{date}.urls.json"
     spec = json.loads((ROOT / "tools" / "voice" / f"{date}.json").read_text(encoding="utf-8"))
+    urls = json.loads(urls_file.read_text(encoding="utf-8"))["urls"] if urls_file.exists() else None
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if urls is None and not key:
+        print(f"No {urls_file.name} and no ELEVENLABS_API_KEY. Ask Claude for fresh download links.")
+        return 2
     edir = ROOT / "content" / date
     out = edir / "voice.mp3"
 
@@ -48,7 +63,12 @@ def main() -> int:
         parts = []
         for i, seg in enumerate(spec["segments"], 1):
             p = Path(tmp) / f"{i:02d}.mp3"
-            p.write_bytes(fetch(seg["history_item_id"], key))
+            try:
+                data = fetch_url(urls[i - 1]) if urls else fetch(seg["history_item_id"], key)
+            except urllib.error.HTTPError as e:
+                print(f"Segment {i} failed (HTTP {e.code}). The links have probably expired; ask Claude for fresh ones.")
+                return 1
+            p.write_bytes(data)
             print(f"  got segment {i} ({seg['speaker']}, {p.stat().st_size // 1024} KB)")
             parts.append(p)
 
