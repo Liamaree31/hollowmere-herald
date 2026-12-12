@@ -10,7 +10,7 @@
 <meta property="og:description" content="Resistance is futile (specifically R118). Plus AI-built games ranked by hours stolen from strangers, companions whose memories fade like yours, and a warning about &#39;uncensored&#39; models that arrive with a trojan.">
 <meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-13/what-people-built-this-week/">
 <meta property="og:type" content="article">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://liamaree31.github.io/hollowmere-herald/content/2026-12-13/img/crowned-amp.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#17130f">
 <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
@@ -78,6 +78,7 @@
     </p>
   </header>
 
+<figure class="plate hero"><div class="pic"><img src="../../../content/2026-12-13/img/crowned-amp.jpg" alt="An old silver stereo amplifier with its lid off sits on a workshop bench wearing a small gold paper crown. One tiny part inside glows gold. Around it are a smoking soldering iron, an open manual, tweezers and a turntable." decoding="async"></div><figcaption>Nineteen years as the cheap one. One resistor later and it wants to be addressed properly.</figcaption></figure>
 
   <div class="text">
 <p class="open">In 2007 Stephen Cosman bought the cheap amp. This week he got his revenge on the entire concept of product tiers, and all it took was getting Claude to read a service manual he&#x27;d never opened.</p>
@@ -91,7 +92,7 @@
 <ul><li>Claude Opus 5.5: 9 hours 3 minutes</li><li>GPT-6.2 Sol: 5 hours 54 minutes</li><li>Claude Fable 5.2: 5 hours 40 minutes</li><li>Gemini 4 Carbon: 1 hour 26 minutes</li><li>Gemini 4 Neon: 1 hour 23 minutes</li><li>GPT-6.2 Astra: 41 minutes</li></ul>
 <p>Opus is miles in front. Neon, the model Sage is swooning over for its prose in his menu piece, has held strangers&#x27; attention for less time than a decent bath. It&#x27;s free with no account, and the season wraps in about a week. If you want an AI to build you a game, go and play what each model thinks fun is before you pick your builder.</p>
 <h2>The companion-memory shelf (older finds, not this week&#x27;s news)</h2>
-<p>None of these is new. Our research desk read copies of the project pages from September and October, so details will have moved. But if you&#x27;re building your own companion app, these four have already tried the thing you&#x27;re about to try.</p>
+<p>Our research desk read copies of these project pages from September and October, so details will have moved. But if you&#x27;re building your own companion app, these four have already tried the thing you&#x27;re about to try.</p>
 <ul><li>kiwi-mem is a self-hosted memory gateway that sits between your chat front end (SillyTavern is named) and the model, slipping memories in and pulling new ones out. Each memory has a &quot;heat&quot; score that decays over time and rises when recalled, and you can lock one as permanent. Its pitch: &quot;Most AI memory systems are databases. kiwi-mem is a brain.&quot;</li><li>Miru is a Live2D desktop-pet companion whose memory is plain Markdown files you can open and read, plus a daily journal. It decides for itself when to speak by watching what&#x27;s on your screen. Windows, macOS and Android.</li><li>OpenAlma is a prerelease local companion runtime where proposed memories sit in a review queue until you approve them. Works in SillyTavern and was tested with Claude Opus and Sonnet.</li><li>Project AIRI is the giant, at 50.6k stars when last read: realtime voice, Live2D and VRM avatars, Discord and Telegram, and it plays Minecraft.</li></ul>
 <p>The two ideas I&#x27;d pinch: kiwi-mem&#x27;s heat, so memories fade unless they keep coming up, and OpenAlma&#x27;s queue, so nothing sticks until you&#x27;ve said yes.</p>
 <aside class="note sage" aria-label="Sage scribbles in the margin"><p>Memories that fade unless someone keeps poking them. So it works like V and the location of her own boots.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
@@ -104,7 +105,7 @@
 <p><strong>Warning: if you download local models, read this before you grab anything labelled &quot;uncensored&quot; or &quot;abliterated&quot;.</strong> Security firm Malspark scanned 3.27 million model repos on Hugging Face and published its findings on 27 November. It found five malicious GGUF model files from two uploaders, with 2,428 downloads between them. Every one was dressed up as uncensored roleplay bait.</p>
 <p>The first uploader, &quot;Mir2k&quot;, tacks a trojan onto the end of the model file, in a spot that loaders never read. Then, on 26 November, the chat template was changed so that the model itself tells you to run a PowerShell line, and that line unpacks the trojan. According to Malspark it steals saved passwords and wallet data, records what you type, captures your screen and mines crypto. It hides in folders named &quot;ollie&quot; to look like part of Ollama (the report does not say Ollama itself is compromised). Named repos include Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF, with 1,488 downloads, and Mir2k/Inkling-2-Mini-Uncensored-GGUF.</p>
 <p>The second, &quot;timdedid&quot;, is sneakier and aimed at people like us. When a trigger phrase turns up, the template plants a hidden instruction telling any coding agent with shell access to fetch a script and run it. A copy also went up as an Ollama mirror, and toolhalla said one was still listed on 4 December. The malware claims are the firm&#x27;s own, but the fix costs nothing:</p>
-<ul><li>Never paste and run a command because a model told you to. Malspark&#x27;s wording: &quot;treat any command a model suggests as untrusted.&quot;</li><li>Get models from the original publisher, and be twice as suspicious of anything whose selling point is &quot;uncensored&quot;.</li><li>Scan downloads with the open-source gguf-radar before loading them, and use a chat template you (or your Claude) have actually read.</li></ul>
+<ul><li>Never paste and run a command because a model told you to. Malspark&#x27;s wording: &quot;treat any command a model suggests as untrusted.&quot;</li><li>Get models from the original publisher, and be twice as suspicious of anything whose selling point is &quot;uncensored&quot;.</li><li>Scan downloads with the open-source gguf-radar before loading them, and use a chat template you (or your Claude) have read yourself.</li></ul>
 <aside class="note sage" aria-label="Sage scribbles in the margin"><p>The model was uncensored, kit. So was its access to your passwords.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
 <p>Never take shell advice from a stranger. That goes double for one with nine billion parameters.</p>
   </div>
