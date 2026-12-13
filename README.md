@@ -10,7 +10,16 @@ Live at https://liamaree31.github.io/hollowmere-herald/
 - `python3 tools/build.py` turns every edition into HTML using the Jinja2 templates in `templates/` (needs `python3 -m pip install jinja2`). `python3 tools/build.py --check` only validates the content.
 - The built pages are committed with the content, so Pages serves them as they are (`.nojekyll` keeps GitHub from processing them).
 
-## Adding a day
+## Adding a day (automatic)
+
+The daily run pushes `content/<date>/edition.json`, `tools/assets/<date>.json`
+(picture links), `tools/voice/<date>.json` and `.urls.json` (voice note) and,
+last, `discord/editions/<date>.json`. GitHub Actions then downloads the
+pictures and voice note, builds, publishes and posts to Discord. See
+[discord/README.md](discord/README.md). Check an edition before its pictures
+exist with `python3 tools/build.py --check --pending`.
+
+## Adding a day (by hand)
 
 1. Make `content/YYYY-MM-DD/` with `edition.json` and its images.
 2. Run `python3 tools/build.py`.

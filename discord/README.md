@@ -12,21 +12,23 @@ Try it first with `--dry-run`, which prints the post and sends nothing:
 
 ## Automatic posting
 
-`.github/workflows/post-edition.yml` posts by itself when a new
-`editions/<date>.json` is pushed to `main`, so the daily run pushes that file
-last, once the edition is built and checked. The workflow then:
+`.github/workflows/post-edition.yml` ("Publish edition and post to Discord")
+runs by itself when a new `editions/<date>.json` is pushed to `main`, so the
+daily run pushes that file in its last commit, once everything else is in. Then:
 
-1. fetches the voice note from `tools/voice/<date>.urls.json` if
-   `content/<date>/voice.mp3` isn't there yet (posts without it if the links fail),
-2. waits until the edition page is live,
+1. downloads the pictures in `tools/assets/<date>.json` and the voice note in
+   `tools/voice/<date>.urls.json` (signed ElevenLabs links, good until 14:00 UTC);
+   the cloud session that writes the paper can't reach that host, GitHub can,
+2. builds the site, commits and pushes it, and waits until the page is live,
 3. posts to Discord with the webhook from the repo secret `HERALD_DISCORD_WEBHOOK`,
-4. commits the voice note, the rebuilt pages and `posted/<date>`.
+4. writes `posted/<date>`. A date with that file is never posted again.
 
-A date with `posted/<date>` is never posted again.
+If a picture or the build fails, nothing is published or posted. A failed
+voice note only means the post goes out without it.
 
-Dry run (posts nothing): push `discord/dry-run-request` containing a date or
-`latest`, or use Run workflow in the Actions tab. The findings land in
-`discord/last-dry-run.md`.
+Dry run (posts nothing, publishes nothing): push `discord/dry-run-request`
+with a date or `latest` on its first line, or use Run workflow in the Actions
+tab. The findings land in `discord/last-dry-run.md`.
 
 ## Voice note first (by hand)
 
