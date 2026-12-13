@@ -1,19 +1,19 @@
-name: Post edition to Discord
+name: Publish edition and post to Discord
 
-# Posts a new Herald edition to the Discord forum, once per date.
+# Finishes a new Herald edition and posts it to the Discord forum, once per date.
 #
-# Real post: runs by itself when a new discord/editions/<date>.json lands on main.
-#   1. Fetches the voice note from tools/voice/<date>.urls.json if the edition
-#      has none yet, rebuilds the site with it.
-#   2. Waits until the edition page is live on GitHub Pages.
-#   3. Posts to Discord with the voice note attached.
-#   4. Commits the voice note, the rebuilt pages and discord/posted/<date>.
-#   A date that has discord/posted/<date> is never posted again.
+# Real run: starts by itself when a new discord/editions/<date>.json lands on main.
+#   1. Downloads the pictures listed in tools/assets/<date>.json and the voice
+#      note in tools/voice/<date>.urls.json (the writing session can't reach
+#      ElevenLabs' file host; GitHub's runners can).
+#   2. Builds the site, commits and pushes it, and waits for the page to go live.
+#   3. Posts to Discord with the voice note attached, then writes
+#      discord/posted/<date>. A date with that marker is never posted again.
+#   If a picture or the build fails, nothing is published or posted.
 #
-# Dry run (posts nothing): push a file discord/dry-run-request whose only line
-# is a date (or "latest"), or start it by hand from the Actions tab. It checks
-# the voice note links, the secret and the post, and writes what it found to
-# discord/last-dry-run.md.
+# Dry run (posts nothing): push discord/dry-run-request whose first line is a
+# date (or "latest"), or start it by hand from the Actions tab. It tries every
+# download and the build, then writes what it found to discord/last-dry-run.md.
 #
 # The webhook lives in the repo secret HERALD_DISCORD_WEBHOOK and is never printed.
 
@@ -43,9 +43,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  post:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     env:
       PYTHONIOENCODING: utf-8
       EVENT_NAME: ${{ github.event_name }}
@@ -53,6 +53,7 @@ jobs:
       INPUT_DATE: ${{ inputs.date }}
       INPUT_DRY_RUN: ${{ inputs.dry_run }}
       SITE: https://liamaree31.github.io/hollowmere-herald
+      GITHUB_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -63,14 +64,14 @@ jobs:
           python-version: "3.12"
 
       - name: Install the site builder
-        run: python -m pip install --quiet jinja2
+        run: python -m pip install --quiet jinja2 pillow
 
       - name: Work out what to do
         id: pick
         run: |
           set -euo pipefail
           newest() { ls discord/editions/*.json 2>/dev/null | sed 's#.*/##; s#\.json$##' | sort | tail -1; }
-          dry=false; dates=""
+          dry=false; dates=""; real=""
           if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
             [ "$INPUT_DRY_RUN" = "true" ] && dry=true
             dates="${INPUT_DATE:-$(newest)}"
@@ -86,11 +87,11 @@ jobs:
               [ -f "$f" ] || continue
               d=$(basename "$f" .json)
               if [ -f "discord/posted/$d" ]; then echo "::notice::$d was already posted; skipping."; continue; fi
-              real="${real:-} $d"
+              real="$real $d"
             done
           fi
-          # A push can ask for a dry run and carry a real edition; real posts win.
-          if [ -n "${real:-}" ]; then dry=false; dates="$real"; fi
+          # A push can ask for a dry run and carry a real edition; the real one wins.
+          if [ -n "$real" ]; then dry=false; dates="$real"; fi
           for d in $dates; do
             echo "$d" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "::error::Bad date '$d'"; exit 1; }
             [ -f "discord/editions/$d.json" ] || { echo "::error::No discord/editions/$d.json"; exit 1; }
@@ -99,78 +100,78 @@ jobs:
           echo "dates=$(echo $dates)" >> "$GITHUB_OUTPUT"
           echo "Dry run: $dry. Dates: ${dates:-none}"
 
-      - name: Fetch voice notes
+      - name: Download pictures and voice notes, build the site
+        id: fetch
         if: steps.pick.outputs.dates != ''
-        id: voice
         env:
           DATES: ${{ steps.pick.outputs.dates }}
         run: |
           set -uo pipefail
-          report=""
+          : > /tmp/report.txt
+          ok=true
           for d in $DATES; do
+            if [ -f "tools/assets/$d.json" ]; then
+              if python tools/fetch_assets.py "$d" > /tmp/assets.txt 2>&1; then
+                echo "$d pictures: all downloaded or already there." >> /tmp/report.txt
+              else
+                echo "$d pictures: SOME FAILED. $(sed -n "/Couldn't/,\$p" /tmp/assets.txt | tr '\n' ' ')" >> /tmp/report.txt
+                ok=false
+              fi
+              cat /tmp/assets.txt
+            else
+              echo "$d pictures: no download list (all in the repo already)." >> /tmp/report.txt
+            fi
             if [ -f "content/$d/voice.mp3" ]; then
-              report="$report$d: voice note already in the repo.\n"
+              echo "$d voice note: already in the repo." >> /tmp/report.txt
             elif [ -f "tools/voice/$d.urls.json" ]; then
               if python tools/fetch_voice.py "$d"; then
-                report="$report$d: fetched the voice note from ElevenLabs.\n"
+                echo "$d voice note: downloaded and joined." >> /tmp/report.txt
               else
-                echo "::warning::Couldn't fetch the voice note for $d; posting without it."
-                report="$report$d: could NOT fetch the voice note (links expired or host unreachable).\n"
-                git checkout -- "content/$d" 2>/dev/null || true
+                echo "::warning::Couldn't fetch the voice note for $d; it goes out without one."
+                echo "$d voice note: COULD NOT DOWNLOAD (posting without it)." >> /tmp/report.txt
+                git checkout -- "content/$d/edition.json" 2>/dev/null || true
                 rm -f "content/$d/voice.mp3"
               fi
             else
-              report="$report$d: no voice note for this edition.\n"
+              echo "$d voice note: none for this edition." >> /tmp/report.txt
             fi
           done
-          printf "%b" "$report" > /tmp/voice-report.txt
-          cat /tmp/voice-report.txt
-          python tools/build.py
+          if python tools/build.py > /tmp/build.txt 2>&1; then
+            echo "Build: $(tail -1 /tmp/build.txt)" >> /tmp/report.txt
+          else
+            echo "Build: FAILED. $(tr '\n' ' ' < /tmp/build.txt)" >> /tmp/report.txt
+            ok=false
+          fi
+          cat /tmp/build.txt
+          cat /tmp/report.txt
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
 
-      - name: Wait for the edition page to be live
-        if: steps.pick.outputs.dry == 'false' && steps.pick.outputs.dates != ''
-        env:
-          DATES: ${{ steps.pick.outputs.dates }}
-        run: |
-          for d in $DATES; do
-            for i in $(seq 1 40); do
-              code=$(curl -s -o /dev/null -w '%{http_code}' "$SITE/e/$d/")
-              [ "$code" = "200" ] && { echo "$d is live."; break; }
-              sleep 15
-            done
-            [ "$code" = "200" ] || echo "::warning::$SITE/e/$d/ still answers $code after 10 minutes; posting anyway."
-          done
-
-      - name: Dry run
+      - name: Dry run report
         if: steps.pick.outputs.dry == 'true' && steps.pick.outputs.dates != ''
         env:
           DATES: ${{ steps.pick.outputs.dates }}
           HERALD_DISCORD_WEBHOOK: ${{ secrets.HERALD_DISCORD_WEBHOOK }}
         run: |
           set -uo pipefail
-          out=discord/last-dry-run.md
+          out=/tmp/last-dry-run.md
           {
             echo "# Discord dry run"
             echo
             echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
             echo "Time (UTC): $(date -u +%Y-%m-%dT%H:%MZ)"
-            echo "Nothing was posted."
+            echo "Nothing was posted or published."
             echo
             if [ -n "${HERALD_DISCORD_WEBHOOK:-}" ]; then echo "- Webhook secret: present"; else echo "- Webhook secret: MISSING"; fi
-            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 https://elevenlabsusercontent.com/ || true)
-            echo "- ElevenLabs file host from the runner: answered HTTP $code"
-            sed 's/^/- /' /tmp/voice-report.txt
+            sed 's/^/- /' /tmp/report.txt
             for d in $DATES; do
               u="tools/voice/$d.urls.json"
-              [ -f "$u" ] || continue
-              n=0
-              for url in $(python -c "import json,sys; print(' '.join(json.load(open(sys.argv[1]))['urls']))" "$u"); do
-                n=$((n+1))
-                r=$(curl -s -o /dev/null -w '%{http_code}, %{size_download} bytes' --max-time 60 "$url" || true)
-                echo "- $d voice link $n: HTTP $r"
-              done
-            done
-            for d in $DATES; do
+              if [ -f "$u" ]; then
+                n=0
+                for url in $(python -c "import json,sys; print(' '.join(json.load(open(sys.argv[1]))['urls']))" "$u"); do
+                  n=$((n+1))
+                  echo "- $d voice link $n: HTTP $(curl -s -o /dev/null -w '%{http_code}, %{size_download} bytes' --max-time 60 "$url" || true)"
+                done
+              fi
               if [ -f "discord/posted/$d" ]; then echo "- $d already has a posted marker, so a real run would skip it."; fi
               echo
               echo "## $d"
@@ -181,21 +182,53 @@ jobs:
             done
           } > "$out" 2>&1
           cat "$out"
-          # Keep the dry run's voice fetch out of the repo; only the report is saved.
-          git checkout -- content e index.html archive tags data feed.xml 2>/dev/null || true
-          git clean -fdq content e tags archive 2>/dev/null || true
+          # Only the report is kept; everything the dry run downloaded or built is thrown away.
+          git reset -q --hard && git clean -fdq
+          cp "$out" discord/last-dry-run.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "$out"
+          git add discord/last-dry-run.md
           git commit -qm "Discord dry run report" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+
+      - name: Stop if the edition isn't ready
+        if: steps.pick.outputs.dry == 'false' && steps.pick.outputs.dates != '' && steps.fetch.outputs.ok != 'true'
+        run: |
+          echo "::error::Pictures or the build failed, so nothing was published or posted."
+          cat /tmp/report.txt || true
+          exit 1
+
+      - name: Publish the site
+        if: steps.pick.outputs.dry == 'false' && steps.pick.outputs.dates != ''
+        env:
+          DATES: ${{ steps.pick.outputs.dates }}
+        run: |
+          set -uo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content e index.html archive tags data feed.xml
+          if git commit -qm "Publish $DATES: pictures, voice note and pages"; then
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+          fi
+          curl -s -o /dev/null -X POST -H "Authorization: Bearer $GITHUB_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages/builds" || true
+          for d in $DATES; do
+            first=$(python -c "import json,sys; print(json.load(open(sys.argv[1]))['articles'][0]['slug'])" "content/$d/edition.json")
+            for i in $(seq 1 40); do
+              a=$(curl -s -o /dev/null -w '%{http_code}' "$SITE/e/$d/")
+              b=$(curl -s -o /dev/null -w '%{http_code}' "$SITE/e/$d/$first/")
+              [ "$a$b" = "200200" ] && { echo "$d is live."; break; }
+              sleep 15
+            done
+            [ "$a$b" = "200200" ] || echo "::warning::$SITE/e/$d/ still isn't live after 10 minutes; posting anyway."
+          done
 
       - name: Post to Discord
         if: steps.pick.outputs.dry == 'false' && steps.pick.outputs.dates != ''
         env:
           DATES: ${{ steps.pick.outputs.dates }}
           HERALD_DISCORD_WEBHOOK: ${{ secrets.HERALD_DISCORD_WEBHOOK }}
-          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -uo pipefail
           [ -n "${HERALD_DISCORD_WEBHOOK:-}" ] || { echo "::error::The HERALD_DISCORD_WEBHOOK secret is missing."; exit 1; }
@@ -209,14 +242,8 @@ jobs:
               failed=1
             fi
           done
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A content e index.html archive tags data feed.xml discord/posted
-          if git commit -qm "Voice note and Discord marker for $DATES"; then
+          git add discord/posted
+          if git commit -qm "Posted to Discord: $DATES"; then
             for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
-            # Pushes made by this workflow may not start a Pages build by themselves.
-            curl -s -o /dev/null -X POST -H "Authorization: Bearer $GITHUB_TOKEN" \
-              -H "Accept: application/vnd.github+json" \
-              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages/builds" || true
           fi
           exit $failed

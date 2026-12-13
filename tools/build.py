@@ -14,6 +14,8 @@ Reads every content/YYYY-MM-DD/edition.json and writes plain HTML pages:
 
 Usage:  python3 tools/build.py          (needs Jinja2: pip install jinja2)
         python3 tools/build.py --check  (validate content only, write nothing)
+        python3 tools/build.py --check --pending  (same, but pictures listed in
+            tools/assets/<date>.json may still be missing; Actions fetches them)
 See EDITIONS.md for the edition format.
 """
 import datetime as dt, html, json, re, shutil, sys
@@ -92,6 +94,26 @@ def load_editions():
     return editions
 
 
+def pending_files():
+    """With --pending, files listed in tools/assets/<date>.json (fetched later by
+    GitHub Actions) count as present, so a fresh edition can be checked before
+    its pictures are downloaded."""
+    out = {}
+    if "--pending" not in sys.argv:
+        return out
+    for f in (ROOT / "tools" / "assets").glob("*.json"):
+        spec = json.loads(f.read_text(encoding="utf-8"))
+        out[f.stem] = {x["path"] for x in spec.get("files", [])}
+    return out
+
+
+PENDING = pending_files()
+
+
+def present(folder, rel):
+    return (folder / rel).exists() or rel in PENDING.get(folder.name, set())
+
+
 def need(cond, msg):
     if not cond:
         raise Problem(msg)
@@ -120,14 +142,14 @@ def check_edition(ed, folder):
             if "note" in b:
                 need(b["note"] in WRITERS and b.get("text"), f"{where}: note blocks need a writer and text")
             if "image" in b:
-                need((folder / b["image"]).exists(), f"{where}: missing image {b['image']}")
+                need(present(folder, b["image"]), f"{where}: missing image {b['image']}")
         if a.get("image") and not a["image"].startswith("http"):
-            need((folder / a["image"]).exists(), f"{where}: missing image {a['image']}")
+            need(present(folder, a["image"]), f"{where}: missing image {a['image']}")
         for s in a.get("sources", []):
             need(urlparse(s.get("url", "")).scheme == "https", f"{where}: source urls must be https")
     m = ed.get("masthead") or {}
     if m.get("image"):
-        need((folder / m["image"]).exists(), f"missing masthead image {m['image']}")
+        need(present(folder, m["image"]), f"missing masthead image {m['image']}")
     if ed.get("voice_note"):
         need((folder / ed["voice_note"]).exists(), f"missing voice note {ed['voice_note']}")
     if ed.get("weather"):

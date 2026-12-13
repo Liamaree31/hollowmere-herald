@@ -1,0 +1,11 @@
+{
+  "edition": "2026-12-13",
+  "expires_utc": "2026-12-13T14:00Z",
+  "note": "Dry-run test only: one full-size picture to prove the runner can download pictures. Delete after the test.",
+  "files": [
+    {
+      "path": "img/_dryrun-test.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/42uD8PNwesBovJ1GhEqo/ybKBM5HHfY8Uq63yKD5q/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_Style%3A%20A%20backgr_2026-12-12T09%3A57%3A31.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_Style%253A%2520A%2520backgr_2026-12-12T09%253A57%253A31.png&Expires=1797170400&KeyName=assets-cdn-key-1&Signature=vGIxHaX64kShBiV1WF92I5intrk="
+    }
+  ]
+}
