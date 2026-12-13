@@ -1,12 +1,13 @@
 # Discord dry run
 
-Run: https://github.com/Liamaree31/hollowmere-herald/actions/runs/49105729327
-Time (UTC): 2026-12-13T11:47Z
-Nothing was posted.
+Run: https://github.com/Liamaree31/hollowmere-herald/actions/runs/49106070994
+Time (UTC): 2026-12-13T11:51Z
+Nothing was posted or published.
 
 - Webhook secret: present
-- ElevenLabs file host from the runner: answered HTTP 403
-- 2026-12-13: voice note already in the repo.
+- 2026-12-13 pictures: all downloaded or already there.
+- 2026-12-13 voice note: already in the repo.
+- Build: Built 2 editions, 21 articles, 57 tag pages.
 - 2026-12-13 voice link 1: HTTP 200, 693844 bytes
 - 2026-12-13 voice link 2: HTTP 200, 677544 bytes
 - 2026-12-13 voice link 3: HTTP 200, 580160 bytes
