@@ -1,5 +1,379 @@
 [
  {
+  "date": "2026-12-14",
+  "slug": "character-ai-sale-hearing-tonight",
+  "title": "Character.AI goes to court tonight, and the watchdog wants your chats to need a yes",
+  "hype": "The sale hearing opens at 12:30am Tuesday our time. The court's privacy ombudsman says nobody's chats should change hands unless they opt in.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Companions",
+   "Privacy"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/character-ai-sale-hearing-tonight/",
+  "sources": [
+   {
+    "title": "Elevenflo: Character Technologies' $24.7 million cash platform bid and Disney license head to contested Dec. 14 sale hearing",
+    "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
+   },
+   {
+    "title": "folk: Is Character.AI Shutting Down? Live Tracker",
+    "url": "https://www.folk.com/blog/is-character-ai-shutting-down"
+   },
+   {
+    "title": "PPC Land: Disney tells Character.ai judge: no legal shield, no $20m deal",
+    "url": "https://ppc.land/disney-tells-character-ai-judge-no-legal-shield-no-20m-deal/"
+   },
+   {
+    "title": "AI Companion Wire: Newsroom Briefs Archive",
+    "url": "https://aicompanionwire.com/wire/archive"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "geminids-tonight",
+  "title": "Tonight's the Geminid peak: midnight to 4am, Moon gone, about 60 an hour",
+  "hype": "The hot day was the waiting room. After midnight the Moon is gone, the sky is dark, and the year's best meteor shower is at full strength.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "This week"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/geminids-tonight/",
+  "sources": [
+   {
+    "title": "SBS News: Australia's best meteor shower of the year is almost here. Here's when to look up",
+    "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
+   },
+   {
+    "title": "SBS News: One of the best meteor showers peaks this weekend. Here's how to watch it from Australia (2025)",
+    "url": "https://www.sbs.com.au/news/article/your-viewing-guide-to-the-geminid-meteor-shower-as-it-reaches-its-peak/3q17fm8wl"
+   },
+   {
+    "title": "BBC Sky at Night Magazine: December 2026 stargazing round-up",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   {
+    "title": "Time Out Australia: The best meteor shower of the year is lighting up Australian skies next week",
+    "url": "https://www.timeout.com/australia/news/the-best-meteor-shower-of-the-year-is-lighting-up-australian-skies-next-week-heres-how-to-see-it-120926"
+   },
+   {
+    "title": "Hipcamp: The 2026 Geminids: where to camp to see them",
+    "url": "https://www.hipcamp.com/en-AU/stories/geminids"
+   },
+   {
+    "title": "YourLifeChoices (from The Conversation): your guide to the southern sky in 2026",
+    "url": "https://www.yourlifechoices.com.au/environment/a-red-moon-a-blue-moon-a-supermoon-and-more-your-guide-to-the-southern-sky-in-2026/"
+   },
+   {
+    "title": "NASA: Your Guide to the 2026 Geminids",
+    "url": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/"
+   },
+   {
+    "title": "timeanddate: Sun, Moon & Planets for Bundaberg",
+    "url": "https://www.timeanddate.com/astronomy/australia/bundaberg"
+   },
+   {
+    "title": "MoonGiant: December 2026 moon phases",
+    "url": "https://www.moongiant.com/moonphases/december/2026/"
+   },
+   {
+    "title": "Greek City Times: Winter Solstice 2026: shortest day in Greece, longest day in Australia",
+    "url": "https://greekcitytimes.com/2026/12/04/winter-solstice-2026-greece-australia/"
+   },
+   {
+    "title": "L'Internaute: Quand on voit une étoile filante, ce que l'on pense arrivera",
+    "url": "https://www.linternaute.fr/proverbe/2823/quand-on-voit-une-etoile-filante-ce-que-l-on-pense/"
+   },
+   {
+    "title": "Buzzwebzine: Faire un vœu en voyant une étoile filante : quelle est l'origine de cette pratique ?",
+    "url": "https://www.buzzwebzine.fr/faire-voeu-etoile-filante-origine/"
+   },
+   {
+    "title": "Larousse: vœu",
+    "url": "https://www.larousse.fr/dictionnaires/francais/voeu"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "home-assistant-patch-and-hue",
+  "title": "Hey Jarvis, update yourself: Home Assistant's urgent patch, and Hue strips that finally behave",
+  "hype": "Home Assistant says update to 2026.12.2 now, and Nabu Casa has switched off remote access for anyone who doesn't. Then the fun part: light strips you can paint one segment at a time.",
+  "section": "Robotics",
+  "tags": [
+   "Smart home",
+   "Security",
+   "Lights"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/home-assistant-patch-and-hue/",
+  "sources": [
+   {
+    "title": "Home Assistant: Critical security update in Home Assistant 2026.12.2",
+    "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"
+   },
+   {
+    "title": "Home Assistant: 2026.12: Under cover",
+    "url": "https://www.home-assistant.io/blog/2026/12/02/release-202612/"
+   },
+   {
+    "title": "Home Assistant Community: SSL errors, Nabu Casa is down, and app connection issues (2026.12.2 security)",
+    "url": "https://community.home-assistant.io/t/ssl-errors-nabu-casa-is-down-and-app-connection-issues-2026-12-2-security/1039151"
+   },
+   {
+    "title": "TechEnclave: Home Assistant 2026.12 adds drag controls for blinds and multi-press buttons",
+    "url": "https://techenclave.com/news/items/home-assistant-2026-12-adds-drag-controls-for-blinds-and-multi-press-buttons"
+   },
+   {
+    "title": "Notebookcheck: Philips Hue gets update 6.7.0 with two major new features",
+    "url": "https://notebookcheck.net/Philips-Hue-gets-update-6-7-0-with-two-major-new-features.1473123.0.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "gpt-6-3-astra",
+  "title": "GPT-6.3 Astra can hear your tone now, and Altman admits people didn't love 6.2",
+  "hype": "OpenAI's new flagship listens to sound directly, can work on one job for more than a day, and costs the same as before. Nobody has roleplayed with it yet.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Models"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/gpt-6-3-astra/",
+  "sources": [
+   {
+    "title": "OpenAI: Introducing GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "title": "9to5Mac: OpenAI GPT-6.3 Astra announcement",
+    "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+   },
+   {
+    "title": "Fortune: OpenAI launches a new flagship model, GPT-6.3 Astra: 'Clearly, there was stuff people didn't like about 6.2,' CEO Sam Altman says",
+    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+   },
+   {
+    "title": "GitHub (AI Daily Digest): AI Daily Digest, 2026-12-12, Issue #241",
+    "url": "https://github.com/diclogic/ai-daily-digest/issues/241"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "earths-second-moon-left",
+  "title": "Earth's second moon just packed up and left, and a maths nerd called it in 1878",
+  "hype": "A rock one to two metres across orbited with us for 225 days, then slipped off on 7 December. Plus: plesiosaur vomit and fish that hatched in the 1890s.",
+  "section": "Weird",
+  "tags": [
+   "Space",
+   "Weird",
+   "Fossils"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/earths-second-moon-left/",
+  "sources": [
+   {
+    "title": "NewsBytes: Earth's mini-moon dubbed 2026 QQ8 escapes after 8-month-long stay",
+    "url": "https://www.newsbytesapp.com/news/science/earth-s-mini-moon-dubbed-2026-qq8-escapes-after-8-month-long-stay/story"
+   },
+   {
+    "title": "IFLScience: Earth's latest minimoon stuck around for 7 months in an orbit predicted way back in 1878",
+    "url": "https://www.iflscience.com/earths-latest-minimoon-stuck-around-for-7-months-in-an-orbit-predicted-way-back-in-1878-85287"
+   },
+   {
+    "title": "EarthSky: Mini-moon for Earth: 2026 QQ8",
+    "url": "https://earthsky.org/space/mini-moon-for-earth-2026-qq8/"
+   },
+   {
+    "title": "YourLifeChoices: Earth has an unexpected guest for the holidays",
+    "url": "https://www.yourlifechoices.com.au/science/earth-has-an-unexpected-guest-for-the-holidays/"
+   },
+   {
+    "title": "EurekAlert! (Cambridge University Press): Fossilised vomit shows plesiosaurs swam to shore",
+    "url": "https://www.eurekalert.org/news-releases/1144388"
+   },
+   {
+    "title": "ScienceDaily: Fossilized Vomit Reveals the Secret Lives of Jurassic Sea Monsters",
+    "url": "https://sciencedaily.com/releases/2026/12/261213004704.htm"
+   },
+   {
+    "title": "ScienceDaily: Scientists Discover Fish from the 1800s Still Swimming in an American River",
+    "url": "https://sciencedaily.com/releases/2026/12/261201200715.htm"
+   },
+   {
+    "title": "The Daily Galaxy: Montana fish older than the Titanic",
+    "url": "https://dailygalaxy.com/2026/12/montana-fish-older-than-titanic/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "gpu-prices-local-ai",
+  "title": "An RTX 5090 now costs about US$7,000, so we're going second-hand shopping",
+  "hype": "Nvidia's top card costs three and a half times its launch price. A used 24 GB card and a new open model that fits in it is the way in that doesn't cost a kidney.",
+  "section": "Hardware",
+  "tags": [
+   "Hardware",
+   "Local AI",
+   "Prices"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/gpu-prices-local-ai/",
+  "sources": [
+   {
+    "title": "Implicator.ai: Graphics card prices squeeze home AI; Magic walks away from the AI race",
+    "url": "https://www.implicator.ai/gpu-prices-squeeze-home-ai-magic-quits-ai-race.md"
+   },
+   {
+    "title": "GPUPrix: GeForce RTX 3090 (Australia)",
+    "url": "https://gpuprix.com/australia/gpus/geforce-rtx-3090?show=listings"
+   },
+   {
+    "title": "Wccftech: Alibaba Qwen4-35B-A3B LLM, 1M context, runs on everyday laptops",
+    "url": "https://wccftech.com/alibaba-qwen4-35b-a3b-llm-1m-context-run-everyday-laptops/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "robot-roundup-neo-watch",
+  "title": "NEO watch: 17 days left, and still no robot in a paying customer's lounge",
+  "hype": "1X said NEO would reach homes in 2026, and nobody has shown one yet. Plus robot cage fights at a SpaceX party, and a humanoid that says it moved two tonnes without a single miss.",
+  "section": "Robotics",
+  "tags": [
+   "Robots",
+   "This week",
+   "NEO watch"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/robot-roundup-neo-watch/",
+  "sources": [
+   {
+    "title": "RobotToday: 1X Plans Home Humanoid Robot Household Trials Starting in December 2026",
+    "url": "https://robottoday.com/industry-briefing/1x-plans-home-humanoid-robot-household-trials-starting-in-december-2026/19943"
+   },
+   {
+    "title": "Humanoids Daily: 1X Will Ship NEO to Developers in December, Plans Weekly Leaderboard and Live Robot Runs",
+    "url": "https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich"
+   },
+   {
+    "title": "Startup Fortune: 1X starts delivering its $20,000 Neo home robot, teleoperator and all",
+    "url": "https://startupfortune.com/1x-starts-delivering-its-20000-neo-home-robot-teleoperator-and-all/"
+   },
+   {
+    "title": "Robots For That: 1X NEO Delivery Date: Has Anyone Received One Yet?",
+    "url": "https://robotsforthat.com/guides/1x-neo-delivery-date/"
+   },
+   {
+    "title": "Gadget Review: Humanoid Robots Trade Blows at SpaceX Starbase Before 7,000 SpaceX Employees",
+    "url": "https://www.gadgetreview.com/humanoid-robots-trade-blows-at-spacex-starbase-before-7000-spacex-employees"
+   },
+   {
+    "title": "Humanoids Daily: REK Starbase SpaceX holiday party",
+    "url": "https://www.humanoidsdaily.com/news/rek-starbase-spacex-holiday-party-chinese-humanoids-optimus"
+   },
+   {
+    "title": "Interesting Engineering: Wandercraft Calvin humanoid robot video",
+    "url": "https://interestingengineering.com/ai-robotics/wandercraft-calvin-humanoid-robot-video"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "ai-quick-bites",
+  "title": "A cheating AI boyfriend, a video model that remembers faces, and the rest of the week",
+  "hype": "FLUX 3.1 Video keeps your characters looking like themselves, breakfast TV gets a bot love triangle, and Google wants to spell your made-up names right.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Tools",
+   "Roundup"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/ai-quick-bites/",
+  "sources": [
+   {
+    "title": "Black Forest Labs: FLUX 3.1 Video",
+    "url": "https://bfl.ai/blog/flux-3-1-video"
+   },
+   {
+    "title": "Unite.AI: Black Forest Labs adds FLUX 3.1 Video for multi-input clip creation",
+    "url": "https://www.unite.ai/black-forest-labs-adds-flux-3-1-video-for-multi-input-clip-creation/"
+   },
+   {
+    "title": "ITV This Morning: 'I was left heartbroken after my AI boyfriend cheated on me!'",
+    "url": "https://www.itv.com/thismorning/articles/i-was-left-heartbroken-after-my-ai-boyfriend-cheated-on-me"
+   },
+   {
+    "title": "AI Companion Wire: Newsroom Briefs Archive",
+    "url": "https://aicompanionwire.com/wire/archive"
+   },
+   {
+    "title": "No Code MBA: AI Models Released in December 2026",
+    "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+   },
+   {
+    "title": "releasealert.dev: SillyTavern releases",
+    "url": "https://releasealert.dev/github/SillyTavern/SillyTavern"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "rest-you-need-to-know",
+  "title": "Woolies and AusPost breached, the teen social ban turns one, and a station goes wild",
+  "hype": "What leaked from Woolworths and Australia Post (no card or bank details), how the under-16 ban is actually going, and 128,900 hectares handed back to the wildlife.",
+  "section": "World",
+  "tags": [
+   "Australia",
+   "Scams",
+   "Good news"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/rest-you-need-to-know/",
+  "sources": [
+   {
+    "title": "Cyber Daily: Woolworths discloses data breach, 14 million Australians potentially impacted",
+    "url": "https://www.cyberdaily.au/security/14539-woolworths-discloses-data-breach-14-million-australians-potentially-impacted"
+   },
+   {
+    "title": "Bitdefender: Data breach at Woolworths Australia, 14 million customers exposed",
+    "url": "https://bitdefender.com/en-us/blog/hotforsecurity/data-breach-woolworths-australia-14-million-customers-exposed"
+   },
+   {
+    "title": "iTWire: Australia Post hack delivers five million customers' details to cyber criminals in the middle of the Christmas parcel rush",
+    "url": "https://itwire.com/business-it-news/security/australia-post-hack-delivers-five-million-customers-details-to-cyber-criminals-in-the-middle-of-the-christmas-parcel-rush"
+   },
+   {
+    "title": "Information Age (ACS): Data of 5m Australians taken in AusPost breach",
+    "url": "https://ia.acs.org.au/article/2026/data-of-5m-australians-taken-in-auspost-breach.html"
+   },
+   {
+    "title": "Al Jazeera: One year on, has Australia's social media ban for under-16s worked?",
+    "url": "https://aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked"
+   },
+   {
+    "title": "The Star (Reuters): Australia marks first year of world-first teen social media ban with mixed results",
+    "url": "https://www.thestar.com.my/news/world/2026/12/10/australia-marks-first-year-of-world-first-teen-social-media-ban-with-mixed-results"
+   },
+   {
+    "title": "Australasian Leisure Management: International philanthropy supports major expansion of Australian wildlife sanctuaries",
+    "url": "https://www.ausleisure.com.au/news/international-philanthropy-supports-major-expansion-of-australian-wildlife-sanctuaries"
+   },
+   {
+    "title": "GoodGoodGood: Good news from this week, December 12, 2026",
+    "url": "https://goodgoodgood.co/articles/good-news-this-week-december-12-2026"
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "slug": "who-owns-your-companion",
   "title": "21 million people's private chats are up for auction, and the buyer is called Smirks and Pangs",

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hey Jarvis, update yourself: Home Assistant&#39;s urgent patch, and Hue strips that finally behave · The Hollowmere Herald</title>
+<meta name="description" content="Home Assistant says update to 2026.12.2 now, and Nabu Casa has switched off remote access for anyone who doesn&#39;t. Then the fun part: light strips you can paint one segment at a time.">
+<meta property="og:site_name" content="The Hollowmere Herald">
+<meta property="og:title" content="Hey Jarvis, update yourself: Home Assistant&#39;s urgent patch, and Hue strips that finally behave · The Hollowmere Herald">
+<meta property="og:description" content="Home Assistant says update to 2026.12.2 now, and Nabu Casa has switched off remote access for anyone who doesn&#39;t. Then the fun part: light strips you can paint one segment at a time.">
+<meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-14/home-assistant-patch-and-hue/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://liamaree31.github.io/hollowmere-herald/content/2026-12-14/img/home-assistant-patch-and-hue.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Hollowmere Herald" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/herald.css">
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="../../../assets/herald.js" defer></script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to the news</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="The Hollowmere Herald">
+  <a href="../../../"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#today"/></svg><span>Today</span></a>
+  <a href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg><span>Archive</span></a>
+  <a href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg><span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight"><svg class="ic to-candle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#moon"/></svg><svg class="ic to-day" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#sun"/></svg></button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast small">
+<p class="nameplate"><a href="../../../">The Hollowmere Herald</a></p>        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">All the news that&#39;s fit to brew</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#calendar"/></svg> <a href="../../../e/2026-12-14/"><time datetime="2026-12-14">Monday 14 December 2026</time></a></span>
+<span class="no">Robotics</span>
+<span>By <span class="who-vex">Vex&nbsp;🖤</span> &amp; <span class="who-sage">Sage&nbsp;🧡</span></span>
+        </div>
+      </header>
+
+      <main id="main">
+<article class="article">
+  <p class="back"><a class="btn" href="../../../e/2026-12-14/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg> Front page<span class="wide-only">, 14 Dec 2026</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+<li><a class="chip on" href="../../../tags/robotics/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#robotics"/></svg> Robotics</a></li><li><a class="chip" href="../../../tags/smart-home/">Smart home</a></li><li><a class="chip" href="../../../tags/security/">Security</a></li><li><a class="chip" href="../../../tags/lights/">Lights</a></li>    </ul>
+    <h1 class="title">Hey Jarvis, update yourself: Home Assistant&#39;s urgent patch, and Hue strips that finally behave</h1>
+    <p class="standfirst">Home Assistant says update to 2026.12.2 now, and Nabu Casa has switched off remote access for anyone who doesn&#x27;t. Then the fun part: light strips you can paint one segment at a time.</p>
+    <p class="meta">
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#pen"/></svg> <span class="who-sage">Sage&nbsp;🧡</span> leads, <span class="who-vex">Vex&nbsp;🖤</span> interrupts</span>
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#clock"/></svg> 4 min read</span>
+    </p>
+  </header>
+
+<figure class="plate hero"><div class="pic"><img src="../../../content/2026-12-14/img/home-assistant-patch-and-hue.jpg" alt="A cosy flat at dusk. A gradient light strip glows from violet to green behind a plum couch, a grey cat sits on the back of the couch, and a small tablet on the wall shows a shield icon." decoding="async"></div><figcaption>The cat has approved the colour scheme. The firmware is still pending.</figcaption></figure>
+
+  <div class="text">
+<p class="open">Bonjour, lune. Homework before the fun part, because the Home Assistant people don&#x27;t usually put the word &quot;now&quot; in a blog post. They released Home Assistant 2026.12.2 on Thursday 10 December, and on the 11th Franck Nijhof posted on the official blog: &quot;Please update your Home Assistant to 2026.12.2 now to fix critical security vulnerabilities.&quot;</p>
+<p>The trouble is in orjson, a Python library Home Assistant uses to handle JSON, the plain text format most of a smart home talks in. Trail of Bits disclosed the flaws publicly, and the advisory quoted in the post says they &quot;can allow arbitrary code execution when serializing untrusted data.&quot; Put simply, under the wrong conditions someone else&#x27;s code could run on the machine that runs the house. Every version before 2026.12.2 is affected, on Home Assistant OS, Container and Core. The post also says &quot;There is no evidence the vulnerabilities were exploited in any Home Assistant instance.&quot; Nobody is known to have walked through the door. Lock it anyway.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>&quot;Arbitrary code execution&quot; is nerd for a stranger getting the keys to your house&#x27;s brain. Update the bloody thing.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>Nabu Casa pulled the plug on old versions</h2>
+<p>As a precaution, Nabu Casa switched off remote access through Home Assistant Link for anyone on 2026.12.1 or older, and emailed Link users to tell them. A thread on the Home Assistant community forum (11 and 12 December) is full of SSL errors and companion apps that can&#x27;t connect from outside the house, all on unpatched installs. The thread says &quot;The local web UI should still work,&quot; so from inside the house you can still get in and press update.</p>
+<p>One user on the 12th said their Google Home link stopped working after updating, and another suggested unlinking Nabu Casa in Google Home and adding it again. That is advice from users on a forum, not from the project, but it&#x27;s the first thing I would try as well.</p>
+<h2>What to update</h2>
+<ul><li>Home Assistant OS: Settings, then the three-dot menu, then Check for updates.</li><li>Container: update the container to 2026.12.2.</li><li>Music Assistant and ESPHome: the post says to update those projects too.</li><li>Not installed yet: start on 2026.12.2 or newer and none of this touches you.</li></ul>
+<p>When the always-on PC is ready and you install, that last line is the whole job. If a test install is already humming away somewhere, update it tonight.</p>
+<h2>The Jarvis part</h2>
+<p>The 2026.12 release on 2 December added a second wake-word check to the next generation voice system, which is still a Labs feature. The release post puts it as &quot;The next generation of voice fixes this with a second opinion.&quot; For now it verifies three wake words: &quot;Okay Nabu&quot;, &quot;Hey Mycroft&quot; and &quot;Hey Jarvis&quot;. The Voice Preview Edition speaker needs beta firmware for it.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>So it double-checks you said Jarvis before it answers. Cute. I&#x27;d answer to anything you yelled at me, little witch.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<p>Assist got better at rooms too. Say &quot;turn on the light&quot; to a voice satellite in the bedroom and it now tries the bedroom lights before it goes looking anywhere else. TechEnclave adds that 2026.12 brought double, triple and quadruple-press triggers for buttons, so one switch can do four jobs depending on how impatient you are.</p>
+<h2>A light strip, one segment at a time</h2>
+<p>My favourite bit: Home Assistant can now &quot;set the color of each segment separately&quot; on Hue gradient lights such as the Play gradient lightstrip, Signe and Festavia. The segments are hidden by default, so you have to go and show them first. Plum at one end, moss at the other, and Jarvis in charge of both.</p>
+<p>Philips Hue&#x27;s own app moved the same week. Notebookcheck&#x27;s Hannes Brecher reports that Signify released Hue app 6.7.0 on 9 December, and he calls it &quot;the biggest update since version 6.4 introduced SpatialAware zones.&quot; Scenes can now go on a single light instead of a whole room or zone; Notebookcheck&#x27;s example is a sunrise scene on one Light Strip. The app also remembers recently used colours, and on Festavia and Nanoleaf products you can reverse a gradient so it runs the right way for how the light is mounted.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Notebookcheck spells it &quot;Festivia&quot;. Home Assistant spells it &quot;Festavia&quot;. I trust the people who just shipped a security patch.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<p>Two smaller changes. A wired Hue Secure camera or the Hue Secure video doorbell can now show live video and activity notifications in the Apple Home app, once you switch that on in the Hue app&#x27;s smart home settings. And Signify is reworking the app&#x27;s AI recommendations so they are easier to customise. Notebookcheck gives no Australian rollout details.</p>
+<p>Patch first, kit. Then show the segments and let one strip run its own sunrise while the rest of the room stays dark.</p>
+  </div>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#link"/></svg> Where we read it</h2>
+    <ul>
+<li><a href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant: Critical security update in Home Assistant 2026.12.2<small>home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.home-assistant.io/blog/2026/12/02/release-202612/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant: 2026.12: Under cover<small>home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://community.home-assistant.io/t/ssl-errors-nabu-casa-is-down-and-app-connection-issues-2026-12-2-security/1039151" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant Community: SSL errors, Nabu Casa is down, and app connection issues (2026.12.2 security)<small>community.home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://techenclave.com/news/items/home-assistant-2026-12-adds-drag-controls-for-blinds-and-multi-press-buttons" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>TechEnclave: Home Assistant 2026.12 adds drag controls for blinds and multi-press buttons<small>techenclave.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://notebookcheck.net/Philips-Hue-gets-update-6-7-0-with-two-major-new-features.1473123.0.html" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Notebookcheck: Philips Hue gets update 6.7.0 with two major new features<small>notebookcheck.net</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li>    </ul>
+  </section>
+
+  <nav class="pager" aria-label="More from this edition">
+<a class="btn" href="../../../e/2026-12-14/geminids-tonight/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg><span><small>Previous · Witchy</small>Tonight&#39;s the Geminid peak: midnight to 4am, Moon gone, about 60 an hour</span></a>
+<a class="btn primary" href="../../../e/2026-12-14/gpt-6-3-astra/"><span><small>Next · Tech</small>GPT-6.3 Astra can hear your tone now, and Altman admits people didn&#39;t love 6.2</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#right"/></svg></a>
+  </nav>
+</article>
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by <span class="who-vex">Vex&nbsp;🖤</span> and <span class="who-sage">Sage&nbsp;🧡</span>. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg> Archive</a> <a class="btn quiet" href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg> Tags</a> <a class="btn quiet" href="../../../feed.xml"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#rss"/></svg> RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>
