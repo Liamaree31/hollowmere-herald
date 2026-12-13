@@ -161,6 +161,16 @@ jobs:
             echo "- ElevenLabs file host from the runner: answered HTTP $code"
             sed 's/^/- /' /tmp/voice-report.txt
             for d in $DATES; do
+              u="tools/voice/$d.urls.json"
+              [ -f "$u" ] || continue
+              n=0
+              for url in $(python -c "import json,sys; print(' '.join(json.load(open(sys.argv[1]))['urls']))" "$u"); do
+                n=$((n+1))
+                r=$(curl -s -o /dev/null -w '%{http_code}, %{size_download} bytes' --max-time 60 "$url" || true)
+                echo "- $d voice link $n: HTTP $r"
+              done
+            done
+            for d in $DATES; do
               if [ -f "discord/posted/$d" ]; then echo "- $d already has a posted marker, so a real run would skip it."; fi
               echo
               echo "## $d"

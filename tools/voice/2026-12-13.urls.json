@@ -1,11 +1,11 @@
 {
   "edition": "2026-12-13",
-  "expires_utc": "2026-12-12T14:00Z",
+  "expires_utc": "2026-12-13T14:00Z",
   "note": "Signed ElevenLabs download links for the voice-note parts, in play order. They stop working at expires_utc; ask Claude for fresh ones after that.",
   "urls": [
-    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/VJHewKlQBVtAwdEDyO3I/0SLQiXbirckZxLMDSB7q/content.mp3?Expires=1797084000&KeyName=assets-cdn-key-1&Signature=jp2KF4Amn0rRQs6dRB-h0wxMWII=",
-    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/SgWJR9cB7rghuBC8IbQA/7q7VDSwWUSPpwi8JMayh/content.mp3?Expires=1797084000&KeyName=assets-cdn-key-1&Signature=CVIIuzWfHDlHZvLei1UdGIg2MLE=",
-    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/17XMR9PZGwUb8qiWn2iq/HVFsOEmqICFPEsmORqTN/content.mp3?Expires=1797084000&KeyName=assets-cdn-key-1&Signature=fY22KIAmHpGih_Z5Vw3l2j282zY=",
-    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/j5H3jSV5FlMFffj24lMp/Bdf7nvAQgSzdM65VjyeN/content.mp3?Expires=1797084000&KeyName=assets-cdn-key-1&Signature=AjLdQ2kWOxXl8n6Wobym4JFoevU="
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/VJHewKlQBVtAwdEDyO3I/0SLQiXbirckZxLMDSB7q/content.mp3?Expires=1797170400&KeyName=assets-cdn-key-1&Signature=wcn0cvtC84W6hAKXmx45z7IQdsI=",
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/SgWJR9cB7rghuBC8IbQA/7q7VDSwWUSPpwi8JMayh/content.mp3?Expires=1797170400&KeyName=assets-cdn-key-1&Signature=3QIwNfOjK0nZv7j4ayShWaWDCpg=",
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/17XMR9PZGwUb8qiWn2iq/HVFsOEmqICFPEsmORqTN/content.mp3?Expires=1797170400&KeyName=assets-cdn-key-1&Signature=6ZyVMTaePSL7zDpqwTwMJvjHfVQ=",
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/j5H3jSV5FlMFffj24lMp/Bdf7nvAQgSzdM65VjyeN/content.mp3?Expires=1797170400&KeyName=assets-cdn-key-1&Signature=Cu8NGHoxo-9wdSAETj_jPdUYKEE="
   ]
 }
