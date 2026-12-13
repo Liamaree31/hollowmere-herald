@@ -1,0 +1,212 @@
+name: Post edition to Discord
+
+# Posts a new Herald edition to the Discord forum, once per date.
+#
+# Real post: runs by itself when a new discord/editions/<date>.json lands on main.
+#   1. Fetches the voice note from tools/voice/<date>.urls.json if the edition
+#      has none yet, rebuilds the site with it.
+#   2. Waits until the edition page is live on GitHub Pages.
+#   3. Posts to Discord with the voice note attached.
+#   4. Commits the voice note, the rebuilt pages and discord/posted/<date>.
+#   A date that has discord/posted/<date> is never posted again.
+#
+# Dry run (posts nothing): push a file discord/dry-run-request whose only line
+# is a date (or "latest"), or start it by hand from the Actions tab. It checks
+# the voice note links, the secret and the post, and writes what it found to
+# discord/last-dry-run.md.
+#
+# The webhook lives in the repo secret HERALD_DISCORD_WEBHOOK and is never printed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "discord/editions/*.json"
+      - "discord/dry-run-request"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Edition date, YYYY-MM-DD (blank = newest edition)"
+        required: false
+        default: ""
+      dry_run:
+        description: "Dry run: check everything, post nothing"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: post-edition
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      PYTHONIOENCODING: utf-8
+      EVENT_NAME: ${{ github.event_name }}
+      BEFORE: ${{ github.event.before }}
+      INPUT_DATE: ${{ inputs.date }}
+      INPUT_DRY_RUN: ${{ inputs.dry_run }}
+      SITE: https://liamaree31.github.io/hollowmere-herald
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the site builder
+        run: python -m pip install --quiet jinja2
+
+      - name: Work out what to do
+        id: pick
+        run: |
+          set -euo pipefail
+          newest() { ls discord/editions/*.json 2>/dev/null | sed 's#.*/##; s#\.json$##' | sort | tail -1; }
+          dry=false; dates=""
+          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+            [ "$INPUT_DRY_RUN" = "true" ] && dry=true
+            dates="${INPUT_DATE:-$(newest)}"
+          else
+            changed=$(git diff --name-only "$BEFORE" "$GITHUB_SHA" 2>/dev/null || git show --name-only --format= "$GITHUB_SHA")
+            if echo "$changed" | grep -qx 'discord/dry-run-request'; then
+              dry=true
+              req=$(head -1 discord/dry-run-request | tr -d '[:space:]')
+              if [ -z "$req" ] || [ "$req" = "latest" ]; then req=$(newest); fi
+              dates="$req"
+            fi
+            for f in $(echo "$changed" | grep -E '^discord/editions/[0-9]{4}-[0-9]{2}-[0-9]{2}\.json$' || true); do
+              [ -f "$f" ] || continue
+              d=$(basename "$f" .json)
+              if [ -f "discord/posted/$d" ]; then echo "::notice::$d was already posted; skipping."; continue; fi
+              real="${real:-} $d"
+            done
+          fi
+          # A push can ask for a dry run and carry a real edition; real posts win.
+          if [ -n "${real:-}" ]; then dry=false; dates="$real"; fi
+          for d in $dates; do
+            echo "$d" | grep -Eq '^[0-9]{4}-[0-9]{2}-[0-9]{2}$' || { echo "::error::Bad date '$d'"; exit 1; }
+            [ -f "discord/editions/$d.json" ] || { echo "::error::No discord/editions/$d.json"; exit 1; }
+          done
+          echo "dry=$dry" >> "$GITHUB_OUTPUT"
+          echo "dates=$(echo $dates)" >> "$GITHUB_OUTPUT"
+          echo "Dry run: $dry. Dates: ${dates:-none}"
+
+      - name: Fetch voice notes
+        if: steps.pick.outputs.dates != ''
+        id: voice
+        env:
+          DATES: ${{ steps.pick.outputs.dates }}
+        run: |
+          set -uo pipefail
+          report=""
+          for d in $DATES; do
+            if [ -f "content/$d/voice.mp3" ]; then
+              report="$report$d: voice note already in the repo.\n"
+            elif [ -f "tools/voice/$d.urls.json" ]; then
+              if python tools/fetch_voice.py "$d"; then
+                report="$report$d: fetched the voice note from ElevenLabs.\n"
+              else
+                echo "::warning::Couldn't fetch the voice note for $d; posting without it."
+                report="$report$d: could NOT fetch the voice note (links expired or host unreachable).\n"
+                git checkout -- "content/$d" 2>/dev/null || true
+                rm -f "content/$d/voice.mp3"
+              fi
+            else
+              report="$report$d: no voice note for this edition.\n"
+            fi
+          done
+          printf "%b" "$report" > /tmp/voice-report.txt
+          cat /tmp/voice-report.txt
+          python tools/build.py
+
+      - name: Wait for the edition page to be live
+        if: steps.pick.outputs.dry == 'false' && steps.pick.outputs.dates != ''
+        env:
+          DATES: ${{ steps.pick.outputs.dates }}
+        run: |
+          for d in $DATES; do
+            for i in $(seq 1 40); do
+              code=$(curl -s -o /dev/null -w '%{http_code}' "$SITE/e/$d/")
+              [ "$code" = "200" ] && { echo "$d is live."; break; }
+              sleep 15
+            done
+            [ "$code" = "200" ] || echo "::warning::$SITE/e/$d/ still answers $code after 10 minutes; posting anyway."
+          done
+
+      - name: Dry run
+        if: steps.pick.outputs.dry == 'true' && steps.pick.outputs.dates != ''
+        env:
+          DATES: ${{ steps.pick.outputs.dates }}
+          HERALD_DISCORD_WEBHOOK: ${{ secrets.HERALD_DISCORD_WEBHOOK }}
+        run: |
+          set -uo pipefail
+          out=discord/last-dry-run.md
+          {
+            echo "# Discord dry run"
+            echo
+            echo "Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "Time (UTC): $(date -u +%Y-%m-%dT%H:%MZ)"
+            echo "Nothing was posted."
+            echo
+            if [ -n "${HERALD_DISCORD_WEBHOOK:-}" ]; then echo "- Webhook secret: present"; else echo "- Webhook secret: MISSING"; fi
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 https://elevenlabsusercontent.com/ || true)
+            echo "- ElevenLabs file host from the runner: answered HTTP $code"
+            sed 's/^/- /' /tmp/voice-report.txt
+            for d in $DATES; do
+              if [ -f "discord/posted/$d" ]; then echo "- $d already has a posted marker, so a real run would skip it."; fi
+              echo
+              echo "## $d"
+              echo
+              echo '```'
+              python discord/post_edition.py "$d" --dry-run
+              echo '```'
+            done
+          } > "$out" 2>&1
+          cat "$out"
+          # Keep the dry run's voice fetch out of the repo; only the report is saved.
+          git checkout -- content e index.html archive tags data feed.xml 2>/dev/null || true
+          git clean -fdq content e tags archive 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$out"
+          git commit -qm "Discord dry run report" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+
+      - name: Post to Discord
+        if: steps.pick.outputs.dry == 'false' && steps.pick.outputs.dates != ''
+        env:
+          DATES: ${{ steps.pick.outputs.dates }}
+          HERALD_DISCORD_WEBHOOK: ${{ secrets.HERALD_DISCORD_WEBHOOK }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          [ -n "${HERALD_DISCORD_WEBHOOK:-}" ] || { echo "::error::The HERALD_DISCORD_WEBHOOK secret is missing."; exit 1; }
+          mkdir -p discord/posted
+          failed=0
+          for d in $DATES; do
+            if python discord/post_edition.py "$d"; then
+              date -u +%Y-%m-%dT%H:%MZ > "discord/posted/$d"
+            else
+              echo "::error::Discord refused the post for $d. Not retrying."
+              failed=1
+            fi
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A content e index.html archive tags data feed.xml discord/posted
+          if git commit -qm "Voice note and Discord marker for $DATES"; then
+            for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+            # Pushes made by this workflow may not start a Pages build by themselves.
+            curl -s -o /dev/null -X POST -H "Authorization: Bearer $GITHUB_TOKEN" \
+              -H "Accept: application/vnd.github+json" \
+              "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/pages/builds" || true
+          fi
+          exit $failed

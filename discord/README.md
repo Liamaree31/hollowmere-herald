@@ -10,7 +10,25 @@ Try it first with `--dry-run`, which prints the post and sends nothing:
 
     python3 discord/post_edition.py 2026-12-13 --dry-run
 
-## Voice note first
+## Automatic posting
+
+`.github/workflows/post-edition.yml` posts by itself when a new
+`editions/<date>.json` is pushed to `main`, so the daily run pushes that file
+last, once the edition is built and checked. The workflow then:
+
+1. fetches the voice note from `tools/voice/<date>.urls.json` if
+   `content/<date>/voice.mp3` isn't there yet (posts without it if the links fail),
+2. waits until the edition page is live,
+3. posts to Discord with the webhook from the repo secret `HERALD_DISCORD_WEBHOOK`,
+4. commits the voice note, the rebuilt pages and `posted/<date>`.
+
+A date with `posted/<date>` is never posted again.
+
+Dry run (posts nothing): push `discord/dry-run-request` containing a date or
+`latest`, or use Run workflow in the Actions tab. The findings land in
+`discord/last-dry-run.md`.
+
+## Voice note first (by hand)
 
 If an edition has a voice note, fetch it before posting so the post can attach it:
 
