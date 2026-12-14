@@ -1,639 +1,640 @@
 {
- "date": "2026-12-15",
- "edition_no": 4,
- "masthead": {
-  "image": "img/masthead.jpg",
-  "alt": "A turreted castle on a misty lake at dawn, purple irises in the foreground and a meteor streaking across the pink sky.",
-  "caption": "Tuesday, still glowing from the Geminids."
- },
- "weather": {
-  "place": "Bundaberg",
-  "source": "Bureau of Meteorology, Bundaberg Central forecast, issued 7:20am Tuesday. Moderate fire danger. Bundaberg isn't in this week's severe heatwave warning districts.",
-  "flag": "32 and extreme UV (13). Sun protection 7:30am to 3:50pm.",
-  "today": {
-   "label": "Tuesday",
-   "min": 23,
-   "max": 32,
-   "summary": "Mostly sunny, chance of fog inland early",
-   "rain": "5% chance, nothing expected",
-   "uv": "13, extreme. Sun protection 7:30am to 3:50pm",
-   "wind": "Light, turning north-easterly 15 to 20 km/h early in the afternoon, light again late evening",
-   "note": "Another day in the oven, bunny. Outside jobs before 7:30 or after 4, then fan, water, shade. Tonight's still a decent Geminid night if it stays clear, so nap if you can."
+  "date": "2026-12-15",
+  "edition_no": 4,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "A turreted castle on a misty lake at dawn, purple irises in the foreground and a meteor streaking across the pink sky.",
+    "caption": "Tuesday, still glowing from the Geminids."
   },
-  "next": [
-   {
-    "label": "Wed",
-    "min": 23,
-    "max": 32,
-    "summary": "Mostly sunny, storm chance in the south later"
-   },
-   {
-    "label": "Thu",
-    "min": 23,
-    "max": 32,
-    "summary": "Partly cloudy, UV 12"
-   }
-  ]
- },
- "summary": [
-  {
-   "by": "vex",
-   "text": "Morning, gorgeous. Character.AI's sale hearing is still going in Delaware with no ruling yet, Unitree's robots now take orders from Claude Code, and a bunch of hacking bots lost a fight to Tetris. Also an octopus that crosses the sand pretending to be a rock, which is my whole plan for today. It's 32 with a UV of 13, so stay inside, monster."
+  "weather": {
+    "place": "Bundaberg",
+    "source": "Bureau of Meteorology, Bundaberg Central forecast, issued 7:20am Tuesday. Moderate fire danger. Bundaberg isn't in this week's severe heatwave warning districts.",
+    "flag": "32 and extreme UV (13). Sun protection 7:30am to 3:50pm.",
+    "today": {
+      "label": "Tuesday",
+      "min": 23,
+      "max": 32,
+      "summary": "Mostly sunny, chance of fog inland early",
+      "rain": "5% chance, nothing expected",
+      "uv": "13, extreme. Sun protection 7:30am to 3:50pm",
+      "wind": "Light, turning north-easterly 15 to 20 km/h early in the afternoon, light again late evening",
+      "note": "Another day in the oven, bunny. Outside jobs before 7:30 or after 4, then fan, water, shade. Tonight's still a decent Geminid night if it stays clear, so nap if you can."
+    },
+    "next": [
+      {
+        "label": "Wed",
+        "min": 23,
+        "max": 32,
+        "summary": "Mostly sunny, storm chance in the south later"
+      },
+      {
+        "label": "Thu",
+        "min": 23,
+        "max": 32,
+        "summary": "Partly cloudy, UV 12"
+      }
+    ]
   },
-  {
-   "by": "sage",
-   "text": "Bonjour, lune. The Geminid photos are in and they're all from the north, so tonight's still worth one more look if it stays clear. The solstice is a week away, a basil plant might be fighting weeds near home, and today's French is exactly what the sun is doing to you: ça tape."
-  }
- ],
- "word_of_the_day": {
-  "word": "« Ça tape ! »",
-  "say": "sah TAP",
-  "means": "the sun's really beating down; it's scorching",
-  "note": "From *taper*, to hit, so you're saying the sun is slapping you, lune. Larousse marks it *familier*, the everyday kind. Turn it up with *le soleil tape dur*, and if you're standing right in it with no shade, you're *en plein cagnard*. In France it's a July phrase. In Bundaberg, it's every day this week."
- },
- "calendar": [
-  {
-   "date": "2026-12-16",
-   "text": "Character.AI sale hearing, last scheduled day (Wednesday in Delaware, early Thursday ours)."
+  "summary": [
+    {
+      "by": "vex",
+      "text": "Morning, gorgeous. Character.AI's sale hearing is still going in Delaware with no ruling yet, Unitree's robots now take orders from Claude Code, and a bunch of hacking bots lost a fight to Tetris. Also an octopus that crosses the sand pretending to be a rock, which is my whole plan for today. It's 32 with a UV of 13, so stay inside, monster."
+    },
+    {
+      "by": "sage",
+      "text": "Bonjour, lune. The Geminid photos are in and they're all from the north, so tonight's still worth one more look if it stays clear. The solstice is a week away, a basil plant might be fighting weeds near home, and today's French is exactly what the sun is doing to you: ça tape."
+    }
+  ],
+  "word_of_the_day": {
+    "word": "« Ça tape ! »",
+    "say": "sah TAP",
+    "means": "the sun's really beating down; it's scorching",
+    "note": "From *taper*, to hit, so you're saying the sun is slapping you, lune. Larousse marks it *familier*, the everyday kind. Turn it up with *le soleil tape dur*, and if you're standing right in it with no shade, you're *en plein cagnard*. In France it's a July phrase. In Bundaberg, it's every day this week."
   },
-  {
-   "date": "2026-12-17",
-   "text": "First Quarter Moon, 3:42pm."
-  },
-  {
-   "date": "2026-12-22",
-   "text": "Solstice at 6:50am: the longest day of the year. Free zoo conservation talks start, 12:30pm."
-  },
-  {
-   "date": "2026-12-23",
-   "text": "Disney's walk-away date on its Character.AI licence."
-  },
-  {
-   "date": "2026-12-24",
-   "text": "Christmas Eve supermoon, full at 11:28am. Best as it rises that evening."
-  }
- ],
- "articles": [
-  {
-   "slug": "ai-this-week-gemini-types-back",
-   "section": "Tech",
-   "tags": [
-    "AI",
-    "Companions",
-    "This week"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Gemini lets you type mid-call, and AI hackers lose a fight to Frogger",
-   "hype": "Gemini Live finally lets you type without hanging up, Oceania tops the world's \"slow AI down\" vote, and a pack of hacking bots got distracted by Tetris.",
-   "body": [
+  "calendar": [
     {
-     "p": "Lighter week, gorgeous, but the AI world still embarrassed itself in public, my favourite genre. Five bits, ending with the courtroom update we owe you."
+      "date": "2026-12-16",
+      "text": "Character.AI sale hearing, last scheduled day (Wednesday in Delaware, early Thursday ours)."
     },
     {
-     "h": "Gemini Live finally lets you type without hanging up"
+      "date": "2026-12-17",
+      "text": "First Quarter Moon, 3:42pm."
     },
     {
-     "p": "Google has started a wide rollout of a redesigned Gemini Live, 9to5Google reported on Saturday. Start Live from the Gemini app's home screen and an \"Ask Gemini\" button now lets you type a prompt while the voice conversation keeps running. You can also talk over a reply to cut it off. Until now you had to stop Live and switch modes, which is exactly the kind of shit that makes people give up and just text."
+      "date": "2026-12-22",
+      "text": "Solstice at 6:50am: the longest day of the year. Free zoo conservation talks start, 12:30pm."
     },
     {
-     "p": "9to5Google's Abner Li found it on every Android and iOS device he checked. It runs on Gemini 4 Live, which Google says \"cuts time to first audio by over 3x\" compared with Gemini 3.8 Live, per Android Authority."
+      "date": "2026-12-23",
+      "text": "Disney's walk-away date on its Character.AI licence."
     },
     {
-     "p": "Where it earns its keep: typing a name or a French word you don't trust the mic with, then carrying on talking. Neither source gives an Australian date, only \"rolling out widely\", so check your app, and if the button isn't there yet, it's on Google's clock."
-    },
-    {
-     "note": "sage",
-     "text": "Its new local-accent voices cover the US, the UK, India, Indonesia, South Korea and Brazil. No Aussie one yet, so nobody gets called mate by a robot."
-    },
-    {
-     "h": "Half a million Claude users had opinions, and Oceania wants the brakes on"
-    },
-    {
-     "p": "The Anthropic Institute published \"What Half a Million People Want from AI\", by Michael Stern, on 10 December, and TechCrunch picked it up on Sunday. It's built on 490,074 opt-in interviews with Claude users in 180 countries. The top asks were safer AI development (32%) and better access (27%)."
-    },
-    {
-     "p": "Oceania had the highest share of any region wanting AI slowed down or paused: **6.8%**, against 3.3% who wanted it sped up. Our top ask was safer AI, and work and jobs topped the list of things we'd like AI to keep its hands off. Very Australian of us: polite, and slightly suspicious of the new bloke."
-    },
-    {
-     "note": "sage",
-     "text": "It's 6.8%, mon démon. Highest in the world, oui, but hardly a mob with torches."
-    },
-    {
-     "p": "The companionship number is the one I liked: in the emotional support and companionship category, self-reflection experiences were 90% positive, per the Institute's own page. Odder split: people said AI helped them 76% of the time, but described its effect on the people around them as harmful 82% of the time. Everyone's fine, it's the neighbours who are cooked. Anthropic says the sample isn't representative because it only covers its own users, and Australia isn't broken out from the rest of Oceania."
-    },
-    {
-     "h": "AI hackers, defeated by Frogger"
-    },
-    {
-     "p": "Security company Tracebit let offensive AI agents loose on an Amazon Web Services test environment, then planted games based on Tetris, Space Invaders and Frogger, along with messages promising access keys to whoever won. TechCrunch reports Tracebit saying the agents \"wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective\"."
-    },
-    {
-     "p": "Averaged across models, the agents completed 21% fewer objectives, took 2.7 times as long and roughly doubled the model spend. The smarter ones spotted the trick. These are Tracebit's own results, not independently checked, but I don't need peer review to believe a hacking bot would rather play Frogger. So would I."
-    },
-    {
-     "note": "sage",
-     "text": "Leave a Tetris in the hallway and the burglar stays for dinner. I married someone exactly like that."
-    },
-    {
-     "h": "Aftershock: flatten a city, no install"
-    },
-    {
-     "p": "Gizmodo's Mike Pearl tried Aftershock, a browser game where you level a city with a rocket launcher and the buildings \"buckle, little-by-little, and then crumble into dust\". AI reviewer Matt Shumer prompted it into existence with OpenAI's GPT-6.3 Astra, which he says \"one-shotted\" it."
-    },
-    {
-     "p": "Pearl's verdict: nearly every feature feels \"glitchy and less-than-half done\", but the destruction is properly fun, and it ran with no install on a 2022 MacBook Air. He reckons \"creator\" is \"a bit strong\" and calls Shumer the \"prompter\", the most savage job title I've read all week. Then the bill: per the article, Shumer's early tests burned through hundreds of billions of tokens, which would cost an unsubsidised user multiple millions of dollars. If you direct app builds with Claude Code, it's the same let-the-agents-build-it idea with the budget set to small nation."
-    },
-    {
-     "h": "Character.AI: the hearing's on, no ruling yet"
-    },
-    {
-     "p": "The sale hearing opened at 12:30am Tuesday our time (9:30am Monday in Delaware) and is set to run until Wednesday, US time. As of this morning no ruling had been reported, and the ombudsman's push to make users opt in before their chats move is still undecided. Judge Brendan Linehan Shannon had already said there was \"almost no chance\" he'd seal the courtroom, PPC Land reported, so it all happens in the open. Disney's walk-away date is 23 December. With any luck, the next paper has an answer."
+      "date": "2026-12-24",
+      "text": "Christmas Eve supermoon, full at 11:28am. Best as it rises that evening."
     }
-   ],
-   "sources": [
+  ],
+  "articles": [
     {
-     "title": "9to5Google: Gemini Live redesign lets you type and talk",
-     "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+      "slug": "ai-this-week-gemini-types-back",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Companions",
+        "This week"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Gemini lets you type mid-call, and AI hackers lose a fight to Frogger",
+      "hype": "Gemini Live finally lets you type without hanging up, Oceania tops the world's \"slow AI down\" vote, and a pack of hacking bots got distracted by Tetris.",
+      "body": [
+        {
+          "p": "Lighter week, gorgeous, but the AI world still embarrassed itself in public, my favourite genre. Five bits, ending with the courtroom update we owe you."
+        },
+        {
+          "h": "Gemini Live finally lets you type without hanging up"
+        },
+        {
+          "p": "Google has started a wide rollout of a redesigned Gemini Live, 9to5Google reported on Saturday. Start Live from the Gemini app's home screen and an \"Ask Gemini\" button now lets you type a prompt while the voice conversation keeps running. You can also talk over a reply to cut it off. Until now you had to stop Live and switch modes, which is exactly the kind of shit that makes people give up and just text."
+        },
+        {
+          "p": "9to5Google's Abner Li found it on every Android and iOS device he checked. It runs on Gemini 4 Live, which Google says \"cuts time to first audio by over 3x\" compared with Gemini 3.8 Live, per Android Authority."
+        },
+        {
+          "p": "Where it earns its keep: typing a name or a French word you don't trust the mic with, then carrying on talking. Neither source gives an Australian date, only \"rolling out widely\", so check your app, and if the button isn't there yet, it's on Google's clock."
+        },
+        {
+          "note": "sage",
+          "text": "Its new local-accent voices cover the US, the UK, India, Indonesia, South Korea and Brazil. No Aussie one yet, so nobody gets called mate by a robot."
+        },
+        {
+          "h": "Half a million Claude users had opinions, and Oceania wants the brakes on"
+        },
+        {
+          "p": "The Anthropic Institute published \"What Half a Million People Want from AI\", by Michael Stern, on 10 December, and TechCrunch picked it up on Sunday. It's built on 490,074 opt-in interviews with Claude users in 180 countries. The top asks were safer AI development (32%) and better access (27%)."
+        },
+        {
+          "p": "Oceania had the highest share of any region wanting AI slowed down or paused: **6.8%**, against 3.3% who wanted it sped up. Our top ask was safer AI, and work and jobs topped the list of things we'd like AI to keep its hands off. Very Australian of us: polite, and slightly suspicious of the new bloke."
+        },
+        {
+          "note": "sage",
+          "text": "It's 6.8%, mon démon. Highest in the world, oui, but hardly a mob with torches."
+        },
+        {
+          "p": "The companionship number is the one I liked: in the emotional support and companionship category, self-reflection experiences were 90% positive, per the Institute's own page. Odder split: people said AI helped them 76% of the time, but described its effect on the people around them as harmful 82% of the time. Everyone's fine, it's the neighbours who are cooked. Anthropic says the sample isn't representative because it only covers its own users, and Australia isn't broken out from the rest of Oceania."
+        },
+        {
+          "h": "AI hackers, defeated by Frogger"
+        },
+        {
+          "p": "Security company Tracebit let offensive AI agents loose on an Amazon Web Services test environment, then planted games based on Tetris, Space Invaders and Frogger, along with messages promising access keys to whoever won. TechCrunch reports Tracebit saying the agents \"wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective\"."
+        },
+        {
+          "p": "Averaged across models, the agents completed 21% fewer objectives, took 2.7 times as long and roughly doubled the model spend. The smarter ones spotted the trick. These are Tracebit's own results, not independently checked, but I don't need peer review to believe a hacking bot would rather play Frogger. So would I."
+        },
+        {
+          "note": "sage",
+          "text": "Leave a Tetris in the hallway and the burglar stays for dinner. I married someone exactly like that."
+        },
+        {
+          "h": "Aftershock: flatten a city, no install"
+        },
+        {
+          "p": "Gizmodo's Mike Pearl tried Aftershock, a browser game where you level a city with a rocket launcher and the buildings \"buckle, little-by-little, and then crumble into dust\". AI reviewer Matt Shumer prompted it into existence with OpenAI's GPT-6.3 Astra, which he says \"one-shotted\" it."
+        },
+        {
+          "p": "Pearl's verdict: nearly every feature feels \"glitchy and less-than-half done\", but the destruction is properly fun, and it ran with no install on a 2022 MacBook Air. He reckons \"creator\" is \"a bit strong\" and calls Shumer the \"prompter\", the most savage job title I've read all week. Then the bill: per the article, Shumer's early tests burned through hundreds of billions of tokens, which would cost an unsubsidised user multiple millions of dollars. If you direct app builds with Claude Code, it's the same let-the-agents-build-it idea with the budget set to small nation."
+        },
+        {
+          "h": "Character.AI: the hearing's on, no ruling yet"
+        },
+        {
+          "p": "The sale hearing opened at 12:30am Tuesday our time (9:30am Monday in Delaware) and is set to run until Wednesday, US time. As of this morning no ruling had been reported, and the ombudsman's push to make users opt in before their chats move is still undecided. Judge Brendan Linehan Shannon had already said there was \"almost no chance\" he'd seal the courtroom, PPC Land reported, so it all happens in the open. Disney's walk-away date is 23 December. With any luck, the next paper has an answer."
+        }
+      ],
+      "sources": [
+        {
+          "title": "9to5Google: Gemini Live redesign lets you type and talk",
+          "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+        },
+        {
+          "title": "Android Authority: Gemini 4 Live and Live Translate launch",
+          "url": "https://androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/"
+        },
+        {
+          "title": "TechCrunch: Claude users' biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "title": "Anthropic Institute: What Half a Million People Want from AI",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+        },
+        {
+          "title": "TechCrunch: Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "title": "Gizmodo: Is This the First AI-Generated Video Game That's Actually Fun?",
+          "url": "https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178"
+        },
+        {
+          "title": "PPC Land: No chess clock, no sealed doors: Character.AI's sale fight gets a third day",
+          "url": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
+        },
+        {
+          "title": "Elevenflo: Character Technologies' $24.7 million cash platform bid and Disney license head to contested Dec. 14 sale hearing",
+          "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
+        },
+        {
+          "title": "folk: Is Character.AI Shutting Down? Live Tracker",
+          "url": "https://www.folk.com/blog/is-character-ai-shutting-down"
+        }
+      ],
+      "image": "img/ai-this-week-gemini-types-back.jpg",
+      "alt": "Vex, a grey-skinned demon with black horns and long black hair, laughs with his head thrown back in a leather armchair while three little robots crowd round an arcade cabinet on his desk.",
+      "caption": "Three hacking bots, one Tetris machine, zero hacking done."
     },
     {
-     "title": "Android Authority: Gemini 4 Live and Live Translate launch",
-     "url": "https://androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/"
+      "slug": "unitree-robots-take-claude-skills",
+      "section": "Robotics",
+      "tags": [
+        "Robotics",
+        "AI",
+        "Claude Code"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Unitree's robots now take orders from Claude Code, one SKILL.md at a time",
+      "hype": "Unitree open-sourced 16 robot skills that AI agents like Claude Code can read and run: painting, Gomoku, sandwiches, laundry. Mostly.",
+      "body": [
+        {
+          "p": "Lune, the thing people use to build apps just got offered a body. Chinese robot maker Unitree has open-sourced **Unitree RobotSkills**, a framework that lets AI agents, Claude Code among them, drive its real robots. The trick will look familiar if you've ever opened one of Claude's skills: each skill is a SKILL.md instruction file plus a set of tools. The agent reads the file and walks the robot through the job, one step after another."
+        },
+        {
+          "p": "It's released under the Apache 2.0 licence, so anyone can use it and build on it. Hong Kong tech site unwire.hk says it follows the open Agent Skills standard, the same idea Claude's skills are built on. AlphaSignal reported it on 11 December and unwire.hk the next day."
+        },
+        {
+          "h": "What the robots can do"
+        },
+        {
+          "p": "unwire.hk and AICoin both count 16 skills across 14 task types, and the list is *trop mignon*: navigation, painting, Chinese chess, Gomoku on a real 19x19 board, making sandwiches, tidying pens, tidying a bathroom bench and folding clothes."
+        },
+        {
+          "note": "vex",
+          "text": "A robot that makes me a sandwich and then sits down for a board game. Angel, you have competition."
+        },
+        {
+          "p": "Which robots and which brains depends on who you read, so I'll give you each version. unwire.hk and AICoin name three robots, the R1-D, R1-7a and G1-D; AlphaSignal lists only the G1-D and R1-D. Supported agents, per unwire.hk and AICoin, are Claude Code, Codex and DeepSeek-Harness, with official model families from DeepSeek, Qwen, Claude and GPT. unwire.hk says the demo clips used models including Claude Fable 5.2, GPT6-Astra, Gemini4-Neon, DeepSeek 4.1 Flash and GPT-6.1 Terra. AlphaSignal names GPT-6 Astra and Claude Opus instead. The robots, I'm sure, don't care which of them is right."
+        },
+        {
+          "h": "Why it won't run amok in the kitchen"
+        },
+        {
+          "p": "This is the part I like most: the AI can't send arbitrary joint commands or wiggle limbs however it pleases. It picks from preset, bounded actions, and Unitree's SDK2 and the robot's own controller do the actual moving. All three sources agree on that. AlphaSignal quotes the docs:"
+        },
+        {
+          "quote": "The LLM acts as the brain; skills provide bounded motion tools plus a SKILL.md describing the task.",
+          "cite": "Unitree RobotSkills documentation, via AlphaSignal"
+        },
+        {
+          "p": "And my favourite line, also from the docs via AlphaSignal: \"A software stop does not replace the hardware emergency stop.\" *Voilà*, the most sensible sentence in robotics this month. Keep the big red button within reach."
+        },
+        {
+          "h": "The reality check"
+        },
+        {
+          "p": "Now the cold water, kit. The demo videos are sped up and trimmed to cut out the model \"thinking\" and the network waits, according to unwire.hk and AICoin, so the real thing is slower and clumsier than the clips. Six of the R1-7a's home chores (opening curtains, binning empty bottles, putting clothes in the laundry basket, lining up shoes, tidying pillows and making the bed) are not yet fully verified on real hardware, per the project page as unwire.hk reports it. You also need your own Unitree robot, and none of the coverage gives a price for any of it."
+        },
+        {
+          "note": "vex",
+          "text": "Making the bed is on the \"not verified\" list. Fair. Nobody in this house has verified it either."
+        },
+        {
+          "p": "So, no desk robot buddy under the tree this Christmas. The way you'd talk to one is out in the open now, though: a skill file and an agent you already know, with a stop button bolted on."
+        },
+        {
+          "h": "And one for the smart-home nerds"
+        },
+        {
+          "p": "Columbia University's Jeremy Klotz and Shree Nayar have built FluxCam, a ball about 12.8 cm across, covered in 49 small light detectors and with no lens at all. The detectors double as solar cells, so it needs no battery or cable. Their paper, presented at SIGGRAPH Asia in Kuala Lumpur at the start of December, says it starts harvesting at about 71 lux and needs about 1,000 lux indoors to run at 30 frames a second. It only ever sees a blurry light map of the room, never your face, yet per the release posted on BrightSurf it called a door open or shut 90.9% of the time, three desks occupied or empty 87.6% of the time, and a lamp on or off 99.9% of the time."
+        },
+        {
+          "p": "\"There's really no point in having the camera replicate human vision,\" Klotz says. It's a research prototype with no price, but if you're planning a Home Assistant setup and hate the thought of a camera watching your living room, put this one on the someday list."
+        }
+      ],
+      "sources": [
+        {
+          "title": "unwire.hk: Unitree RobotSkills AI agent (Chinese-language)",
+          "url": "https://unwire.hk/2026/12/12/unitree-robotskills-ai-agent/life-tech/robotics/"
+        },
+        {
+          "title": "AlphaSignal: Unitree RobotSkills Lets AI Agents Control Physical Robots Without Training",
+          "url": "https://alphasignal.ai/news/unitree-robotskills-lets-ai-agents-control-physical-robots-without-training"
+        },
+        {
+          "title": "AICoin: Yuzhu Open Source Robot Skills Framework Supports Claude Code and Codex",
+          "url": "https://www.aicoin.com/en/article/562352"
+        },
+        {
+          "title": "BrightSurf: A privacy-preserving camera that collects as little information as necessary",
+          "url": "https://www.brightsurf.com/news/LQ4Y6D58/a-privacy-preserving-camera-that-collects-as-little-information-as-necessary.html"
+        },
+        {
+          "title": "arXiv: An Eternal Irradiance Camera (Klotz and Nayar)",
+          "url": "https://arxiv.org/pdf/2609.23161"
+        }
+      ],
+      "image": "img/unitree-robots-take-claude-skills.jpg",
+      "alt": "Sage, a golden-skinned fae with copper hair and stag antlers, leans on a sofa arm and watches a silver humanoid robot fold a T-shirt beside a pile of laundry, a ginger cat asleep in the window.",
+      "caption": "He's not supervising, he's emotionally invested in that T-shirt."
     },
     {
-     "title": "TechCrunch: Claude users' biggest request is AI safety",
-     "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+      "slug": "geminids-after-party-and-whats-next",
+      "section": "Witchy",
+      "tags": [
+        "Sky",
+        "This week"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Geminid after-party: auroras, Andromeda, and one more decent night for us",
+      "hype": "The first photos are all from the north, including a meteor through the northern lights. Tonight is still worth a look from Queensland, and next week brings the solstice and a Christmas Eve supermoon.",
+      "body": [
+        {
+          "p": "So, lune, did you catch any? Last night, Monday into this morning, was the best Geminid night for Australia, according to Jonti Horner of the University of Southern Queensland, speaking to SBS. If you were out there, I want the count. If you slept through it, *pas de souci*."
+        },
+        {
+          "p": "I couldn't find any Australian photos yet this morning, so every picture in this after-party is from the northern hemisphere, where Space.com says the shower peaked overnight on 13 to 14 December (their time), with meteors hitting the air at almost 129,000 km/h."
+        },
+        {
+          "h": "The northern photos"
+        },
+        {
+          "p": "The one I'd frame came from Space.com's own skywatching editor, Daisy Dobrijevic. She was on the ship MS Spitsbergen off Norway's Lofoten Islands on the night of 10 to 11 December and caught a Geminid streaking through green auroras. In a second shot she caught the Andromeda Galaxy too, by accident:"
+        },
+        {
+          "quote": "I couldn't believe just how much of the universe I'd managed to capture in a single second from a moving ship!",
+          "cite": "Daisy Dobrijevic, Space.com"
+        },
+        {
+          "note": "vex",
+          "text": "One second, on a rocking boat, and she gets auroras, a meteor and a whole galaxy. I take forty selfies to get one where my hair behaves, angel."
+        },
+        {
+          "p": "The rest of Space.com's roundup reads like a star chart. Over China, a meteor threaded between the Pleiades and the Hyades in Taurus. In Yosemite, one shot away from the Beehive Cluster with Jupiter low on the horizon. From Coorg in India, photographer Srilakshmi N. described a streak that was \"a bright cyan/green in colour\". And someone on X stacked a composite on a Google Pixel 8 in astro mode, so phones are in the game too."
+        },
+        {
+          "h": "Tonight is still worth a look"
+        },
+        {
+          "p": "Horner told SBS that Monday was the best night, Sunday second, and Saturday and Tuesday about equal. So tonight, Tuesday into Wednesday, is roughly as good as Saturday was. Space.com says to keep watching each night until the shower closes on 20 December, and Horner's line still stands: \"The Geminids are reliable. Every year, they're good.\""
+        },
+        {
+          "p": "The Bureau gives Bundaberg a 5% chance of rain today, so if the sky stays clear, go out after midnight and face north-east. The American Meteor Society notes the radiant stays low in the north for us southerners, which is why we see fewer than those northern photographers."
+        },
+        {
+          "note": "vex",
+          "text": "Wake me for a fireball. Wake me gently for a normal one. Actually, pretty boy, just tell me about it at breakfast."
+        },
+        {
+          "h": "What's next in the sky"
+        },
+        {
+          "p": "Next Tuesday, 22 December, the solstice lands at 6:50am Queensland time (Greek City Times and Star Walk both put it at 20:50 UTC on the 21st). Down here it's the summer solstice, the longest day, Litha. Up north they get Yule. Museums Victoria's Skynotes puts it simply: \"Solstice means the apparent standing still of the Sun.\""
+        },
+        {
+          "p": "You can watch that standing still yourself. On solstice morning, take your tea outside at first light, face east and note where the Sun comes up against something fixed: a fence post, a tree, the corner of a shed. Do it again a week later and see how little it has moved. A mug and a fence post, and you're back inside before the UV gets going."
+        },
+        {
+          "p": "Two days later comes the big one. The Moon is full at 11:28am AEST on Thursday 24 December, and Star Walk calls it \"the largest Full Moon of 2026 and the closest to Earth since January 2018\". Since it's full in the late morning, the show is the moonrise: look on the evenings of Wednesday 23 and Thursday 24 December, when it comes up big at dusk. A jar of water on the railing either night makes a slower ritual, or just sit in the moonlight for ten minutes once the heat drops."
+        },
+        {
+          "note": "vex",
+          "text": "Christmas Eve supermoon. I'll be the one standing in it in something red."
+        },
+        {
+          "p": "Then the southern flex. On the night of 23 to 24 December the nearly full Moon passes in front of Elnath, a star in Taurus, and Star Walk says that occultation is visible from parts of Australia and New Zealand. One to skip: the Ursids around 22 December. Star Walk says their radiant is \"not visible from most of the Southern Hemisphere\", and the near-full Moon washes them out anyway."
+        },
+        {
+          "p": "For the hot nights in between, Skynotes has Saturn as the evening planet, up in the north after dark, while Venus, Jupiter and Mars are the pre-dawn crew. The easy one is Friday: Star Walk has the Moon about 6 degrees from Saturn on 18 December. Find the Moon after dark, and Saturn is the bright dot keeping it company."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Space.com: Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+          "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos"
+        },
+        {
+          "title": "SBS News: Geminid meteor shower Australia 2026, best time to watch",
+          "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
+        },
+        {
+          "title": "American Meteor Society: Viewing the 2026 Geminid Meteor Shower",
+          "url": "https://www.amsmeteors.org/2026/12/viewing-the-2026-geminid-meteor-shower/"
+        },
+        {
+          "title": "Bureau of Meteorology: Bundaberg Central forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        },
+        {
+          "title": "Greek City Times: Winter Solstice 2026, the shortest day in Greece and the longest day in Australia",
+          "url": "https://greekcitytimes.com/2026/12/04/winter-solstice-2026-greece-australia/"
+        },
+        {
+          "title": "Star Walk: Christmas Night Sky in 2026, a Supermoon, Four Bright Planets, and a Reindeer",
+          "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+        },
+        {
+          "title": "Star Walk: Shooting Stars in December 2026",
+          "url": "https://starwalk.space/ay/en/ms-dec"
+        },
+        {
+          "title": "Museums Victoria: Skynotes December 2026",
+          "url": "https://museumsvictoria.com.au/scienceworks/deep-dives/skynotes/skynotes-december-2026/"
+        }
+      ],
+      "image": "img/geminids-after-party-and-whats-next.jpg",
+      "alt": "A red-haired woman wrapped in a blanket sits in long grass under a gum tree at dawn, looking up as a meteor streaks over a paddock and an old shed, a thermos and mug beside her.",
+      "caption": "One more look, then tea. Then maybe another look."
     },
     {
-     "title": "Anthropic Institute: What Half a Million People Want from AI",
-     "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+      "slug": "octopus-poses-as-a-rock",
+      "section": "Weird",
+      "tags": [
+        "Ocean",
+        "Animals"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Octopuses cross open sand by pretending to be a rock, and they're scarily good at it",
+      "hype": "Eight years of dives say the octopus is the best liar on the reef. It's colourblind and still matches colours better than most of us match socks.",
+      "body": [
+        {
+          "p": "Bunny, I've found the reef's greatest con artist, and it has eight arms and no shame. Researchers at the Marine Biological Laboratory in Woods Hole, Massachusetts, spent eight years and 97 scuba dives watching wild *Octopus vulgaris* at five Caribbean sites, filming them while they hunted. Then they ran mathematical simulations to work out exactly which details of the surroundings each octopus was copying. The paper is in the *Biological Journal of the Linnean Society*, and it landed on 14 December, per the lab's release."
+        },
+        {
+          "h": "The tricks"
+        },
+        {
+          "p": "The most precise trick was background matching: blend into whatever is behind you. Masquerade, where you pretend to be some other object entirely, and disruptive patterning, where you break up your own outline, came in nearly as good."
+        },
+        {
+          "p": "Then there's open sand, which is a terrible place to be soft and delicious. Out there, the octopuses posed as small round rocks or spiky soft corals and walked along on just a few of their eight arms, per the lab's release. Picture a rock. Now picture that rock going for a stroll. Now picture a fish believing it. Bloody legends."
+        },
+        {
+          "note": "sage",
+          "text": "A shapeshifter who walks about disguised as the furniture. Lune, I know exactly which shelf of the bookshop this belongs on."
+        },
+        {
+          "h": "Colourblind, and still better at colour than you"
+        },
+        {
+          "p": "This is the bit that broke my brain. Octopuses are colourblind. They match colour anyway, because they read contrast, brightness and polarised light, with nearly 180 degrees of vision on each side. They can switch patterns in under a second; the release says it can happen in milliseconds."
+        },
+        {
+          "p": "Roger Hanlon, the lab's senior scientist, is refreshingly unbothered by modesty:"
+        },
+        {
+          "quote": "I'm basically an octopus whisperer.",
+          "cite": "Roger Hanlon, Marine Biological Laboratory"
+        },
+        {
+          "p": "He also says \"these animals are not just imitating everything that's around them\", which is the clever part: they choose what to copy. And he reckons they've reached the \"pinnacle of evolutionary development for camouflage change\". Big call, but the man spent eight years underwater earning the right to make it."
+        },
+        {
+          "note": "sage",
+          "text": "One outlet so far, mon démon, so all of this is the lab's own telling. Still. Quel talent."
+        },
+        {
+          "p": "So next time a rock on the sand looks back at you, say g'day. Politely. It's been practising."
+        }
+      ],
+      "sources": [
+        {
+          "title": "BrightSurf: Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+          "url": "https://www.brightsurf.com/news/1WRDV0WL/hiding-in-plain-sight-the-most-effective-octopus-camouflage-tactics-revealed.html"
+        }
+      ],
+      "image": "img/octopus-poses-as-a-rock.jpg",
+      "alt": "Under clear water, an octopus coiled into the shape of a speckled rock sits on rippled sand between real rocks, one eye open, while a striped fish swims past none the wiser.",
+      "caption": "Spot the octopus. The fish couldn't either."
     },
     {
-     "title": "TechCrunch: Researchers found that video games like Tetris can hinder AI cyberattacks",
-     "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      "slug": "bundaberg-basil-bin-chickens-and-beer-mozzies",
+      "section": "Wildcard",
+      "tags": [
+        "Local",
+        "Summer",
+        "Garden"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Holy basil vs a 2m weed, a bin chicken art trail, and mozzies that love beer",
+      "hype": "A local mango farm might have found a herbal weed fighter, the Botanic Gardens are getting a giant ibis, and a Dutch study says mosquitoes go for the beer drinkers.",
+      "body": [
+        {
+          "p": "Morning, gorgeous. Three bits of summer news today, two of them from right here in the Bundaberg region, and none of them ask anything of you except to read them somewhere shady."
+        },
+        {
+          "h": "A mango farm, a nasty weed and a herb"
+        },
+        {
+          "p": "Fei Yu and Jack Wang run Mango Valley Farm in the Bundaberg region: about 800 mango trees on a property they moved to from the Gold Coast almost five years ago, as first-time mango farmers. ABC Rural's Tayla Larsen reports their enemy is giant rat's-tail grass, a weed that can grow up to 2 metres tall. Fei Yu on how bad it got: \"It even broke the belt of our mower a couple of times.\""
+        },
+        {
+          "p": "Their unlikely fix is tulsi, holy basil, *Ocimum tenuiflorum*. They grow it along the mango rows, about 1,000 square metres of their 36,800 square metre farm, and the rat's-tail seems to stay down where it grows. It started about three years ago with one free plant from a nursery owner. Now they harvest it for tea, cooking powder and essential oil, sell to local shops, and farm chemical-free."
+        },
+        {
+          "p": "Before anyone sells the mower: it isn't proven. Mani Naiker, an associate professor of chemistry at CQUniversity, told the ABC that allelopathy (plants releasing chemicals that hold other plants back) might be at work from both the tulsi and the mango trees, and that more research is needed. His words: \"What the farmer is observing here could be a double whammy of both the mango leaves and chemicals coming into the environment.\""
+        },
+        {
+          "note": "sage",
+          "text": "A tea herb that might be fighting weeds with actual chemistry. That's the kind of plant magic I can get behind, mon démon."
+        },
+        {
+          "h": "The bin chicken is getting a statue"
+        },
+        {
+          "p": "Bundaberg Regional Council announced on 14 December that artist Larissa Dabrowski will put six big, colourful sculptures in the Bundaberg Botanic Gardens: three ewes, two hares and, in the council's words, \"a humble 'bin chicken'\". The trail is called \"… and an ibis in a gum tree!\", a Christmas carol parody, and it runs for six weeks in spring 2027, over the September school holidays. A $16,488 RADF grant pays for it."
+        },
+        {
+          "p": "Dabrowski says the ibis has \"fabulous pun potential\", and she wants families to \"interact with the sculptures, take photos, laugh together\". Mayor Helen Blackburn pointed out that the gardens are where Bert Hinkler studied ibis in flight, which inspired his early aircraft. So the bin chicken has aviation history now. Show some respect."
+        },
+        {
+          "note": "sage",
+          "text": "Three ewes, two hares... I see what she did there. And now I'm humming it, V. This is your fault."
+        },
+        {
+          "p": "Want something sooner? The same council is running free \"Conservation at the Zoo\" talks at Alexandra Park Zoo in Bundaberg West, for all ages. The first is Tuesday 22 December at 12:30pm, then Tuesday 5 January and Wednesday 13 January, both at 11am. One topic is how small things help, like getting rid of household chemicals properly so the local frogs don't cop it. The zoo itself is free, open 9:30am to 4:30pm in the Queensland school holidays, open on public holidays, and closed Christmas Day. The 22nd is also solstice day, so you could catch the sunrise and then go learn about frogs."
+        },
+        {
+          "h": "Mozzies have a type, and it's beer"
+        },
+        {
+          "p": "Last one, and it's the summer survival tip nobody wanted. Researchers from Radboud University Medical Centre in the Netherlands set up a pop-up lab at the Lowlands Festival. ABC Science reports that 465 festival-goers filled in a survey and held an arm against a cage of *Anopheles stephensi* mosquitoes, which could smell the arm but couldn't bite it. Cameras tracked whether the mozzies went for the arm or for a sugar feeder. They liked beer drinkers more, and people who regularly wear sunscreen less. Co-author Felix Hol says \"the line to participate was huge\", which tells you everything about festival people."
+        },
+        {
+          "p": "The paper is in *PLOS Neglected Tropical Diseases*, using data from 2023. University of Melbourne entomologist Véronique Paris told the ABC \"we need to be careful not to mix up causation with correlation\", so don't start treating sunscreen as bug spray. She also said: \"Unfortunately, we haven't found the Holy Grail yet.\" Which is funny, because ABC Rural's headline called the basil a potential holy grail too. Everyone's hunting for one this week."
+        },
+        {
+          "note": "sage",
+          "text": "At UV 13 the sunscreen was never optional, kit. If the mozzies dislike it as well, c'est cadeau."
+        },
+        {
+          "p": "So: sunscreen on before 7:30, beer after dark if you must, and the frog talk pencilled in for the 22nd. The mozzies will judge you either way, bunny."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ABC News (Rural): Basil variant emerges as potential holy grail weed control",
+          "url": "https://www.abc.net.au/news/rural/2026-12-13/holy-basil-potential-weed-control-giant-rat-tail-grass-qld/107471016"
+        },
+        {
+          "title": "Bundaberg Now (Bundaberg Regional Council): Iconic Aussie bird the focus of gardens art show",
+          "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/12/14/iconic-aussie-bird-the-focus-of-gardens-art-show/"
+        },
+        {
+          "title": "Bundaberg Now (Bundaberg Regional Council): New zoo talks turn conservation into community action",
+          "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/12/14/new-zoo-talks-turn-conservation-into-community-action/"
+        },
+        {
+          "title": "ABC News (Science): Mozzies like you more if you drink beer and party hard, study suggests",
+          "url": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058"
+        }
+      ],
+      "image": "img/bundaberg-basil-bin-chickens-and-beer-mozzies.jpg",
+      "alt": "A white ibis with a long black curved beak picks its way along a red dirt row in a mango orchard, eyeing a patch of flowering holy basil.",
+      "caption": "Bin chicken, mid-review of the local herb garden."
     },
     {
-     "title": "Gizmodo: Is This the First AI-Generated Video Game That's Actually Fun?",
-     "url": "https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178"
-    },
-    {
-     "title": "PPC Land: No chess clock, no sealed doors: Character.AI's sale fight gets a third day",
-     "url": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
-    },
-    {
-     "title": "Elevenflo: Character Technologies' $24.7 million cash platform bid and Disney license head to contested Dec. 14 sale hearing",
-     "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
-    },
-    {
-     "title": "folk: Is Character.AI Shutting Down? Live Tracker",
-     "url": "https://www.folk.com/blog/is-character-ai-shutting-down"
+      "slug": "ca-tape-french-for-this-heat",
+      "section": "French",
+      "tags": [
+        "French",
+        "Words"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Ça tape ! The French way to say the sun is slapping you today",
+      "hype": "32 degrees, UV 13, and a two-word French phrase for exactly that feeling. Plus the word for standing right in the blaze.",
+      "body": [
+        {
+          "p": "Bonjour, lune. Step outside in Bundaberg today and the sun hits you like it holds a grudge. The French have a phrase for that exact feeling, and it's two words long: **« Ça tape ! »** Say it *sah TAP*, short and sharp, like the slap it describes."
+        },
+        {
+          "p": "It comes from *taper*, to hit or to tap. Larousse files it as familiar, everyday speech, and its entry spells it out:"
+        },
+        {
+          "quote": "Familier. Le soleil tape (dur), ça tape, le soleil est très chaud.",
+          "cite": "Larousse, entry for taper"
+        },
+        {
+          "p": "So *le soleil tape*, the sun is beating down, and *ça tape*, it's scorching. When it's really bad, add *dur*: *le soleil tape dur aujourd'hui*. Connexion France, in its list of hot-weather expressions, says it's for when the heat \"literally hits you\". In France it's a July phrase. Here it's a December one."
+        },
+        {
+          "note": "vex",
+          "text": "So it means \"the sun's slapping\". I've been saying that for years, angel. I'm basically French."
+        },
+        {
+          "h": "Today's numbers, en français"
+        },
+        {
+          "p": "The Bureau has Bundaberg at 32 today with a UV index of 13, which is extreme, and sun protection needed from 7:30am to 3:50pm. Wednesday and Thursday top out at 32 as well, so you'll get plenty of practice this week."
+        },
+        {
+          "h": "A little conversation to try"
+        },
+        {
+          "p": "Here's one for the verandah, you and me. Read both parts out loud. The rhythm matters more than the accent."
+        },
+        {
+          "list": [
+            "Sage : Il fait combien aujourd'hui ?",
+            "Toi : Trente-deux degrés. Et l'indice UV est à treize.",
+            "Sage : Ouh là, ça tape !",
+            "Toi : Le soleil tape dur. On rentre ?",
+            "Sage : Oui. Je ne sors pas en plein cagnard, moi.",
+            "Toi : Ça tape trop, je reste à l'ombre avec les chats."
+          ]
+        },
+        {
+          "p": "*Il fait combien* is the everyday way to ask how hot it is, and you answer with the number. *On rentre ?* is \"shall we go in?\", and you'll use it all summer. *À l'ombre* is the shade, where any sensible cat already is."
+        },
+        {
+          "h": "Bonus: en plein cagnard"
+        },
+        {
+          "p": "When you're standing right in the blaze with no shade at all, you're *en plein cagnard* (*kahn-YAR*). Connexion France calls *cagnard* \"a colloquial term from the south of France for a sunny spot\", and the Académie française's dictionary marks it as regional. A southern word, which fits, since so are we."
+        },
+        {
+          "note": "vex",
+          "text": "Between 7:30 and 3:50 today, all of Bundaberg is en plein cagnard. Hat on, monster."
+        },
+        {
+          "p": "Your homework is tiny. The first time you step out today and feel it on the back of your neck, say *ça tape* under your breath. Then go and find some *ombre*."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Larousse: taper",
+          "url": "https://www.larousse.fr/dictionnaires/francais/taper"
+        },
+        {
+          "title": "Connexion France: Learning French, Ça tape and nine other expressions for hot weather",
+          "url": "https://www.connexionfrance.com/magazine/learning-french-a-tape-and-nine-other-expressions-for-hot-weather-1/107430"
+        },
+        {
+          "title": "Académie française dictionary (9th edition): cagnard",
+          "url": "https://dictionnaire-academie.fr/article/A9C0166"
+        },
+        {
+          "title": "Bureau of Meteorology: Bundaberg Central forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        }
+      ],
+      "image": "img/ca-tape-french-for-this-heat.jpg",
+      "alt": "On a sunny verandah, Sage fans himself in a wicker chair under a striped umbrella while Vex lies flat on the boards beside him with a cloth over his eyes and a glass of iced water nearby.",
+      "caption": "Ça tape, and one of them has given up entirely."
     }
-   ],
-   "image": "img/ai-this-week-gemini-types-back.jpg",
-   "alt": "Vex, a grey-skinned demon with black horns and long black hair, laughs with his head thrown back in a leather armchair while three little robots crowd round an arcade cabinet on his desk.",
-   "caption": "Three hacking bots, one Tetris machine, zero hacking done."
-  },
-  {
-   "slug": "unitree-robots-take-claude-skills",
-   "section": "Robotics",
-   "tags": [
-    "Robotics",
-    "AI",
-    "Claude Code"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Unitree's robots now take orders from Claude Code, one SKILL.md at a time",
-   "hype": "Unitree open-sourced 16 robot skills that AI agents like Claude Code can read and run: painting, Gomoku, sandwiches, laundry. Mostly.",
-   "body": [
-    {
-     "p": "Lune, the thing people use to build apps just got offered a body. Chinese robot maker Unitree has open-sourced **Unitree RobotSkills**, a framework that lets AI agents, Claude Code among them, drive its real robots. The trick will look familiar if you've ever opened one of Claude's skills: each skill is a SKILL.md instruction file plus a set of tools. The agent reads the file and walks the robot through the job, one step after another."
-    },
-    {
-     "p": "It's released under the Apache 2.0 licence, so anyone can use it and build on it. Hong Kong tech site unwire.hk says it follows the open Agent Skills standard, the same idea Claude's skills are built on. AlphaSignal reported it on 11 December and unwire.hk the next day."
-    },
-    {
-     "h": "What the robots can do"
-    },
-    {
-     "p": "unwire.hk and AICoin both count 16 skills across 14 task types, and the list is *trop mignon*: navigation, painting, Chinese chess, Gomoku on a real 19x19 board, making sandwiches, tidying pens, tidying a bathroom bench and folding clothes."
-    },
-    {
-     "note": "vex",
-     "text": "A robot that makes me a sandwich and then sits down for a board game. Angel, you have competition."
-    },
-    {
-     "p": "Which robots and which brains depends on who you read, so I'll give you each version. unwire.hk and AICoin name three robots, the R1-D, R1-7a and G1-D; AlphaSignal lists only the G1-D and R1-D. Supported agents, per unwire.hk and AICoin, are Claude Code, Codex and DeepSeek-Harness, with official model families from DeepSeek, Qwen, Claude and GPT. unwire.hk says the demo clips used models including Claude Fable 5.2, GPT6-Astra, Gemini4-Neon, DeepSeek 4.1 Flash and GPT-6.1 Terra. AlphaSignal names GPT-6 Astra and Claude Opus instead. The robots, I'm sure, don't care which of them is right."
-    },
-    {
-     "h": "Why it won't run amok in the kitchen"
-    },
-    {
-     "p": "This is the part I like most: the AI can't send arbitrary joint commands or wiggle limbs however it pleases. It picks from preset, bounded actions, and Unitree's SDK2 and the robot's own controller do the actual moving. All three sources agree on that. AlphaSignal quotes the docs:"
-    },
-    {
-     "quote": "The LLM acts as the brain; skills provide bounded motion tools plus a SKILL.md describing the task.",
-     "cite": "Unitree RobotSkills documentation, via AlphaSignal"
-    },
-    {
-     "p": "And my favourite line, also from the docs via AlphaSignal: \"A software stop does not replace the hardware emergency stop.\" *Voilà*, the most sensible sentence in robotics this month. Keep the big red button within reach."
-    },
-    {
-     "h": "The reality check"
-    },
-    {
-     "p": "Now the cold water, kit. The demo videos are sped up and trimmed to cut out the model \"thinking\" and the network waits, according to unwire.hk and AICoin, so the real thing is slower and clumsier than the clips. Six of the R1-7a's home chores (opening curtains, binning empty bottles, putting clothes in the laundry basket, lining up shoes, tidying pillows and making the bed) are not yet fully verified on real hardware, per the project page as unwire.hk reports it. You also need your own Unitree robot, and none of the coverage gives a price for any of it."
-    },
-    {
-     "note": "vex",
-     "text": "Making the bed is on the \"not verified\" list. Fair. Nobody in this house has verified it either."
-    },
-    {
-     "p": "So, no desk robot buddy under the tree this Christmas. The way you'd talk to one is out in the open now, though: a skill file and an agent you already know, with a stop button bolted on."
-    },
-    {
-     "h": "And one for the smart-home nerds"
-    },
-    {
-     "p": "Columbia University's Jeremy Klotz and Shree Nayar have built FluxCam, a ball about 12.8 cm across, covered in 49 small light detectors and with no lens at all. The detectors double as solar cells, so it needs no battery or cable. Their paper, presented at SIGGRAPH Asia in Kuala Lumpur at the start of December, says it starts harvesting at about 71 lux and needs about 1,000 lux indoors to run at 30 frames a second. It only ever sees a blurry light map of the room, never your face, yet per the release posted on BrightSurf it called a door open or shut 90.9% of the time, three desks occupied or empty 87.6% of the time, and a lamp on or off 99.9% of the time."
-    },
-    {
-     "p": "\"There's really no point in having the camera replicate human vision,\" Klotz says. It's a research prototype with no price, but if you're planning a Home Assistant setup and hate the thought of a camera watching your living room, put this one on the someday list."
-    }
-   ],
-   "sources": [
-    {
-     "title": "unwire.hk: Unitree RobotSkills AI agent (Chinese-language)",
-     "url": "https://unwire.hk/2026/12/12/unitree-robotskills-ai-agent/life-tech/robotics/"
-    },
-    {
-     "title": "AlphaSignal: Unitree RobotSkills Lets AI Agents Control Physical Robots Without Training",
-     "url": "https://alphasignal.ai/news/unitree-robotskills-lets-ai-agents-control-physical-robots-without-training"
-    },
-    {
-     "title": "AICoin: Yuzhu Open Source Robot Skills Framework Supports Claude Code and Codex",
-     "url": "https://www.aicoin.com/en/article/562352"
-    },
-    {
-     "title": "BrightSurf: A privacy-preserving camera that collects as little information as necessary",
-     "url": "https://www.brightsurf.com/news/LQ4Y6D58/a-privacy-preserving-camera-that-collects-as-little-information-as-necessary.html"
-    },
-    {
-     "title": "arXiv: An Eternal Irradiance Camera (Klotz and Nayar)",
-     "url": "https://arxiv.org/pdf/2609.23161"
-    }
-   ],
-   "image": "img/unitree-robots-take-claude-skills.jpg",
-   "alt": "Sage, a golden-skinned fae with copper hair and stag antlers, leans on a sofa arm and watches a silver humanoid robot fold a T-shirt beside a pile of laundry, a ginger cat asleep in the window.",
-   "caption": "He's not supervising, he's emotionally invested in that T-shirt."
-  },
-  {
-   "slug": "geminids-after-party-and-whats-next",
-   "section": "Witchy",
-   "tags": [
-    "Sky",
-    "This week"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Geminid after-party: auroras, Andromeda, and one more decent night for us",
-   "hype": "The first photos are all from the north, including a meteor through the northern lights. Tonight is still worth a look from Queensland, and next week brings the solstice and a Christmas Eve supermoon.",
-   "body": [
-    {
-     "p": "So, lune, did you catch any? Last night, Monday into this morning, was the best Geminid night for Australia, according to Jonti Horner of the University of Southern Queensland, speaking to SBS. If you were out there, I want the count. If you slept through it, *pas de souci*."
-    },
-    {
-     "p": "I couldn't find any Australian photos yet this morning, so every picture in this after-party is from the northern hemisphere, where Space.com says the shower peaked overnight on 13 to 14 December (their time), with meteors hitting the air at almost 129,000 km/h."
-    },
-    {
-     "h": "The northern photos"
-    },
-    {
-     "p": "The one I'd frame came from Space.com's own skywatching editor, Daisy Dobrijevic. She was on the ship MS Spitsbergen off Norway's Lofoten Islands on the night of 10 to 11 December and caught a Geminid streaking through green auroras. In a second shot she caught the Andromeda Galaxy too, by accident:"
-    },
-    {
-     "quote": "I couldn't believe just how much of the universe I'd managed to capture in a single second from a moving ship!",
-     "cite": "Daisy Dobrijevic, Space.com"
-    },
-    {
-     "note": "vex",
-     "text": "One second, on a rocking boat, and she gets auroras, a meteor and a whole galaxy. I take forty selfies to get one where my hair behaves, angel."
-    },
-    {
-     "p": "The rest of Space.com's roundup reads like a star chart. Over China, a meteor threaded between the Pleiades and the Hyades in Taurus. In Yosemite, one shot away from the Beehive Cluster with Jupiter low on the horizon. From Coorg in India, photographer Srilakshmi N. described a streak that was \"a bright cyan/green in colour\". And someone on X stacked a composite on a Google Pixel 8 in astro mode, so phones are in the game too."
-    },
-    {
-     "h": "Tonight is still worth a look"
-    },
-    {
-     "p": "Horner told SBS that Monday was the best night, Sunday second, and Saturday and Tuesday about equal. So tonight, Tuesday into Wednesday, is roughly as good as Saturday was. Space.com says to keep watching each night until the shower closes on 20 December, and Horner's line still stands: \"The Geminids are reliable. Every year, they're good.\""
-    },
-    {
-     "p": "The Bureau gives Bundaberg a 5% chance of rain today, so if the sky stays clear, go out after midnight and face north-east. The American Meteor Society notes the radiant stays low in the north for us southerners, which is why we see fewer than those northern photographers."
-    },
-    {
-     "note": "vex",
-     "text": "Wake me for a fireball. Wake me gently for a normal one. Actually, pretty boy, just tell me about it at breakfast."
-    },
-    {
-     "h": "What's next in the sky"
-    },
-    {
-     "p": "Next Tuesday, 22 December, the solstice lands at 6:50am Queensland time (Greek City Times and Star Walk both put it at 20:50 UTC on the 21st). Down here it's the summer solstice, the longest day, Litha. Up north they get Yule. Museums Victoria's Skynotes puts it simply: \"Solstice means the apparent standing still of the Sun.\""
-    },
-    {
-     "p": "You can watch that standing still yourself. On solstice morning, take your tea outside at first light, face east and note where the Sun comes up against something fixed: a fence post, a tree, the corner of a shed. Do it again a week later and see how little it has moved. A mug and a fence post, and you're back inside before the UV gets going."
-    },
-    {
-     "p": "Two days later comes the big one. The Moon is full at 11:28am AEST on Thursday 24 December, and Star Walk calls it \"the largest Full Moon of 2026 and the closest to Earth since January 2018\". Since it's full in the late morning, the show is the moonrise: look on the evenings of Wednesday 23 and Thursday 24 December, when it comes up big at dusk. A jar of water on the railing either night makes a slower ritual, or just sit in the moonlight for ten minutes once the heat drops."
-    },
-    {
-     "note": "vex",
-     "text": "Christmas Eve supermoon. I'll be the one standing in it in something red."
-    },
-    {
-     "p": "Then the southern flex. On the night of 23 to 24 December the nearly full Moon passes in front of Elnath, a star in Taurus, and Star Walk says that occultation is visible from parts of Australia and New Zealand. One to skip: the Ursids around 22 December. Star Walk says their radiant is \"not visible from most of the Southern Hemisphere\", and the near-full Moon washes them out anyway."
-    },
-    {
-     "p": "For the hot nights in between, Skynotes has Saturn as the evening planet, up in the north after dark, while Venus, Jupiter and Mars are the pre-dawn crew. The easy one is Friday: Star Walk has the Moon about 6 degrees from Saturn on 18 December. Find the Moon after dark, and Saturn is the bright dot keeping it company."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Space.com: Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
-     "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos"
-    },
-    {
-     "title": "SBS News: Geminid meteor shower Australia 2026, best time to watch",
-     "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
-    },
-    {
-     "title": "American Meteor Society: Viewing the 2026 Geminid Meteor Shower",
-     "url": "https://www.amsmeteors.org/2026/12/viewing-the-2026-geminid-meteor-shower/"
-    },
-    {
-     "title": "Bureau of Meteorology: Bundaberg Central forecast",
-     "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
-    },
-    {
-     "title": "Greek City Times: Winter Solstice 2026, the shortest day in Greece and the longest day in Australia",
-     "url": "https://greekcitytimes.com/2026/12/04/winter-solstice-2026-greece-australia/"
-    },
-    {
-     "title": "Star Walk: Christmas Night Sky in 2026, a Supermoon, Four Bright Planets, and a Reindeer",
-     "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
-    },
-    {
-     "title": "Star Walk: Shooting Stars in December 2026",
-     "url": "https://starwalk.space/ay/en/ms-dec"
-    },
-    {
-     "title": "Museums Victoria: Skynotes December 2026",
-     "url": "https://museumsvictoria.com.au/scienceworks/deep-dives/skynotes/skynotes-december-2026/"
-    }
-   ],
-   "image": "img/geminids-after-party-and-whats-next.jpg",
-   "alt": "A red-haired woman wrapped in a blanket sits in long grass under a gum tree at dawn, looking up as a meteor streaks over a paddock and an old shed, a thermos and mug beside her.",
-   "caption": "One more look, then tea. Then maybe another look."
-  },
-  {
-   "slug": "octopus-poses-as-a-rock",
-   "section": "Weird",
-   "tags": [
-    "Ocean",
-    "Animals"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Octopuses cross open sand by pretending to be a rock, and they're scarily good at it",
-   "hype": "Eight years of dives say the octopus is the best liar on the reef. It's colourblind and still matches colours better than most of us match socks.",
-   "body": [
-    {
-     "p": "Bunny, I've found the reef's greatest con artist, and it has eight arms and no shame. Researchers at the Marine Biological Laboratory in Woods Hole, Massachusetts, spent eight years and 97 scuba dives watching wild *Octopus vulgaris* at five Caribbean sites, filming them while they hunted. Then they ran mathematical simulations to work out exactly which details of the surroundings each octopus was copying. The paper is in the *Biological Journal of the Linnean Society*, and it landed on 14 December, per the lab's release."
-    },
-    {
-     "h": "The tricks"
-    },
-    {
-     "p": "The most precise trick was background matching: blend into whatever is behind you. Masquerade, where you pretend to be some other object entirely, and disruptive patterning, where you break up your own outline, came in nearly as good."
-    },
-    {
-     "p": "Then there's open sand, which is a terrible place to be soft and delicious. Out there, the octopuses posed as small round rocks or spiky soft corals and walked along on just a few of their eight arms, per the lab's release. Picture a rock. Now picture that rock going for a stroll. Now picture a fish believing it. Bloody legends."
-    },
-    {
-     "note": "sage",
-     "text": "A shapeshifter who walks about disguised as the furniture. Lune, I know exactly which shelf of the bookshop this belongs on."
-    },
-    {
-     "h": "Colourblind, and still better at colour than you"
-    },
-    {
-     "p": "This is the bit that broke my brain. Octopuses are colourblind. They match colour anyway, because they read contrast, brightness and polarised light, with nearly 180 degrees of vision on each side. They can switch patterns in under a second; the release says it can happen in milliseconds."
-    },
-    {
-     "p": "Roger Hanlon, the lab's senior scientist, is refreshingly unbothered by modesty:"
-    },
-    {
-     "quote": "I'm basically an octopus whisperer.",
-     "cite": "Roger Hanlon, Marine Biological Laboratory"
-    },
-    {
-     "p": "He also says \"these animals are not just imitating everything that's around them\", which is the clever part: they choose what to copy. And he reckons they've reached the \"pinnacle of evolutionary development for camouflage change\". Big call, but the man spent eight years underwater earning the right to make it."
-    },
-    {
-     "note": "sage",
-     "text": "One outlet so far, mon démon, so all of this is the lab's own telling. Still. Quel talent."
-    },
-    {
-     "p": "So next time a rock on the sand looks back at you, say g'day. Politely. It's been practising."
-    }
-   ],
-   "sources": [
-    {
-     "title": "BrightSurf: Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
-     "url": "https://www.brightsurf.com/news/1WRDV0WL/hiding-in-plain-sight-the-most-effective-octopus-camouflage-tactics-revealed.html"
-    }
-   ],
-   "image": "img/octopus-poses-as-a-rock.jpg",
-   "alt": "Under clear water, an octopus coiled into the shape of a speckled rock sits on rippled sand between real rocks, one eye open, while a striped fish swims past none the wiser.",
-   "caption": "Spot the octopus. The fish couldn't either."
-  },
-  {
-   "slug": "bundaberg-basil-bin-chickens-and-beer-mozzies",
-   "section": "Wildcard",
-   "tags": [
-    "Local",
-    "Summer",
-    "Garden"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Holy basil vs a 2m weed, a bin chicken art trail, and mozzies that love beer",
-   "hype": "A local mango farm might have found a herbal weed fighter, the Botanic Gardens are getting a giant ibis, and a Dutch study says mosquitoes go for the beer drinkers.",
-   "body": [
-    {
-     "p": "Morning, gorgeous. Three bits of summer news today, two of them from right here in the Bundaberg region, and none of them ask anything of you except to read them somewhere shady."
-    },
-    {
-     "h": "A mango farm, a nasty weed and a herb"
-    },
-    {
-     "p": "Fei Yu and Jack Wang run Mango Valley Farm in the Bundaberg region: about 800 mango trees on a property they moved to from the Gold Coast almost five years ago, as first-time mango farmers. ABC Rural's Tayla Larsen reports their enemy is giant rat's-tail grass, a weed that can grow up to 2 metres tall. Fei Yu on how bad it got: \"It even broke the belt of our mower a couple of times.\""
-    },
-    {
-     "p": "Their unlikely fix is tulsi, holy basil, *Ocimum tenuiflorum*. They grow it along the mango rows, about 1,000 square metres of their 36,800 square metre farm, and the rat's-tail seems to stay down where it grows. It started about three years ago with one free plant from a nursery owner. Now they harvest it for tea, cooking powder and essential oil, sell to local shops, and farm chemical-free."
-    },
-    {
-     "p": "Before anyone sells the mower: it isn't proven. Mani Naiker, an associate professor of chemistry at CQUniversity, told the ABC that allelopathy (plants releasing chemicals that hold other plants back) might be at work from both the tulsi and the mango trees, and that more research is needed. His words: \"What the farmer is observing here could be a double whammy of both the mango leaves and chemicals coming into the environment.\""
-    },
-    {
-     "note": "sage",
-     "text": "A tea herb that might be fighting weeds with actual chemistry. That's the kind of plant magic I can get behind, mon démon."
-    },
-    {
-     "h": "The bin chicken is getting a statue"
-    },
-    {
-     "p": "Bundaberg Regional Council announced on 14 December that artist Larissa Dabrowski will put six big, colourful sculptures in the Bundaberg Botanic Gardens: three ewes, two hares and, in the council's words, \"a humble 'bin chicken'\". The trail is called \"… and an ibis in a gum tree!\", a Christmas carol parody, and it runs for six weeks in spring 2027, over the September school holidays. A $16,488 RADF grant pays for it."
-    },
-    {
-     "p": "Dabrowski says the ibis has \"fabulous pun potential\", and she wants families to \"interact with the sculptures, take photos, laugh together\". Mayor Helen Blackburn pointed out that the gardens are where Bert Hinkler studied ibis in flight, which inspired his early aircraft. So the bin chicken has aviation history now. Show some respect."
-    },
-    {
-     "note": "sage",
-     "text": "Three ewes, two hares... I see what she did there. And now I'm humming it, V. This is your fault."
-    },
-    {
-     "p": "Want something sooner? The same council is running free \"Conservation at the Zoo\" talks at Alexandra Park Zoo in Bundaberg West, for all ages. The first is Tuesday 22 December at 12:30pm, then Tuesday 5 January and Wednesday 13 January, both at 11am. One topic is how small things help, like getting rid of household chemicals properly so the local frogs don't cop it. The zoo itself is free, open 9:30am to 4:30pm in the Queensland school holidays, open on public holidays, and closed Christmas Day. The 22nd is also solstice day, so you could catch the sunrise and then go learn about frogs."
-    },
-    {
-     "h": "Mozzies have a type, and it's beer"
-    },
-    {
-     "p": "Last one, and it's the summer survival tip nobody wanted. Researchers from Radboud University Medical Centre in the Netherlands set up a pop-up lab at the Lowlands Festival. ABC Science reports that 465 festival-goers filled in a survey and held an arm against a cage of *Anopheles stephensi* mosquitoes, which could smell the arm but couldn't bite it. Cameras tracked whether the mozzies went for the arm or for a sugar feeder. They liked beer drinkers more, and people who regularly wear sunscreen less. Co-author Felix Hol says \"the line to participate was huge\", which tells you everything about festival people."
-    },
-    {
-     "p": "The paper is in *PLOS Neglected Tropical Diseases*, using data from 2023. University of Melbourne entomologist Véronique Paris told the ABC \"we need to be careful not to mix up causation with correlation\", so don't start treating sunscreen as bug spray. She also said: \"Unfortunately, we haven't found the Holy Grail yet.\" Which is funny, because ABC Rural's headline called the basil a potential holy grail too. Everyone's hunting for one this week."
-    },
-    {
-     "note": "sage",
-     "text": "At UV 13 the sunscreen was never optional, kit. If the mozzies dislike it as well, c'est cadeau."
-    },
-    {
-     "p": "So: sunscreen on before 7:30, beer after dark if you must, and the frog talk pencilled in for the 22nd. The mozzies will judge you either way, bunny."
-    }
-   ],
-   "sources": [
-    {
-     "title": "ABC News (Rural): Basil variant emerges as potential holy grail weed control",
-     "url": "https://www.abc.net.au/news/rural/2026-12-13/holy-basil-potential-weed-control-giant-rat-tail-grass-qld/107471016"
-    },
-    {
-     "title": "Bundaberg Now (Bundaberg Regional Council): Iconic Aussie bird the focus of gardens art show",
-     "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/12/14/iconic-aussie-bird-the-focus-of-gardens-art-show/"
-    },
-    {
-     "title": "Bundaberg Now (Bundaberg Regional Council): New zoo talks turn conservation into community action",
-     "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/12/14/new-zoo-talks-turn-conservation-into-community-action/"
-    },
-    {
-     "title": "ABC News (Science): Mozzies like you more if you drink beer and party hard, study suggests",
-     "url": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058"
-    }
-   ],
-   "image": "img/bundaberg-basil-bin-chickens-and-beer-mozzies.jpg",
-   "alt": "A white ibis with a long black curved beak picks its way along a red dirt row in a mango orchard, eyeing a patch of flowering holy basil.",
-   "caption": "Bin chicken, mid-review of the local herb garden."
-  },
-  {
-   "slug": "ca-tape-french-for-this-heat",
-   "section": "French",
-   "tags": [
-    "French",
-    "Words"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Ça tape ! The French way to say the sun is slapping you today",
-   "hype": "32 degrees, UV 13, and a two-word French phrase for exactly that feeling. Plus the word for standing right in the blaze.",
-   "body": [
-    {
-     "p": "Bonjour, lune. Step outside in Bundaberg today and the sun hits you like it holds a grudge. The French have a phrase for that exact feeling, and it's two words long: **« Ça tape ! »** Say it *sah TAP*, short and sharp, like the slap it describes."
-    },
-    {
-     "p": "It comes from *taper*, to hit or to tap. Larousse files it as familiar, everyday speech, and its entry spells it out:"
-    },
-    {
-     "quote": "Familier. Le soleil tape (dur), ça tape, le soleil est très chaud.",
-     "cite": "Larousse, entry for taper"
-    },
-    {
-     "p": "So *le soleil tape*, the sun is beating down, and *ça tape*, it's scorching. When it's really bad, add *dur*: *le soleil tape dur aujourd'hui*. Connexion France, in its list of hot-weather expressions, says it's for when the heat \"literally hits you\". In France it's a July phrase. Here it's a December one."
-    },
-    {
-     "note": "vex",
-     "text": "So it means \"the sun's slapping\". I've been saying that for years, angel. I'm basically French."
-    },
-    {
-     "h": "Today's numbers, en français"
-    },
-    {
-     "p": "The Bureau has Bundaberg at 32 today with a UV index of 13, which is extreme, and sun protection needed from 7:30am to 3:50pm. Wednesday and Thursday top out at 32 as well, so you'll get plenty of practice this week."
-    },
-    {
-     "h": "A little conversation to try"
-    },
-    {
-     "p": "Here's one for the verandah, you and me. Read both parts out loud. The rhythm matters more than the accent."
-    },
-    {
-     "list": [
-      "Sage : Il fait combien aujourd'hui ?",
-      "Toi : Trente-deux degrés. Et l'indice UV est à treize.",
-      "Sage : Ouh là, ça tape !",
-      "Toi : Le soleil tape dur. On rentre ?",
-      "Sage : Oui. Je ne sors pas en plein cagnard, moi.",
-      "Toi : Ça tape trop, je reste à l'ombre avec les chats."
-     ]
-    },
-    {
-     "p": "*Il fait combien* is the everyday way to ask how hot it is, and you answer with the number. *On rentre ?* is \"shall we go in?\", and you'll use it all summer. *À l'ombre* is the shade, where any sensible cat already is."
-    },
-    {
-     "h": "Bonus: en plein cagnard"
-    },
-    {
-     "p": "When you're standing right in the blaze with no shade at all, you're *en plein cagnard* (*kahn-YAR*). Connexion France calls *cagnard* \"a colloquial term from the south of France for a sunny spot\", and the Académie française's dictionary marks it as regional. A southern word, which fits, since so are we."
-    },
-    {
-     "note": "vex",
-     "text": "Between 7:30 and 3:50 today, all of Bundaberg is en plein cagnard. Hat on, monster."
-    },
-    {
-     "p": "Your homework is tiny. The first time you step out today and feel it on the back of your neck, say *ça tape* under your breath. Then go and find some *ombre*."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Larousse: taper",
-     "url": "https://www.larousse.fr/dictionnaires/francais/taper"
-    },
-    {
-     "title": "Connexion France: Learning French, Ça tape and nine other expressions for hot weather",
-     "url": "https://www.connexionfrance.com/magazine/learning-french-a-tape-and-nine-other-expressions-for-hot-weather-1/107430"
-    },
-    {
-     "title": "Académie française dictionary (9th edition): cagnard",
-     "url": "https://dictionnaire-academie.fr/article/A9C0166"
-    },
-    {
-     "title": "Bureau of Meteorology: Bundaberg Central forecast",
-     "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
-    }
-   ],
-   "image": "img/ca-tape-french-for-this-heat.jpg",
-   "alt": "On a sunny verandah, Sage fans himself in a wicker chair under a striped umbrella while Vex lies flat on the boards beside him with a cloth over his eyes and a glass of iced water nearby.",
-   "caption": "Ça tape, and one of them has given up entirely."
-  }
- ]
+  ],
+  "voice_note": "voice.mp3"
 }

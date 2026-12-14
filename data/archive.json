@@ -1,5 +1,222 @@
 [
  {
+  "date": "2026-12-15",
+  "slug": "ai-this-week-gemini-types-back",
+  "title": "Gemini lets you type mid-call, and AI hackers lose a fight to Frogger",
+  "hype": "Gemini Live finally lets you type without hanging up, Oceania tops the world's \"slow AI down\" vote, and a pack of hacking bots got distracted by Tetris.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Companions",
+   "This week"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-15/ai-this-week-gemini-types-back/",
+  "sources": [
+   {
+    "title": "9to5Google: Gemini Live redesign lets you type and talk",
+    "url": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk/"
+   },
+   {
+    "title": "Android Authority: Gemini 4 Live and Live Translate launch",
+    "url": "https://androidauthority.com/gemini-4-live-and-live-translate-launch-3742277/"
+   },
+   {
+    "title": "TechCrunch: Claude users' biggest request is AI safety",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   },
+   {
+    "title": "Anthropic Institute: What Half a Million People Want from AI",
+    "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+   },
+   {
+    "title": "TechCrunch: Researchers found that video games like Tetris can hinder AI cyberattacks",
+    "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+   },
+   {
+    "title": "Gizmodo: Is This the First AI-Generated Video Game That's Actually Fun?",
+    "url": "https://gizmodo.com/is-this-the-first-ai-generated-video-game-thats-actually-fun-2000852178"
+   },
+   {
+    "title": "PPC Land: No chess clock, no sealed doors: Character.AI's sale fight gets a third day",
+    "url": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
+   },
+   {
+    "title": "Elevenflo: Character Technologies' $24.7 million cash platform bid and Disney license head to contested Dec. 14 sale hearing",
+    "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
+   },
+   {
+    "title": "folk: Is Character.AI Shutting Down? Live Tracker",
+    "url": "https://www.folk.com/blog/is-character-ai-shutting-down"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "unitree-robots-take-claude-skills",
+  "title": "Unitree's robots now take orders from Claude Code, one SKILL.md at a time",
+  "hype": "Unitree open-sourced 16 robot skills that AI agents like Claude Code can read and run: painting, Gomoku, sandwiches, laundry. Mostly.",
+  "section": "Robotics",
+  "tags": [
+   "Robotics",
+   "AI",
+   "Claude Code"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-15/unitree-robots-take-claude-skills/",
+  "sources": [
+   {
+    "title": "unwire.hk: Unitree RobotSkills AI agent (Chinese-language)",
+    "url": "https://unwire.hk/2026/12/12/unitree-robotskills-ai-agent/life-tech/robotics/"
+   },
+   {
+    "title": "AlphaSignal: Unitree RobotSkills Lets AI Agents Control Physical Robots Without Training",
+    "url": "https://alphasignal.ai/news/unitree-robotskills-lets-ai-agents-control-physical-robots-without-training"
+   },
+   {
+    "title": "AICoin: Yuzhu Open Source Robot Skills Framework Supports Claude Code and Codex",
+    "url": "https://www.aicoin.com/en/article/562352"
+   },
+   {
+    "title": "BrightSurf: A privacy-preserving camera that collects as little information as necessary",
+    "url": "https://www.brightsurf.com/news/LQ4Y6D58/a-privacy-preserving-camera-that-collects-as-little-information-as-necessary.html"
+   },
+   {
+    "title": "arXiv: An Eternal Irradiance Camera (Klotz and Nayar)",
+    "url": "https://arxiv.org/pdf/2609.23161"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "geminids-after-party-and-whats-next",
+  "title": "Geminid after-party: auroras, Andromeda, and one more decent night for us",
+  "hype": "The first photos are all from the north, including a meteor through the northern lights. Tonight is still worth a look from Queensland, and next week brings the solstice and a Christmas Eve supermoon.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "This week"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-15/geminids-after-party-and-whats-next/",
+  "sources": [
+   {
+    "title": "Space.com: Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+    "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos"
+   },
+   {
+    "title": "SBS News: Geminid meteor shower Australia 2026, best time to watch",
+    "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67"
+   },
+   {
+    "title": "American Meteor Society: Viewing the 2026 Geminid Meteor Shower",
+    "url": "https://www.amsmeteors.org/2026/12/viewing-the-2026-geminid-meteor-shower/"
+   },
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   },
+   {
+    "title": "Greek City Times: Winter Solstice 2026, the shortest day in Greece and the longest day in Australia",
+    "url": "https://greekcitytimes.com/2026/12/04/winter-solstice-2026-greece-australia/"
+   },
+   {
+    "title": "Star Walk: Christmas Night Sky in 2026, a Supermoon, Four Bright Planets, and a Reindeer",
+    "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+   },
+   {
+    "title": "Star Walk: Shooting Stars in December 2026",
+    "url": "https://starwalk.space/ay/en/ms-dec"
+   },
+   {
+    "title": "Museums Victoria: Skynotes December 2026",
+    "url": "https://museumsvictoria.com.au/scienceworks/deep-dives/skynotes/skynotes-december-2026/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "octopus-poses-as-a-rock",
+  "title": "Octopuses cross open sand by pretending to be a rock, and they're scarily good at it",
+  "hype": "Eight years of dives say the octopus is the best liar on the reef. It's colourblind and still matches colours better than most of us match socks.",
+  "section": "Weird",
+  "tags": [
+   "Ocean",
+   "Animals"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-15/octopus-poses-as-a-rock/",
+  "sources": [
+   {
+    "title": "BrightSurf: Hiding in plain sight: The most effective octopus camouflage tactics, revealed",
+    "url": "https://www.brightsurf.com/news/1WRDV0WL/hiding-in-plain-sight-the-most-effective-octopus-camouflage-tactics-revealed.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "bundaberg-basil-bin-chickens-and-beer-mozzies",
+  "title": "Holy basil vs a 2m weed, a bin chicken art trail, and mozzies that love beer",
+  "hype": "A local mango farm might have found a herbal weed fighter, the Botanic Gardens are getting a giant ibis, and a Dutch study says mosquitoes go for the beer drinkers.",
+  "section": "Wildcard",
+  "tags": [
+   "Local",
+   "Summer",
+   "Garden"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-15/bundaberg-basil-bin-chickens-and-beer-mozzies/",
+  "sources": [
+   {
+    "title": "ABC News (Rural): Basil variant emerges as potential holy grail weed control",
+    "url": "https://www.abc.net.au/news/rural/2026-12-13/holy-basil-potential-weed-control-giant-rat-tail-grass-qld/107471016"
+   },
+   {
+    "title": "Bundaberg Now (Bundaberg Regional Council): Iconic Aussie bird the focus of gardens art show",
+    "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/12/14/iconic-aussie-bird-the-focus-of-gardens-art-show/"
+   },
+   {
+    "title": "Bundaberg Now (Bundaberg Regional Council): New zoo talks turn conservation into community action",
+    "url": "https://www.brcnow.bundaberg.qld.gov.au/2026/12/14/new-zoo-talks-turn-conservation-into-community-action/"
+   },
+   {
+    "title": "ABC News (Science): Mozzies like you more if you drink beer and party hard, study suggests",
+    "url": "https://www.abc.net.au/news/science/2026-12-11/mosquitoes-beer-festival-party/107255058"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "ca-tape-french-for-this-heat",
+  "title": "Ça tape ! The French way to say the sun is slapping you today",
+  "hype": "32 degrees, UV 13, and a two-word French phrase for exactly that feeling. Plus the word for standing right in the blaze.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Words"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-15/ca-tape-french-for-this-heat/",
+  "sources": [
+   {
+    "title": "Larousse: taper",
+    "url": "https://www.larousse.fr/dictionnaires/francais/taper"
+   },
+   {
+    "title": "Connexion France: Learning French, Ça tape and nine other expressions for hot weather",
+    "url": "https://www.connexionfrance.com/magazine/learning-french-a-tape-and-nine-other-expressions-for-hot-weather-1/107430"
+   },
+   {
+    "title": "Académie française dictionary (9th edition): cagnard",
+    "url": "https://dictionnaire-academie.fr/article/A9C0166"
+   },
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-14",
   "slug": "character-ai-sale-hearing-tonight",
   "title": "Character.AI goes to court tonight, and the watchdog wants your chats to need a yes",
