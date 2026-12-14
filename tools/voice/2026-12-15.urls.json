@@ -1,0 +1,11 @@
+{
+ "edition": "2026-12-15",
+ "expires_utc": "2026-12-15T01:00Z",
+ "note": "Signed ElevenLabs download links for the voice-note parts, in play order. They stop working at expires_utc; ask Claude for fresh ones after that.",
+ "urls": [
+  "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/UmChPFemwGf6gOcZQvaI/cZreXOxprWiR2hq85kdj/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5BAustralian%20acc_2026-12-14T22%3A48%3A58.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255BAustralian%2520acc_2026-12-14T22%253A48%253A58.mp3&Expires=1797296400&KeyName=assets-cdn-key-1&Signature=PfvkBiN98d6WhKywLugNwclutwc=",
+  "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/mNLB5MNKHJXcltd0Ni7l/M7ZPjb0sF5zDOdyNWtRZ/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bsoftly%5D%20Bonjou_2026-12-14T22%3A48%3A58.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bsoftly%255D%2520Bonjou_2026-12-14T22%253A48%253A58.mp3&Expires=1797296400&KeyName=assets-cdn-key-1&Signature=7fY1TbVF8lNonpc7fA2VQl4zh2g=",
+  "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/wXjPWfTunLnzIW6RWH7m/14iJ2wCmdbHu7FbHBdJk/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5BAustralian%20acc_2026-12-14T22%3A48%3A58.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255BAustralian%2520acc_2026-12-14T22%253A48%253A58.mp3&Expires=1797296400&KeyName=assets-cdn-key-1&Signature=asNdSjEsUzGhF_27Q2uIN9W-CL4=",
+  "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/fsiSrD3CQCEdg22uxKrQ/zF6DaMdZy0p46i81NUgC/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bwarmly%5D%20And%20to_2026-12-14T22%3A48%3A56.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bwarmly%255D%2520And%2520to_2026-12-14T22%253A48%253A56.mp3&Expires=1797296400&KeyName=assets-cdn-key-1&Signature=xpMbNPZz7bpKo252NUyf6tlVPPU="
+ ]
+}
