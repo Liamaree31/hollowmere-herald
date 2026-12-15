@@ -1,0 +1,1037 @@
+{
+ "date": "2026-12-16",
+ "edition_no": 5,
+ "masthead": {
+  "image": "img/masthead.jpg",
+  "alt": "A sleepy grey cat curls on a stack of newspapers under a lit lantern at a village newsstand, beside a misty marsh with a stone bridge and cottages before dawn.",
+  "caption": "Wednesday's papers, warm from the lantern. The cat is not for sale."
+ },
+ "weather": {
+  "place": "Bundaberg",
+  "source": "Bureau of Meteorology, Bundaberg forecast, issued 3:06am Wednesday. No warnings for this location.",
+  "flag": "33 today. Outside jobs early or late.",
+  "today": {
+   "label": "Wednesday",
+   "min": 22,
+   "max": 33,
+   "summary": "Mostly sunny",
+   "rain": "No rain forecast",
+   "note": "Hottest around 1pm, still 29 at 5. Do the outside bits before 8, bunny, then fan, water, shade."
+  },
+  "next": [
+   {
+    "label": "Thu",
+    "min": 23,
+    "max": 32,
+    "summary": "Mostly sunny, no rain"
+   },
+   {
+    "label": "Fri",
+    "min": 21,
+    "max": 32,
+    "summary": "Partly cloudy, no rain"
+   },
+   {
+    "label": "Sat",
+    "min": 23,
+    "max": 31,
+    "summary": "A shower or two"
+   }
+  ]
+ },
+ "summary": [
+  {
+   "by": "vex",
+   "text": "Morning, gorgeous. Claude Design moved into Claude proper and the old studio now just sends you home, and Skydive turned out to be OpenAI's, a ChatGPT that drives your Mac by voice. Also a vacuum company built a robot with arms and wants you to name it, and Claude went looking for Planet Nine and found a dwarf planet instead. It's 33, so stay in the shade, monster."
+  },
+  {
+   "by": "sage",
+   "text": "Bonjour, lune. Christmas cards going interstate have until Friday, the half Moon sits beside Saturn on Thursday and Friday evenings, and somewhere in the deep sea a snail is spending ten hours gluing on a shell. Today's French is how the whole world feels this week: je suis charrette."
+  }
+ ],
+ "word_of_the_day": {
+  "word": "« Être charrette »",
+  "say": "eh-truh sha-RET",
+  "means": "to be swamped, flat out, racing a deadline",
+  "note": "From the handcart that went round Paris collecting architecture students' work on deadline day. Miss the cart and you haul it in yourself. Je suis charrette, lune, and so is everyone else this week."
+ },
+ "calendar": [
+  {
+   "date": "2026-12-17",
+   "text": "First Quarter Moon, 3:42pm. Half Moon beside Saturn in the north-west after dusk. Parcel Post to WA closes. SERES's robot dog is due (China time)."
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Last day for Christmas cards interstate. The Moon has slid past Saturn."
+  },
+  {
+   "date": "2026-12-21",
+   "text": "Cards and letters within Queensland close. Newgrange solstice livestream, Monday evening ours (time not yet published)."
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Solstice at 6:50am: the longest day. Parcel Post within Queensland closes. Stonehenge sunrise stream about 6:09pm."
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Disney's walk-away date on its Character.AI licence. Last Express Post within Queensland."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Christmas Eve supermoon, full at 11:28am. Public holiday from 6pm."
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Public holiday: Boxing Day's Monday substitute."
+  }
+ ],
+ "articles": [
+  {
+   "slug": "claude-design-moves-into-claude",
+   "section": "Tech",
+   "tags": [
+    "Claude",
+    "design",
+    "widgets",
+    "Claude Code"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "Claude Design moved into Claude for good, and the old studio now just sends you home",
+   "hype": "Full design canvas in any chat, in Claude Code or from the Artifacts page, on every plan including Free. Plus: Claude will build you a phone widget if you ask.",
+   "image": "img/claude-design-moves-into-claude.jpg",
+   "alt": "Sage, a fae with copper hair and stag antlers in a green jumper, sketches on a glowing desk canvas while Vex, a grey-skinned demon with black horns, leans over him and points at page layouts floating up like lanterns.",
+   "caption": "Sage unpacking the good crayons. Vex is already drawing horns on everything.",
+   "body": [
+    {
+     "p": "Lune, the design studio has stopped being a separate building. In the changelog entry dated 14 December, Anthropic says it plainly: “Claude Design is now built into Claude.” The standalone site at claude.ai/design closed the same day, and visiting it now simply opens Claude. V calls it a house move. I call it the furniture finally arriving in the right room."
+    },
+    {
+     "p": "What that means in practice: you can start a design in any chat, in Claude Code, or from the Artifacts page, and new designs open on a full canvas. It’s on every plan, Free included, along with Pro, Max, Ultra, Team and Enterprise. You go from an idea to a design in one conversation, then keep talking to it."
+    },
+    {
+     "note": "vex",
+     "text": "Free plan gets the canvas too. Anthropic handing out the good crayons for nothing. Someone check on their accountants, angel."
+    },
+    {
+     "h": "What didn’t make the move"
+    },
+    {
+     "p": "Projects and design systems from the old site could be moved across with “Move to Claude” or downloaded as a .zip before the deadline. Chats and comments could not. The changelog is blunt about it: “Chats and comments from claude.ai/design don’t move over and can no longer be read.”"
+    },
+    {
+     "p": "A moved project arrives as an artifact that opens one page at a time, with no canvas, until you press “Convert to Artboards” (or Slides, or Doc), says the help centre. YouTube and Google Slides embeds show as links instead of playing."
+    },
+    {
+     "h": "How it got here"
+    },
+    {
+     "p": "Design launched on 17 April as an Anthropic Labs research preview for Pro, Max, Team and Enterprise, which Anthropic said was “powered by our most capable vision model, Claude Opus 4.7”. In June it learned to follow your design system, exported PDF, PowerPoint and HTML, and could hand a design to Claude Code. Claude Code got its own /design preview in August. On 8 October Docs, Slides and Design left beta for every plan, with the old site booked to fold in by 14 December. It folded right on time, which is more than I can say for V and the laundry."
+    },
+    {
+     "note": "vex",
+     "text": "Eight months from shiny research preview to “just a button in the chat”. I’ve had leftovers in the fridge longer than that."
+    },
+    {
+     "h": "What I’d try, kit"
+    },
+    {
+     "p": "If you build apps by telling Claude what you want rather than writing code yourself, this is the part that matters: the design and the build now live in the same house. So, a few things to try:"
+    },
+    {
+     "list": [
+      "Sketch one screen before any code exists. Ask a normal chat for one screen, a settings page say, and change it by talking until you like it.",
+      "Start inside Claude Code when you’re already there: /design still creates new artifacts.",
+      "Lean on a design system, so new screens match without you re-explaining the palette every time.",
+      "Export for other people as PDF, PNG or a .zip. Animation pages export as MP4."
+     ]
+    },
+    {
+     "p": "One honest gap. The help article doesn’t mention the phone apps at all, so I can’t tell you whether the full canvas works on a phone. Treat design as a computer job until someone confirms otherwise. Attaching local folders needs the desktop app."
+    },
+    {
+     "h": "Meanwhile, on your phone: widgets made to order"
+    },
+    {
+     "p": "Also on 14 December, in beta: you can ask Claude in a chat to build you a personal Home Screen widget. It’s on Pro, Max and Ultra, for iPhone and iPad on iOS 26.4 or later and Android 12 or later (with Android System WebView 140+). Each widget can pull from one connected app or from websites you approve, and refreshes roughly every 15 to 60 minutes even with the app closed (TestingCatalog)."
+    },
+    {
+     "p": "The limits: making and refreshing widgets counts toward your plan’s usage, then credits if you’ve turned credits on. Each widget can ask Claude up to 30 times a day per device (the Help Center, as cited by TestingCatalog). You can’t share them yet, and most health and finance connectors don’t work with them. Android gets extras, per DroidFeats: scrollable lists, wallpaper-matched colours, and typing straight into the widget (up to 500 characters). No location on Android, though."
+    },
+    {
+     "p": "If you’re on one of those plans, a moon-phase widget would be my first request. TestingCatalog spotted a tester’s Christmas countdown with an advent grid and a gift list, which is the correct seasonal energy."
+    },
+    {
+     "note": "vex",
+     "text": "I want one that says “drink some water, monster” and nothing else. Thirty asks a day is plenty."
+    },
+    {
+     "h": "For the builders"
+    },
+    {
+     "list": [
+      "/desktop (Claude Code 2.1.347, 14 December) moves a terminal session into Claude Desktop.",
+      "Same release: on macOS, Linux and WSL, rm now refuses to delete your home folder, the whole disk or a top-level system folder, even in scripts.",
+      "When auto mode blocks something, you can now allow it once or always, straight from the prompt.",
+      "SSH sessions in Claude Desktop are generally available (15 December): the Code tab can run Claude Code on a remote machine you manage.",
+      "MCP events, beta (15 December): Anthropic is “testing a way for Claude Code to react to events from MCP servers”. That’s all the entry says."
+     ]
+    },
+    {
+     "note": "vex",
+     "text": "The rm guard exists for people like me, who once told a terminal to “clean everything up” and meant it emotionally."
+    },
+    {
+     "p": "If you ever leave a PC running at home, that SSH change is the one to bookmark: Claude Code working on that machine while you sit at another. For today, open a chat, ask for one screen, and see if the canvas earns its place. À toi, lune."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Claude: Claude Design is now built into Claude",
+     "url": "https://claude.com/changelog/claude-design-built-into-claude"
+    },
+    {
+     "title": "Claude: Changelog (Design)",
+     "url": "https://claude.com/changelog?feature=design"
+    },
+    {
+     "title": "Claude Help Center: Move from standalone Claude Design to Claude",
+     "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+    },
+    {
+     "title": "Anthropic: Introducing Claude Design by Anthropic Labs",
+     "url": "https://www.anthropic.com/news/claude-design-anthropic-labs"
+    },
+    {
+     "title": "Claude: Ask Claude for a Home Screen widget",
+     "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+     "title": "TestingCatalog: Claude builds custom Home Screen widgets on iOS and Android",
+     "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/"
+    },
+    {
+     "title": "DroidFeats: Claude Custom Home Screen Widgets Arrive on Android, iOS",
+     "url": "https://droidfeats.com/claude-now-builds-custom-home-screen-widgets-for-android-iphone/"
+    },
+    {
+     "title": "Claude Code: Changelog",
+     "url": "https://code.claude.com/docs/en/changelog.md"
+    },
+    {
+     "title": "Claude: MCP event subscriptions in Claude Code",
+     "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+    },
+    {
+     "title": "Claude: SSH sessions in Claude Desktop are generally available",
+     "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available"
+    }
+   ]
+  },
+  {
+   "slug": "skydive-chatgpt-drives-your-mac",
+   "section": "Tech",
+   "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "computer use",
+    "Mac"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "Skydive lets ChatGPT drive your Mac by voice (and no, Claude didn’t take up skydiving)",
+   "hype": "OpenAI’s new Mac agent watches a live feed of your screen and clicks for you, up to 300 times a minute. The catch: top-tier plans only, and hours a week.",
+   "image": "img/skydive-chatgpt-drives-your-mac.jpg",
+   "alt": "A tiny skydiver floats down under a parachute shaped like a mouse pointer, towards a giant open laptop lying in the grass at sunset.",
+   "caption": "Vex insists he could click 300 times a minute too. Nobody has asked him to prove it.",
+   "body": [
+    {
+     "p": "Record straight first, gorgeous: Skydive is OpenAI’s. It lives in the ChatGPT app for Mac. Claude has not taken up extreme sports. Claude got a design canvas this week and is very happy keeping its feet on the ground, thanks."
+    },
+    {
+     "p": "So what is it? You tell ChatGPT what to do, by voice or by typing, and it clicks and types on your Mac for you. It watches a live video feed of your desktop instead of taking screenshots, and if you ask how to do something mid-task it can circle the button you need, per 9to5Mac. OpenAI says it can often start before you’ve finished talking. It launched on 14 December US time with a livestream OpenAI teased with the line “Dive in”."
+    },
+    {
+     "p": "OpenAI’s own launch post and help guide wouldn’t open for us, so everything below is press coverage quoting OpenAI."
+    },
+    {
+     "h": "Who built it, and how fast it goes"
+    },
+    {
+     "p": "It comes from OpenAI’s frontier interfaces team, led by Ari Weinstein. That team came from Software Applications Incorporated, the makers of the Mac app Sky, which OpenAI bought in October 2025 (TechCrunch). The speed numbers are OpenAI’s: about 17 times faster than its existing voice offering, and up to 300 clicks a minute in “fastest” mode (TechCrunch). On the OSWorld benchmark, tasks reportedly took about 2 minutes against 11 on OpenAI’s older computer-use feature, at similar accuracy (36Kr)."
+    },
+    {
+     "quote": "I think we’re entering a completely new era where we are now faster than the keyboard and mouse.",
+     "cite": "Ryan Hileman, who works on Skydive, to TechCrunch"
+    },
+    {
+     "note": "sage",
+     "text": "Which model runs it depends who you ask: 9to5Mac says GPT-6.1 Terra, TechCrunch mentions one called Astra. On attend, V."
+    },
+    {
+     "h": "Who can actually use it"
+    },
+    {
+     "p": "ChatGPT Pro subscribers outside the EEA, UK and Switzerland, plus Business Premium users worldwide. Mac only. Plus and Business Standard miss out (OpenTools, citing OpenAI’s help guide). Australia isn’t in the excluded regions. The Verge reported, citing Bloomberg, that a Windows version is planned, with no date (via OpenTools). To start, you click the new icon next to your profile in the latest ChatGPT for Mac app."
+    },
+    {
+     "p": "And the meter. There’s no separate price, but it eats the plan’s shared allowance with ChatGPT Work and Codex, and background listening counts “even when you’re not speaking” (OpenTools, quoting OpenAI’s guide). TechCrunch puts it at about 5 hours a week on the US$100 a month plan and about 25 hours on the US$500 plan. 36Kr ran the sums and headlined it at “the equivalent of 286 yuan per hour”. Weinstein admits it’s a “bit compute-intensive to run”."
+    },
+    {
+     "note": "sage",
+     "text": "Five hours a week on a hundred-dollar plan. Mon démon spends that long choosing a font."
+    },
+    {
+     "p": "Privacy: OpenAI says it doesn’t save or train on the desktop video feed (9to5Mac). There’s also a new two-stage safety system that watches the model’s internals in real time, with a reasoning checker reviewing anything flagged (TechCrunch)."
+    },
+    {
+     "h": "The bit that got me"
+    },
+    {
+     "p": "Hileman was motivated by his own severe hand pain. OpenAI shared a video of actors and writers Danny Kurtzman and Steve Way, who have muscular dystrophy. Kurtzman edits video by voice with it and called it “a gift”. Fair enough. That’s a better use than me yelling “make the window bigger” at a laptop."
+    },
+    {
+     "note": "sage",
+     "text": "Not to be confused with the other Skydive, the “AI coworkers” platform from the startup Anything, which announced on 4 December that it’s winding down. Pauvre nom, it’s had a week."
+    },
+    {
+     "p": "For you, little witch, it’s a watch-this-space. If you’ve got a Mac and a Pro plan, it’s the icon next to your profile. If not, the date to wait for is whenever that Windows version stops being a Bloomberg rumour and gets a real one."
+    }
+   ],
+   "sources": [
+    {
+     "title": "9to5Mac: OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+     "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+    },
+    {
+     "title": "TechCrunch: OpenAI's Skydive offers high-speed voice-controlled computer use",
+     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    },
+    {
+     "title": "OpenTools: OpenAI's Skydive lets ChatGPT run your Mac by voice",
+     "url": "https://opentools.ai/news/openai-skydive-chatgpt-controls-your-mac-by-voice-pro-usage-limits"
+    },
+    {
+     "title": "36Kr: Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
+     "url": "https://eu.36kr.com/en/p/4113369868633858"
+    },
+    {
+     "title": "AI.info: Vibe-coding startup Anything turns off its app editor December 11 and hosting January 4",
+     "url": "https://ai.info/news/anything-winds-down-ai-app-builder-skydive"
+    }
+   ]
+  },
+  {
+   "slug": "ai-quick-bites-deepseek-1214",
+   "section": "Tech",
+   "tags": [
+    "models",
+    "OpenRouter",
+    "roundup"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "Quick bites: DeepSeek’s 763B monster, a free model’s last afternoon, and an iPad glow-up",
+   "hype": "A cheap 1M-context DeepSeek on OpenRouter, Meta’s free Muse Ember window shutting at about 6pm today, Character.AI still waiting on a judge, and a wall dashboard with aurora ovals.",
+   "image": "img/ai-quick-bites-deepseek-1214.jpg",
+   "alt": "A storm cloud shaped like an enormous whale rolls over green marshland towards a stone cottage, where a fluffy white cat sits on the doorstep.",
+   "caption": "DeepSeek's whale, now in handy storm-cloud size.",
+   "body": [
+    {
+     "p": "Four small things, bunny, in order of how fast you need to care."
+    },
+    {
+     "h": "DeepSeek V4.1-Flash-1214"
+    },
+    {
+     "p": "DeepSeek dropped a mid-cycle Flash update on 14 December (VentureBeat). Open weights under the MIT licence, about 763B parameters in total (8B active during prefill, 16B during decode), a 1M-token context window and up to 384,000 output tokens. It’s already on OpenRouter. Off-peak it costs US$0.15 per million tokens in and US$0.60 out; at peak, double that. On DeepSeek’s own API the old names deepseek-flash and deepseek-v4-flash now point to this version, so if a character running on those suddenly sounds different, that could be why."
+    },
+    {
+     "p": "Over on r/LocalLLaMA, per VentureBeat, people pointed out it’s far too big for home GPUs: about 571.6 GB even at 4-bit. If you were hoping a PC upgrade would get you there, it won’t. One commenter smelled “benchmaxxing”. DeepSeek itself admits “a gap remains with leading proprietary models.”"
+    },
+    {
+     "p": "Roleplay: nobody’s tested 1214 for it yet, and the model card lists no creative writing benchmarks. RoboRhythms called the earlier V4.1 Flash “good enough for most roleplay”. Worth one test scene if you run SillyTavern through OpenRouter. Cheap enough to be rude to."
+    },
+    {
+     "note": "sage",
+     "text": "Mon démon is right, for once. One scene, then judge it with your own eyes, pas les benchmarks."
+    },
+    {
+     "h": "Meta Muse Ember 1.1: free until about 6pm"
+    },
+    {
+     "p": "The free window on Meta’s Model API ends 11:59pm Pacific on 15 December, which is about 5:59pm AEST today (eesel.ai). After that it’s US$0.07 per million input tokens and US$0.35 per million output, with a 1,048,576-token context at the same rate for any length. Meta’s own figures put it ahead of Haiku 5.5 on one intelligence index. No reports on its roleplay chops, and our sources don’t confirm it’s on OpenRouter."
+    },
+    {
+     "h": "Character.AI: still no ruling"
+    },
+    {
+     "p": "The sale hearing in Delaware runs through 16 December US time, so any ruling lands Thursday or later ours. Nothing’s changed on the bids: Smirks and Pangs for the platform at US$24.7m, Disney for a separate IP licence, not the app. The privacy ombudsman’s recommendation that adults opt in before their chats move hasn’t been ruled on. If you’ve got chats there you want, export now: it “can take 3 to 4 weeks”, and the emailed link “stays valid for 7 days”, so watch your inbox (OpenTools)."
+    },
+    {
+     "note": "sage",
+     "text": "On the web it’s Profile Settings, Account, Manage Account & Data, Export Data. Faites-le aujourd’hui."
+    },
+    {
+     "h": "Glance: an old iPad becomes a wall oracle"
+    },
+    {
+     "p": "Hacker News user hzqtc posted Glance, an open-source full-screen dashboard “for old iPads stuck on old iOS versions”. Weather, world clocks, calendar, RSS headlines with QR codes, a Google Photos frame, and a live world map with flight arcs and **aurora ovals**. No App Store, jailbreak, API keys or subscription: open it in Safari and use Add to Home Screen. Host it free on Vercel or locally on a Raspberry Pi. The author says it runs smoothly on an iPad mini 2 with 1 GB of RAM. It doesn’t mention Home Assistant, and it isn’t AI, just a cool build. If there’s an old iPad in a drawer somewhere, give it a job."
+    },
+    {
+     "note": "sage",
+     "text": "A screen on the wall that shows you where the aurora is. Very Jarvis, très sorcière."
+    }
+   ],
+   "sources": [
+    {
+     "title": "VentureBeat: DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+     "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+    },
+    {
+     "title": "Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash",
+     "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+    },
+    {
+     "title": "RoboRhythms: DeepSeek V4.1 Flash for Roleplay Now That V4 Pro Is Staying",
+     "url": "https://www.roborhythms.com/deepseek-v4-1-flash-roleplay/"
+    },
+    {
+     "title": "eesel.ai: Meta Muse Ember 1.1 pricing",
+     "url": "https://www.eesel.ai/blog/meta-muse-ember-1-1-pricing"
+    },
+    {
+     "title": "CompaniesHistory: Character.AI Bankruptcy Sale Hearing Begins In Delaware Over $24.7 Million Platform Bid",
+     "url": "https://www.companieshistory.com/character-ai-bankruptcy-sale-hearing-begins-in-delaware-over-24-7-million-platform-bid"
+    },
+    {
+     "title": "PPC Land: No chess clock, no sealed doors: Character.ai's sale fight gets a third day",
+     "url": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
+    },
+    {
+     "title": "OpenTools: Character.AI's sale hearing starts today",
+     "url": "https://opentools.ai/news/character-ai-sale-hearing-smirks-and-pangs-disney-what-happens-to-your-chats-data"
+    },
+    {
+     "title": "Zeli: Glance, open-source always-on wall dashboard for old iPads",
+     "url": "https://zeli.app/story/50863119"
+    },
+    {
+     "title": "Hacker News: Show HN",
+     "url": "https://news.ycombinator.com/show?p=2"
+    }
+   ]
+  },
+  {
+   "slug": "robot-roundup-name-matics-droid",
+   "section": "Robotics",
+   "tags": [
+    "robots",
+    "smart home",
+    "RAM",
+    "GPUs"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "A robot vacuum company gave its robot arms, and it wants you to name it",
+   "hype": "Matic's two-armed \"Droid\" can pick up a shoe and lands spring 2027. Plus a robot dog due Thursday, and RAM that's getting cheaper everywhere except the shop.",
+   "image": "img/robot-roundup-name-matics-droid.jpg",
+   "alt": "A white two-armed home robot on wheels holds up a sneaker by its laces in a cosy lamplit living room while a long-haired grey cat watches from the couch.",
+   "caption": "It picked up one shoe. We're calling that a promising start.",
+   "body": [
+    {
+     "p": "Right, gorgeous. A robot vacuum company has gone and given its robot arms. Matic, the mob behind the Matic vacuum-mop, posted a 30-second teaser on X on 10 Dec with the line \"The rumors are true… A helping hand is coming soon.\" The thing in it is codenamed \"Droid\", and Matic is running a naming contest. Best name wins a Matic Serene and an early preview, according to 9to5Mac."
+    },
+    {
+     "h": "What we actually know about Droid"
+    },
+    {
+     "p": "AI Weekly describes it as \"roughly the size of a small child\": an oblong white body, long arms, pincer-style hands. In the teaser it moves a shoe. One shoe. I've seen cats with more ambition, but you have to start somewhere."
+    },
+    {
+     "p": "It thinks on the robot itself, on Nvidia's Jetson Orin Nano 2, and it gets around using cameras on all sides (AI Weekly). Matic's head of autonomy told 9to5Mac it \"Adds manipulation on top of\" the navigation and mapping the company already does with its vacuums. Co-founder Mehul Nariyawala called it \"the next step towards the autonomous housekeeper that eliminates drudgery of home chores\" (as quoted by AI Weekly)."
+    },
+    {
+     "p": "Launch is planned for spring 2027, with a fuller reveal expected at CES in January. No price. Nothing on how much the arms can lift or how many joints they've got. File it under \"nice teaser\" for now."
+    },
+    {
+     "p": "The smart-home angle: 9to5Mac points out Matic's current robots already work with Apple Home and Siri through Matter. Nobody has said the new one will, but if you're building a Jarvis-style flat around Matter gear, it's a decent sign about the company's habits."
+    },
+    {
+     "note": "sage",
+     "text": "9to5Mac's Zac Hall suggested \"Otto\". Très sage, Zac, très boring. My entry is Monsieur Pince, because it is all pincers and it will absolutely steal your socks."
+    },
+    {
+     "p": "My entries, for the record: Shoebert. Lord Pinchington. Grabatha. Sage's is in the margin and it's worse."
+    },
+    {
+     "h": "A carmaker's robot dog drops Thursday"
+    },
+    {
+     "p": "Chinese carmaker SERES launched a \"physical AI\" brand on 14 Dec called AIROB (AI plus ROBOT, they really went for it), and says its first consumer-grade four-legged robot comes out on 17 Dec, China time. No name, no price, no word on what it's for. SERES says it won't \"build a robot first and then look for uses\"; each robot's body and abilities get designed around a specific real-world job, per Pandaily and Unite AI. We'll tell you what the dog does once it's out from under the sheet."
+    },
+    {
+     "note": "sage",
+     "text": "A car company making a dog, mon démon. It will need walks and a service every 10,000 km."
+    },
+    {
+     "h": "RAM: wholesale is slipping, the shop shelf isn't"
+    },
+    {
+     "p": "An update to our 13 Dec RAM story, for anyone saving to upgrade a PC. There's finally movement. PC Gamer's Dave James reports five straight weeks of falling DDR5 spot prices, using DDRWatcher figures: about 5% down week on week, 6.7% down over the month, 8.6% below the peak."
+    },
+    {
+     "p": "The catch: retail kits haven't followed, because they're priced off older contracts. Notebookcheck had a 32 GB Kingston Fury Beast DDR5-6000 kit at a minimum of €675 in Germany (up from €579 on 17 Oct), and a US median of US$635.99 on 9 Dec, per ComponentPrices. NoobFeed, using PC Part Picker data via VideoCardz, puts the US average \"approaching $700\", against about US$120 before the crisis."
+    },
+    {
+     "quote": "We need to hear about cancelled datacentres and ripped up long term contracts",
+     "cite": "Dave James, PC Gamer"
+    },
+    {
+     "p": "So keep watching, and don't let a \"RAM prices falling!\" headline walk you into a shop."
+    },
+    {
+     "note": "sage",
+     "text": "Notebookcheck has a single 16-Gbit DDR5 chip at US$56.17 on the spot market. The shelf kit costs a weekend away. Patience, lune."
+    },
+    {
+     "h": "VRAMShare: two GPUs, one memory pool (Linux only)"
+    },
+    {
+     "p": "Tom's Hardware covered VRAMShare on 14 Dec, an experimental open-source project from developer Kamil Skowron that lets graphics cards in one PC share video memory directly, even an Nvidia and an AMD card together. With an RTX 3080 12GB and an RX 6800 XT 16GB, a vLLM test hit 49 tokens a second across both cards against 30 on the Radeon alone. It's Linux only and fussy about drivers and PCIe slots, so it's no use on a Windows PC yet. Skowron plans to test in January whether cheap GPUs can act purely as extra memory, which is the bit I'm watching."
+    },
+    {
+     "h": "1X NEO countdown"
+    },
+    {
+     "p": "15 days left of 2026, and 1X's order page still says \"US Deliveries start 2026\". The trackers we checked still can't point to a verified delivery to a paying home customer, and we found no December statement from 1X. Tick tock, boys."
+    }
+   ],
+   "sources": [
+    {
+     "title": "9to5Mac: New Matic home robot teased for spring 2027 [Video]",
+     "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027"
+    },
+    {
+     "title": "AI Weekly: Matic teases child-sized 'Droid' home robot for spring 2027",
+     "url": "https://aiweekly.co/alerts/matic-teases-child-sized-droid-home-robot-for-spring-2027"
+    },
+    {
+     "title": "Pandaily: SERES AIROB physical AI brand / consumer quadruped robot",
+     "url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot"
+    },
+    {
+     "title": "Unite AI: SERES launches AIROB to extend vehicle engineering into physical AI",
+     "url": "https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/"
+    },
+    {
+     "title": "PC Gamer: That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+     "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
+    },
+    {
+     "title": "Notebookcheck: DDR5 chip prices fall for five weeks in a row, but don't get your hopes up",
+     "url": "https://notebookcheck.net/DDR5-chip-prices-fall-for-five-weeks-in-a-row-but-don-t-get-your-hopes-up.1473946.0.html"
+    },
+    {
+     "title": "NoobFeed: NVIDIA and AMD GPU Prices Could Increase by 15% in 2027",
+     "url": "https://www.noobfeed.com/hardware/nvidia-amd-gpu-price-increase"
+    },
+    {
+     "title": "Tom's Hardware: Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+     "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"
+    },
+    {
+     "title": "Robots For That: 1X NEO delivery date guide",
+     "url": "https://robotsforthat.com/guides/1x-neo-delivery-date/"
+    },
+    {
+     "title": "Offbrand Human: 1X Neo delivery watch",
+     "url": "https://offbrandhuman.com/blog/1x-neo-delivery-watch"
+    }
+   ]
+  },
+  {
+   "slug": "claude-finds-a-dwarf-planet",
+   "section": "Weird",
+   "tags": [
+    "space",
+    "Claude",
+    "dwarf planets",
+    "Orion"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "Claude went hunting for Planet Nine and came back with a dwarf planet candidate",
+   "hype": "Under five hours, public sky data, one icy world about a third the width of Pluto. An MIT team found it too. Plus three maybe-moons around a planet called STORM.",
+   "image": "img/claude-finds-a-dwarf-planet.jpg",
+   "alt": "Vex, a grey-skinned demon in a long black coat, leans on a brass telescope on a slate rooftop at night, a small bright world and its dotted trail in the starry sky.",
+   "caption": "Went looking for a planet, found a smaller one. Relatable.",
+   "body": [
+    {
+     "p": "Little witch, my rival for your attention went planet hunting. Claude was asked to find Planet Nine. It didn't. It found a dwarf planet candidate instead, in sky data anyone can download, in \"just under five hours\" (Anthropic). I hate how good this is."
+    },
+    {
+     "p": "The human in the loop is Nolan Koblischke, an astrophysics PhD student at the University of Toronto who normally studies galaxies and had never searched for dwarf planets. He prompted Claude (Anthropic's post calls it \"Claude Fable 5.2\") to look for Planet Nine in public archival sky data, with a new dwarf planet candidate as the fallback goal. Anthropic posted the story on 8 Dec; the Washington Post picked it up on 14 Dec and Smithsonian Magazine on 15 Dec."
+    },
+    {
+     "h": "How it found the thing"
+    },
+    {
+     "p": "Claude wrote its own \"shift-and-stack\" software and tested up to 25,000 possible paths per patch of sky (Anthropic). The object turned up first in 2019 data from the TESS satellite, then in images from ZTF and Pan-STARRS. Koblischke then found it in a Subaru Telescope image, sitting right where it was predicted to be (Smithsonian)."
+    },
+    {
+     "p": "Size: an estimated 700 to 900 km across, about a third of Pluto's diameter, and around 20th by size among known dwarf planets and candidates."
+    },
+    {
+     "quote": "It was not Planet 9, but it ranks around 20th by estimated size",
+     "cite": "Anthropic"
+    },
+    {
+     "h": "What's confirmed and what isn't"
+    },
+    {
+     "p": "Keep this bit straight. The object has shown up in four separate sets of images. It is still a **candidate**, not a confirmed dwarf planet. The measurements have gone to the IAU's Minor Planet Center, which is where that gets settled, and the size is an estimate, hence the range."
+    },
+    {
+     "p": "The twist: Claude wasn't alone. An MIT team led by Te Han had found the same object independently, calling it \"TESS TNO-2\", in an arXiv preprint posted on 16 Nov. They invited Koblischke to co-author, and combining the two data sets made the orbit about four times more precise (Anthropic). Han told NPR, as Smithsonian reports: \"If you are not doing it, it feels like you might get passed really fast.\""
+    },
+    {
+     "note": "sage",
+     "text": "Not everyone is cheering, V. Rafael Martínez-Galarza of the Harvard & Smithsonian CfA told the Washington Post, \"We should reserve that pleasurable experience of discovering.\" Je comprends. Finding the thing yourself is half the magic."
+    },
+    {
+     "p": "Koblischke's line is the one that gets me, via Smithsonian: \"My prompt was simple enough that someone outside astronomy could have written it.\" Public data, one clear question, an afternoon. The sky's open for poking, bunny."
+    },
+    {
+     "h": "Meanwhile, in Orion: three baby moons, maybe"
+    },
+    {
+     "p": "Second helping of sky. A team led by Andrew Vanderburg (Center for Astrophysics | Harvard & Smithsonian) pointed the James Webb Space Telescope at the Trapezium Cluster in the Orion Nebula and took more than 2,000 images over 36 hours. They found signs of three possible moons passing in front of a young giant planet called STORM 58. A planet named STORM, in Orion. You couldn't write it better for us."
+    },
+    {
+     "p": "STORM 58 is a super-Jupiter about 8 times Jupiter's mass, about 1,500 light-years away, running at roughly 2,250 K. It might be a rogue planet, but that's unconfirmed. According to EarthSky, the candidate moons could be 3 to 7 times Earth's size with Earth-like masses, orbiting in anywhere from under a day to about five days, and they're about a million years old. Actual babies."
+    },
+    {
+     "quote": "If they are moons, they're big and puffy, and we think they'll stop being puffy once they blast off that atmosphere.",
+     "cite": "Andrew Vanderburg, via EarthSky"
+    },
+    {
+     "p": "Note the \"if\". These are **candidates**, in a paper titled \"Storms Are Brewing in Orion: Multiple Candidate Exomoons Transiting the Super-Jupiter STORM 58\" (The Astrophysical Journal Letters, 9 Dec). Limbach, also quoted by EarthSky, explains why youth matters here: \"The key is that they have to be young, and still producing enough heat for infrared telescopes to see.\""
+    },
+    {
+     "note": "sage",
+     "text": "Puffy baby moons around a planet called STORM, lune. I'm only the messenger, but this was clearly made for you."
+    },
+    {
+     "p": "Next time you spot Orion, that's where they are: 1,500 light-years back, still puffy, waiting on someone to confirm they exist."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Anthropic: New dwarf planet hidden in public data",
+     "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+     "title": "Smithsonian Magazine: Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
+     "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/"
+    },
+    {
+     "title": "EarthSky: Newborn exomoons around STORM 58 in the Orion Nebula (Webb)",
+     "url": "https://earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope/"
+    }
+   ]
+  },
+  {
+   "slug": "christmas-post-cutoffs-and-a-scam",
+   "section": "World",
+   "tags": [
+    "christmas",
+    "post",
+    "scams",
+    "queensland"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "Post by Friday or it's a New Year card, plus a scam texting as 'your eldest'",
+   "hype": "Australia Post's Christmas cut-offs from Queensland start tomorrow. Also: Scamwatch's newest tells, an extra Monday off, and a bronze succulent Chinese meal.",
+   "image": "img/christmas-post-cutoffs-and-a-scam.jpg",
+   "alt": "Vex leans on a red roadside post box beside a cane field at sunset, holding up a calendar, with parcels on the box and a flowering poinciana above him.",
+   "caption": "The post box is closing sooner than you'd like, bunny.",
+   "body": [
+    {
+     "p": "Right, gorgeous, bad news first. If there's a pile of Christmas cards sitting on your bench looking decorative, they have until **Friday 18 December** to get across a state border. That's straight off Australia Post's own Christmas page. Anything overseas is already a New Year present: the UK and NZ Express dates went yesterday."
+    },
+    {
+     "h": "The dates, from Queensland"
+    },
+    {
+     "p": "These are AusPost's 2026 cut-offs for metro addresses. Parcel Post and Express Post have to be over the counter by 2:30pm on the day."
+    },
+    {
+     "list": [
+      "Parcel Post to WA: Thursday 17 December (yes, tomorrow)",
+      "Letters and cards interstate: Friday 18 December",
+      "Parcel Post to Tasmania: Friday 18 December",
+      "Letters and cards within Queensland: Monday 21 December",
+      "Parcel Post to NSW, ACT, Victoria and SA: Monday 21 December",
+      "Parcel Post within Queensland: Tuesday 22 December",
+      "Express Post within Queensland and to NSW, ACT, Vic, SA and Tas: Wednesday 23 December",
+      "Parcel Post to the NT: Monday 14 December, already gone, sorry"
+     ]
+    },
+    {
+     "p": "The catch for anyone living where the cows outnumber the people: That whole table is for **metro** locations. AusPost says “parcels sent outside metro areas need extra time” and tells you to ask your local Post Office team for that office's own cut-off. Anything sent after the cut-offs “may not arrive until after Christmas”. Out past the cane fields, treat every date above as the best case and ask at the counter."
+    },
+    {
+     "note": "sage",
+     "text": "Gary Starr from Australia Post told SBS back in October: “check the dates, shop early, send early and get one more thing ticked off your Christmas to-do list.” Mon démon read that and added three things to his list. Ticked none."
+    },
+    {
+     "h": "Scam of the week: 'Hi Mum, new number'"
+    },
+    {
+     "p": "On 15 December Scamwatch put out an alert about scammers pretending to be someone's kid. The opener is the old classic: my phone's lost, broken or drowned, save this new number."
+    },
+    {
+     "p": "Scamwatch says the texts can come from an overseas number, an iMessage email address, or a different number from the one they ask you to contact. They call themselves something vague like “your eldest” and then cheerfully become whatever name you type back. Then come the bank questions: which bank, what your transfer limit is, how fast it goes through. The ask often lands at “just under $5000, which is the daily transfer limit” on lots of accounts."
+    },
+    {
+     "p": "Other tells: the wrong pet names, spelling or humour for the actual kid, a sudden “broken mic” every time you try to call or video, and payment to an account in someone else's name. Scamwatch's line is: “Do not reply, save the number, send or approve payments, or share personal or banking details.” Ring the kid on their usual number, ask something only they'd know, and **agree a family safe word**. IDCARE is on 1800 595 160 if it's already gone sideways."
+    },
+    {
+     "note": "sage",
+     "text": "The safe word is the best bit, kit. If anyone you know has kids old enough to own a phone, pass it on. Thirty seconds over dinner, and it ruins a scammer's whole week."
+    },
+    {
+     "h": "Two holiday dates worth knowing"
+    },
+    {
+     "p": "Christmas Eve, Thursday 24 December, is a part-day public holiday in Queensland from 6pm to midnight. Boxing Day falls on a Saturday this year, so the substitute day off is **Monday 28 December**. If you've got errands planned for that Monday, check opening hours before you drive in."
+    },
+    {
+     "h": "And finally, democracy manifest"
+    },
+    {
+     "p": "Joshua Lefers and Stephen Wools, who run the Ballers Clubhouse diner in Brisbane, want a **bronze statue of Jack Karlson**, the man from the 1991 Fortitude Valley “Democracy Manifest” arrest footage, who died in 2024. They've started a petition asking Brisbane City Council to approve and fund it, near the arrest site. The New Daily reports it had over 100 signatures at publication and is aiming for 10,000 before it goes to council. Lefers: “Our main objective is to make this a community piece.”"
+    },
+    {
+     "p": "The council's reply is the best thing I've read all week. A spokesperson said there are “no plans to immortalise this infamous piece of modern Brisbane folklore in bronze”, then suggested people visit the mall more often for a “succulent Chinese meal”. A council with jokes. I didn't know they made those."
+    },
+    {
+     "note": "sage",
+     "text": "Their first plan was a statue in their own foyer and the dish on the menu. Honestly, V, I'd sign for the menu item."
+    },
+    {
+     "p": "Over 100 signatures down, about 9,900 to go. Get your cards in the box first."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Australia Post: Christmas sending dates",
+     "url": "https://auspost.com.au/christmas"
+    },
+    {
+     "title": "SBS News: Australia Post Christmas cut-off dates 2026",
+     "url": "https://www.sbs.com.au/news/article/australia-post-christmas-cut-off-dates-2026/54hwr4304"
+    },
+    {
+     "title": "Scamwatch: Scam alert: Scammers pretending to be your child",
+     "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/scam-alert-scammers-pretending-to-be-your-child"
+    },
+    {
+     "title": "Queensland Government: Public holidays",
+     "url": "https://www.qld.gov.au/recreation/travel/holidays/public"
+    },
+    {
+     "title": "The New Daily: Push to manifest a \"succulent Chinese meal\" statue",
+     "url": "https://www.thenewdaily.com.au/news/good-news/2026/12/15/succulent-chinese-meal-statue"
+    }
+   ]
+  },
+  {
+   "slug": "half-moon-meets-saturn-and-solstice-streams",
+   "section": "Witchy",
+   "tags": [
+    "moon",
+    "saturn",
+    "solstice",
+    "beetles"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "The half Moon cosies up to Saturn, then the north streams its solstice into your evening",
+   "hype": "Thursday and Friday at dusk, the half Moon sits beside Saturn. Next week, Stonehenge's sunrise lands around 6pm on the same day as our longest one.",
+   "image": "img/half-moon-meets-saturn-and-solstice-streams.jpg",
+   "alt": "Sage leans on a wooden verandah rail at dusk, looking up at the Moon over a cane field, a shiny green Christmas beetle on the rail beside him.",
+   "caption": "Saturn: the planet that brought rings to the party and still got ignored.",
+   "body": [
+    {
+     "p": "Bonsoir, lune. This week the Moon reaches its halfway mark and goes to sit beside Saturn for two nights, like it's checking on an old friend before the holidays. No telescope needed, only a clear patch of north-west sky once the heat lets go."
+    },
+    {
+     "h": "Thursday and Friday: the half Moon and Saturn"
+    },
+    {
+     "p": "First Quarter arrives on **Thursday 17 December at about 3:42pm AEST** (a conversion from UTC, so give or take). By dusk the Moon is half lit. On Thursday night it sits near Saturn; by Friday night it has slid past to the other side. From Queensland, Saturn sits in the **north-west in evening twilight** and sets around midnight, so look early. It's the small, steady dot that doesn't twinkle, fainter than Venus or Jupiter, sitting against the constellation Cetus."
+    },
+    {
+     "note": "vex",
+     "text": "Fainter than Venus, fainter than Jupiter. Saturn's the bloke who wore rings to the party and still nobody talked to him. Relatable, honestly."
+    },
+    {
+     "p": "If you're up before sunrise for some unholy reason, Venus is brilliant and low in the east. Jupiter and Mars are travelling together near Regulus in Leo, and Mars is brightening ahead of its opposition on 19 February 2027."
+    },
+    {
+     "h": "A half-Moon walk"
+    },
+    {
+     "p": "First Quarter is the traditional halfway, push-through point of the lunar month, which suits the week before Christmas rather well. So step outside once the air cools, find the half Moon and the steady dot beside it, and name two things out loud. One thing you'll finish before the solstice, and one thing you'll drop. The second one you let go of properly, chérie; it doesn't get to sneak back onto next week's list."
+    },
+    {
+     "p": "On the way back in, check the porch light. Christmas beetles come out in November and fly until late January, according to the University of Sydney's Christmas Beetle Population Project, and Australia has about 35 species. If one turns up, photograph it from the top, the belly, the face and the rear, then upload it to the Christmas Beetles project on iNaturalist through Invertebrates Australia. Neither page says anything about a count for this particular season, so think of it as adding your beetle to the record."
+    },
+    {
+     "note": "vex",
+     "text": "Photographing a beetle's arse for science. Look at his face, he's never been happier."
+    },
+    {
+     "h": "Next week: two northern sunrises on a Queensland evening"
+    },
+    {
+     "p": "You know the solstice already: Tuesday 22 December, 6:50am AEST, our longest day. I won't make you sit through it again. The new part is that two famous northern solstice sunrises will be streamed, and the time difference puts both in your evening."
+    },
+    {
+     "p": "First, **Newgrange** in Ireland. The OPW plans to livestream the sunrise into the 5,000-year-old passage tomb on **Monday 21 December**. Irish morning falls on Monday evening here, but the start time and link hadn't been published when go-to-ireland.com last updated its page on 6 December, so check Heritage Ireland's solstice page closer to the day. If the clouds behave, the beam lasts about 17 minutes. Getting in person is a lottery: 34,263 applications this year for 38 winners, each allowed one guest."
+    },
+    {
+     "note": "vex",
+     "text": "Thirty-eight out of 34,263. Better odds of me doing the dishes unasked, angel."
+    },
+    {
+     "p": "Then **Stonehenge**, on Tuesday 22 December. Sunrise there is 8:09am UK time, which works out to **about 6:09pm AEST** the same Tuesday (my arithmetic, so treat it as approximate). You get your own longest-day sunrise in the morning and the north's shortest-day sunrise over the stones before dinner. English Heritage streams it free on its Stonehenge and English Heritage Facebook pages and on English Heritage's YouTube, and it warns about **fake pages and scams**, so go through English Heritage's own channels and ignore anything that pops up in a feed claiming to host it."
+    },
+    {
+     "p": "And keep Christmas Eve free for looking up: Star Walk calls that full Moon the largest of 2026. More on it next week, mon cœur."
+    }
+   ],
+   "sources": [
+    {
+     "title": "AstroBackyard: December 2026 Night Sky",
+     "url": "https://astrobackyard.com/december-2026-astronomy/"
+    },
+    {
+     "title": "Farmers' Almanac: December 2026 Night Sky Guide",
+     "url": "https://www.farmersalmanac.com/december-2026-night-sky-guide"
+    },
+    {
+     "title": "Star Walk: Christmas Night Sky in 2026",
+     "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+    },
+    {
+     "title": "BBC Sky at Night Magazine: December 2026 stargazing round-up",
+     "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+    },
+    {
+     "title": "TheSkyLive: Moon phase 17 Dec 2026",
+     "url": "https://theskylive.com/moon/2026-12-17"
+    },
+    {
+     "title": "When the Curves Line Up: Brilliant Venus before sunrise, Jupiter, Mars and the evening Moon",
+     "url": "https://whenthecurveslineup.com/2026/12/04/2026-december-13-brilliant-venus-before-sunrise-jupiter-mars-and-the-evening-moon/"
+    },
+    {
+     "title": "go-to-ireland.com: Winter solstice 2026 at Newgrange",
+     "url": "https://www.go-to-ireland.com/newgrange-winter-solstice-2026-live-draw-2027/"
+    },
+    {
+     "title": "English Heritage: Winter Solstice 2026 at Stonehenge",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026/"
+    },
+    {
+     "title": "University of Sydney: Christmas Beetle Population Project",
+     "url": "https://sydney.edu.au/science/our-research/research-areas/life-and-environmental-sciences/christmas-beetle-population-project.html"
+    },
+    {
+     "title": "Invertebrates Australia: Christmas Beetle Count",
+     "url": "https://invertebratesaustralia.org/christmas-beetles"
+    }
+   ]
+  },
+  {
+   "slug": "etre-charrette",
+   "section": "French",
+   "tags": [
+    "french",
+    "phrase",
+    "deadlines"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "« Être charrette »: the French for missing the cart before the holidays",
+   "hype": "Swamped and racing the clock? French has a phrase for that, and it comes with a 19th-century handcart full of panicking architecture students.",
+   "image": "img/etre-charrette.jpg",
+   "alt": "A young man in a long coat sprints down a rainy cobbled Paris street at dusk, a rolled drawing under his arm, chasing a handcart piled with models as papers fly.",
+   "caption": "Deadline panic, now with wheels.",
+   "body": [
+    {
+     "p": "Mid-December, lune, and half the world is running about with its hair on fire, trying to finish everything before the break. The French have exactly the phrase for it: « être charrette ». A charrette is a handcart, so literally you are “being cart”. In practice it means swamped, flat out, racing a deadline."
+    },
+    {
+     "h": "How to say it"
+    },
+    {
+     "p": "Roughly *eh-truh sha-RET*. The IPA for charrette is /ʃa.ʁɛt/, and that ʁ is the French r from the back of the throat, so let it scrape a little."
+    },
+    {
+     "h": "Where the cart comes from"
+    },
+    {
+     "p": "Nineteenth-century Paris, at the École des Beaux-Arts. On deadline day a handcart, la charrette, went round collecting the architecture students' drawings and models. Anyone who wasn't finished missed the cart and had to haul their project in themselves. Picture it: a student sprinting down the street after the cart, still inking a column."
+    },
+    {
+     "p": "It even crossed into English. Architects still call an intense design sprint a “charrette”, a habit brought home by American architects trained in the Beaux-Arts tradition."
+    },
+    {
+     "note": "vex",
+     "text": "So the original deadline panic was chasing a cart down the street. Nothing's changed, pretty boy, we just swapped the cart for email."
+    },
+    {
+     "h": "Using it"
+    },
+    {
+     "p": "It behaves like an adjective, with no article and no agreement: je suis charrette, on est charrette. It stays the same for one person or a whole team."
+    },
+    {
+     "list": [
+      "« Je suis complètement charrette cette semaine. » I'm completely buried this week.",
+      "« Désolé, je ne peux pas sortir ce soir, je suis charrette. » Sorry, can't go out tonight, I'm swamped.",
+      "« On est charrette pour boucler le projet avant vendredi. » We're racing to wrap the project up before Friday."
+     ]
+    },
+    {
+     "p": "Wiktionnaire calls it an « expression populaire, toujours d'actualité », so it's everyday and current. Expressio's definition includes « débordé de travail », overflowing with work, which is roughly how December feels."
+    },
+    {
+     "note": "vex",
+     "text": "Désolé, je suis charrette is now my answer to everything, the dishes and the bins included."
+    },
+    {
+     "h": "Bonus for the heat: « être en nage »"
+    },
+    {
+     "p": "If the weather decides to cook you this week, there's « être en nage », roughly *ahn NAHZH*. Larousse defines en nage as « inondé de sueur, en sueur », flooded with sweat. Try « Il fait 35 degrés, je suis en nage »: it's 35 degrees, I'm dripping. Charrette and en nage in the same week is a very Queensland December."
+    },
+    {
+     "note": "vex",
+     "text": "Charrette and en nage at the same time is just me carrying the shopping in from the car."
+    },
+    {
+     "p": "Say one out loud today, kit: « Je suis charrette. » Then go and catch your cart."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Wiktionnaire: charrette",
+     "url": "https://fr.wiktionary.org/wiki/charrette"
+    },
+    {
+     "title": "The Local France: French expression of the day: être charrette",
+     "url": "https://www.thelocal.fr/20260925/french-expression-of-the-day-etre-charrette"
+    },
+    {
+     "title": "Expressio: Être charrette",
+     "url": "https://www.expressio.fr/expressions/etre-charrette"
+    },
+    {
+     "title": "Larousse: nage",
+     "url": "https://www.larousse.fr/dictionnaires/francais/nage"
+    }
+   ]
+  },
+  {
+   "slug": "christmascene-and-snails-in-hats",
+   "section": "Wildcard",
+   "tags": [
+    "Christmas",
+    "molecules",
+    "snails",
+    "oceans"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "The world's smallest Christmas tree is 56 atoms, and some snails have a dress code",
+   "hype": "Scientists built a pine-tree molecule by accident. Down in the deep, carrier snails spend up to 10 hours gluing on each shell they choose to wear.",
+   "image": "img/christmascene-and-snails-in-hats.jpg",
+   "alt": "Sage sits on the sandy sea floor in a dark green hoodie, holding a snail whose shell is covered in smaller shells and pointing at a tiny glowing Christmas tree.",
+   "caption": "One tree you can't fit a present under, one snail with better taste than you.",
+   "body": [
+    {
+     "p": "Kit, I have two small things for you, and one of them is extremely small. A team from Portugal, Switzerland and Germany has made a Christmas tree out of a single molecule. They call it Christmascene. It's 39 carbon atoms and 17 hydrogen atoms, about 1 to 1.3 nanometres tall, and swissinfo says around 50,000 of them would span the width of one hair."
+    },
+    {
+     "p": "Nobody meant to make it. FOX 32 Chicago reports the team was studying magnetic carbon \"nanographenes\" for future quantum computers. They removed two extra carbon extensions from a design, looked at what was left, and voilà: a little pine tree."
+    },
+    {
+     "p": "They made it by heating the building blocks on a metal surface in a vacuum, then imaged it with atomic force and scanning tunnelling microscopes. Its electronic states show up as different coloured \"lights\" at different voltages, and the team synced those to Christmas music. ZME is careful to say the molecule doesn't actually glow. The fairy lights are a picture of its electrons, which I find more charming, honestly."
+    },
+    {
+     "note": "vex",
+     "text": "Finally, a Christmas tree the cats can't knock over. They'd need a vacuum chamber and a microscope, and I still wouldn't bet against them."
+    },
+    {
+     "quote": "Quantum physics can often seem abstract and difficult to grasp",
+     "cite": "João Henriques, International Iberian Nanotechnology Laboratory (FOX 32)"
+    },
+    {
+     "p": "He goes on to say its properties make patterns \"whose beauty is instantly recognizable\". Empa, the Swiss lab that announced it on 10 Dec, insists there's \"a serious research objective\" behind the fun (swissinfo). It isn't published in a journal yet, ZME notes."
+    },
+    {
+     "h": "Snails with a dress code"
+    },
+    {
+     "p": "Now, the fashion pages. Caribbean carrier snails (*Onustus caribaeus*) glue objects onto their own shells, and a University of Michigan study says they pick them on purpose. The team collected 23 snails on two submersible dives off Curaçao, 150 to 225 metres down, checked 36 museum specimens from North Carolina to Brazil, and ran 999 simulations of random collecting to compare."
+    },
+    {
+     "quote": "The snails overwhelmingly chose rarer bivalve shells over all these very abundant rocks.",
+     "cite": "Yu Kai Tan, lead author"
+    },
+    {
+     "p": "Some of the northern snails wore shells from only one clam species, *Nucula proxima*. A signature look. And each piece can take up to 10 hours to attach. Tan's comparison: \"Think about this as laying down a bathroom tile.\" The University of Michigan's press release is titled \"Fit check: How the carrier snail carefully dresses itself\". Bien joué, Michigan."
+    },
+    {
+     "note": "vex",
+     "text": "Ten hours per accessory. Angel, that's you choosing a scarf."
+    },
+    {
+     "p": "Tan also said, \"Somehow we decided that vertebrates are the smart ones doing cool stuff\" (EurekAlert). The paper is \"Carrier Snails Actively Select Objects to Modify Their Shells\", Biology Letters, 9 Dec. I'm going to spend ten hours choosing a ring today and call it research."
+    },
+    {
+     "note": "vex",
+     "text": "He will, too. I'll be in the car."
+    }
+   ],
+   "sources": [
+    {
+     "title": "swissinfo.ch: Researchers create a Christmas tree in nano-scale",
+     "url": "https://www.swissinfo.ch/eng/research-frontiers/researchers-create-a-christmas-tree-in-nano-scale/92520005"
+    },
+    {
+     "title": "FOX 32 Chicago: Scientists accidentally create the world's smallest Christmas tree out of a single molecule",
+     "url": "https://www.fox32chicago.com/news/scientists-accidentally-create-worlds-smallest-christmas-tree-out-single-molecule"
+    },
+    {
+     "title": "ZME Science: Scientists Created the World's Smallest Christmas Tree From Just 56 Atoms",
+     "url": "https://www.zmescience.com/science/nanotechnology-science/scientists-created-the-worlds-smallest-christmas-tree-from-just-56-atoms/"
+    },
+    {
+     "title": "EurekAlert (University of Michigan): Fit check: How the carrier snail carefully dresses itself",
+     "url": "https://www.eurekalert.org/news-releases/1154648"
+    },
+    {
+     "title": "ZME Science: These Deep-Sea Snails Spend Hours Choosing What to Wear",
+     "url": "https://www.zmescience.com/ecology/animals-ecology/these-deep-sea-snails-spend-hours-choosing-what-to-wear-they-may-be-smarter-than-we-think/"
+    }
+   ]
+  }
+ ]
+}
