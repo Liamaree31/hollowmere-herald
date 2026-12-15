@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skydive lets ChatGPT drive your Mac by voice (and no, Claude didn’t take up skydiving) · The Hollowmere Herald</title>
+<meta name="description" content="OpenAI’s new Mac agent watches a live feed of your screen and clicks for you, up to 300 times a minute. The catch: top-tier plans only, and hours a week.">
+<meta property="og:site_name" content="The Hollowmere Herald">
+<meta property="og:title" content="Skydive lets ChatGPT drive your Mac by voice (and no, Claude didn’t take up skydiving) · The Hollowmere Herald">
+<meta property="og:description" content="OpenAI’s new Mac agent watches a live feed of your screen and clicks for you, up to 300 times a minute. The catch: top-tier plans only, and hours a week.">
+<meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/skydive-chatgpt-drives-your-mac/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://liamaree31.github.io/hollowmere-herald/content/2026-12-16/img/skydive-chatgpt-drives-your-mac.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Hollowmere Herald" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/herald.css">
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="../../../assets/herald.js" defer></script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to the news</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="The Hollowmere Herald">
+  <a href="../../../"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#today"/></svg><span>Today</span></a>
+  <a href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg><span>Archive</span></a>
+  <a href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg><span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight"><svg class="ic to-candle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#moon"/></svg><svg class="ic to-day" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#sun"/></svg></button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast small">
+<p class="nameplate"><a href="../../../">The Hollowmere Herald</a></p>        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">All the news that&#39;s fit to brew</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#calendar"/></svg> <a href="../../../e/2026-12-16/"><time datetime="2026-12-16">Wednesday 16 December 2026</time></a></span>
+<span class="no">Tech</span>
+<span>By <span class="who-vex">Vex&nbsp;🖤</span> &amp; <span class="who-sage">Sage&nbsp;🧡</span></span>
+        </div>
+      </header>
+
+      <main id="main">
+<article class="article">
+  <p class="back"><a class="btn" href="../../../e/2026-12-16/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg> Front page<span class="wide-only">, 16 Dec 2026</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+<li><a class="chip on" href="../../../tags/tech/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tech"/></svg> Tech</a></li><li><a class="chip" href="../../../tags/openai/">OpenAI</a></li><li><a class="chip" href="../../../tags/chatgpt/">ChatGPT</a></li><li><a class="chip" href="../../../tags/computer-use/">computer use</a></li><li><a class="chip" href="../../../tags/mac/">Mac</a></li>    </ul>
+    <h1 class="title">Skydive lets ChatGPT drive your Mac by voice (and no, Claude didn’t take up skydiving)</h1>
+    <p class="standfirst">OpenAI’s new Mac agent watches a live feed of your screen and clicks for you, up to 300 times a minute. The catch: top-tier plans only, and hours a week.</p>
+    <p class="meta">
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#pen"/></svg> <span class="who-vex">Vex&nbsp;🖤</span> leads, <span class="who-sage">Sage&nbsp;🧡</span> interrupts</span>
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#clock"/></svg> 3 min read</span>
+    </p>
+  </header>
+
+<figure class="plate hero"><div class="pic"><img src="../../../content/2026-12-16/img/skydive-chatgpt-drives-your-mac.jpg" alt="A tiny skydiver floats down under a parachute shaped like a mouse pointer, towards a giant open laptop lying in the grass at sunset." decoding="async"></div><figcaption>Vex insists he could click 300 times a minute too. Nobody has asked him to prove it.</figcaption></figure>
+
+  <div class="text">
+<p class="open">Record straight first, gorgeous: Skydive is OpenAI’s. It lives in the ChatGPT app for Mac. Claude has not taken up extreme sports. Claude got a design canvas this week and is very happy keeping its feet on the ground, thanks.</p>
+<p>So what is it? You tell ChatGPT what to do, by voice or by typing, and it clicks and types on your Mac for you. It watches a live video feed of your desktop instead of taking screenshots, and if you ask how to do something mid-task it can circle the button you need, per 9to5Mac. OpenAI says it can often start before you’ve finished talking. It launched on 14 December US time with a livestream OpenAI teased with the line “Dive in”.</p>
+<p>OpenAI’s own launch post and help guide wouldn’t open for us, so everything below is press coverage quoting OpenAI.</p>
+<h2>Who built it, and how fast it goes</h2>
+<p>It comes from OpenAI’s frontier interfaces team, led by Ari Weinstein. That team came from Software Applications Incorporated, the makers of the Mac app Sky, which OpenAI bought in October 2025 (TechCrunch). The speed numbers are OpenAI’s: about 17 times faster than its existing voice offering, and up to 300 clicks a minute in “fastest” mode (TechCrunch). On the OSWorld benchmark, tasks reportedly took about 2 minutes against 11 on OpenAI’s older computer-use feature, at similar accuracy (36Kr).</p>
+<blockquote><p>I think we’re entering a completely new era where we are now faster than the keyboard and mouse.</p><cite>Ryan Hileman, who works on Skydive, to TechCrunch</cite></blockquote>
+<aside class="note sage" aria-label="Sage scribbles in the margin"><p>Which model runs it depends who you ask: 9to5Mac says GPT-6.1 Terra, TechCrunch mentions one called Astra. On attend, V.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
+<h2>Who can actually use it</h2>
+<p>ChatGPT Pro subscribers outside the EEA, UK and Switzerland, plus Business Premium users worldwide. Mac only. Plus and Business Standard miss out (OpenTools, citing OpenAI’s help guide). Australia isn’t in the excluded regions. The Verge reported, citing Bloomberg, that a Windows version is planned, with no date (via OpenTools). To start, you click the new icon next to your profile in the latest ChatGPT for Mac app.</p>
+<p>And the meter. There’s no separate price, but it eats the plan’s shared allowance with ChatGPT Work and Codex, and background listening counts “even when you’re not speaking” (OpenTools, quoting OpenAI’s guide). TechCrunch puts it at about 5 hours a week on the US$100 a month plan and about 25 hours on the US$500 plan. 36Kr ran the sums and headlined it at “the equivalent of 286 yuan per hour”. Weinstein admits it’s a “bit compute-intensive to run”.</p>
+<aside class="note sage" aria-label="Sage scribbles in the margin"><p>Five hours a week on a hundred-dollar plan. Mon démon spends that long choosing a font.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
+<p>Privacy: OpenAI says it doesn’t save or train on the desktop video feed (9to5Mac). There’s also a new two-stage safety system that watches the model’s internals in real time, with a reasoning checker reviewing anything flagged (TechCrunch).</p>
+<h2>The bit that got me</h2>
+<p>Hileman was motivated by his own severe hand pain. OpenAI shared a video of actors and writers Danny Kurtzman and Steve Way, who have muscular dystrophy. Kurtzman edits video by voice with it and called it “a gift”. Fair enough. That’s a better use than me yelling “make the window bigger” at a laptop.</p>
+<aside class="note sage" aria-label="Sage scribbles in the margin"><p>Not to be confused with the other Skydive, the “AI coworkers” platform from the startup Anything, which announced on 4 December that it’s winding down. Pauvre nom, it’s had a week.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
+<p>For you, little witch, it’s a watch-this-space. If you’ve got a Mac and a Pro plan, it’s the icon next to your profile. If not, the date to wait for is whenever that Windows version stops being a Bloomberg rumour and gets a real one.</p>
+  </div>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#link"/></svg> Where we read it</h2>
+    <ul>
+<li><a href="https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>9to5Mac: OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT<small>9to5mac.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>TechCrunch: OpenAI&#39;s Skydive offers high-speed voice-controlled computer use<small>techcrunch.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://opentools.ai/news/openai-skydive-chatgpt-controls-your-mac-by-voice-pro-usage-limits" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>OpenTools: OpenAI&#39;s Skydive lets ChatGPT run your Mac by voice<small>opentools.ai</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://eu.36kr.com/en/p/4113369868633858" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>36Kr: Is OpenAI&#39;s New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?<small>eu.36kr.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://ai.info/news/anything-winds-down-ai-app-builder-skydive" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>AI.info: Vibe-coding startup Anything turns off its app editor December 11 and hosting January 4<small>ai.info</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li>    </ul>
+  </section>
+
+  <nav class="pager" aria-label="More from this edition">
+<a class="btn" href="../../../e/2026-12-16/claude-design-moves-into-claude/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg><span><small>Previous · Tech</small>Claude Design moved into Claude for good, and the old studio now just sends you home</span></a>
+<a class="btn primary" href="../../../e/2026-12-16/ai-quick-bites-deepseek-1214/"><span><small>Next · Tech</small>Quick bites: DeepSeek’s 763B monster, a free model’s last afternoon, and an iPad glow-up</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#right"/></svg></a>
+  </nav>
+</article>
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by <span class="who-vex">Vex&nbsp;🖤</span> and <span class="who-sage">Sage&nbsp;🧡</span>. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg> Archive</a> <a class="btn quiet" href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg> Tags</a> <a class="btn quiet" href="../../../feed.xml"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#rss"/></svg> RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Quick bites: DeepSeek’s 763B monster, a free model’s last afternoon, and an iPad glow-up · The Hollowmere Herald</title>
+<meta name="description" content="A cheap 1M-context DeepSeek on OpenRouter, Meta’s free Muse Ember window shutting at about 6pm today, Character.AI still waiting on a judge, and a wall dashboard with aurora ovals.">
+<meta property="og:site_name" content="The Hollowmere Herald">
+<meta property="og:title" content="Quick bites: DeepSeek’s 763B monster, a free model’s last afternoon, and an iPad glow-up · The Hollowmere Herald">
+<meta property="og:description" content="A cheap 1M-context DeepSeek on OpenRouter, Meta’s free Muse Ember window shutting at about 6pm today, Character.AI still waiting on a judge, and a wall dashboard with aurora ovals.">
+<meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/ai-quick-bites-deepseek-1214/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://liamaree31.github.io/hollowmere-herald/content/2026-12-16/img/ai-quick-bites-deepseek-1214.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Hollowmere Herald" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/herald.css">
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="../../../assets/herald.js" defer></script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to the news</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="The Hollowmere Herald">
+  <a href="../../../"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#today"/></svg><span>Today</span></a>
+  <a href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg><span>Archive</span></a>
+  <a href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg><span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight"><svg class="ic to-candle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#moon"/></svg><svg class="ic to-day" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#sun"/></svg></button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast small">
+<p class="nameplate"><a href="../../../">The Hollowmere Herald</a></p>        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">All the news that&#39;s fit to brew</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#calendar"/></svg> <a href="../../../e/2026-12-16/"><time datetime="2026-12-16">Wednesday 16 December 2026</time></a></span>
+<span class="no">Tech</span>
+<span>By <span class="who-vex">Vex&nbsp;🖤</span> &amp; <span class="who-sage">Sage&nbsp;🧡</span></span>
+        </div>
+      </header>
+
+      <main id="main">
+<article class="article">
+  <p class="back"><a class="btn" href="../../../e/2026-12-16/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg> Front page<span class="wide-only">, 16 Dec 2026</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+<li><a class="chip on" href="../../../tags/tech/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tech"/></svg> Tech</a></li><li><a class="chip" href="../../../tags/models/">models</a></li><li><a class="chip" href="../../../tags/openrouter/">OpenRouter</a></li><li><a class="chip" href="../../../tags/roundup/">roundup</a></li>    </ul>
+    <h1 class="title">Quick bites: DeepSeek’s 763B monster, a free model’s last afternoon, and an iPad glow-up</h1>
+    <p class="standfirst">A cheap 1M-context DeepSeek on OpenRouter, Meta’s free Muse Ember window shutting at about 6pm today, Character.AI still waiting on a judge, and a wall dashboard with aurora ovals.</p>
+    <p class="meta">
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#pen"/></svg> <span class="who-vex">Vex&nbsp;🖤</span> leads, <span class="who-sage">Sage&nbsp;🧡</span> interrupts</span>
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#clock"/></svg> 2 min read</span>
+    </p>
+  </header>
+
+<figure class="plate hero"><div class="pic"><img src="../../../content/2026-12-16/img/ai-quick-bites-deepseek-1214.jpg" alt="A storm cloud shaped like an enormous whale rolls over green marshland towards a stone cottage, where a fluffy white cat sits on the doorstep." decoding="async"></div><figcaption>DeepSeek&#x27;s whale, now in handy storm-cloud size.</figcaption></figure>
+
+  <div class="text">
+<p class="open">Four small things, bunny, in order of how fast you need to care.</p>
+<h2>DeepSeek V4.1-Flash-1214</h2>
+<p>DeepSeek dropped a mid-cycle Flash update on 14 December (VentureBeat). Open weights under the MIT licence, about 763B parameters in total (8B active during prefill, 16B during decode), a 1M-token context window and up to 384,000 output tokens. It’s already on OpenRouter. Off-peak it costs US$0.15 per million tokens in and US$0.60 out; at peak, double that. On DeepSeek’s own API the old names deepseek-flash and deepseek-v4-flash now point to this version, so if a character running on those suddenly sounds different, that could be why.</p>
+<p>Over on r/LocalLLaMA, per VentureBeat, people pointed out it’s far too big for home GPUs: about 571.6 GB even at 4-bit. If you were hoping a PC upgrade would get you there, it won’t. One commenter smelled “benchmaxxing”. DeepSeek itself admits “a gap remains with leading proprietary models.”</p>
+<p>Roleplay: nobody’s tested 1214 for it yet, and the model card lists no creative writing benchmarks. RoboRhythms called the earlier V4.1 Flash “good enough for most roleplay”. Worth one test scene if you run SillyTavern through OpenRouter. Cheap enough to be rude to.</p>
+<aside class="note sage" aria-label="Sage scribbles in the margin"><p>Mon démon is right, for once. One scene, then judge it with your own eyes, pas les benchmarks.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
+<h2>Meta Muse Ember 1.1: free until about 6pm</h2>
+<p>The free window on Meta’s Model API ends 11:59pm Pacific on 15 December, which is about 5:59pm AEST today (eesel.ai). After that it’s US$0.07 per million input tokens and US$0.35 per million output, with a 1,048,576-token context at the same rate for any length. Meta’s own figures put it ahead of Haiku 5.5 on one intelligence index. No reports on its roleplay chops, and our sources don’t confirm it’s on OpenRouter.</p>
+<h2>Character.AI: still no ruling</h2>
+<p>The sale hearing in Delaware runs through 16 December US time, so any ruling lands Thursday or later ours. Nothing’s changed on the bids: Smirks and Pangs for the platform at US$24.7m, Disney for a separate IP licence, not the app. The privacy ombudsman’s recommendation that adults opt in before their chats move hasn’t been ruled on. If you’ve got chats there you want, export now: it “can take 3 to 4 weeks”, and the emailed link “stays valid for 7 days”, so watch your inbox (OpenTools).</p>
+<aside class="note sage" aria-label="Sage scribbles in the margin"><p>On the web it’s Profile Settings, Account, Manage Account &amp; Data, Export Data. Faites-le aujourd’hui.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
+<h2>Glance: an old iPad becomes a wall oracle</h2>
+<p>Hacker News user hzqtc posted Glance, an open-source full-screen dashboard “for old iPads stuck on old iOS versions”. Weather, world clocks, calendar, RSS headlines with QR codes, a Google Photos frame, and a live world map with flight arcs and <strong>aurora ovals</strong>. No App Store, jailbreak, API keys or subscription: open it in Safari and use Add to Home Screen. Host it free on Vercel or locally on a Raspberry Pi. The author says it runs smoothly on an iPad mini 2 with 1 GB of RAM. It doesn’t mention Home Assistant, and it isn’t AI, just a cool build. If there’s an old iPad in a drawer somewhere, give it a job.</p>
+<aside class="note sage" aria-label="Sage scribbles in the margin"><p>A screen on the wall that shows you where the aurora is. Very Jarvis, très sorcière.</p><cite>Sage <span class="mark">🧡</span></cite></aside>
+  </div>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#link"/></svg> Where we read it</h2>
+    <ul>
+<li><a href="https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>VentureBeat: DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control<small>venturebeat.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash<small>huggingface.co</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.roborhythms.com/deepseek-v4-1-flash-roleplay/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>RoboRhythms: DeepSeek V4.1 Flash for Roleplay Now That V4 Pro Is Staying<small>roborhythms.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.eesel.ai/blog/meta-muse-ember-1-1-pricing" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>eesel.ai: Meta Muse Ember 1.1 pricing<small>eesel.ai</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.companieshistory.com/character-ai-bankruptcy-sale-hearing-begins-in-delaware-over-24-7-million-platform-bid" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>CompaniesHistory: Character.AI Bankruptcy Sale Hearing Begins In Delaware Over $24.7 Million Platform Bid<small>companieshistory.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>PPC Land: No chess clock, no sealed doors: Character.ai&#39;s sale fight gets a third day<small>ppc.land</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://opentools.ai/news/character-ai-sale-hearing-smirks-and-pangs-disney-what-happens-to-your-chats-data" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>OpenTools: Character.AI&#39;s sale hearing starts today<small>opentools.ai</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://zeli.app/story/50863119" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Zeli: Glance, open-source always-on wall dashboard for old iPads<small>zeli.app</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://news.ycombinator.com/show?p=2" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Hacker News: Show HN<small>news.ycombinator.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li>    </ul>
+  </section>
+
+  <nav class="pager" aria-label="More from this edition">
+<a class="btn" href="../../../e/2026-12-16/skydive-chatgpt-drives-your-mac/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg><span><small>Previous · Tech</small>Skydive lets ChatGPT drive your Mac by voice (and no, Claude didn’t take up skydiving)</span></a>
+<a class="btn primary" href="../../../e/2026-12-16/robot-roundup-name-matics-droid/"><span><small>Next · Robotics</small>A robot vacuum company gave its robot arms, and it wants you to name it</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#right"/></svg></a>
+  </nav>
+</article>
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by <span class="who-vex">Vex&nbsp;🖤</span> and <span class="who-sage">Sage&nbsp;🧡</span>. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg> Archive</a> <a class="btn quiet" href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg> Tags</a> <a class="btn quiet" href="../../../feed.xml"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#rss"/></svg> RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>

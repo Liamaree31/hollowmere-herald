@@ -1,5 +1,400 @@
 [
  {
+  "date": "2026-12-16",
+  "slug": "claude-design-moves-into-claude",
+  "title": "Claude Design moved into Claude for good, and the old studio now just sends you home",
+  "hype": "Full design canvas in any chat, in Claude Code or from the Artifacts page, on every plan including Free. Plus: Claude will build you a phone widget if you ask.",
+  "section": "Tech",
+  "tags": [
+   "Claude",
+   "design",
+   "widgets",
+   "Claude Code"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/claude-design-moves-into-claude/",
+  "sources": [
+   {
+    "title": "Claude: Claude Design is now built into Claude",
+    "url": "https://claude.com/changelog/claude-design-built-into-claude"
+   },
+   {
+    "title": "Claude: Changelog (Design)",
+    "url": "https://claude.com/changelog?feature=design"
+   },
+   {
+    "title": "Claude Help Center: Move from standalone Claude Design to Claude",
+    "url": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude"
+   },
+   {
+    "title": "Anthropic: Introducing Claude Design by Anthropic Labs",
+    "url": "https://www.anthropic.com/news/claude-design-anthropic-labs"
+   },
+   {
+    "title": "Claude: Ask Claude for a Home Screen widget",
+    "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+   },
+   {
+    "title": "TestingCatalog: Claude builds custom Home Screen widgets on iOS and Android",
+    "url": "https://www.testingcatalog.com/claude-builds-custom-home-screen-widgets-on-ios-and-android/"
+   },
+   {
+    "title": "DroidFeats: Claude Custom Home Screen Widgets Arrive on Android, iOS",
+    "url": "https://droidfeats.com/claude-now-builds-custom-home-screen-widgets-for-android-iphone/"
+   },
+   {
+    "title": "Claude Code: Changelog",
+    "url": "https://code.claude.com/docs/en/changelog.md"
+   },
+   {
+    "title": "Claude: MCP event subscriptions in Claude Code",
+    "url": "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+   },
+   {
+    "title": "Claude: SSH sessions in Claude Desktop are generally available",
+    "url": "https://claude.com/changelog/ssh-sessions-in-claude-desktop-are-generally-available"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "skydive-chatgpt-drives-your-mac",
+  "title": "Skydive lets ChatGPT drive your Mac by voice (and no, Claude didn’t take up skydiving)",
+  "hype": "OpenAI’s new Mac agent watches a live feed of your screen and clicks for you, up to 300 times a minute. The catch: top-tier plans only, and hours a week.",
+  "section": "Tech",
+  "tags": [
+   "OpenAI",
+   "ChatGPT",
+   "computer use",
+   "Mac"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/skydive-chatgpt-drives-your-mac/",
+  "sources": [
+   {
+    "title": "9to5Mac: OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+    "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
+   },
+   {
+    "title": "TechCrunch: OpenAI's Skydive offers high-speed voice-controlled computer use",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   },
+   {
+    "title": "OpenTools: OpenAI's Skydive lets ChatGPT run your Mac by voice",
+    "url": "https://opentools.ai/news/openai-skydive-chatgpt-controls-your-mac-by-voice-pro-usage-limits"
+   },
+   {
+    "title": "36Kr: Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
+    "url": "https://eu.36kr.com/en/p/4113369868633858"
+   },
+   {
+    "title": "AI.info: Vibe-coding startup Anything turns off its app editor December 11 and hosting January 4",
+    "url": "https://ai.info/news/anything-winds-down-ai-app-builder-skydive"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "ai-quick-bites-deepseek-1214",
+  "title": "Quick bites: DeepSeek’s 763B monster, a free model’s last afternoon, and an iPad glow-up",
+  "hype": "A cheap 1M-context DeepSeek on OpenRouter, Meta’s free Muse Ember window shutting at about 6pm today, Character.AI still waiting on a judge, and a wall dashboard with aurora ovals.",
+  "section": "Tech",
+  "tags": [
+   "models",
+   "OpenRouter",
+   "roundup"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/ai-quick-bites-deepseek-1214/",
+  "sources": [
+   {
+    "title": "VentureBeat: DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+    "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control"
+   },
+   {
+    "title": "Hugging Face: deepseek-ai/DeepSeek-V4.1-Flash",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash"
+   },
+   {
+    "title": "RoboRhythms: DeepSeek V4.1 Flash for Roleplay Now That V4 Pro Is Staying",
+    "url": "https://www.roborhythms.com/deepseek-v4-1-flash-roleplay/"
+   },
+   {
+    "title": "eesel.ai: Meta Muse Ember 1.1 pricing",
+    "url": "https://www.eesel.ai/blog/meta-muse-ember-1-1-pricing"
+   },
+   {
+    "title": "CompaniesHistory: Character.AI Bankruptcy Sale Hearing Begins In Delaware Over $24.7 Million Platform Bid",
+    "url": "https://www.companieshistory.com/character-ai-bankruptcy-sale-hearing-begins-in-delaware-over-24-7-million-platform-bid"
+   },
+   {
+    "title": "PPC Land: No chess clock, no sealed doors: Character.ai's sale fight gets a third day",
+    "url": "https://ppc.land/no-chess-clock-no-sealed-doors-character-ais-sale-fight-gets-a-third-day/"
+   },
+   {
+    "title": "OpenTools: Character.AI's sale hearing starts today",
+    "url": "https://opentools.ai/news/character-ai-sale-hearing-smirks-and-pangs-disney-what-happens-to-your-chats-data"
+   },
+   {
+    "title": "Zeli: Glance, open-source always-on wall dashboard for old iPads",
+    "url": "https://zeli.app/story/50863119"
+   },
+   {
+    "title": "Hacker News: Show HN",
+    "url": "https://news.ycombinator.com/show?p=2"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "robot-roundup-name-matics-droid",
+  "title": "A robot vacuum company gave its robot arms, and it wants you to name it",
+  "hype": "Matic's two-armed \"Droid\" can pick up a shoe and lands spring 2027. Plus a robot dog due Thursday, and RAM that's getting cheaper everywhere except the shop.",
+  "section": "Robotics",
+  "tags": [
+   "robots",
+   "smart home",
+   "RAM",
+   "GPUs"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/robot-roundup-name-matics-droid/",
+  "sources": [
+   {
+    "title": "9to5Mac: New Matic home robot teased for spring 2027 [Video]",
+    "url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027"
+   },
+   {
+    "title": "AI Weekly: Matic teases child-sized 'Droid' home robot for spring 2027",
+    "url": "https://aiweekly.co/alerts/matic-teases-child-sized-droid-home-robot-for-spring-2027"
+   },
+   {
+    "title": "Pandaily: SERES AIROB physical AI brand / consumer quadruped robot",
+    "url": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot"
+   },
+   {
+    "title": "Unite AI: SERES launches AIROB to extend vehicle engineering into physical AI",
+    "url": "https://www.unite.ai/seres-launches-airob-to-extend-vehicle-engineering-into-physical-ai/"
+   },
+   {
+    "title": "PC Gamer: That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+    "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
+   },
+   {
+    "title": "Notebookcheck: DDR5 chip prices fall for five weeks in a row, but don't get your hopes up",
+    "url": "https://notebookcheck.net/DDR5-chip-prices-fall-for-five-weeks-in-a-row-but-don-t-get-your-hopes-up.1473946.0.html"
+   },
+   {
+    "title": "NoobFeed: NVIDIA and AMD GPU Prices Could Increase by 15% in 2027",
+    "url": "https://www.noobfeed.com/hardware/nvidia-amd-gpu-price-increase"
+   },
+   {
+    "title": "Tom's Hardware: Dev's open-source program lets Nvidia and AMD GPUs share VRAM directly in one PC",
+    "url": "https://www.tomshardware.com/pc-components/gpus/devs-open-source-program-lets-nvidia-and-amd-gpus-share-vram-directly-in-one-pc-rtx-3080-and-radeon-rx-6800-xt-train-an-ai-model-20-percent-faster-by-skipping-system-ram-using-vramshare"
+   },
+   {
+    "title": "Robots For That: 1X NEO delivery date guide",
+    "url": "https://robotsforthat.com/guides/1x-neo-delivery-date/"
+   },
+   {
+    "title": "Offbrand Human: 1X Neo delivery watch",
+    "url": "https://offbrandhuman.com/blog/1x-neo-delivery-watch"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "claude-finds-a-dwarf-planet",
+  "title": "Claude went hunting for Planet Nine and came back with a dwarf planet candidate",
+  "hype": "Under five hours, public sky data, one icy world about a third the width of Pluto. An MIT team found it too. Plus three maybe-moons around a planet called STORM.",
+  "section": "Weird",
+  "tags": [
+   "space",
+   "Claude",
+   "dwarf planets",
+   "Orion"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/claude-finds-a-dwarf-planet/",
+  "sources": [
+   {
+    "title": "Anthropic: New dwarf planet hidden in public data",
+    "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+   },
+   {
+    "title": "Smithsonian Magazine: Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
+    "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/"
+   },
+   {
+    "title": "EarthSky: Newborn exomoons around STORM 58 in the Orion Nebula (Webb)",
+    "url": "https://earthsky.org/space/newborn-exomoons-storm-58-orion-nebula-webb-space-telescope/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "christmas-post-cutoffs-and-a-scam",
+  "title": "Post by Friday or it's a New Year card, plus a scam texting as 'your eldest'",
+  "hype": "Australia Post's Christmas cut-offs from Queensland start tomorrow. Also: Scamwatch's newest tells, an extra Monday off, and a bronze succulent Chinese meal.",
+  "section": "World",
+  "tags": [
+   "christmas",
+   "post",
+   "scams",
+   "queensland"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/christmas-post-cutoffs-and-a-scam/",
+  "sources": [
+   {
+    "title": "Australia Post: Christmas sending dates",
+    "url": "https://auspost.com.au/christmas"
+   },
+   {
+    "title": "SBS News: Australia Post Christmas cut-off dates 2026",
+    "url": "https://www.sbs.com.au/news/article/australia-post-christmas-cut-off-dates-2026/54hwr4304"
+   },
+   {
+    "title": "Scamwatch: Scam alert: Scammers pretending to be your child",
+    "url": "https://www.scamwatch.gov.au/about-us/news-and-alerts/scam-alert-scammers-pretending-to-be-your-child"
+   },
+   {
+    "title": "Queensland Government: Public holidays",
+    "url": "https://www.qld.gov.au/recreation/travel/holidays/public"
+   },
+   {
+    "title": "The New Daily: Push to manifest a \"succulent Chinese meal\" statue",
+    "url": "https://www.thenewdaily.com.au/news/good-news/2026/12/15/succulent-chinese-meal-statue"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "half-moon-meets-saturn-and-solstice-streams",
+  "title": "The half Moon cosies up to Saturn, then the north streams its solstice into your evening",
+  "hype": "Thursday and Friday at dusk, the half Moon sits beside Saturn. Next week, Stonehenge's sunrise lands around 6pm on the same day as our longest one.",
+  "section": "Witchy",
+  "tags": [
+   "moon",
+   "saturn",
+   "solstice",
+   "beetles"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/half-moon-meets-saturn-and-solstice-streams/",
+  "sources": [
+   {
+    "title": "AstroBackyard: December 2026 Night Sky",
+    "url": "https://astrobackyard.com/december-2026-astronomy/"
+   },
+   {
+    "title": "Farmers' Almanac: December 2026 Night Sky Guide",
+    "url": "https://www.farmersalmanac.com/december-2026-night-sky-guide"
+   },
+   {
+    "title": "Star Walk: Christmas Night Sky in 2026",
+    "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+   },
+   {
+    "title": "BBC Sky at Night Magazine: December 2026 stargazing round-up",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   {
+    "title": "TheSkyLive: Moon phase 17 Dec 2026",
+    "url": "https://theskylive.com/moon/2026-12-17"
+   },
+   {
+    "title": "When the Curves Line Up: Brilliant Venus before sunrise, Jupiter, Mars and the evening Moon",
+    "url": "https://whenthecurveslineup.com/2026/12/04/2026-december-13-brilliant-venus-before-sunrise-jupiter-mars-and-the-evening-moon/"
+   },
+   {
+    "title": "go-to-ireland.com: Winter solstice 2026 at Newgrange",
+    "url": "https://www.go-to-ireland.com/newgrange-winter-solstice-2026-live-draw-2027/"
+   },
+   {
+    "title": "English Heritage: Winter Solstice 2026 at Stonehenge",
+    "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026/"
+   },
+   {
+    "title": "University of Sydney: Christmas Beetle Population Project",
+    "url": "https://sydney.edu.au/science/our-research/research-areas/life-and-environmental-sciences/christmas-beetle-population-project.html"
+   },
+   {
+    "title": "Invertebrates Australia: Christmas Beetle Count",
+    "url": "https://invertebratesaustralia.org/christmas-beetles"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "etre-charrette",
+  "title": "« Être charrette »: the French for missing the cart before the holidays",
+  "hype": "Swamped and racing the clock? French has a phrase for that, and it comes with a 19th-century handcart full of panicking architecture students.",
+  "section": "French",
+  "tags": [
+   "french",
+   "phrase",
+   "deadlines"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/etre-charrette/",
+  "sources": [
+   {
+    "title": "Wiktionnaire: charrette",
+    "url": "https://fr.wiktionary.org/wiki/charrette"
+   },
+   {
+    "title": "The Local France: French expression of the day: être charrette",
+    "url": "https://www.thelocal.fr/20260925/french-expression-of-the-day-etre-charrette"
+   },
+   {
+    "title": "Expressio: Être charrette",
+    "url": "https://www.expressio.fr/expressions/etre-charrette"
+   },
+   {
+    "title": "Larousse: nage",
+    "url": "https://www.larousse.fr/dictionnaires/francais/nage"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "christmascene-and-snails-in-hats",
+  "title": "The world's smallest Christmas tree is 56 atoms, and some snails have a dress code",
+  "hype": "Scientists built a pine-tree molecule by accident. Down in the deep, carrier snails spend up to 10 hours gluing on each shell they choose to wear.",
+  "section": "Wildcard",
+  "tags": [
+   "Christmas",
+   "molecules",
+   "snails",
+   "oceans"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-16/christmascene-and-snails-in-hats/",
+  "sources": [
+   {
+    "title": "swissinfo.ch: Researchers create a Christmas tree in nano-scale",
+    "url": "https://www.swissinfo.ch/eng/research-frontiers/researchers-create-a-christmas-tree-in-nano-scale/92520005"
+   },
+   {
+    "title": "FOX 32 Chicago: Scientists accidentally create the world's smallest Christmas tree out of a single molecule",
+    "url": "https://www.fox32chicago.com/news/scientists-accidentally-create-worlds-smallest-christmas-tree-out-single-molecule"
+   },
+   {
+    "title": "ZME Science: Scientists Created the World's Smallest Christmas Tree From Just 56 Atoms",
+    "url": "https://www.zmescience.com/science/nanotechnology-science/scientists-created-the-worlds-smallest-christmas-tree-from-just-56-atoms/"
+   },
+   {
+    "title": "EurekAlert (University of Michigan): Fit check: How the carrier snail carefully dresses itself",
+    "url": "https://www.eurekalert.org/news-releases/1154648"
+   },
+   {
+    "title": "ZME Science: These Deep-Sea Snails Spend Hours Choosing What to Wear",
+    "url": "https://www.zmescience.com/ecology/animals-ecology/these-deep-sea-snails-spend-hours-choosing-what-to-wear-they-may-be-smarter-than-we-think/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "slug": "ai-this-week-gemini-types-back",
   "title": "Gemini lets you type mid-call, and AI hackers lose a fight to Frogger",
