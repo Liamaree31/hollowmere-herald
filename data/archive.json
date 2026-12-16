@@ -1,5 +1,361 @@
 [
  {
+  "date": "2026-12-17",
+  "slug": "buddy-hatches-again",
+  "title": "The terminal pet they swore was dead just hatched again in Claude Code",
+  "hype": "/buddy is back until 3 January. Same week: you can talk to Claude Code out loud, plus four quieter changes.",
+  "section": "Tech",
+  "tags": [
+   "Claude",
+   "Claude Code",
+   "Voice"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/buddy-hatches-again/",
+  "sources": [
+   {
+    "title": "Claude changelog: /buddy is back",
+    "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+   },
+   {
+    "title": "Claude changelog: Voice conversations in Claude Code",
+    "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+   },
+   {
+    "title": "Claude changelog (14 to 15 Dec entries)",
+    "url": "https://claude.com/changelog"
+   },
+   {
+    "title": "DEV Community: Claude Code Buddy, the terminal Tamagotchi that broke the internet",
+    "url": "https://dev.to/raxxostudios/claude-code-buddy-the-terminal-tamagotchi-that-broke-the-internet-2lgj"
+   },
+   {
+    "title": "GitHub: Bring Back Buddy (anthropics/claude-code issue 45596)",
+    "url": "https://github.com/anthropics/claude-code/issues/45596"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "gemini-agent-lands-in-australia",
+  "title": "Google's free Gemini agent lands in Australia and wants our morning brief job",
+  "hype": "A daily rundown, nudges about invoices and double-bookings, and a Live mode that keeps going after you hang up. Free, for now.",
+  "section": "Tech",
+  "tags": [
+   "Gemini",
+   "Google",
+   "Agents"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/gemini-agent-lands-in-australia/",
+  "sources": [
+   {
+    "title": "Google blog: Meet the new Gemini agent, built to stay steps ahead",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "title": "9to5Google: Gemini app agent",
+    "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+   },
+   {
+    "title": "TechCrunch: Google's new Gemini agent takes on Muse and Instinct",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+   },
+   {
+    "title": "The Next Web: Google turns Gemini into a free agent that shops, calls and nudges you",
+    "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "quick-bites-voices-and-tabs",
+  "title": "ElevenLabs lets your voice wear a costume, and ChatGPT's old reader retires 5 Jan",
+  "hype": "Voice Changer v2 for everyone at the old price, ChatGPT folds its tabs, and the Character.AI court still hasn't said a word.",
+  "section": "Tech",
+  "tags": [
+   "ElevenLabs",
+   "ChatGPT",
+   "Roundup"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/quick-bites-voices-and-tabs/",
+  "sources": [
+   {
+    "title": "ElevenLabs docs: Changelog",
+    "url": "https://elevenlabs.io/docs/changelog/index"
+   },
+   {
+    "title": "OpenAI Help Center: ChatGPT release notes",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?os=io"
+   },
+   {
+    "title": "Digital Trends: ChatGPT is combining Chat and Work so you won't need to switch tabs anymore",
+    "url": "https://digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore"
+   },
+   {
+    "title": "Elevenflo: Character Technologies case analysis",
+    "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
+   },
+   {
+    "title": "Virtual Addiction: Character AI Lawsuit Update, December 2026 Sale Hearing",
+    "url": "https://virtual-addiction.com/lawsuits/character-ai-lawsuit-update-december-2026/"
+   },
+   {
+    "title": "PPC Land: Character.ai's draft Disney order would still let the $20m deal close at once",
+    "url": "https://ppc.land/character-ais-draft-disney-order-would-still-let-the-20m-deal-close-at-once/"
+   },
+   {
+    "title": "Lovable docs: Changelog",
+    "url": "https://docs.lovable.dev/changelog?page=1"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "wled-joins-home-assistant-family",
+  "title": "WLED gets a forever home, and a robot dog on wheels debuts today",
+  "hype": "The free light-strip software with 3.3 million downloads can never be sold now. Plus: a wheel-footed robot dog rolls out in Shanghai, price still under wraps.",
+  "section": "Robotics",
+  "tags": [
+   "Smart home",
+   "Home Assistant",
+   "Robots"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/wled-joins-home-assistant-family/",
+  "sources": [
+   {
+    "title": "Open Home Foundation: Securing a bright future for WLED",
+    "url": "https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/"
+   },
+   {
+    "title": "Home Assistant: Blog",
+    "url": "https://www.home-assistant.io/blog/"
+   },
+   {
+    "title": "CnEVPost: Seres launches AIROB brand to enter consumer robotics market",
+    "url": "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/"
+   },
+   {
+    "title": "TechNode: Seres launches AIROB robotics brand, with consumer robot dog due December 17",
+    "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/"
+   },
+   {
+    "title": "21st Century Business Herald: 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
+    "url": "https://m.21jingji.com/article/20261216/herald/37b359cb21cff73b3cd68018b77fcf27.html"
+   },
+   {
+    "title": "AF.NET / Unite.AI: SERES launches AIROB physical AI brand ahead of consumer quadruped debut",
+    "url": "https://af.net/realtime/seres-launches-airob-physical-ai-brand-deploys-factory-humanoid-ahead-of-consumer-quadruped-debut/"
+   },
+   {
+    "title": "TechRadar: Asus says it'll 'feature next-generation graphics cards' at CES 2027",
+    "url": "https://www.techradar.com/computing/gpu/asus-says-itll-feature-next-generation-graphics-cards-at-ces-2027-are-we-really-set-to-see-a-new-gpu-from-amd-nvidia-or-even-intel"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "roman-telescope-blacks-out-a-star",
+  "title": "NASA's new telescope just switched off a star in our southern sky",
+  "hype": "Roman blocked more than 99.9999% of Beta Carinae's light to practise hunting planets. Then it dropped an Orion photo you'd need a 4.6 m wall to print.",
+  "section": "Weird",
+  "tags": [
+   "Space",
+   "Telescopes",
+   "Sky"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/roman-telescope-blacks-out-a-star/",
+  "sources": [
+   {
+    "title": "ScienceDaily: NASA's Roman Space Telescope \"turns off\" a star in stunning technological breakthrough",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+   },
+   {
+    "title": "ScienceDaily: NASA's Roman Telescope reveals the Orion Nebula bursting with newborn stars",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+   },
+   {
+    "title": "ScienceDaily: Space & Time news feed",
+    "url": "https://www.sciencedaily.com/rss/space_time.xml"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "giant-scorpion-and-fire-amoeba",
+  "title": "A coffee-table scorpion and an amoeba that splits in two at 63C",
+  "hype": "Meet the biggest scorpion ever found, plus a fire amoeba that would happily move into a Bundaberg car parked in the sun.",
+  "section": "Weird",
+  "tags": [
+   "Fossils",
+   "Heat",
+   "Weird"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/giant-scorpion-and-fire-amoeba/",
+  "sources": [
+   {
+    "title": "ScienceDaily: A scorpion the size of a coffee table roamed Earth before trees existed",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+   },
+   {
+    "title": "ScienceDaily: Bizarre \"fire amoeba\" thrives at temperatures once thought impossible for complex life",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "newgrange-at-twenty-to-seven",
+  "title": "Watch a 5,000-year-old tomb catch the solstice sun at 6:40pm Monday",
+  "hype": "Ireland's sunrise beam hits Newgrange over your Monday dinner, the Moon swallows a star named for a kingfisher, and Rome starts partying today.",
+  "section": "Witchy",
+  "tags": [
+   "Solstice",
+   "Sky",
+   "Practice"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/newgrange-at-twenty-to-seven/",
+  "sources": [
+   {
+    "title": "Heritage Ireland: Newgrange Winter Solstice",
+    "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/"
+   },
+   {
+    "title": "Go to Ireland: Winter solstice 2026 at Newgrange: how to watch the sun enter the tomb live",
+    "url": "https://www.go-to-ireland.com/newgrange-winter-solstice-2026-live-draw-2027/"
+   },
+   {
+    "title": "gov.ie (OPW): Experience the Winter Solstice live from Newgrange (2025 release)",
+    "url": "https://www.gov.ie/en/office-of-public-works/press-releases/experience-the-winter-solstice-live-from-newgrange-livestream-link-now-available"
+   },
+   {
+    "title": "BBC Sky at Night: December 2026 stargazing round-up",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   {
+    "title": "theskylive: Upcoming Lunar Occultations",
+    "url": "https://theskylive.com/lunar-occultations"
+   },
+   {
+    "title": "Wikipedia: Alcyone and Ceyx",
+    "url": "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"
+   },
+   {
+    "title": "Getty: The Wild Holiday That Turned Ancient Rome Upside Down",
+    "url": "https://www.getty.edu/news/the-wild-holiday-that-turned-ancient-rome-upside-down/"
+   },
+   {
+    "title": "Star Walk: Christmas Night Sky in 2026",
+    "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+   },
+   {
+    "title": "Moon Giant: Moon phases December 2026",
+    "url": "https://www.moongiant.com/moonphases/december/2026/"
+   },
+   {
+    "title": "YourLifeChoices (The Conversation, Nick Lomb): your guide to the southern sky in 2026",
+    "url": "https://www.yourlifechoices.com.au/environment/a-red-moon-a-blue-moon-a-supermoon-and-more-your-guide-to-the-southern-sky-in-2026/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "le-reveillon",
+  "title": "Le réveillon: the French word for staying up late to eat everything",
+  "hype": "One word covers the Christmas Eve feast and the New Year's Eve party, and its verb comes with a built-in confession.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Christmas",
+   "Phrase"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/le-reveillon/",
+  "sources": [
+   {
+    "title": "Larousse (FR-EN): réveillonner",
+    "url": "https://www.larousse.fr/dictionnaires/francais-anglais/r%C3%A9veillonner/68315"
+   },
+   {
+    "title": "Wiktionary: réveillon",
+    "url": "https://en.wiktionary.com/wiki/r%C3%A9veillon"
+   },
+   {
+    "title": "FrenchLearner.com: Réveillon, meaning, pronunciation and examples",
+    "url": "https://www.frenchlearner.com/?p=49540"
+   },
+   {
+    "title": "Dictionnaire de l'Académie française (9e éd.): réveillonner",
+    "url": "https://dictionnaire-academie.fr/article/A9R2363"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "qld-christmas-week-cheat-sheet",
+  "title": "Christmas week cheat sheet: closed days, early pay that isn't extra, Qld's cheapest servo",
+  "hype": "When Centrelink goes quiet, why that early payment is not a bonus, and the cheapest fuel in Queensland is in Wide Bay.",
+  "section": "World",
+  "tags": [
+   "Christmas",
+   "Queensland",
+   "Money"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/qld-christmas-week-cheat-sheet/",
+  "sources": [
+   {
+    "title": "Queensland Government: Public holidays",
+    "url": "https://www.qld.gov.au/recreation/travel/holidays/public"
+   },
+   {
+    "title": "Services Australia: Getting ready for Christmas? Don't forget to check your Centrelink dates",
+    "url": "https://www.servicesaustralia.gov.au/getting-ready-for-christmas-dont-forget-to-check-your-centrelink-dates"
+   },
+   {
+    "title": "RACQ: RACQ reveals Qld's cheapest stations in festive fuel guide",
+    "url": "https://www.racq.com.au/news/motoring/RACQ-reveals-Qlds-cheapest-stations-in-festive-fuel-guide"
+   },
+   {
+    "title": "NewsCop: Australian Consumer Law Reforms: Powerful $100M Penalty Plan",
+    "url": "https://newscop.com.au/2026/12/11/australian-consumer-law-reforms-100m/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "dial-a-carol-and-cat-cuddles",
+  "title": "Students sing you carols down the phone, and callers keep asking if they're AI",
+  "hype": "A carol hotline running since 1960 has singers swearing they're human, plus a study linking cat cuddles to calmer owners.",
+  "section": "Wildcard",
+  "tags": [
+   "Christmas",
+   "Cats",
+   "Music"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-17/dial-a-carol-and-cat-cuddles/",
+  "sources": [
+   {
+    "title": "WSLS (AP): Need holiday cheer? There's a free 24-hour phone hotline to request your favorite carols sung live",
+    "url": "https://www.wsls.com/news/weird-news/2026/12/15/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/"
+   },
+   {
+    "title": "University of Illinois Housing: Dial-A-Carol 2026",
+    "url": "https://housing.illinois.edu/dial-a-carol"
+   },
+   {
+    "title": "Euronews: Study finds hormonal link between cats and owners and their stress levels",
+    "url": "https://euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "slug": "claude-design-moves-into-claude",
   "title": "Claude Design moved into Claude for good, and the old studio now just sends you home",

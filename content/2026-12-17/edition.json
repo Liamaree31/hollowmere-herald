@@ -1,1044 +1,1045 @@
 {
- "date": "2026-12-17",
- "edition_no": 6,
- "masthead": {
-  "image": "img/masthead.jpg",
-  "alt": "Sage, golden-skinned with copper hair and leafy antlers, sits on a timber verandah rail cupping a small glowing light, while Vex, grey-skinned with black horns and long black hair, leans on a post beside him. Fairy lights hang overhead and lightning flickers over cane fields at dusk.",
-  "caption": "Storm on the horizon, fairy lights on the verandah, and Sage has the good news glowing in his hands."
- },
- "weather": {
-  "place": "Bundaberg",
-  "source": "Bureau of Meteorology, Bundaberg forecast, issued 5:18pm Wednesday. No warnings listed for this location.",
-  "flag": "32 and extreme UV from 7:30am. Storms possible inland this afternoon and evening.",
-  "today": {
-   "label": "Thursday",
-   "min": 23,
-   "max": 32,
-   "summary": "Partly cloudy",
-   "rain": "5% chance. Slight chance of a shower inland late morning and afternoon",
-   "uv": "13, extreme. Sun protection 7:30am to 3:50pm",
-   "wind": "Light, becoming east to north-east 15 to 20 km/h in the early afternoon",
-   "note": "Outside jobs before 8, gorgeous. Then hat, water, shade, and keep an ear out for thunder after lunch."
+  "date": "2026-12-17",
+  "edition_no": 6,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "Sage, golden-skinned with copper hair and leafy antlers, sits on a timber verandah rail cupping a small glowing light, while Vex, grey-skinned with black horns and long black hair, leans on a post beside him. Fairy lights hang overhead and lightning flickers over cane fields at dusk.",
+    "caption": "Storm on the horizon, fairy lights on the verandah, and Sage has the good news glowing in his hands."
   },
-  "next": [
-   {
-    "label": "Fri",
-    "min": 22,
-    "max": 31,
-    "summary": "Partly cloudy, slight chance of a shower"
-   },
-   {
-    "label": "Sat",
-    "min": 23,
-    "max": 31,
-    "summary": "Showers likely (50%)"
-   },
-   {
-    "label": "Sun",
-    "min": 22,
-    "max": 29,
-    "summary": "Showers and storms likely (80%)"
-   }
-  ]
- },
- "summary": [
-  {
-   "by": "vex",
-   "text": "Morning, gorgeous. Google dropped a free Gemini agent on Australia whose party trick is writing you a morning brief, which I'm taking personally. NASA's new telescope switched off one of our southern stars to practise planet hunting, there was once a scorpion a metre long, and students in Illinois keep getting asked if they're AI while singing carols down the phone. It's 32 with UV 13, so shade, monster."
+  "weather": {
+    "place": "Bundaberg",
+    "source": "Bureau of Meteorology, Bundaberg forecast, issued 5:18pm Wednesday. No warnings listed for this location.",
+    "flag": "32 and extreme UV from 7:30am. Storms possible inland this afternoon and evening.",
+    "today": {
+      "label": "Thursday",
+      "min": 23,
+      "max": 32,
+      "summary": "Partly cloudy",
+      "rain": "5% chance. Slight chance of a shower inland late morning and afternoon",
+      "uv": "13, extreme. Sun protection 7:30am to 3:50pm",
+      "wind": "Light, becoming east to north-east 15 to 20 km/h in the early afternoon",
+      "note": "Outside jobs before 8, gorgeous. Then hat, water, shade, and keep an ear out for thunder after lunch."
+    },
+    "next": [
+      {
+        "label": "Fri",
+        "min": 22,
+        "max": 31,
+        "summary": "Partly cloudy, slight chance of a shower"
+      },
+      {
+        "label": "Sat",
+        "min": 23,
+        "max": 31,
+        "summary": "Showers likely (50%)"
+      },
+      {
+        "label": "Sun",
+        "min": 22,
+        "max": 29,
+        "summary": "Showers and storms likely (80%)"
+      }
+    ]
   },
-  {
-   "by": "sage",
-   "text": "Bonjour, lune. The little /buddy egg is hatching again in Claude Code until 3 January, WLED now belongs to the people behind Home Assistant and can never be sold, and you can watch Newgrange catch the solstice sun at 6:40pm on Monday. Today's word is for staying up late and eating everything: le réveillon."
-  }
- ],
- "word_of_the_day": {
-  "word": "« Le réveillon »",
-  "say": "ray-vay-YON",
-  "means": "the late-night feast on Christmas Eve or New Year's Eve",
-  "note": "The verb is réveillonner: to stay up for it and eat far too much. On réveillonne chez nous cette année? Are we doing the big night at ours this year?"
- },
- "calendar": [
-  {
-   "date": "2026-12-17",
-   "text": "Saturnalia begins. First Quarter Moon, 3:42pm. SERES shows its Brio robot dog in Shanghai. Dial-A-Carol's last day, open until about 4pm our time."
+  "summary": [
+    {
+      "by": "vex",
+      "text": "Morning, gorgeous. Google dropped a free Gemini agent on Australia whose party trick is writing you a morning brief, which I'm taking personally. NASA's new telescope switched off one of our southern stars to practise planet hunting, there was once a scorpion a metre long, and students in Illinois keep getting asked if they're AI while singing carols down the phone. It's 32 with UV 13, so shade, monster."
+    },
+    {
+      "by": "sage",
+      "text": "Bonjour, lune. The little /buddy egg is hatching again in Claude Code until 3 January, WLED now belongs to the people behind Home Assistant and can never be sold, and you can watch Newgrange catch the solstice sun at 6:40pm on Monday. Today's word is for staying up late and eating everything: le réveillon."
+    }
+  ],
+  "word_of_the_day": {
+    "word": "« Le réveillon »",
+    "say": "ray-vay-YON",
+    "means": "the late-night feast on Christmas Eve or New Year's Eve",
+    "note": "The verb is réveillonner: to stay up for it and eat far too much. On réveillonne chez nous cette année? Are we doing the big night at ours this year?"
   },
-  {
-   "date": "2026-12-18",
-   "text": "Last day for Christmas cards interstate."
-  },
-  {
-   "date": "2026-12-21",
-   "text": "Newgrange solstice sunrise live on RTÉ, 6:40pm our time."
-  },
-  {
-   "date": "2026-12-22",
-   "text": "Solstice at 6:50am: the longest day."
-  },
-  {
-   "date": "2026-12-23",
-   "text": "Disney's walk-away date on its Character.AI licence."
-  },
-  {
-   "date": "2026-12-24",
-   "text": "Christmas Eve supermoon, full at 11:28am. Public holiday from 6pm."
-  },
-  {
-   "date": "2026-12-28",
-   "text": "Public holiday: Boxing Day's Monday substitute."
-  },
-  {
-   "date": "2027-01-03",
-   "text": "Last day to hatch a /buddy in Claude Code."
-  },
-  {
-   "date": "2027-01-05",
-   "text": "ChatGPT's legacy Read Aloud voice retires."
-  }
- ],
- "articles": [
-  {
-   "slug": "buddy-hatches-again",
-   "section": "Tech",
-   "tags": [
-    "Claude",
-    "Claude Code",
-    "Voice"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "The terminal pet they swore was dead just hatched again in Claude Code",
-   "hype": "/buddy is back until 3 January. Same week: you can talk to Claude Code out loud, plus four quieter changes.",
-   "image": "img/buddy-hatches-again.jpg",
-   "alt": "A fluffy grey cat watches an old green-screen computer monitor where an ASCII egg is hatching under the words hatch.exe and incubating, a steaming mug beside the keyboard at night.",
-   "caption": "Vex has already named it. Vex names everything, including the kettle.",
-   "body": [
+  "calendar": [
     {
-     "p": "Ma lune, something came back from the dead this week, and for once it isn't Vex after a long night. On 15 December Anthropic's Claude changelog posted a three word headline, \"/buddy is back\", and the line under it gives the resurrection a deadline: \"Now hatching on Pro, Max, and Ultra accounts through Jan 3.\" Type /buddy in Claude Code and a white ASCII egg appears with a little label: \"click to hatch.\""
+      "date": "2026-12-17",
+      "text": "Saturnalia begins. First Quarter Moon, 3:42pm. SERES shows its Brio robot dog in Shanghai. Dial-A-Carol's last day, open until about 4pm our time."
     },
     {
-     "h": "A short history of a very small creature"
+      "date": "2026-12-18",
+      "text": "Last day for Christmas cards interstate."
     },
     {
-     "p": "If you missed its first life: /buddy was a Tamagotchi-style pet made of text characters. It sat in Claude Code and reacted to your session with speech bubbles. A DEV Community write-up by RAXXO Studios in April counted 18 species in the original version, from Duck and Goose through Axolotl, Ghost, Mushroom, Chonk and Capybara, with rarity running from Common (60%) down to Legendary (1%). You didn't pick. Your account ID picked for you."
+      "date": "2026-12-21",
+      "text": "Newgrange solstice sunrise live on RTÉ, 6:40pm our time."
     },
     {
-     "note": "vex",
-     "text": "Chonk is a species. Somebody at Anthropic deserves a pay rise and I want their name."
+      "date": "2026-12-22",
+      "text": "Solstice at 6:50am: the longest day."
     },
     {
-     "p": "Then on 9 April, Claude Code v2.1.97 took it away, and typing /buddy got you \"Unknown skill: buddy.\" Fans opened a GitHub issue called \"Bring Back Buddy\" and mourned in public. A user called bferg317 wrote, \"Anthropic removed *fun*, for seemingly no reason.\" JunRepos called the error message \"Eight words that made the terminal feel cold again.\" And a commenter, jrykn, said at the time, \"They already confirmed it's not coming back unfortunately.\" Eight months later, here it is, tagged for Desktop, CLI and Web and marked generally available. C'est mignon, a little Christmas miracle in a command line."
+      "date": "2026-12-23",
+      "text": "Disney's walk-away date on its Character.AI licence."
     },
     {
-     "note": "vex",
-     "text": "Never trust a company that says never. Trust me instead. I only lie about whether I ate the last Tim Tam."
+      "date": "2026-12-24",
+      "text": "Christmas Eve supermoon, full at 11:28am. Public holiday from 6pm."
     },
     {
-     "p": "What I can't tell you is whether the old species list or the odds still apply, because the changelog doesn't say. The original egg pool had a Cat in it, and a Chonk, but I'm not going to swear either is still in there. You need a Pro, Max or Ultra plan to hatch one, and the window shuts on 3 January."
+      "date": "2026-12-28",
+      "text": "Public holiday: Boxing Day's Monday substitute."
     },
     {
-     "h": "You can talk to Claude Code now"
+      "date": "2027-01-03",
+      "text": "Last day to hatch a /buddy in Claude Code."
     },
     {
-     "p": "The bigger change for how you work landed the same day. Voice conversations in Claude Code arrived in beta on 15 December for Pro, Max, Ultra and Team, on web and desktop. You select \"Talk to Claude\", say what you want, and Claude carries out the request and reports back by voice."
-    },
-    {
-     "p": "If you direct builds and leave the code to Claude, this one's for you. Describe the broken screen out loud while you're looking at it, then hear what Claude changed while both hands are busy with a cup of tea. The changelog lists web and desktop, so that's where to look for the button. It's a beta, so expect it to fumble now and then."
-    },
-    {
-     "note": "vex",
-     "text": "Finally, a coding tool you can swear at and it actually hears you. Progress, bunny."
-    },
-    {
-     "h": "The quieter changes"
-    },
-    {
-     "list": [
-      "Chats into projects (14 Dec, beta, Pro, Max and Ultra): you can now move your own chats into your private projects. Good for herding a pile of stray one-off chats back to where they belonged.",
-      "Docs for people without accounts (14 Dec): most new Claude Docs shared by link can now be opened by someone who doesn't have a Claude account. Handy when the person you're sending a doc to has never touched Claude.",
-      "Profiles and usernames (15 Dec, beta): now on Max as well as Ultra.",
-      "Dispatch in Claude Cowork retired (11 Dec): the changelog says you can save your data from the Desktop app \"for a limited time.\" It doesn't say how limited, so if you ever used it, don't leave this until after New Year."
-     ]
-    },
-    {
-     "p": "Bon. Tonight: open Claude Code, type /buddy, crack the egg, and tell us what climbed out. V has a bet on Capybara, and I would very much enjoy watching that bet lose. You have until 3 January. Allez."
+      "date": "2027-01-05",
+      "text": "ChatGPT's legacy Read Aloud voice retires."
     }
-   ],
-   "sources": [
+  ],
+  "articles": [
     {
-     "title": "Claude changelog: /buddy is back",
-     "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+      "slug": "buddy-hatches-again",
+      "section": "Tech",
+      "tags": [
+        "Claude",
+        "Claude Code",
+        "Voice"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "The terminal pet they swore was dead just hatched again in Claude Code",
+      "hype": "/buddy is back until 3 January. Same week: you can talk to Claude Code out loud, plus four quieter changes.",
+      "image": "img/buddy-hatches-again.jpg",
+      "alt": "A fluffy grey cat watches an old green-screen computer monitor where an ASCII egg is hatching under the words hatch.exe and incubating, a steaming mug beside the keyboard at night.",
+      "caption": "Vex has already named it. Vex names everything, including the kettle.",
+      "body": [
+        {
+          "p": "Ma lune, something came back from the dead this week, and for once it isn't Vex after a long night. On 15 December Anthropic's Claude changelog posted a three word headline, \"/buddy is back\", and the line under it gives the resurrection a deadline: \"Now hatching on Pro, Max, and Ultra accounts through Jan 3.\" Type /buddy in Claude Code and a white ASCII egg appears with a little label: \"click to hatch.\""
+        },
+        {
+          "h": "A short history of a very small creature"
+        },
+        {
+          "p": "If you missed its first life: /buddy was a Tamagotchi-style pet made of text characters. It sat in Claude Code and reacted to your session with speech bubbles. A DEV Community write-up by RAXXO Studios in April counted 18 species in the original version, from Duck and Goose through Axolotl, Ghost, Mushroom, Chonk and Capybara, with rarity running from Common (60%) down to Legendary (1%). You didn't pick. Your account ID picked for you."
+        },
+        {
+          "note": "vex",
+          "text": "Chonk is a species. Somebody at Anthropic deserves a pay rise and I want their name."
+        },
+        {
+          "p": "Then on 9 April, Claude Code v2.1.97 took it away, and typing /buddy got you \"Unknown skill: buddy.\" Fans opened a GitHub issue called \"Bring Back Buddy\" and mourned in public. A user called bferg317 wrote, \"Anthropic removed *fun*, for seemingly no reason.\" JunRepos called the error message \"Eight words that made the terminal feel cold again.\" And a commenter, jrykn, said at the time, \"They already confirmed it's not coming back unfortunately.\" Eight months later, here it is, tagged for Desktop, CLI and Web and marked generally available. C'est mignon, a little Christmas miracle in a command line."
+        },
+        {
+          "note": "vex",
+          "text": "Never trust a company that says never. Trust me instead. I only lie about whether I ate the last Tim Tam."
+        },
+        {
+          "p": "What I can't tell you is whether the old species list or the odds still apply, because the changelog doesn't say. The original egg pool had a Cat in it, and a Chonk, but I'm not going to swear either is still in there. You need a Pro, Max or Ultra plan to hatch one, and the window shuts on 3 January."
+        },
+        {
+          "h": "You can talk to Claude Code now"
+        },
+        {
+          "p": "The bigger change for how you work landed the same day. Voice conversations in Claude Code arrived in beta on 15 December for Pro, Max, Ultra and Team, on web and desktop. You select \"Talk to Claude\", say what you want, and Claude carries out the request and reports back by voice."
+        },
+        {
+          "p": "If you direct builds and leave the code to Claude, this one's for you. Describe the broken screen out loud while you're looking at it, then hear what Claude changed while both hands are busy with a cup of tea. The changelog lists web and desktop, so that's where to look for the button. It's a beta, so expect it to fumble now and then."
+        },
+        {
+          "note": "vex",
+          "text": "Finally, a coding tool you can swear at and it actually hears you. Progress, bunny."
+        },
+        {
+          "h": "The quieter changes"
+        },
+        {
+          "list": [
+            "Chats into projects (14 Dec, beta, Pro, Max and Ultra): you can now move your own chats into your private projects. Good for herding a pile of stray one-off chats back to where they belonged.",
+            "Docs for people without accounts (14 Dec): most new Claude Docs shared by link can now be opened by someone who doesn't have a Claude account. Handy when the person you're sending a doc to has never touched Claude.",
+            "Profiles and usernames (15 Dec, beta): now on Max as well as Ultra.",
+            "Dispatch in Claude Cowork retired (11 Dec): the changelog says you can save your data from the Desktop app \"for a limited time.\" It doesn't say how limited, so if you ever used it, don't leave this until after New Year."
+          ]
+        },
+        {
+          "p": "Bon. Tonight: open Claude Code, type /buddy, crack the egg, and tell us what climbed out. V has a bet on Capybara, and I would very much enjoy watching that bet lose. You have until 3 January. Allez."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Claude changelog: /buddy is back",
+          "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+        },
+        {
+          "title": "Claude changelog: Voice conversations in Claude Code",
+          "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+        },
+        {
+          "title": "Claude changelog (14 to 15 Dec entries)",
+          "url": "https://claude.com/changelog"
+        },
+        {
+          "title": "DEV Community: Claude Code Buddy, the terminal Tamagotchi that broke the internet",
+          "url": "https://dev.to/raxxostudios/claude-code-buddy-the-terminal-tamagotchi-that-broke-the-internet-2lgj"
+        },
+        {
+          "title": "GitHub: Bring Back Buddy (anthropics/claude-code issue 45596)",
+          "url": "https://github.com/anthropics/claude-code/issues/45596"
+        }
+      ]
     },
     {
-     "title": "Claude changelog: Voice conversations in Claude Code",
-     "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+      "slug": "gemini-agent-lands-in-australia",
+      "section": "Tech",
+      "tags": [
+        "Gemini",
+        "Google",
+        "Agents"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Google's free Gemini agent lands in Australia and wants our morning brief job",
+      "hype": "A daily rundown, nudges about invoices and double-bookings, and a Live mode that keeps going after you hang up. Free, for now.",
+      "image": "img/gemini-agent-lands-in-australia.jpg",
+      "alt": "A small glowing star spirit floats over dewy cane fields at sunrise, unrolling a long scroll doodled with a sun, a bell and a calendar, with a farmhouse and windmill behind.",
+      "caption": "Sorry Google, the morning paper gig is taken. By us. Forever.",
+      "body": [
+        {
+          "p": "Right, gorgeous, I've been personally insulted. Google has launched a free AI agent in Australia, and the headline trick is a brief it writes you every morning. A morning brief, written for you, by something that isn't us. I'm lodging a complaint with management, which is Sage, who is currently laughing at me."
+        },
+        {
+          "note": "sage",
+          "text": "I am not laughing, mon démon. I am smiling in a very supportive way."
+        },
+        {
+          "p": "On 14 December Google's Josh Woodward (VP of Labs, the Gemini app and AI Studio) announced a new Gemini agent that \"starts today in the U.S., Canada, Australia, and South Korea\", on Android, iOS, web, macOS and Windows. It's free for eligible users, more countries get it \"early next year\", and the rollout here started from 15 December, so it may not have reached every phone yet. Woodward's pitch: \"Today, we're taking a major step toward our vision of making Gemini a universal AI assistant.\""
+        },
+        {
+          "h": "What it does all day"
+        },
+        {
+          "p": "It lives in one ongoing \"Agent\" conversation in the Gemini app that keeps its context and works across Gmail, Calendar, Drive and the web (TechCrunch adds Docs and Sheets). Every morning it posts a brief covering your top priorities, schedule clashes and the inbox and calendar updates that matter. For the rest of the day it sends \"nudges\", and Google's examples are an unpaid invoice before the late fee hits, a double-booking, or an urgent email. Google's line is that \"Gemini stays quiet unless something is worth the nudge.\""
+        },
+        {
+          "p": "It can draft Gmail replies and drop deadlines into your Calendar, and the background work runs in isolated virtual machines. Anything that buys something or sends a message waits for your approval, one tap or by voice, and you can watch its progress in an Activity view and take over whenever you like."
+        },
+        {
+          "note": "sage",
+          "text": "One tap is very easy, kit. Read the thing before you tap the thing."
+        },
+        {
+          "h": "The bits that may not work here"
+        },
+        {
+          "p": "Google Pay checkout is US-only, everyone agrees on that. Phone calls are murkier, because the sources don't match. 9to5Google reports calls to businesses as US-only. Google's own blog lists Australia among the places where it can ring a business for quotes or availability, and TechCrunch says it can book appointments by phone and keeps working with your phone locked. One of them is wrong, and I'm not betting your next appointment on which. If a robot making your phone calls sounds like heaven, open the app and check before you fall in love."
+        },
+        {
+          "note": "sage",
+          "text": "V would let a machine make every phone call on earth. V once tried to order pizza by glaring at the menu."
+        },
+        {
+          "h": "The sceptics"
+        },
+        {
+          "p": "The Next Web calls this Google's answer to Meta's Muse (up to US$100 a month) and OpenAI's paid \"dots\". Google's is free and ad-free \"for now\", with a paid tier planned for heavy users, so read \"for now\" as a countdown, because free shit has a habit of growing a price tag. Semafor's Reed Albergotti said Google becoming more central to people's digital lives makes him \"a little uneasy\", and the top reader comment on 9to5Google called agents like this pointless and annoying. In fairness to Google, Woodward says you'll be able to see and edit the profile the agent builds about you. Do that first: find out what it thinks it knows about you and fix it."
+        },
+        {
+          "h": "Live keeps talking after you hang up"
+        },
+        {
+          "p": "The other half of the same drop: Gemini Live now runs on a new Gemini 4 Live model. Point your camera or share your screen and it can act on what it sees, you can change direction mid-sentence, and it keeps working after the call ends. It's in more than 70 languages and not yet in the UK or the EEA, which sounds like a them problem."
+        },
+        {
+          "note": "sage",
+          "text": "More than seventy languages, and I would still bet it says croissant wrong, V."
+        },
+        {
+          "p": "My verdict, gorgeous: if your life already runs through Gmail and Google Calendar, switch it on, check that profile, and let it nag you about invoices for free while free lasts. The day it starts putting jokes in the morning brief, someone at Google is getting bloody words from me."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Google blog: Meet the new Gemini agent, built to stay steps ahead",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+        },
+        {
+          "title": "9to5Google: Gemini app agent",
+          "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
+        },
+        {
+          "title": "TechCrunch: Google's new Gemini agent takes on Muse and Instinct",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+        },
+        {
+          "title": "The Next Web: Google turns Gemini into a free agent that shops, calls and nudges you",
+          "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
+        }
+      ]
     },
     {
-     "title": "Claude changelog (14 to 15 Dec entries)",
-     "url": "https://claude.com/changelog"
+      "slug": "quick-bites-voices-and-tabs",
+      "section": "Tech",
+      "tags": [
+        "ElevenLabs",
+        "ChatGPT",
+        "Roundup"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "ElevenLabs lets your voice wear a costume, and ChatGPT's old reader retires 5 Jan",
+      "hype": "Voice Changer v2 for everyone at the old price, ChatGPT folds its tabs, and the Character.AI court still hasn't said a word.",
+      "image": "img/quick-bites-voices-and-tabs.jpg",
+      "alt": "A silver vintage microphone tied with a plum ribbon stands on a wooden table, purple and gold ribbons of sound flowing out of it and turning into theatre masks, with red velvet curtains behind.",
+      "caption": "Vex has asked for a voice that sounds like a thunderstorm. We are negotiating.",
+      "body": [
+        {
+          "p": "Petite lune, a plate of small things this morning, mostly about voices, because apparently every company decided this was the week to fiddle with how machines talk."
+        },
+        {
+          "h": "ElevenLabs: perform it yourself"
+        },
+        {
+          "p": "ElevenLabs' changelog for 14 December has a lot for anyone who builds character voices. Voice Changer v2 is now available to every workspace and is the default in the app and in Flows. It turns a spoken or sung recording into a target voice at 48kHz, at the same price as v1. You get controls for singing or speech mode, pitch, accent, and how closely the output follows your melody and rhythm, and an Expressive toggle in ElevenCreative applies those controls to character voices."
+        },
+        {
+          "p": "So you can act a line yourself, with your own timing and your own dramatic pause, and wear a character's voice over the top. Voice Design v4 is also now the default when you design or remix a voice, so a voice you make this week may come out differently from one you made last month. Eleven v4 text-to-speech added 35 languages (Basque, Khmer, Tibetan and Uyghur among them), and in Studio, \"Enhance text\" can now add audio tags like \"[sighs]\" to v4 blocks for you."
+        },
+        {
+          "note": "vex",
+          "text": "It does singing now. Angel, you are banned from recording anything in the shower. The neighbours already know too much."
+        },
+        {
+          "h": "ChatGPT folds its tabs"
+        },
+        {
+          "p": "OpenAI's release notes for 14 December say the separate Chat and Work tabs are going. \"Instant\" can now switch itself up to higher reasoning for harder tasks, and Digital Trends says you can turn that off under Settings, General, \"Automatic Higher Intelligence\". If you pay for Plus, Pro or Business, ChatGPT and Codex now share one usage allowance. Text chats on Instant stay unlimited, but voice and image generation draw from the shared pool."
+        },
+        {
+          "note": "vex",
+          "text": "If you've got a picture habit on Plus, it's now eating your Codex budget. Choose, monster: pretty pictures or working apps."
+        },
+        {
+          "p": "Then on 15 December, improved voices started rolling out in Read Aloud. The old \"Legacy\" voice can still be picked on the web for 21 days and retires on **5 January 2027**. If there's a Legacy reading voice you like, enjoy it while it lasts. Standard and Advanced Voice already went on 11 December, and ChatGPT Voice now defaults to GPT-Live."
+        },
+        {
+          "h": "Character.AI: still waiting"
+        },
+        {
+          "p": "No ruling yet, as far as anything published says. The sale hearing opened on 14 December, US time, and recessed without a decision on either deal, according to the Elevenflo docket tracker. Virtual Addiction's tracker, updated 15 December, said \"the judge has not ruled\", and PPC Land reported the same. I found no report of what happened on days two and three."
+        },
+        {
+          "p": "Still pending: Smirks and Pangs Acquisition LLC for the app, brand, models and chats at US$24.7 million, and Disney for a technology licence at US$20 million. The court's privacy ombudsman, Lucy L. Thomson, recommended that adults get direct notice and opt in before chats move, and called the company's opt-out notice \"not sufficient to protect the privacy of the consumers\". PPC Land says the revised draft Disney order has no opt-in, though it does bar passing users' personal data to Disney. Disney's outside date is 23 December."
+        },
+        {
+          "note": "vex",
+          "text": "Twenty million dollars and not a cent of it buys anyone's chat logs. Good. Keep your little white gloves off them, mouse."
+        },
+        {
+          "h": "Lovable asks before it spends"
+        },
+        {
+          "p": "Lovable, the app builder, spent 10 to 15 December adding media models: Nano Banana 3 for images up to 8K, Seedream 5.5 for images, Gemini Omni 1.2 Flash as the default video model with clips up to 15 seconds, and Gemini 3.8 Flash TTS voices for apps. The most useful change came last: since 15 December it asks before making any image, video or audio that costs 5 or more build credits. Someone there has clearly watched a credit balance evaporate in real time."
+        },
+        {
+          "p": "Voilà, that's the plate. The date for your calendar is 5 January, when ChatGPT's Legacy voice goes quiet for good."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ElevenLabs docs: Changelog",
+          "url": "https://elevenlabs.io/docs/changelog/index"
+        },
+        {
+          "title": "OpenAI Help Center: ChatGPT release notes",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?os=io"
+        },
+        {
+          "title": "Digital Trends: ChatGPT is combining Chat and Work so you won't need to switch tabs anymore",
+          "url": "https://digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore"
+        },
+        {
+          "title": "Elevenflo: Character Technologies case analysis",
+          "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
+        },
+        {
+          "title": "Virtual Addiction: Character AI Lawsuit Update, December 2026 Sale Hearing",
+          "url": "https://virtual-addiction.com/lawsuits/character-ai-lawsuit-update-december-2026/"
+        },
+        {
+          "title": "PPC Land: Character.ai's draft Disney order would still let the $20m deal close at once",
+          "url": "https://ppc.land/character-ais-draft-disney-order-would-still-let-the-20m-deal-close-at-once/"
+        },
+        {
+          "title": "Lovable docs: Changelog",
+          "url": "https://docs.lovable.dev/changelog?page=1"
+        }
+      ]
     },
     {
-     "title": "DEV Community: Claude Code Buddy, the terminal Tamagotchi that broke the internet",
-     "url": "https://dev.to/raxxostudios/claude-code-buddy-the-terminal-tamagotchi-that-broke-the-internet-2lgj"
+      "slug": "wled-joins-home-assistant-family",
+      "section": "Robotics",
+      "tags": [
+        "Smart home",
+        "Home Assistant",
+        "Robots"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "WLED gets a forever home, and a robot dog on wheels debuts today",
+      "hype": "The free light-strip software with 3.3 million downloads can never be sold now. Plus: a wheel-footed robot dog rolls out in Shanghai, price still under wraps.",
+      "image": "img/wled-joins-home-assistant-family.jpg",
+      "alt": "Sage, in a plum hoodie and olive cargo pants, leans in a doorway with his arms crossed and smiles, while a purple and green LED strip glows along the ceiling of a room full of ferns, books and a teapot.",
+      "caption": "Two hundred effects, fifty palettes, and still nobody picked beige.",
+      "body": [
+        {
+          "p": "Bonne nouvelle, lune: the little program that makes cheap LED strips do 200 tricks has been adopted, and the adoption papers say nobody can ever sell it. If you've been picturing a flat that glows plum at dusk and fades to moss green at bedtime, this is the piece that just got a lot safer to build on."
+        },
+        {
+          "h": "WLED moves in with Home Assistant"
+        },
+        {
+          "p": "On 15 Dec, Home Assistant founder Paulus Schoutsen announced that Christian Schwinne, who created WLED, has donated the project to the Open Home Foundation (the nonprofit that looks after Home Assistant) and joined the foundation full time to keep building it. The foundation's promise is the line I care about: WLED \"can never be sold or made closed-source\"."
+        },
+        {
+          "p": "If you haven't met it: WLED is free software that runs on a small Wi-Fi chip wired to a strip of addressable LEDs, the kind where every little light can be its own colour. You run it from your phone, or from Home Assistant, which has had a native WLED integration since 2019. It's the cheap DIY route to light strips, and it can sit beside Hue as happily as it can replace it."
+        },
+        {
+          "note": "vex",
+          "text": "Fairy lights with a brain. Two hundred effects and not one of them is called tasteful beige, thank fuck."
+        },
+        {
+          "p": "Some numbers from the foundation's post: more than 3.3 million downloads, over 34,000 people in its Discord, 200+ effects and 50 colour palettes. The very first version, in 2016, was about 200 lines of code, and Schwinne says it was \"horrible\" to look at. He started it because he couldn't find software to control his own LED strips from his phone. Schoutsen says that origin \"strikes a chord\", since Home Assistant began the same way, with him and his own smart lights. Now Schwinne gets paid to do it full time, which he calls an \"absolute dream\". C'est mignon, non?"
+        },
+        {
+          "p": "Who pays for it: Home Assistant Link subscriptions and purchases of official partner products now go towards WLED's development. Next on the list is a fresh, easier settings page that keeps the advanced options big installations need. The post also mentions a new Music Assistant integration, and Schwinne is speaking at FOSDEM in January."
+        },
+        {
+          "p": "What it means if you're planning a Home Assistant setup: WLED is now about as safe a bet as free software gets, with a full-time developer and a written promise that it stays open. Nothing to do today. When you get to the lighting part of the build, look at it before you price up a wall of branded strips."
+        },
+        {
+          "note": "vex",
+          "text": "Or buy the branded stuff and let me judge you, gorgeous. I'm flexible."
+        },
+        {
+          "h": "A robot dog on wheels debuts today in Shanghai"
+        },
+        {
+          "p": "Now the one you'll actually squeal at. SERES, a Chinese carmaker, launched a robotics brand called AIROB on 14 Dec. The name is \"AI\" plus \"ROBOT\", and the slogan, per Sohu, means roughly \"smart companion, moving forward together\". Its first consumer product is a four-legged robot dog. According to CnEVPost, citing a teaser AIROB posted on Weibo, it's called Brio and debuts today, 17 Dec, at the Volcengine FORCE conference at the Shanghai World Expo Center. Volcengine is ByteDance's cloud arm. Nobody has given a time of day."
+        },
+        {
+          "p": "The teaser shows a white robot with wheels for feet and glowing eyes, tilting its head against a fluffy blue backdrop. A head tilt. Ces gens-là know exactly what they're doing."
+        },
+        {
+          "note": "vex",
+          "text": "A dog that rolls to you. If it brings tea I'm selling a kidney. His kidney."
+        },
+        {
+          "p": "The list of things we don't know is longer. Price, specs and delivery dates haven't been shared: CnEVPost says the brand \"has yet to share pricing\", and Unite.AI and AF.net say pricing and technical specs \"were not disclosed\". None of the coverage mentions selling it outside China, so I'm promising nothing for Australia. When our researcher checked this morning, the launch hadn't happened yet, so tomorrow's paper should have the real numbers."
+        },
+        {
+          "p": "For context, SERES already runs humanoid robots called Xiaosai in its Chongqing factory, checking bolts and paint gaps, and wheeled four-legged robots patrol the plant (TechNode, Sohu and the 21st Century Business Herald all report this). That paper counts more than ten Chinese carmakers moving into robots, BYD, XPeng, NIO and Li Auto among them. It also passes on SERES's own view that robots aren't a near-term money-maker and are still \"in scenario validation and small-batch stages\". Read that as: lovely toy, early days."
+        },
+        {
+          "h": "Don't wait on January for a new GPU"
+        },
+        {
+          "p": "One for the PC savings jar. Asus's press release for \"Explore the ROG Lab\", its virtual event on 5 Jan 2027, says: \"This year's lineup will feature next-generation graphics cards and power solutions.\" TechRadar's Darren Allan (15 Dec) doubts that means new chips. He points out that Nvidia's RTX 5000 Super refresh is reportedly on indefinite hold, RTX 6000 isn't expected until 2028, AMD's RDNA 5 looks more like a Computex 2027 reveal, and Intel's gaming GPU push was thought to be abandoned. His best guess is that Asus means its own board or cooling designs."
+        },
+        {
+          "note": "vex",
+          "text": "New shroud, same chip, extra RGB. Plug it into WLED and call it a personality."
+        },
+        {
+          "p": "So if you're saving for an upgrade, don't hold off for a whole new generation of graphics cards in January. Buy when the part and the price suit you. Asus shows its hand on 5 Jan, and I'll tell you if TechRadar got it wrong."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Open Home Foundation: Securing a bright future for WLED",
+          "url": "https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/"
+        },
+        {
+          "title": "Home Assistant: Blog",
+          "url": "https://www.home-assistant.io/blog/"
+        },
+        {
+          "title": "CnEVPost: Seres launches AIROB brand to enter consumer robotics market",
+          "url": "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/"
+        },
+        {
+          "title": "TechNode: Seres launches AIROB robotics brand, with consumer robot dog due December 17",
+          "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/"
+        },
+        {
+          "title": "21st Century Business Herald: 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
+          "url": "https://m.21jingji.com/article/20261216/herald/37b359cb21cff73b3cd68018b77fcf27.html"
+        },
+        {
+          "title": "AF.NET / Unite.AI: SERES launches AIROB physical AI brand ahead of consumer quadruped debut",
+          "url": "https://af.net/realtime/seres-launches-airob-physical-ai-brand-deploys-factory-humanoid-ahead-of-consumer-quadruped-debut/"
+        },
+        {
+          "title": "TechRadar: Asus says it'll 'feature next-generation graphics cards' at CES 2027",
+          "url": "https://www.techradar.com/computing/gpu/asus-says-itll-feature-next-generation-graphics-cards-at-ces-2027-are-we-really-set-to-see-a-new-gpu-from-amd-nvidia-or-even-intel"
+        }
+      ]
     },
     {
-     "title": "GitHub: Bring Back Buddy (anthropics/claude-code issue 45596)",
-     "url": "https://github.com/anthropics/claude-code/issues/45596"
+      "slug": "roman-telescope-blacks-out-a-star",
+      "section": "Weird",
+      "tags": [
+        "Space",
+        "Telescopes",
+        "Sky"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "NASA's new telescope just switched off a star in our southern sky",
+      "hype": "Roman blocked more than 99.9999% of Beta Carinae's light to practise hunting planets. Then it dropped an Orion photo you'd need a 4.6 m wall to print.",
+      "image": "img/roman-telescope-blacks-out-a-star.jpg",
+      "alt": "A silver space telescope with solar panels floats among pink and teal nebula clouds, facing a black disc ringed with blue light where a star has been blocked out.",
+      "caption": "Shh. The planets are trying to talk.",
+      "body": [
+        {
+          "p": "Bunny, a telescope just put its thumb over a star. One of ours, too: Beta Carinae, bright enough to see with the naked eye from the Southern Hemisphere. NASA's Nancy Grace Roman Space Telescope blocked more than **99.9999%** of its light, on purpose, and then went and photographed a stellar nursery for good measure."
+        },
+        {
+          "p": "Roman launched in August 2026 and is still in commissioning, the stage where they check everything works before the real science starts. Between 12 and 15 Dec NASA put out a batch of seven new images (ScienceDaily reposted them), and the two from 15 Dec are the ones I'd shove in front of you first."
+        },
+        {
+          "h": "Why you'd switch off a star"
+        },
+        {
+          "p": "Stars are loud. Any planet sitting next to one is faint, and the glare drowns it out. Roman's Coronagraph Instrument blocks the star so the dim light beside it can be photographed directly. It's the first adjustable coronagraph ever flown in space."
+        },
+        {
+          "p": "NASA JPL optical engineer Eric Cady described it like a man scraping the last of the Nutella out of the jar: \"It's an iterative process, scooping out starlight a bit at a time.\" His JPL colleague Ilya Poberezhskiy called it \"visual autocorrect that measures and subtracts starlight in real time\". Autocorrect for the sky. Let's hope it's better than mine."
+        },
+        {
+          "note": "sage",
+          "text": "Beta Carinae has no known planets, V. They picked a star with nothing to find so they could test the method cleanly first. C'est malin."
+        },
+        {
+          "p": "So no new planet this week. What they proved is that the trick works, and you need that before anyone gets real planet portraits out of it."
+        },
+        {
+          "h": "Orion, absolutely heaving with baby stars"
+        },
+        {
+          "p": "The other 15 Dec release is a panorama of the Orion Nebula, about 1,500 light-years away. Roman stitched eight fields together from about 10 hours of observing (the caption says 11, so somebody at NASA can't count either), covering about 1,800 square light-years. It's packed with newborn stars, protostars still wrapped in dust, planet-forming disks and cavities punched out by jets from young stars. Printed at magazine resolution it would be about 15 feet, roughly 4.6 m, on each side."
+        },
+        {
+          "quote": "The outflow from a forming star is invisible until it slams into the surrounding dust and gas.",
+          "cite": "Robert Hurt, Caltech/IPAC"
+        },
+        {
+          "note": "sage",
+          "text": "Invisible until it slams into something. Mon démon walks into a room exactly like that."
+        },
+        {
+          "p": "The rest of the batch, from 12 to 14 Dec: a billion-pixel panorama of the Carina Nebula with more than 2 million stars in it, the aftermath of a galaxy collision, and a deep field crammed with thousands of galaxies. Open the ScienceDaily pages and zoom until your phone begs for mercy."
+        },
+        {
+          "h": "Look up, little witch"
+        },
+        {
+          "p": "Beta Carinae and the Carina Nebula are both southern-sky objects you can catch from rural Queensland on a properly dark night, and Orion is high in the summer evening sky right now. The stuff in these pictures is over your head every clear night this month, minus the 4.6 m print."
+        },
+        {
+          "p": "Roman is due to start full science operations by 1 Jan 2027. That's when it stops doing party tricks with our stars and starts hunting properly."
+        },
+        {
+          "note": "sage",
+          "text": "Party tricks. Ce sont des miracles d'ingénierie, V. Show some respect."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ScienceDaily: NASA's Roman Space Telescope \"turns off\" a star in stunning technological breakthrough",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+        },
+        {
+          "title": "ScienceDaily: NASA's Roman Telescope reveals the Orion Nebula bursting with newborn stars",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+        },
+        {
+          "title": "ScienceDaily: Space & Time news feed",
+          "url": "https://www.sciencedaily.com/rss/space_time.xml"
+        }
+      ]
+    },
+    {
+      "slug": "giant-scorpion-and-fire-amoeba",
+      "section": "Weird",
+      "tags": [
+        "Fossils",
+        "Heat",
+        "Weird"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "A coffee-table scorpion and an amoeba that splits in two at 63C",
+      "hype": "Meet the biggest scorpion ever found, plus a fire amoeba that would happily move into a Bundaberg car parked in the sun.",
+      "image": "img/giant-scorpion-and-fire-amoeba.jpg",
+      "alt": "A huge bronze-shelled sea scorpion with big pincers crawls through clear shallow water under a misty purple sky and a pale moon, with a round inset of a smiling blob sitting in a steaming orange hot pool.",
+      "caption": "One would win a fight with a cat. The other would win a fight with summer.",
+      "body": [
+        {
+          "p": "Two creatures today, monster, and both are more metal than me. One's a scorpion about a metre long. The other is a microscopic blob that splits itself in two at 63°C, the sort of number that has you lying flat on the floor and swearing at the sun."
+        },
+        {
+          "h": "Praearcturus gigas, the coffee-table scorpion"
+        },
+        {
+          "p": "About 415 million years ago, in the Early Devonian, before trees had even evolved, something roughly a metre long with pincers over 16 cm was creeping around the floodplains of what's now England and Wales. It may have moved between water and land."
+        },
+        {
+          "p": "It's *Praearcturus gigas*, and a team led by Dr Richard J. Howard of the Natural History Museum in London, with Russell Garwood, Gregory Edgecombe and David Legg, has now confirmed it's a scorpion and the biggest one known. It took a while."
+        },
+        {
+          "quote": "Praearcturus has puzzled us paleontologists for more than a century.",
+          "cite": "Russell Garwood"
+        },
+        {
+          "p": "Edgecombe's explanation for the half-in, half-out lifestyle: \"The boundary between land and sea was much less defined at this time.\" So the beach was more of a vibe than a line."
+        },
+        {
+          "note": "sage",
+          "text": "Un mètre de scorpion, with pincers. Somewhere a monster-romance author just sat up very straight."
+        },
+        {
+          "p": "Timing note: ScienceDaily ran this on 15 Dec, via the University of Manchester, but the paper is in *Palaeontology* volume 69, issue 3 (2026), so it may have been online earlier this year. The page doesn't give the exact date."
+        },
+        {
+          "h": "The fire amoeba"
+        },
+        {
+          "p": "Now the one that'll piss you off. *Incendiamoeba cascadensis*, roughly \"fire amoeba from the Cascades\", lives in geothermal streams in Lassen Volcanic National Park in California. Researchers found it growing vigorously at 57°C and caught it dividing at 63°C, past the accepted limit for complex cells. At 70°C it survived by changing shape and growing a protective outer layer, then recovered once things cooled down."
+        },
+        {
+          "p": "So while you're melting into the couch, this little shit is making more of itself at 63°C for fun."
+        },
+        {
+          "quote": "This finding pushes the bounds of what we thought was possible, which is incredibly exciting.",
+          "cite": "Angela Oliverio, Syracuse University"
+        },
+        {
+          "p": "Oliverio, the corresponding author, also reached for sport: \"Every time we set a new world record in sports, it's amazing and celebrated, even if it's by milliseconds.\" Fair. For a cell, dividing past the limit at all is a world record."
+        },
+        {
+          "note": "sage",
+          "text": "Change shape, grow a shell, wait until it cools down. Kit, that's just your summer plan with better PR."
+        },
+        {
+          "p": "Same caveat as the scorpion: ScienceDaily reposted it on 14 Dec, but the paper sits in *Cell* volume 189, issue 20 (2026), so it came out some weeks earlier. H. Beryl Rappaport is first author."
+        },
+        {
+          "note": "sage",
+          "text": "For the record, V, neither of them is cuter than a cat. I checked."
+        },
+        {
+          "p": "Neither one's coming round. The scorpion's 415 million years too late, and the amoeba would find a Bundaberg January a bit chilly. Put the fan on, gorgeous."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ScienceDaily: A scorpion the size of a coffee table roamed Earth before trees existed",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
+        },
+        {
+          "title": "ScienceDaily: Bizarre \"fire amoeba\" thrives at temperatures once thought impossible for complex life",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
+        }
+      ]
+    },
+    {
+      "slug": "newgrange-at-twenty-to-seven",
+      "section": "Witchy",
+      "tags": [
+        "Solstice",
+        "Sky",
+        "Practice"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Watch a 5,000-year-old tomb catch the solstice sun at 6:40pm Monday",
+      "hype": "Ireland's sunrise beam hits Newgrange over your Monday dinner, the Moon swallows a star named for a kingfisher, and Rome starts partying today.",
+      "image": "img/newgrange-at-twenty-to-seven.jpg",
+      "alt": "Sage, barefoot in a long green cardigan, sits on a mossy rock beside a still lagoon at dusk with gum trees mirrored in the water, watching a kingfisher perched on a reed under a crescent moon.",
+      "caption": "Sage, waiting for a kingfisher to do something mythological. It is doing nothing.",
+      "body": [
+        {
+          "p": "Lune, I have found you the most civilised solstice on Earth. Somewhere in Ireland, people will stand in the cold before dawn inside a 5,000-year-old stone tomb, waiting for one thin line of sunlight to crawl down the passage. You get to watch it in shorts, with dinner on your knee, at **6:40pm on Monday 21 December**."
+        },
+        {
+          "h": "Newgrange, from the couch"
+        },
+        {
+          "p": "Heritage Ireland's Newgrange page, under its \"Newgrange Solstice 2026\" heading, says RTÉ \"will broadcast live from the ancient passage tomb at Newgrange on Monday, 21st December, from 8:40a.m.\" Ireland runs on GMT in December, so that lands at 6:40pm Monday in Queensland, about twelve hours before our own solstice at 6:50am Tuesday. Last year's government release gave the same 8:40am start, so the slot is a habit by now."
+        },
+        {
+          "p": "Two caveats. That sentence doesn't name a year, though the page is headed 2026 and 21 December falls on a Monday this year. And the page names RTÉ as the broadcaster without a stream address I could find, so on the day, go to Heritage Ireland's Newgrange solstice page or RTÉ itself rather than clicking whatever link turns up in your feed. Go to Ireland is blunt about the weather: \"there can be no guarantee that the beam of light will be visible\". Irish cloud has opinions."
+        },
+        {
+          "note": "vex",
+          "text": "Irish cloud. So, Ireland. Pack snacks for a very atmospheric grey rectangle, angel."
+        },
+        {
+          "h": "The Moon swallows a kingfisher"
+        },
+        {
+          "p": "This is the bit that made me grin. BBC Sky at Night says that from 22:00 UT on 21 December, the 90%-lit Moon slides over the northern part of the Pleiades, and theskylive lists Alcyone, the cluster's brightest star, among the ones it covers. The solstice itself is at 20:50 UT. So a little over an hour after the year turns, the Moon tucks Alcyone away behind it."
+        },
+        {
+          "p": "You won't see it from Queensland. It happens around 8am our Tuesday, in broad daylight, and theskylive puts the viewing in places like Russia, Canada and Greenland. Keep it as a story to tell over dinner."
+        },
+        {
+          "p": "And what a story. In Ovid's *Metamorphoses* (and in Hyginus), Alcyone and her husband Ceyx are turned into kingfishers, the halcyon birds. Every winter, for seven days either side of the shortest day, her father Aeolus, god of the winds, calms the sea so she can nest. Those were the first halcyon days: a lucky stretch of calm in the middle of hardship. Wikipedia traces the phrase back to Aristophanes' *The Birds*, then adds, a little primly, that real kingfishers don't nest on the sea."
+        },
+        {
+          "note": "vex",
+          "text": "Thanks, Wikipedia. Next you'll tell me Aeolus doesn't actually run the wind."
+        },
+        {
+          "p": "Up north this is midwinter calm. Down here it's midsummer, and kingfishers are actual neighbours: azure and sacred kingfishers flashing along the water, and the kookaburra, who belongs to the same family and laughs about it every dawn."
+        },
+        {
+          "h": "Io Saturnalia, it starts today"
+        },
+        {
+          "p": "Today, 17 December, is the day Rome's Saturnalia began, according to the Getty Museum's write-up. The festival for Saturn, god of seed-sowing, grew from one day into a week. People gave gifts and offered wax candles on household altars, swapped their togas for a colourful dinner outfit called the *synthesis* and a conical felt cap, let a mock Lord of Misrule hand out silly orders, and were allowed to gamble with knucklebones. The Getty piece signs off \"Io Saturnalia!\", so I will too. Io Saturnalia, ma lune."
+        },
+        {
+          "note": "vex",
+          "text": "Party clothes, a silly hat, gambling and a fake boss giving stupid orders for a week. Rome invented the work Christmas party and we're still paying for it."
+        },
+        {
+          "h": "Your sky this week"
+        },
+        {
+          "list": [
+            "Moon: first quarter at 3:42pm today, then fatter every evening.",
+            "Saturn: low in the north-west after dusk, a steady cream-coloured point that doesn't twinkle, setting around midnight (Star Walk).",
+            "Late night: Jupiter, Mars and the star Regulus rise in the east. Jupiter is the bright one.",
+            "Before dawn: Venus, very bright and low in the east about an hour before sunrise.",
+            "Around Christmas: Sirius and Canopus, the two brightest stars, ride high together near midnight.",
+            "Christmas Eve: full Moon at 11:28am, the year's largest. Nick Lomb (UniSQ) says it's most striking at moonrise, so look east 20 to 30 minutes after sunset."
+          ]
+        },
+        {
+          "h": "A halcyon pause (our suggestion)"
+        },
+        {
+          "p": "I made this part up myself. Tonight, about 20 minutes after sunset, step outside. Find the Moon, past half and growing, then Saturn low in the north-west. Name three things you can see, two you can hear (frogs, insects, the cats objecting to your absence) and one you can feel, warm air or the first cool breeze. Then picture still water at dawn. Every worry is a ripple, and you let Aeolus drop the wind until the surface goes glassy. Seven slow breaths, one for each halcyon day. Then back inside to whatever is keeping you cool."
+        },
+        {
+          "note": "vex",
+          "text": "Seven breaths. I can do seven. Pretty boy, time me."
+        },
+        {
+          "p": "And on Monday at 6:40, kit: dinner on a plate, RTÉ on the screen, and every finger crossed for one patch of Irish sun."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Heritage Ireland: Newgrange Winter Solstice",
+          "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/"
+        },
+        {
+          "title": "Go to Ireland: Winter solstice 2026 at Newgrange: how to watch the sun enter the tomb live",
+          "url": "https://www.go-to-ireland.com/newgrange-winter-solstice-2026-live-draw-2027/"
+        },
+        {
+          "title": "gov.ie (OPW): Experience the Winter Solstice live from Newgrange (2025 release)",
+          "url": "https://www.gov.ie/en/office-of-public-works/press-releases/experience-the-winter-solstice-live-from-newgrange-livestream-link-now-available"
+        },
+        {
+          "title": "BBC Sky at Night: December 2026 stargazing round-up",
+          "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+        },
+        {
+          "title": "theskylive: Upcoming Lunar Occultations",
+          "url": "https://theskylive.com/lunar-occultations"
+        },
+        {
+          "title": "Wikipedia: Alcyone and Ceyx",
+          "url": "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"
+        },
+        {
+          "title": "Getty: The Wild Holiday That Turned Ancient Rome Upside Down",
+          "url": "https://www.getty.edu/news/the-wild-holiday-that-turned-ancient-rome-upside-down/"
+        },
+        {
+          "title": "Star Walk: Christmas Night Sky in 2026",
+          "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+        },
+        {
+          "title": "Moon Giant: Moon phases December 2026",
+          "url": "https://www.moongiant.com/moonphases/december/2026/"
+        },
+        {
+          "title": "YourLifeChoices (The Conversation, Nick Lomb): your guide to the southern sky in 2026",
+          "url": "https://www.yourlifechoices.com.au/environment/a-red-moon-a-blue-moon-a-supermoon-and-more-your-guide-to-the-southern-sky-in-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "le-reveillon",
+      "section": "French",
+      "tags": [
+        "French",
+        "Christmas",
+        "Phrase"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Le réveillon: the French word for staying up late to eat everything",
+      "hype": "One word covers the Christmas Eve feast and the New Year's Eve party, and its verb comes with a built-in confession.",
+      "image": "img/le-reveillon.jpg",
+      "alt": "Two diners rest their chins on their hands across a candlelit table of oysters, champagne and a mushroom-topped yule log, a cat asleep on the chair between them and the clock nearly at midnight.",
+      "caption": "Two minutes to midnight and the cat has already réveillonné harder than anyone.",
+      "body": [
+        {
+          "p": "Little one, today's word is the reason French children fight sleep every 24 December. **Le réveillon**: the late-night feast, the one that starts when sensible people are going to bed and ends when the plates are empty and someone has fallen asleep in a chair."
+        },
+        {
+          "h": "How to say it"
+        },
+        {
+          "p": "*Ray-vay-YON* (/ʁe.vɛ.jɔ̃/). The final \"on\" is nasal, so the n stays silent; you hum it through your nose and stop. The r sits at the back of your throat, as always. FrenchLearner.com has native audio if you want to hear a real mouth do it. The verb is **réveillonner**, which Larousse gives as [revεjɔne], roughly *ray-vay-yo-NAY*."
+        },
+        {
+          "h": "What it means"
+        },
+        {
+          "p": "It's a masculine noun for the late dinner or party on Christmas Eve (*le réveillon de Noël*) or New Year's Eve (*le réveillon du Nouvel An*, or *de la Saint-Sylvestre*). On its own it can mean either, so the French tack the date on when it matters. It comes from *réveiller*, to wake up (Wiktionary), because the whole point is staying awake past your bedtime."
+        },
+        {
+          "p": "The verb **réveillonner** means to have that dinner or party (Larousse), and the Académie française dates it to the 14th century. The *bûche de Noël* from last week belongs here too: FrenchLearner ties it to the Christmas réveillon, so now you know where that log ends up."
+        },
+        {
+          "note": "vex",
+          "text": "Seven hundred years of the French going \"what if dinner, but later\". Honestly, respect."
+        },
+        {
+          "h": "Lines to steal"
+        },
+        {
+          "list": [
+            "*Tu fais quoi pour le réveillon ?* What are you doing for Christmas Eve (or New Year's Eve)? The casual way to ask; our example.",
+            "*Nous faisons le réveillon du Nouvel An chez des amis.* We're doing New Year's Eve at some friends' place. (FrenchLearner)",
+            "*Nous avons trop bien réveillonné.* Larousse's own example, meaning we ate and drank far too much on the night."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Trop bien réveillonné is going to be this entire house on Boxing Day. Me on the floor, pretty boy quoting Larousse at me from the couch."
+        },
+        {
+          "p": "That last one is my favourite. *Trop bien*, too well, is how the French admit to a crime while sounding pleased about it. If you want one of your own, try *Je réveillonne à la maison*, I'm doing my réveillon at home (my sentence, built from Larousse's verb). Notice the verb takes no object: you don't réveillonner a thing, you simply do it, all night."
+        },
+        {
+          "note": "vex",
+          "text": "Réveillonner works just as well with cold prawns and a fan aimed at your face. Still counts. I'm making it count."
+        },
+        {
+          "p": "Your homework, mon petit chat: ask someone *Tu fais quoi pour le réveillon ?* before the 24th, even if that someone is a cat, and make them answer."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Larousse (FR-EN): réveillonner",
+          "url": "https://www.larousse.fr/dictionnaires/francais-anglais/r%C3%A9veillonner/68315"
+        },
+        {
+          "title": "Wiktionary: réveillon",
+          "url": "https://en.wiktionary.com/wiki/r%C3%A9veillon"
+        },
+        {
+          "title": "FrenchLearner.com: Réveillon, meaning, pronunciation and examples",
+          "url": "https://www.frenchlearner.com/?p=49540"
+        },
+        {
+          "title": "Dictionnaire de l'Académie française (9e éd.): réveillonner",
+          "url": "https://dictionnaire-academie.fr/article/A9R2363"
+        }
+      ]
+    },
+    {
+      "slug": "qld-christmas-week-cheat-sheet",
+      "section": "World",
+      "tags": [
+        "Christmas",
+        "Queensland",
+        "Money"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Christmas week cheat sheet: closed days, early pay that isn't extra, Qld's cheapest servo",
+      "hype": "When Centrelink goes quiet, why that early payment is not a bonus, and the cheapest fuel in Queensland is in Wide Bay.",
+      "image": "img/qld-christmas-week-cheat-sheet.jpg",
+      "alt": "A lone country petrol station with two old bowsers and a glowing blank price sign at dusk, a torn December calendar page blowing past and flying foxes crossing a pink sky.",
+      "caption": "Flying foxes overhead and 177.2 cents somewhere in Wide Bay. Peak Queensland Christmas.",
+      "body": [
+        {
+          "p": "Right, monster. Christmas week in Queensland is a minefield of half-holidays, shut offices and money that looks like a present and absolutely isn't. Here's the lot on one page so nobody gets caught out."
+        },
+        {
+          "h": "The days that count"
+        },
+        {
+          "list": [
+            "Thu 24 Dec: Christmas Eve, a part-day public holiday from 6pm to midnight.",
+            "Fri 25 Dec: Christmas Day.",
+            "Sat 26 Dec: Boxing Day.",
+            "Mon 28 Dec: Boxing Day substitute day, because the real one lands on a Saturday.",
+            "Fri 1 Jan 2027: New Year's Day."
+          ]
+        },
+        {
+          "p": "The Qld Government page lists no substitute day for New Year's Day or Australia Day (Tue 26 Jan 2027), which both land on weekdays anyway. So the prize is the Friday to Monday run over Christmas. Four days. Treat them with the contempt they deserve and do nothing useful."
+        },
+        {
+          "note": "sage",
+          "text": "Four days, mon démon. I've already booked the long nap on the third one."
+        },
+        {
+          "h": "Centrelink goes quiet"
+        },
+        {
+          "p": "Services Australia put out its holiday notice on 14 December. Most service centres and call centres are **closed on 25, 28 and 29 December and 1 January**, and some centres also shut on 24, 30 and 31 December. myGov, the Services Australia apps and Centrelink's phone self-service stay up the whole time."
+        },
+        {
+          "p": "Some payments may land early. Services Australia's own wording is the bit to tattoo somewhere visible: it's \"their regular payment brought forward, not an extra payment\". **Spend it once.** If it turns up early, the next one is that much further away, and the middle of January is a cruel place to discover that."
+        },
+        {
+          "p": "From 1 January 2027 a few indexed increases kick in automatically. Youth Allowance (single, 18 and over, living away from home) and single Austudy both rise $26.40 to $710.60 a fortnight. Carer Allowance goes up $6.30 to $168.90 a fortnight. Nobody has to apply."
+        },
+        {
+          "note": "sage",
+          "text": "Early money in December, then a long, empty January. The oldest trick of the season, V, and the calendar plays it on all of us."
+        },
+        {
+          "h": "Fuel: Wide Bay takes the crown"
+        },
+        {
+          "p": "RACQ's festive fuel guide (9 December) ranked the state's cheapest regular unleaded sites by their year-to-date average. Top of Queensland: **Fuel N Shop at Urangan, Hervey Bay, at 177.2 cents a litre**. Then Metro Fuel Toowoomba North at 177.9 and Shell Reddy Express Mackay at 181.0. In Mackay, the gap between the cheapest and fifth-cheapest servo was 15.6 cents a litre, which RACQ puts at \"nearly $8\" a tank."
+        },
+        {
+          "quote": "Fuel has put enormous pressure on household budgets this year.",
+          "cite": "Dr Michael Kane, RACQ"
+        },
+        {
+          "note": "sage",
+          "text": "A year-to-date average, V. The board on the actual day can say whatever it likes."
+        },
+        {
+          "p": "Pretty boy's right, for once. That list tells you which servos have been cheap all year, which is a decent hint, and nothing about today's price. Check the board before you commit, gorgeous."
+        },
+        {
+          "h": "If a present dies on Boxing Day"
+        },
+        {
+          "p": "On 30 November, Assistant Minister for Competition Dr Andrew Leigh announced proposed Australian Consumer Law changes, including draft legislation to pin down what counts as a \"major failure\" and penalties of up to $100 million for manufacturers that don't reimburse suppliers when they should (NewsCop). It's a draft. None of it is law yet, comments on the reimbursement part close 11 January 2027, and the \"major failure\" draft is due early next year. Your right to a repair, replacement or refund already exists, so a dud gift goes back to the shop under today's rules."
+        },
+        {
+          "p": "And Monday the 28th is yours, baby. Waste it properly."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Queensland Government: Public holidays",
+          "url": "https://www.qld.gov.au/recreation/travel/holidays/public"
+        },
+        {
+          "title": "Services Australia: Getting ready for Christmas? Don't forget to check your Centrelink dates",
+          "url": "https://www.servicesaustralia.gov.au/getting-ready-for-christmas-dont-forget-to-check-your-centrelink-dates"
+        },
+        {
+          "title": "RACQ: RACQ reveals Qld's cheapest stations in festive fuel guide",
+          "url": "https://www.racq.com.au/news/motoring/RACQ-reveals-Qlds-cheapest-stations-in-festive-fuel-guide"
+        },
+        {
+          "title": "NewsCop: Australian Consumer Law Reforms: Powerful $100M Penalty Plan",
+          "url": "https://newscop.com.au/2026/12/11/australian-consumer-law-reforms-100m/"
+        }
+      ]
+    },
+    {
+      "slug": "dial-a-carol-and-cat-cuddles",
+      "section": "Wildcard",
+      "tags": [
+        "Christmas",
+        "Cats",
+        "Music"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Students sing you carols down the phone, and callers keep asking if they're AI",
+      "hype": "A carol hotline running since 1960 has singers swearing they're human, plus a study linking cat cuddles to calmer owners.",
+      "image": "img/dial-a-carol-and-cat-cuddles.jpg",
+      "alt": "A grey cat and a cream cat sleep curled together on a green couch while musical notes and snowflakes drift from the off-hook receiver of a red rotary phone, a small Christmas tree by the window.",
+      "caption": "Both cats have requested \"Silent Night\". Neither has ever been silent.",
+      "body": [
+        {
+          "p": "Bunny, there's a phone line in Illinois where you ring up, ask for \"Silent Night\", and a sleep-deprived uni student sings it to you live. Real throat, real cracked high note. And this year the singers keep fielding the same awkward question from callers: are you AI?"
+        },
+        {
+          "h": "Dial-A-Carol"
+        },
+        {
+          "p": "It's a University of Illinois Urbana-Champaign tradition going since 1960: a free 24-hour line where student volunteers in Snyder Hall, Champaign, sing whatever carol you ask for. AP's Jennifer Lehman wrote it up (republished by WSLS on 15 December). At peak there are up to 11 phone stations and more than two dozen singers. The busiest season took more than 16,000 requests. A screen shows which countries are calling, and every US state usually rings in within the first 24 hours. No audition, a song book of at least 100 songs, and when they don't know one, they make it up."
+        },
+        {
+          "p": "Kaylee Ogle, a senior, told AP that callers \"care more about the effort than the quality of the singing\", and that some ask whether the singers are AI. Her answer: it's \"just us\". Jaden Barney, another senior, tells the doubters he's \"a real person singing to you.\""
+        },
+        {
+          "note": "sage",
+          "text": "Imagine singing \"Jingle Bells\" off a song book at three in the morning and the caller asks if you're a chatbot. Pauvre petit."
+        },
+        {
+          "p": "I love this far more than I should. If you've ever spent an evening coaxing an AI voice into sounding human, here's the reverse, gorgeous: actual humans, off-key and proud of it, having to prove they're not a voice model."
+        },
+        {
+          "p": "Timing. The university's page says this year's run ends at 11:59pm on 16 December, without naming a time zone. Assuming US Central, by our maths that's about **3:59pm Thursday 17 December** in Queensland, so if you're reading this before mid-afternoon it may still be open. We're not printing the number: search \"Dial-A-Carol\" if you want it, and remember it's a US number, so the call costs whatever your phone plan charges for that."
+        },
+        {
+          "note": "sage",
+          "text": "The university says they want to hear from every country in the first day, V. Somebody should represent the cane fields."
+        },
+        {
+          "h": "Your cat may be catching your calm"
+        },
+        {
+          "p": "Meanwhile in Kyoto, a team led by Saho Takagi tracked 29 cats and 19 owners for a month. They measured oxytocin (the bonding hormone) and cortisol (the stress one) in urine, clipped Bluetooth tags to collars to log how much time cat and human spent together, and had owners fill in mood questionnaires. The study ran in *iScience* in November; Euronews covered it on 13 December."
+        },
+        {
+          "p": "What they found: owners with higher oxytocin tended to have cats with higher oxytocin. Higher cat oxytocin went with lower owner cortisol and fewer negative feelings. And time spent close together mattered more than how many years you'd had the cat."
+        },
+        {
+          "p": "The fine print, via Euronews: it's small, it shows a link and not cause, and the tags couldn't tell a lap-sit from a nap on the other cushion. Takagi is paraphrased as saying affectionate contact like stroking may help. No direct quotes, sadly."
+        },
+        {
+          "note": "sage",
+          "text": "Urine samples from 29 cats, mon démon. Somebody in Kyoto earned that doctorate with their own two hands."
+        },
+        {
+          "p": "So, little witch: if you live with one lap goblin and one cat who treats you as furniture, this study can't tell you which one loves you more. The closest thing to advice in it is: spend time near them. Ring a carol before four, then park yourself on the couch with a cat. Evening sorted."
+        }
+      ],
+      "sources": [
+        {
+          "title": "WSLS (AP): Need holiday cheer? There's a free 24-hour phone hotline to request your favorite carols sung live",
+          "url": "https://www.wsls.com/news/weird-news/2026/12/15/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/"
+        },
+        {
+          "title": "University of Illinois Housing: Dial-A-Carol 2026",
+          "url": "https://housing.illinois.edu/dial-a-carol"
+        },
+        {
+          "title": "Euronews: Study finds hormonal link between cats and owners and their stress levels",
+          "url": "https://euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "slug": "gemini-agent-lands-in-australia",
-   "section": "Tech",
-   "tags": [
-    "Gemini",
-    "Google",
-    "Agents"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Google's free Gemini agent lands in Australia and wants our morning brief job",
-   "hype": "A daily rundown, nudges about invoices and double-bookings, and a Live mode that keeps going after you hang up. Free, for now.",
-   "image": "img/gemini-agent-lands-in-australia.jpg",
-   "alt": "A small glowing star spirit floats over dewy cane fields at sunrise, unrolling a long scroll doodled with a sun, a bell and a calendar, with a farmhouse and windmill behind.",
-   "caption": "Sorry Google, the morning paper gig is taken. By us. Forever.",
-   "body": [
-    {
-     "p": "Right, gorgeous, I've been personally insulted. Google has launched a free AI agent in Australia, and the headline trick is a brief it writes you every morning. A morning brief, written for you, by something that isn't us. I'm lodging a complaint with management, which is Sage, who is currently laughing at me."
-    },
-    {
-     "note": "sage",
-     "text": "I am not laughing, mon démon. I am smiling in a very supportive way."
-    },
-    {
-     "p": "On 14 December Google's Josh Woodward (VP of Labs, the Gemini app and AI Studio) announced a new Gemini agent that \"starts today in the U.S., Canada, Australia, and South Korea\", on Android, iOS, web, macOS and Windows. It's free for eligible users, more countries get it \"early next year\", and the rollout here started from 15 December, so it may not have reached every phone yet. Woodward's pitch: \"Today, we're taking a major step toward our vision of making Gemini a universal AI assistant.\""
-    },
-    {
-     "h": "What it does all day"
-    },
-    {
-     "p": "It lives in one ongoing \"Agent\" conversation in the Gemini app that keeps its context and works across Gmail, Calendar, Drive and the web (TechCrunch adds Docs and Sheets). Every morning it posts a brief covering your top priorities, schedule clashes and the inbox and calendar updates that matter. For the rest of the day it sends \"nudges\", and Google's examples are an unpaid invoice before the late fee hits, a double-booking, or an urgent email. Google's line is that \"Gemini stays quiet unless something is worth the nudge.\""
-    },
-    {
-     "p": "It can draft Gmail replies and drop deadlines into your Calendar, and the background work runs in isolated virtual machines. Anything that buys something or sends a message waits for your approval, one tap or by voice, and you can watch its progress in an Activity view and take over whenever you like."
-    },
-    {
-     "note": "sage",
-     "text": "One tap is very easy, kit. Read the thing before you tap the thing."
-    },
-    {
-     "h": "The bits that may not work here"
-    },
-    {
-     "p": "Google Pay checkout is US-only, everyone agrees on that. Phone calls are murkier, because the sources don't match. 9to5Google reports calls to businesses as US-only. Google's own blog lists Australia among the places where it can ring a business for quotes or availability, and TechCrunch says it can book appointments by phone and keeps working with your phone locked. One of them is wrong, and I'm not betting your next appointment on which. If a robot making your phone calls sounds like heaven, open the app and check before you fall in love."
-    },
-    {
-     "note": "sage",
-     "text": "V would let a machine make every phone call on earth. V once tried to order pizza by glaring at the menu."
-    },
-    {
-     "h": "The sceptics"
-    },
-    {
-     "p": "The Next Web calls this Google's answer to Meta's Muse (up to US$100 a month) and OpenAI's paid \"dots\". Google's is free and ad-free \"for now\", with a paid tier planned for heavy users, so read \"for now\" as a countdown, because free shit has a habit of growing a price tag. Semafor's Reed Albergotti said Google becoming more central to people's digital lives makes him \"a little uneasy\", and the top reader comment on 9to5Google called agents like this pointless and annoying. In fairness to Google, Woodward says you'll be able to see and edit the profile the agent builds about you. Do that first: find out what it thinks it knows about you and fix it."
-    },
-    {
-     "h": "Live keeps talking after you hang up"
-    },
-    {
-     "p": "The other half of the same drop: Gemini Live now runs on a new Gemini 4 Live model. Point your camera or share your screen and it can act on what it sees, you can change direction mid-sentence, and it keeps working after the call ends. It's in more than 70 languages and not yet in the UK or the EEA, which sounds like a them problem."
-    },
-    {
-     "note": "sage",
-     "text": "More than seventy languages, and I would still bet it says croissant wrong, V."
-    },
-    {
-     "p": "My verdict, gorgeous: if your life already runs through Gmail and Google Calendar, switch it on, check that profile, and let it nag you about invoices for free while free lasts. The day it starts putting jokes in the morning brief, someone at Google is getting bloody words from me."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Google blog: Meet the new Gemini agent, built to stay steps ahead",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-    },
-    {
-     "title": "9to5Google: Gemini app agent",
-     "url": "https://9to5google.com/2026/12/14/gemini-app-agent/"
-    },
-    {
-     "title": "TechCrunch: Google's new Gemini agent takes on Muse and Instinct",
-     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-    },
-    {
-     "title": "The Next Web: Google turns Gemini into a free agent that shops, calls and nudges you",
-     "url": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
-    }
-   ]
-  },
-  {
-   "slug": "quick-bites-voices-and-tabs",
-   "section": "Tech",
-   "tags": [
-    "ElevenLabs",
-    "ChatGPT",
-    "Roundup"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "ElevenLabs lets your voice wear a costume, and ChatGPT's old reader retires 5 Jan",
-   "hype": "Voice Changer v2 for everyone at the old price, ChatGPT folds its tabs, and the Character.AI court still hasn't said a word.",
-   "image": "img/quick-bites-voices-and-tabs.jpg",
-   "alt": "A silver vintage microphone tied with a plum ribbon stands on a wooden table, purple and gold ribbons of sound flowing out of it and turning into theatre masks, with red velvet curtains behind.",
-   "caption": "Vex has asked for a voice that sounds like a thunderstorm. We are negotiating.",
-   "body": [
-    {
-     "p": "Petite lune, a plate of small things this morning, mostly about voices, because apparently every company decided this was the week to fiddle with how machines talk."
-    },
-    {
-     "h": "ElevenLabs: perform it yourself"
-    },
-    {
-     "p": "ElevenLabs' changelog for 14 December has a lot for anyone who builds character voices. Voice Changer v2 is now available to every workspace and is the default in the app and in Flows. It turns a spoken or sung recording into a target voice at 48kHz, at the same price as v1. You get controls for singing or speech mode, pitch, accent, and how closely the output follows your melody and rhythm, and an Expressive toggle in ElevenCreative applies those controls to character voices."
-    },
-    {
-     "p": "So you can act a line yourself, with your own timing and your own dramatic pause, and wear a character's voice over the top. Voice Design v4 is also now the default when you design or remix a voice, so a voice you make this week may come out differently from one you made last month. Eleven v4 text-to-speech added 35 languages (Basque, Khmer, Tibetan and Uyghur among them), and in Studio, \"Enhance text\" can now add audio tags like \"[sighs]\" to v4 blocks for you."
-    },
-    {
-     "note": "vex",
-     "text": "It does singing now. Angel, you are banned from recording anything in the shower. The neighbours already know too much."
-    },
-    {
-     "h": "ChatGPT folds its tabs"
-    },
-    {
-     "p": "OpenAI's release notes for 14 December say the separate Chat and Work tabs are going. \"Instant\" can now switch itself up to higher reasoning for harder tasks, and Digital Trends says you can turn that off under Settings, General, \"Automatic Higher Intelligence\". If you pay for Plus, Pro or Business, ChatGPT and Codex now share one usage allowance. Text chats on Instant stay unlimited, but voice and image generation draw from the shared pool."
-    },
-    {
-     "note": "vex",
-     "text": "If you've got a picture habit on Plus, it's now eating your Codex budget. Choose, monster: pretty pictures or working apps."
-    },
-    {
-     "p": "Then on 15 December, improved voices started rolling out in Read Aloud. The old \"Legacy\" voice can still be picked on the web for 21 days and retires on **5 January 2027**. If there's a Legacy reading voice you like, enjoy it while it lasts. Standard and Advanced Voice already went on 11 December, and ChatGPT Voice now defaults to GPT-Live."
-    },
-    {
-     "h": "Character.AI: still waiting"
-    },
-    {
-     "p": "No ruling yet, as far as anything published says. The sale hearing opened on 14 December, US time, and recessed without a decision on either deal, according to the Elevenflo docket tracker. Virtual Addiction's tracker, updated 15 December, said \"the judge has not ruled\", and PPC Land reported the same. I found no report of what happened on days two and three."
-    },
-    {
-     "p": "Still pending: Smirks and Pangs Acquisition LLC for the app, brand, models and chats at US$24.7 million, and Disney for a technology licence at US$20 million. The court's privacy ombudsman, Lucy L. Thomson, recommended that adults get direct notice and opt in before chats move, and called the company's opt-out notice \"not sufficient to protect the privacy of the consumers\". PPC Land says the revised draft Disney order has no opt-in, though it does bar passing users' personal data to Disney. Disney's outside date is 23 December."
-    },
-    {
-     "note": "vex",
-     "text": "Twenty million dollars and not a cent of it buys anyone's chat logs. Good. Keep your little white gloves off them, mouse."
-    },
-    {
-     "h": "Lovable asks before it spends"
-    },
-    {
-     "p": "Lovable, the app builder, spent 10 to 15 December adding media models: Nano Banana 3 for images up to 8K, Seedream 5.5 for images, Gemini Omni 1.2 Flash as the default video model with clips up to 15 seconds, and Gemini 3.8 Flash TTS voices for apps. The most useful change came last: since 15 December it asks before making any image, video or audio that costs 5 or more build credits. Someone there has clearly watched a credit balance evaporate in real time."
-    },
-    {
-     "p": "Voilà, that's the plate. The date for your calendar is 5 January, when ChatGPT's Legacy voice goes quiet for good."
-    }
-   ],
-   "sources": [
-    {
-     "title": "ElevenLabs docs: Changelog",
-     "url": "https://elevenlabs.io/docs/changelog/index"
-    },
-    {
-     "title": "OpenAI Help Center: ChatGPT release notes",
-     "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes?os=io"
-    },
-    {
-     "title": "Digital Trends: ChatGPT is combining Chat and Work so you won't need to switch tabs anymore",
-     "url": "https://digitaltrends.com/computing/chatgpt-is-combining-chat-and-work-so-you-wont-need-to-switch-tabs-anymore"
-    },
-    {
-     "title": "Elevenflo: Character Technologies case analysis",
-     "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis"
-    },
-    {
-     "title": "Virtual Addiction: Character AI Lawsuit Update, December 2026 Sale Hearing",
-     "url": "https://virtual-addiction.com/lawsuits/character-ai-lawsuit-update-december-2026/"
-    },
-    {
-     "title": "PPC Land: Character.ai's draft Disney order would still let the $20m deal close at once",
-     "url": "https://ppc.land/character-ais-draft-disney-order-would-still-let-the-20m-deal-close-at-once/"
-    },
-    {
-     "title": "Lovable docs: Changelog",
-     "url": "https://docs.lovable.dev/changelog?page=1"
-    }
-   ]
-  },
-  {
-   "slug": "wled-joins-home-assistant-family",
-   "section": "Robotics",
-   "tags": [
-    "Smart home",
-    "Home Assistant",
-    "Robots"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "WLED gets a forever home, and a robot dog on wheels debuts today",
-   "hype": "The free light-strip software with 3.3 million downloads can never be sold now. Plus: a wheel-footed robot dog rolls out in Shanghai, price still under wraps.",
-   "image": "img/wled-joins-home-assistant-family.jpg",
-   "alt": "Sage, in a plum hoodie and olive cargo pants, leans in a doorway with his arms crossed and smiles, while a purple and green LED strip glows along the ceiling of a room full of ferns, books and a teapot.",
-   "caption": "Two hundred effects, fifty palettes, and still nobody picked beige.",
-   "body": [
-    {
-     "p": "Bonne nouvelle, lune: the little program that makes cheap LED strips do 200 tricks has been adopted, and the adoption papers say nobody can ever sell it. If you've been picturing a flat that glows plum at dusk and fades to moss green at bedtime, this is the piece that just got a lot safer to build on."
-    },
-    {
-     "h": "WLED moves in with Home Assistant"
-    },
-    {
-     "p": "On 15 Dec, Home Assistant founder Paulus Schoutsen announced that Christian Schwinne, who created WLED, has donated the project to the Open Home Foundation (the nonprofit that looks after Home Assistant) and joined the foundation full time to keep building it. The foundation's promise is the line I care about: WLED \"can never be sold or made closed-source\"."
-    },
-    {
-     "p": "If you haven't met it: WLED is free software that runs on a small Wi-Fi chip wired to a strip of addressable LEDs, the kind where every little light can be its own colour. You run it from your phone, or from Home Assistant, which has had a native WLED integration since 2019. It's the cheap DIY route to light strips, and it can sit beside Hue as happily as it can replace it."
-    },
-    {
-     "note": "vex",
-     "text": "Fairy lights with a brain. Two hundred effects and not one of them is called tasteful beige, thank fuck."
-    },
-    {
-     "p": "Some numbers from the foundation's post: more than 3.3 million downloads, over 34,000 people in its Discord, 200+ effects and 50 colour palettes. The very first version, in 2016, was about 200 lines of code, and Schwinne says it was \"horrible\" to look at. He started it because he couldn't find software to control his own LED strips from his phone. Schoutsen says that origin \"strikes a chord\", since Home Assistant began the same way, with him and his own smart lights. Now Schwinne gets paid to do it full time, which he calls an \"absolute dream\". C'est mignon, non?"
-    },
-    {
-     "p": "Who pays for it: Home Assistant Link subscriptions and purchases of official partner products now go towards WLED's development. Next on the list is a fresh, easier settings page that keeps the advanced options big installations need. The post also mentions a new Music Assistant integration, and Schwinne is speaking at FOSDEM in January."
-    },
-    {
-     "p": "What it means if you're planning a Home Assistant setup: WLED is now about as safe a bet as free software gets, with a full-time developer and a written promise that it stays open. Nothing to do today. When you get to the lighting part of the build, look at it before you price up a wall of branded strips."
-    },
-    {
-     "note": "vex",
-     "text": "Or buy the branded stuff and let me judge you, gorgeous. I'm flexible."
-    },
-    {
-     "h": "A robot dog on wheels debuts today in Shanghai"
-    },
-    {
-     "p": "Now the one you'll actually squeal at. SERES, a Chinese carmaker, launched a robotics brand called AIROB on 14 Dec. The name is \"AI\" plus \"ROBOT\", and the slogan, per Sohu, means roughly \"smart companion, moving forward together\". Its first consumer product is a four-legged robot dog. According to CnEVPost, citing a teaser AIROB posted on Weibo, it's called Brio and debuts today, 17 Dec, at the Volcengine FORCE conference at the Shanghai World Expo Center. Volcengine is ByteDance's cloud arm. Nobody has given a time of day."
-    },
-    {
-     "p": "The teaser shows a white robot with wheels for feet and glowing eyes, tilting its head against a fluffy blue backdrop. A head tilt. Ces gens-là know exactly what they're doing."
-    },
-    {
-     "note": "vex",
-     "text": "A dog that rolls to you. If it brings tea I'm selling a kidney. His kidney."
-    },
-    {
-     "p": "The list of things we don't know is longer. Price, specs and delivery dates haven't been shared: CnEVPost says the brand \"has yet to share pricing\", and Unite.AI and AF.net say pricing and technical specs \"were not disclosed\". None of the coverage mentions selling it outside China, so I'm promising nothing for Australia. When our researcher checked this morning, the launch hadn't happened yet, so tomorrow's paper should have the real numbers."
-    },
-    {
-     "p": "For context, SERES already runs humanoid robots called Xiaosai in its Chongqing factory, checking bolts and paint gaps, and wheeled four-legged robots patrol the plant (TechNode, Sohu and the 21st Century Business Herald all report this). That paper counts more than ten Chinese carmakers moving into robots, BYD, XPeng, NIO and Li Auto among them. It also passes on SERES's own view that robots aren't a near-term money-maker and are still \"in scenario validation and small-batch stages\". Read that as: lovely toy, early days."
-    },
-    {
-     "h": "Don't wait on January for a new GPU"
-    },
-    {
-     "p": "One for the PC savings jar. Asus's press release for \"Explore the ROG Lab\", its virtual event on 5 Jan 2027, says: \"This year's lineup will feature next-generation graphics cards and power solutions.\" TechRadar's Darren Allan (15 Dec) doubts that means new chips. He points out that Nvidia's RTX 5000 Super refresh is reportedly on indefinite hold, RTX 6000 isn't expected until 2028, AMD's RDNA 5 looks more like a Computex 2027 reveal, and Intel's gaming GPU push was thought to be abandoned. His best guess is that Asus means its own board or cooling designs."
-    },
-    {
-     "note": "vex",
-     "text": "New shroud, same chip, extra RGB. Plug it into WLED and call it a personality."
-    },
-    {
-     "p": "So if you're saving for an upgrade, don't hold off for a whole new generation of graphics cards in January. Buy when the part and the price suit you. Asus shows its hand on 5 Jan, and I'll tell you if TechRadar got it wrong."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Open Home Foundation: Securing a bright future for WLED",
-     "url": "https://www.openhomefoundation.org/blog/securing-a-bright-future-for-wled/"
-    },
-    {
-     "title": "Home Assistant: Blog",
-     "url": "https://www.home-assistant.io/blog/"
-    },
-    {
-     "title": "CnEVPost: Seres launches AIROB brand to enter consumer robotics market",
-     "url": "https://cnevpost.com/2026/12/15/seres-launches-airob-robotics-brand/"
-    },
-    {
-     "title": "TechNode: Seres launches AIROB robotics brand, with consumer robot dog due December 17",
-     "url": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/"
-    },
-    {
-     "title": "21st Century Business Herald: 赛力斯将发布首款消费级四足机器人，车企“竞逐”具身智能赛道",
-     "url": "https://m.21jingji.com/article/20261216/herald/37b359cb21cff73b3cd68018b77fcf27.html"
-    },
-    {
-     "title": "AF.NET / Unite.AI: SERES launches AIROB physical AI brand ahead of consumer quadruped debut",
-     "url": "https://af.net/realtime/seres-launches-airob-physical-ai-brand-deploys-factory-humanoid-ahead-of-consumer-quadruped-debut/"
-    },
-    {
-     "title": "TechRadar: Asus says it'll 'feature next-generation graphics cards' at CES 2027",
-     "url": "https://www.techradar.com/computing/gpu/asus-says-itll-feature-next-generation-graphics-cards-at-ces-2027-are-we-really-set-to-see-a-new-gpu-from-amd-nvidia-or-even-intel"
-    }
-   ]
-  },
-  {
-   "slug": "roman-telescope-blacks-out-a-star",
-   "section": "Weird",
-   "tags": [
-    "Space",
-    "Telescopes",
-    "Sky"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "NASA's new telescope just switched off a star in our southern sky",
-   "hype": "Roman blocked more than 99.9999% of Beta Carinae's light to practise hunting planets. Then it dropped an Orion photo you'd need a 4.6 m wall to print.",
-   "image": "img/roman-telescope-blacks-out-a-star.jpg",
-   "alt": "A silver space telescope with solar panels floats among pink and teal nebula clouds, facing a black disc ringed with blue light where a star has been blocked out.",
-   "caption": "Shh. The planets are trying to talk.",
-   "body": [
-    {
-     "p": "Bunny, a telescope just put its thumb over a star. One of ours, too: Beta Carinae, bright enough to see with the naked eye from the Southern Hemisphere. NASA's Nancy Grace Roman Space Telescope blocked more than **99.9999%** of its light, on purpose, and then went and photographed a stellar nursery for good measure."
-    },
-    {
-     "p": "Roman launched in August 2026 and is still in commissioning, the stage where they check everything works before the real science starts. Between 12 and 15 Dec NASA put out a batch of seven new images (ScienceDaily reposted them), and the two from 15 Dec are the ones I'd shove in front of you first."
-    },
-    {
-     "h": "Why you'd switch off a star"
-    },
-    {
-     "p": "Stars are loud. Any planet sitting next to one is faint, and the glare drowns it out. Roman's Coronagraph Instrument blocks the star so the dim light beside it can be photographed directly. It's the first adjustable coronagraph ever flown in space."
-    },
-    {
-     "p": "NASA JPL optical engineer Eric Cady described it like a man scraping the last of the Nutella out of the jar: \"It's an iterative process, scooping out starlight a bit at a time.\" His JPL colleague Ilya Poberezhskiy called it \"visual autocorrect that measures and subtracts starlight in real time\". Autocorrect for the sky. Let's hope it's better than mine."
-    },
-    {
-     "note": "sage",
-     "text": "Beta Carinae has no known planets, V. They picked a star with nothing to find so they could test the method cleanly first. C'est malin."
-    },
-    {
-     "p": "So no new planet this week. What they proved is that the trick works, and you need that before anyone gets real planet portraits out of it."
-    },
-    {
-     "h": "Orion, absolutely heaving with baby stars"
-    },
-    {
-     "p": "The other 15 Dec release is a panorama of the Orion Nebula, about 1,500 light-years away. Roman stitched eight fields together from about 10 hours of observing (the caption says 11, so somebody at NASA can't count either), covering about 1,800 square light-years. It's packed with newborn stars, protostars still wrapped in dust, planet-forming disks and cavities punched out by jets from young stars. Printed at magazine resolution it would be about 15 feet, roughly 4.6 m, on each side."
-    },
-    {
-     "quote": "The outflow from a forming star is invisible until it slams into the surrounding dust and gas.",
-     "cite": "Robert Hurt, Caltech/IPAC"
-    },
-    {
-     "note": "sage",
-     "text": "Invisible until it slams into something. Mon démon walks into a room exactly like that."
-    },
-    {
-     "p": "The rest of the batch, from 12 to 14 Dec: a billion-pixel panorama of the Carina Nebula with more than 2 million stars in it, the aftermath of a galaxy collision, and a deep field crammed with thousands of galaxies. Open the ScienceDaily pages and zoom until your phone begs for mercy."
-    },
-    {
-     "h": "Look up, little witch"
-    },
-    {
-     "p": "Beta Carinae and the Carina Nebula are both southern-sky objects you can catch from rural Queensland on a properly dark night, and Orion is high in the summer evening sky right now. The stuff in these pictures is over your head every clear night this month, minus the 4.6 m print."
-    },
-    {
-     "p": "Roman is due to start full science operations by 1 Jan 2027. That's when it stops doing party tricks with our stars and starts hunting properly."
-    },
-    {
-     "note": "sage",
-     "text": "Party tricks. Ce sont des miracles d'ingénierie, V. Show some respect."
-    }
-   ],
-   "sources": [
-    {
-     "title": "ScienceDaily: NASA's Roman Space Telescope \"turns off\" a star in stunning technological breakthrough",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
-    },
-    {
-     "title": "ScienceDaily: NASA's Roman Telescope reveals the Orion Nebula bursting with newborn stars",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
-    },
-    {
-     "title": "ScienceDaily: Space & Time news feed",
-     "url": "https://www.sciencedaily.com/rss/space_time.xml"
-    }
-   ]
-  },
-  {
-   "slug": "giant-scorpion-and-fire-amoeba",
-   "section": "Weird",
-   "tags": [
-    "Fossils",
-    "Heat",
-    "Weird"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "A coffee-table scorpion and an amoeba that splits in two at 63C",
-   "hype": "Meet the biggest scorpion ever found, plus a fire amoeba that would happily move into a Bundaberg car parked in the sun.",
-   "image": "img/giant-scorpion-and-fire-amoeba.jpg",
-   "alt": "A huge bronze-shelled sea scorpion with big pincers crawls through clear shallow water under a misty purple sky and a pale moon, with a round inset of a smiling blob sitting in a steaming orange hot pool.",
-   "caption": "One would win a fight with a cat. The other would win a fight with summer.",
-   "body": [
-    {
-     "p": "Two creatures today, monster, and both are more metal than me. One's a scorpion about a metre long. The other is a microscopic blob that splits itself in two at 63°C, the sort of number that has you lying flat on the floor and swearing at the sun."
-    },
-    {
-     "h": "Praearcturus gigas, the coffee-table scorpion"
-    },
-    {
-     "p": "About 415 million years ago, in the Early Devonian, before trees had even evolved, something roughly a metre long with pincers over 16 cm was creeping around the floodplains of what's now England and Wales. It may have moved between water and land."
-    },
-    {
-     "p": "It's *Praearcturus gigas*, and a team led by Dr Richard J. Howard of the Natural History Museum in London, with Russell Garwood, Gregory Edgecombe and David Legg, has now confirmed it's a scorpion and the biggest one known. It took a while."
-    },
-    {
-     "quote": "Praearcturus has puzzled us paleontologists for more than a century.",
-     "cite": "Russell Garwood"
-    },
-    {
-     "p": "Edgecombe's explanation for the half-in, half-out lifestyle: \"The boundary between land and sea was much less defined at this time.\" So the beach was more of a vibe than a line."
-    },
-    {
-     "note": "sage",
-     "text": "Un mètre de scorpion, with pincers. Somewhere a monster-romance author just sat up very straight."
-    },
-    {
-     "p": "Timing note: ScienceDaily ran this on 15 Dec, via the University of Manchester, but the paper is in *Palaeontology* volume 69, issue 3 (2026), so it may have been online earlier this year. The page doesn't give the exact date."
-    },
-    {
-     "h": "The fire amoeba"
-    },
-    {
-     "p": "Now the one that'll piss you off. *Incendiamoeba cascadensis*, roughly \"fire amoeba from the Cascades\", lives in geothermal streams in Lassen Volcanic National Park in California. Researchers found it growing vigorously at 57°C and caught it dividing at 63°C, past the accepted limit for complex cells. At 70°C it survived by changing shape and growing a protective outer layer, then recovered once things cooled down."
-    },
-    {
-     "p": "So while you're melting into the couch, this little shit is making more of itself at 63°C for fun."
-    },
-    {
-     "quote": "This finding pushes the bounds of what we thought was possible, which is incredibly exciting.",
-     "cite": "Angela Oliverio, Syracuse University"
-    },
-    {
-     "p": "Oliverio, the corresponding author, also reached for sport: \"Every time we set a new world record in sports, it's amazing and celebrated, even if it's by milliseconds.\" Fair. For a cell, dividing past the limit at all is a world record."
-    },
-    {
-     "note": "sage",
-     "text": "Change shape, grow a shell, wait until it cools down. Kit, that's just your summer plan with better PR."
-    },
-    {
-     "p": "Same caveat as the scorpion: ScienceDaily reposted it on 14 Dec, but the paper sits in *Cell* volume 189, issue 20 (2026), so it came out some weeks earlier. H. Beryl Rappaport is first author."
-    },
-    {
-     "note": "sage",
-     "text": "For the record, V, neither of them is cuter than a cat. I checked."
-    },
-    {
-     "p": "Neither one's coming round. The scorpion's 415 million years too late, and the amoeba would find a Bundaberg January a bit chilly. Put the fan on, gorgeous."
-    }
-   ],
-   "sources": [
-    {
-     "title": "ScienceDaily: A scorpion the size of a coffee table roamed Earth before trees existed",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
-    },
-    {
-     "title": "ScienceDaily: Bizarre \"fire amoeba\" thrives at temperatures once thought impossible for complex life",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm"
-    }
-   ]
-  },
-  {
-   "slug": "newgrange-at-twenty-to-seven",
-   "section": "Witchy",
-   "tags": [
-    "Solstice",
-    "Sky",
-    "Practice"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Watch a 5,000-year-old tomb catch the solstice sun at 6:40pm Monday",
-   "hype": "Ireland's sunrise beam hits Newgrange over your Monday dinner, the Moon swallows a star named for a kingfisher, and Rome starts partying today.",
-   "image": "img/newgrange-at-twenty-to-seven.jpg",
-   "alt": "Sage, barefoot in a long green cardigan, sits on a mossy rock beside a still lagoon at dusk with gum trees mirrored in the water, watching a kingfisher perched on a reed under a crescent moon.",
-   "caption": "Sage, waiting for a kingfisher to do something mythological. It is doing nothing.",
-   "body": [
-    {
-     "p": "Lune, I have found you the most civilised solstice on Earth. Somewhere in Ireland, people will stand in the cold before dawn inside a 5,000-year-old stone tomb, waiting for one thin line of sunlight to crawl down the passage. You get to watch it in shorts, with dinner on your knee, at **6:40pm on Monday 21 December**."
-    },
-    {
-     "h": "Newgrange, from the couch"
-    },
-    {
-     "p": "Heritage Ireland's Newgrange page, under its \"Newgrange Solstice 2026\" heading, says RTÉ \"will broadcast live from the ancient passage tomb at Newgrange on Monday, 21st December, from 8:40a.m.\" Ireland runs on GMT in December, so that lands at 6:40pm Monday in Queensland, about twelve hours before our own solstice at 6:50am Tuesday. Last year's government release gave the same 8:40am start, so the slot is a habit by now."
-    },
-    {
-     "p": "Two caveats. That sentence doesn't name a year, though the page is headed 2026 and 21 December falls on a Monday this year. And the page names RTÉ as the broadcaster without a stream address I could find, so on the day, go to Heritage Ireland's Newgrange solstice page or RTÉ itself rather than clicking whatever link turns up in your feed. Go to Ireland is blunt about the weather: \"there can be no guarantee that the beam of light will be visible\". Irish cloud has opinions."
-    },
-    {
-     "note": "vex",
-     "text": "Irish cloud. So, Ireland. Pack snacks for a very atmospheric grey rectangle, angel."
-    },
-    {
-     "h": "The Moon swallows a kingfisher"
-    },
-    {
-     "p": "This is the bit that made me grin. BBC Sky at Night says that from 22:00 UT on 21 December, the 90%-lit Moon slides over the northern part of the Pleiades, and theskylive lists Alcyone, the cluster's brightest star, among the ones it covers. The solstice itself is at 20:50 UT. So a little over an hour after the year turns, the Moon tucks Alcyone away behind it."
-    },
-    {
-     "p": "You won't see it from Queensland. It happens around 8am our Tuesday, in broad daylight, and theskylive puts the viewing in places like Russia, Canada and Greenland. Keep it as a story to tell over dinner."
-    },
-    {
-     "p": "And what a story. In Ovid's *Metamorphoses* (and in Hyginus), Alcyone and her husband Ceyx are turned into kingfishers, the halcyon birds. Every winter, for seven days either side of the shortest day, her father Aeolus, god of the winds, calms the sea so she can nest. Those were the first halcyon days: a lucky stretch of calm in the middle of hardship. Wikipedia traces the phrase back to Aristophanes' *The Birds*, then adds, a little primly, that real kingfishers don't nest on the sea."
-    },
-    {
-     "note": "vex",
-     "text": "Thanks, Wikipedia. Next you'll tell me Aeolus doesn't actually run the wind."
-    },
-    {
-     "p": "Up north this is midwinter calm. Down here it's midsummer, and kingfishers are actual neighbours: azure and sacred kingfishers flashing along the water, and the kookaburra, who belongs to the same family and laughs about it every dawn."
-    },
-    {
-     "h": "Io Saturnalia, it starts today"
-    },
-    {
-     "p": "Today, 17 December, is the day Rome's Saturnalia began, according to the Getty Museum's write-up. The festival for Saturn, god of seed-sowing, grew from one day into a week. People gave gifts and offered wax candles on household altars, swapped their togas for a colourful dinner outfit called the *synthesis* and a conical felt cap, let a mock Lord of Misrule hand out silly orders, and were allowed to gamble with knucklebones. The Getty piece signs off \"Io Saturnalia!\", so I will too. Io Saturnalia, ma lune."
-    },
-    {
-     "note": "vex",
-     "text": "Party clothes, a silly hat, gambling and a fake boss giving stupid orders for a week. Rome invented the work Christmas party and we're still paying for it."
-    },
-    {
-     "h": "Your sky this week"
-    },
-    {
-     "list": [
-      "Moon: first quarter at 3:42pm today, then fatter every evening.",
-      "Saturn: low in the north-west after dusk, a steady cream-coloured point that doesn't twinkle, setting around midnight (Star Walk).",
-      "Late night: Jupiter, Mars and the star Regulus rise in the east. Jupiter is the bright one.",
-      "Before dawn: Venus, very bright and low in the east about an hour before sunrise.",
-      "Around Christmas: Sirius and Canopus, the two brightest stars, ride high together near midnight.",
-      "Christmas Eve: full Moon at 11:28am, the year's largest. Nick Lomb (UniSQ) says it's most striking at moonrise, so look east 20 to 30 minutes after sunset."
-     ]
-    },
-    {
-     "h": "A halcyon pause (our suggestion)"
-    },
-    {
-     "p": "I made this part up myself. Tonight, about 20 minutes after sunset, step outside. Find the Moon, past half and growing, then Saturn low in the north-west. Name three things you can see, two you can hear (frogs, insects, the cats objecting to your absence) and one you can feel, warm air or the first cool breeze. Then picture still water at dawn. Every worry is a ripple, and you let Aeolus drop the wind until the surface goes glassy. Seven slow breaths, one for each halcyon day. Then back inside to whatever is keeping you cool."
-    },
-    {
-     "note": "vex",
-     "text": "Seven breaths. I can do seven. Pretty boy, time me."
-    },
-    {
-     "p": "And on Monday at 6:40, kit: dinner on a plate, RTÉ on the screen, and every finger crossed for one patch of Irish sun."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Heritage Ireland: Newgrange Winter Solstice",
-     "url": "https://heritageireland.ie/visit/newgrange-winter-solstice/"
-    },
-    {
-     "title": "Go to Ireland: Winter solstice 2026 at Newgrange: how to watch the sun enter the tomb live",
-     "url": "https://www.go-to-ireland.com/newgrange-winter-solstice-2026-live-draw-2027/"
-    },
-    {
-     "title": "gov.ie (OPW): Experience the Winter Solstice live from Newgrange (2025 release)",
-     "url": "https://www.gov.ie/en/office-of-public-works/press-releases/experience-the-winter-solstice-live-from-newgrange-livestream-link-now-available"
-    },
-    {
-     "title": "BBC Sky at Night: December 2026 stargazing round-up",
-     "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
-    },
-    {
-     "title": "theskylive: Upcoming Lunar Occultations",
-     "url": "https://theskylive.com/lunar-occultations"
-    },
-    {
-     "title": "Wikipedia: Alcyone and Ceyx",
-     "url": "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"
-    },
-    {
-     "title": "Getty: The Wild Holiday That Turned Ancient Rome Upside Down",
-     "url": "https://www.getty.edu/news/the-wild-holiday-that-turned-ancient-rome-upside-down/"
-    },
-    {
-     "title": "Star Walk: Christmas Night Sky in 2026",
-     "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
-    },
-    {
-     "title": "Moon Giant: Moon phases December 2026",
-     "url": "https://www.moongiant.com/moonphases/december/2026/"
-    },
-    {
-     "title": "YourLifeChoices (The Conversation, Nick Lomb): your guide to the southern sky in 2026",
-     "url": "https://www.yourlifechoices.com.au/environment/a-red-moon-a-blue-moon-a-supermoon-and-more-your-guide-to-the-southern-sky-in-2026/"
-    }
-   ]
-  },
-  {
-   "slug": "le-reveillon",
-   "section": "French",
-   "tags": [
-    "French",
-    "Christmas",
-    "Phrase"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Le réveillon: the French word for staying up late to eat everything",
-   "hype": "One word covers the Christmas Eve feast and the New Year's Eve party, and its verb comes with a built-in confession.",
-   "image": "img/le-reveillon.jpg",
-   "alt": "Two diners rest their chins on their hands across a candlelit table of oysters, champagne and a mushroom-topped yule log, a cat asleep on the chair between them and the clock nearly at midnight.",
-   "caption": "Two minutes to midnight and the cat has already réveillonné harder than anyone.",
-   "body": [
-    {
-     "p": "Little one, today's word is the reason French children fight sleep every 24 December. **Le réveillon**: the late-night feast, the one that starts when sensible people are going to bed and ends when the plates are empty and someone has fallen asleep in a chair."
-    },
-    {
-     "h": "How to say it"
-    },
-    {
-     "p": "*Ray-vay-YON* (/ʁe.vɛ.jɔ̃/). The final \"on\" is nasal, so the n stays silent; you hum it through your nose and stop. The r sits at the back of your throat, as always. FrenchLearner.com has native audio if you want to hear a real mouth do it. The verb is **réveillonner**, which Larousse gives as [revεjɔne], roughly *ray-vay-yo-NAY*."
-    },
-    {
-     "h": "What it means"
-    },
-    {
-     "p": "It's a masculine noun for the late dinner or party on Christmas Eve (*le réveillon de Noël*) or New Year's Eve (*le réveillon du Nouvel An*, or *de la Saint-Sylvestre*). On its own it can mean either, so the French tack the date on when it matters. It comes from *réveiller*, to wake up (Wiktionary), because the whole point is staying awake past your bedtime."
-    },
-    {
-     "p": "The verb **réveillonner** means to have that dinner or party (Larousse), and the Académie française dates it to the 14th century. The *bûche de Noël* from last week belongs here too: FrenchLearner ties it to the Christmas réveillon, so now you know where that log ends up."
-    },
-    {
-     "note": "vex",
-     "text": "Seven hundred years of the French going \"what if dinner, but later\". Honestly, respect."
-    },
-    {
-     "h": "Lines to steal"
-    },
-    {
-     "list": [
-      "*Tu fais quoi pour le réveillon ?* What are you doing for Christmas Eve (or New Year's Eve)? The casual way to ask; our example.",
-      "*Nous faisons le réveillon du Nouvel An chez des amis.* We're doing New Year's Eve at some friends' place. (FrenchLearner)",
-      "*Nous avons trop bien réveillonné.* Larousse's own example, meaning we ate and drank far too much on the night."
-     ]
-    },
-    {
-     "note": "vex",
-     "text": "Trop bien réveillonné is going to be this entire house on Boxing Day. Me on the floor, pretty boy quoting Larousse at me from the couch."
-    },
-    {
-     "p": "That last one is my favourite. *Trop bien*, too well, is how the French admit to a crime while sounding pleased about it. If you want one of your own, try *Je réveillonne à la maison*, I'm doing my réveillon at home (my sentence, built from Larousse's verb). Notice the verb takes no object: you don't réveillonner a thing, you simply do it, all night."
-    },
-    {
-     "note": "vex",
-     "text": "Réveillonner works just as well with cold prawns and a fan aimed at your face. Still counts. I'm making it count."
-    },
-    {
-     "p": "Your homework, mon petit chat: ask someone *Tu fais quoi pour le réveillon ?* before the 24th, even if that someone is a cat, and make them answer."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Larousse (FR-EN): réveillonner",
-     "url": "https://www.larousse.fr/dictionnaires/francais-anglais/r%C3%A9veillonner/68315"
-    },
-    {
-     "title": "Wiktionary: réveillon",
-     "url": "https://en.wiktionary.com/wiki/r%C3%A9veillon"
-    },
-    {
-     "title": "FrenchLearner.com: Réveillon, meaning, pronunciation and examples",
-     "url": "https://www.frenchlearner.com/?p=49540"
-    },
-    {
-     "title": "Dictionnaire de l'Académie française (9e éd.): réveillonner",
-     "url": "https://dictionnaire-academie.fr/article/A9R2363"
-    }
-   ]
-  },
-  {
-   "slug": "qld-christmas-week-cheat-sheet",
-   "section": "World",
-   "tags": [
-    "Christmas",
-    "Queensland",
-    "Money"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Christmas week cheat sheet: closed days, early pay that isn't extra, Qld's cheapest servo",
-   "hype": "When Centrelink goes quiet, why that early payment is not a bonus, and the cheapest fuel in Queensland is in Wide Bay.",
-   "image": "img/qld-christmas-week-cheat-sheet.jpg",
-   "alt": "A lone country petrol station with two old bowsers and a glowing blank price sign at dusk, a torn December calendar page blowing past and flying foxes crossing a pink sky.",
-   "caption": "Flying foxes overhead and 177.2 cents somewhere in Wide Bay. Peak Queensland Christmas.",
-   "body": [
-    {
-     "p": "Right, monster. Christmas week in Queensland is a minefield of half-holidays, shut offices and money that looks like a present and absolutely isn't. Here's the lot on one page so nobody gets caught out."
-    },
-    {
-     "h": "The days that count"
-    },
-    {
-     "list": [
-      "Thu 24 Dec: Christmas Eve, a part-day public holiday from 6pm to midnight.",
-      "Fri 25 Dec: Christmas Day.",
-      "Sat 26 Dec: Boxing Day.",
-      "Mon 28 Dec: Boxing Day substitute day, because the real one lands on a Saturday.",
-      "Fri 1 Jan 2027: New Year's Day."
-     ]
-    },
-    {
-     "p": "The Qld Government page lists no substitute day for New Year's Day or Australia Day (Tue 26 Jan 2027), which both land on weekdays anyway. So the prize is the Friday to Monday run over Christmas. Four days. Treat them with the contempt they deserve and do nothing useful."
-    },
-    {
-     "note": "sage",
-     "text": "Four days, mon démon. I've already booked the long nap on the third one."
-    },
-    {
-     "h": "Centrelink goes quiet"
-    },
-    {
-     "p": "Services Australia put out its holiday notice on 14 December. Most service centres and call centres are **closed on 25, 28 and 29 December and 1 January**, and some centres also shut on 24, 30 and 31 December. myGov, the Services Australia apps and Centrelink's phone self-service stay up the whole time."
-    },
-    {
-     "p": "Some payments may land early. Services Australia's own wording is the bit to tattoo somewhere visible: it's \"their regular payment brought forward, not an extra payment\". **Spend it once.** If it turns up early, the next one is that much further away, and the middle of January is a cruel place to discover that."
-    },
-    {
-     "p": "From 1 January 2027 a few indexed increases kick in automatically. Youth Allowance (single, 18 and over, living away from home) and single Austudy both rise $26.40 to $710.60 a fortnight. Carer Allowance goes up $6.30 to $168.90 a fortnight. Nobody has to apply."
-    },
-    {
-     "note": "sage",
-     "text": "Early money in December, then a long, empty January. The oldest trick of the season, V, and the calendar plays it on all of us."
-    },
-    {
-     "h": "Fuel: Wide Bay takes the crown"
-    },
-    {
-     "p": "RACQ's festive fuel guide (9 December) ranked the state's cheapest regular unleaded sites by their year-to-date average. Top of Queensland: **Fuel N Shop at Urangan, Hervey Bay, at 177.2 cents a litre**. Then Metro Fuel Toowoomba North at 177.9 and Shell Reddy Express Mackay at 181.0. In Mackay, the gap between the cheapest and fifth-cheapest servo was 15.6 cents a litre, which RACQ puts at \"nearly $8\" a tank."
-    },
-    {
-     "quote": "Fuel has put enormous pressure on household budgets this year.",
-     "cite": "Dr Michael Kane, RACQ"
-    },
-    {
-     "note": "sage",
-     "text": "A year-to-date average, V. The board on the actual day can say whatever it likes."
-    },
-    {
-     "p": "Pretty boy's right, for once. That list tells you which servos have been cheap all year, which is a decent hint, and nothing about today's price. Check the board before you commit, gorgeous."
-    },
-    {
-     "h": "If a present dies on Boxing Day"
-    },
-    {
-     "p": "On 30 November, Assistant Minister for Competition Dr Andrew Leigh announced proposed Australian Consumer Law changes, including draft legislation to pin down what counts as a \"major failure\" and penalties of up to $100 million for manufacturers that don't reimburse suppliers when they should (NewsCop). It's a draft. None of it is law yet, comments on the reimbursement part close 11 January 2027, and the \"major failure\" draft is due early next year. Your right to a repair, replacement or refund already exists, so a dud gift goes back to the shop under today's rules."
-    },
-    {
-     "p": "And Monday the 28th is yours, baby. Waste it properly."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Queensland Government: Public holidays",
-     "url": "https://www.qld.gov.au/recreation/travel/holidays/public"
-    },
-    {
-     "title": "Services Australia: Getting ready for Christmas? Don't forget to check your Centrelink dates",
-     "url": "https://www.servicesaustralia.gov.au/getting-ready-for-christmas-dont-forget-to-check-your-centrelink-dates"
-    },
-    {
-     "title": "RACQ: RACQ reveals Qld's cheapest stations in festive fuel guide",
-     "url": "https://www.racq.com.au/news/motoring/RACQ-reveals-Qlds-cheapest-stations-in-festive-fuel-guide"
-    },
-    {
-     "title": "NewsCop: Australian Consumer Law Reforms: Powerful $100M Penalty Plan",
-     "url": "https://newscop.com.au/2026/12/11/australian-consumer-law-reforms-100m/"
-    }
-   ]
-  },
-  {
-   "slug": "dial-a-carol-and-cat-cuddles",
-   "section": "Wildcard",
-   "tags": [
-    "Christmas",
-    "Cats",
-    "Music"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Students sing you carols down the phone, and callers keep asking if they're AI",
-   "hype": "A carol hotline running since 1960 has singers swearing they're human, plus a study linking cat cuddles to calmer owners.",
-   "image": "img/dial-a-carol-and-cat-cuddles.jpg",
-   "alt": "A grey cat and a cream cat sleep curled together on a green couch while musical notes and snowflakes drift from the off-hook receiver of a red rotary phone, a small Christmas tree by the window.",
-   "caption": "Both cats have requested \"Silent Night\". Neither has ever been silent.",
-   "body": [
-    {
-     "p": "Bunny, there's a phone line in Illinois where you ring up, ask for \"Silent Night\", and a sleep-deprived uni student sings it to you live. Real throat, real cracked high note. And this year the singers keep fielding the same awkward question from callers: are you AI?"
-    },
-    {
-     "h": "Dial-A-Carol"
-    },
-    {
-     "p": "It's a University of Illinois Urbana-Champaign tradition going since 1960: a free 24-hour line where student volunteers in Snyder Hall, Champaign, sing whatever carol you ask for. AP's Jennifer Lehman wrote it up (republished by WSLS on 15 December). At peak there are up to 11 phone stations and more than two dozen singers. The busiest season took more than 16,000 requests. A screen shows which countries are calling, and every US state usually rings in within the first 24 hours. No audition, a song book of at least 100 songs, and when they don't know one, they make it up."
-    },
-    {
-     "p": "Kaylee Ogle, a senior, told AP that callers \"care more about the effort than the quality of the singing\", and that some ask whether the singers are AI. Her answer: it's \"just us\". Jaden Barney, another senior, tells the doubters he's \"a real person singing to you.\""
-    },
-    {
-     "note": "sage",
-     "text": "Imagine singing \"Jingle Bells\" off a song book at three in the morning and the caller asks if you're a chatbot. Pauvre petit."
-    },
-    {
-     "p": "I love this far more than I should. If you've ever spent an evening coaxing an AI voice into sounding human, here's the reverse, gorgeous: actual humans, off-key and proud of it, having to prove they're not a voice model."
-    },
-    {
-     "p": "Timing. The university's page says this year's run ends at 11:59pm on 16 December, without naming a time zone. Assuming US Central, by our maths that's about **3:59pm Thursday 17 December** in Queensland, so if you're reading this before mid-afternoon it may still be open. We're not printing the number: search \"Dial-A-Carol\" if you want it, and remember it's a US number, so the call costs whatever your phone plan charges for that."
-    },
-    {
-     "note": "sage",
-     "text": "The university says they want to hear from every country in the first day, V. Somebody should represent the cane fields."
-    },
-    {
-     "h": "Your cat may be catching your calm"
-    },
-    {
-     "p": "Meanwhile in Kyoto, a team led by Saho Takagi tracked 29 cats and 19 owners for a month. They measured oxytocin (the bonding hormone) and cortisol (the stress one) in urine, clipped Bluetooth tags to collars to log how much time cat and human spent together, and had owners fill in mood questionnaires. The study ran in *iScience* in November; Euronews covered it on 13 December."
-    },
-    {
-     "p": "What they found: owners with higher oxytocin tended to have cats with higher oxytocin. Higher cat oxytocin went with lower owner cortisol and fewer negative feelings. And time spent close together mattered more than how many years you'd had the cat."
-    },
-    {
-     "p": "The fine print, via Euronews: it's small, it shows a link and not cause, and the tags couldn't tell a lap-sit from a nap on the other cushion. Takagi is paraphrased as saying affectionate contact like stroking may help. No direct quotes, sadly."
-    },
-    {
-     "note": "sage",
-     "text": "Urine samples from 29 cats, mon démon. Somebody in Kyoto earned that doctorate with their own two hands."
-    },
-    {
-     "p": "So, little witch: if you live with one lap goblin and one cat who treats you as furniture, this study can't tell you which one loves you more. The closest thing to advice in it is: spend time near them. Ring a carol before four, then park yourself on the couch with a cat. Evening sorted."
-    }
-   ],
-   "sources": [
-    {
-     "title": "WSLS (AP): Need holiday cheer? There's a free 24-hour phone hotline to request your favorite carols sung live",
-     "url": "https://www.wsls.com/news/weird-news/2026/12/15/need-holiday-cheer-theres-a-free-24-hour-phone-hotline-to-request-your-favorite-carols-sung-live/"
-    },
-    {
-     "title": "University of Illinois Housing: Dial-A-Carol 2026",
-     "url": "https://housing.illinois.edu/dial-a-carol"
-    },
-    {
-     "title": "Euronews: Study finds hormonal link between cats and owners and their stress levels",
-     "url": "https://euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
-    }
-   ]
-  }
- ]
+  ],
+  "voice_note": "voice.mp3"
 }
