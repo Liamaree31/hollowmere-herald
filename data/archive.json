@@ -1,5 +1,374 @@
 [
  {
+  "date": "2026-12-18",
+  "slug": "character-ai-sold",
+  "title": "Character.AI went to the cheaper bidder, and the deal closes around New Year's Eve",
+  "hype": "A judge turned down US$40 million and took US$24.7 million instead. Here's what moves, what gets deleted, and why exports should start today.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Companions",
+   "Character.AI"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/character-ai-sold/",
+  "sources": [
+   {
+    "title": "Finimize: Character.AI's bankruptcy sale got the judge's OK",
+    "url": "https://finimize.com/content/characterais-bankruptcy-sale-got-the-judges-ok"
+   },
+   {
+    "title": "aiunderstanding.org: Character.AI's app and chatbot business sold to Smirks and Pangs for US$24.7 million",
+    "url": "https://aiunderstanding.org/news/character-ai-s-app-and-chatbot-business-sold-to-smirks-and-pangs-for-24-7-million"
+   },
+   {
+    "title": "The Next Web: Character.AI sale, the attorneys general and the privacy ombudsman",
+    "url": "https://thenextweb.com/news/character-ai-sale-attorneys-general-privacy-ombudsman"
+   },
+   {
+    "title": "Virtual Addiction: Character.AI lawsuit update, December 2026",
+    "url": "https://virtual-addiction.com/lawsuits/character-ai-lawsuit-update-december-2026/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "make-songs-pictures-dubs",
+  "title": "One-cent pictures, songs you can rewrite by chatting, and dubs that actually sing",
+  "hype": "Meta's Muse Image 2 is a cent a picture on OpenRouter, Google's Lyria 4 plans your song before it writes it, and ElevenLabs taught dubbing to sing.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Image",
+   "Music",
+   "Voice"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/make-songs-pictures-dubs/",
+  "sources": [
+   {
+    "title": "OpenRouter: Meta Muse Image 2",
+    "url": "https://openrouter.ai/meta/muse-image-2"
+   },
+   {
+    "title": "The Decoder: Meta launches Muse Video 2 and Muse Image 2 AI models",
+    "url": "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/"
+   },
+   {
+    "title": "AlphaSignal: Meta's Muse Image 2 hits Arena's top ten at just one cent",
+    "url": "https://alphasignal.ai/news/meta-s-muse-image-2-hits-arena-s-top-ten-at-just-one-cent"
+   },
+   {
+    "title": "Google: Introducing Lyria 4",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/"
+   },
+   {
+    "title": "9to5Google: Lyria 4 music model",
+    "url": "https://9to5google.com/2026/12/15/lyria-4-music/"
+   },
+   {
+    "title": "The Inference: ElevenLabs ships a dubbing model that sings in the performer's voice across 90-plus languages",
+    "url": "https://theinference.org/article/elevenlabs-ships-a-dubbing-model-that-sings-in-the-performer-s-voice-across-90-plus-languages"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "ram-prices-sliding",
+  "title": "Wholesale RAM prices are finally sliding. Your local shop hasn't noticed",
+  "hype": "DDR5 spot prices dropped 5.28% in a week and SSD chips are tumbling too. Shelf prices are still a mugging, and Micron reports at breakfast.",
+  "section": "Hardware",
+  "tags": [
+   "Hardware",
+   "RAM",
+   "Prices"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/ram-prices-sliding/",
+  "sources": [
+   {
+    "title": "TrendForce: Memory spot price update, DDR5 prices fall 5.28%, NAND price declines expected to moderate",
+    "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+   },
+   {
+    "title": "TrendForce: 512Gb TLC NAND wafer spot prices tumble 20.46% amid inventory sell-offs",
+    "url": "https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs/"
+   },
+   {
+    "title": "Notebookcheck: DDR5 chip prices fall for five weeks in a row, but don't get your hopes up",
+    "url": "https://notebookcheck.net/DDR5-chip-prices-fall-for-five-weeks-in-a-row-but-don-t-get-your-hopes-up.1473946.0.html"
+   },
+   {
+    "title": "PC Games Hardware: DDR5 prices December 2026, RAM barometer",
+    "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+   },
+   {
+    "title": "Blockwest: Memory shortage tracker, DRAM and NAND prices, Micron and SanDisk, December 2026",
+    "url": "https://blockwest.co/research/memory-shortage-tracker-dram-nand-prices-micron-sandisk-december-2026/"
+   },
+   {
+    "title": "explainx.ai: DRAM and NAND memory prices cooling, claimed vs verified",
+    "url": "https://explainx.ai/blog/dram-nand-memory-prices-cooling-trendforce-spot-contract-bloomberg-claimed-vs-verified-december-2026"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "robot-pets-not-yet",
+  "title": "Brio the robot dog gets eight personalities and a forget button, but still no price",
+  "hype": "The wheel-footed robot dog finally rolled on stage and promised to wipe its memory on command. Plus OpenAI's rumoured doughnut sprouts a camera.",
+  "section": "Robotics",
+  "tags": [
+   "Robots",
+   "Desk buddy",
+   "Rumours"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/robot-pets-not-yet/",
+  "sources": [
+   {
+    "title": "CnEVPost: Seres robotics brand AIROB unveils Brio",
+    "url": "https://cnevpost.com/2026/12/17/seres-robotics-brand-airob-unveils-brio/"
+   },
+   {
+    "title": "Greenshift: Seres Brio photo gallery",
+    "url": "https://greenshift.earth/electric-vehicles/seres/photo-gallery-747237"
+   },
+   {
+    "title": "Digital Trends: OpenAI AI doughnut hardware specs leak",
+    "url": "https://digitaltrends.com/computing/openai-ai-doughnut-hardware-specs-leak"
+   },
+   {
+    "title": "TNW: OpenAI doughnut smart speaker, Jony Ive, US$300, 2027",
+    "url": "https://thenextweb.com/news/openai-doughnut-smart-speaker-jony-ive-300-2027"
+   },
+   {
+    "title": "Digital Trends: OpenAI's first gadget sounds like a tiny robot for your home",
+    "url": "https://www.digitaltrends.com/home-theater/openais-first-gadget-sounds-like-a-tiny-robot-for-your-home/"
+   },
+   {
+    "title": "Physical AI Lab: 1X NEO price, preorder and delivery status",
+    "url": "https://physicalailab.io/en/1x-neo-price-preorder-delivery-status/"
+   },
+   {
+    "title": "Humanoids Daily: 1X NEO for developers in December, Runtime 2026",
+    "url": "https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "hue-backups-fluxcam",
+  "title": "Hue backups arrive early 2027, but only the Bridge Pro can restore them",
+  "hype": "Any Hue bridge can save a backup. Only one can bring it back. Plus a battery-free camera that knows the door's open but can't tell who you are.",
+  "section": "Robotics",
+  "tags": [
+   "Smart home",
+   "Hue",
+   "Privacy"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/hue-backups-fluxcam/",
+  "sources": [
+   {
+    "title": "Hueblog: Backup feature for Philips Hue arrives in early 2027",
+    "url": "https://hueblog.com/2026/12/15/backup-feature-for-philips-hue-arrives-in-early-2027/"
+   },
+   {
+    "title": "Notebookcheck: Philips Hue Bridge Pro finally gets backup feature in early 2027, but with limitations",
+    "url": "https://notebookcheck.net/Philips-Hue-Bridge-Pro-finally-gets-backup-feature-in-early-2027-but-with-limitations.1479804.0.html"
+   },
+   {
+    "title": "Hueblog: home page (16 December headlines)",
+    "url": "https://hueblog.com/"
+   },
+   {
+    "title": "Columbia Engineering: Privacy-preserving camera collects only the little information necessary",
+    "url": "https://www.engineering.columbia.edu/about/news/privacy-preserving-camera-collects-little-information-necessary"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "pristine-galaxy",
+  "title": "Astronomers found a galaxy so clean it's practically still in the Big Bang wrapping",
+  "hype": "Fewer than 10,000 stars, almost no carbon, and an Aussie-built instrument caught it by accident. Meet UMP-DLA-1.",
+  "section": "Weird",
+  "tags": [
+   "Space",
+   "Galaxies",
+   "Australia"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/pristine-galaxy/",
+  "sources": [
+   {
+    "title": "ScienceDaily: the most chemically pristine galaxy yet found",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+   },
+   {
+    "title": "Scimex: Australian-built instrument helps find pristine galaxy",
+    "url": "https://www.scimex.org/?a=1278824"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "bmj-christmas-issue",
+  "title": "The Home Alone burglars were concussed, Santa can't do stats, and drummers are fine",
+  "hype": "The BMJ's Christmas issue is out. A Sydney co-led team ran FIFA concussion checks on Harry and Marv, and the wet bandits should have been subbed off.",
+  "section": "Wildcard",
+  "tags": [
+   "Science",
+   "Christmas",
+   "Silly"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/bmj-christmas-issue/",
+  "sources": [
+   {
+    "title": "Scimex: Home Alone bandits likely so concussed they didn't have a merry Christmas",
+    "url": "https://www.scimex.org/newsfeed/home-alone-bandits-likely-so-concussed-they-didnt-have-a-merry-christmas-ya-filthy-animal"
+   },
+   {
+    "title": "Scimex: Santa's naughty list and the statistics of behaviour",
+    "url": "https://www.scimex.org/?a=1279564"
+   },
+   {
+    "title": "BMJ Group: Vocalists, not drummers, face highest risk of death in heavy metal bands",
+    "url": "https://bmjgroup.com/vocalists-not-drummers-face-highest-risk-of-death-in-heavy-metal-bands/"
+   },
+   {
+    "title": "Louder: British Medical Journal explores heavy metal drummer deaths and Spinal Tap",
+    "url": "https://www.loudersound.com/news/british-medical-journal-explores-heavy-metal-drummers-death-spinal-tap-2026"
+   },
+   {
+    "title": "Brightsurf: Ice lollies after anaesthesia not linked to faster recovery time",
+    "url": "https://www.brightsurf.com/news/LVDOPV3L/ice-lollies-after-anaesthesia-not-linked-to-faster-recovery-time.html"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "christmas-eve-supermoon",
+  "title": "The Christmas Eve moon is the closest since 2018, and the sea comes up to meet it",
+  "hype": "The nearest full moon in almost nine years rises on Christmas Eve. Next morning, Burnett Heads gets its highest tide of 2026.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "Moon",
+   "Christmas"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/christmas-eve-supermoon/",
+  "sources": [
+   {
+    "title": "Star Walk: Full Moon in December 2026, the Christmas Eve supermoon",
+    "url": "https://starwalk.space/en/news/full-moon-december-cold-moon"
+   },
+   {
+    "title": "BBC Sky at Night: Will the Christmas Eve supermoon really be enormous and bright?",
+    "url": "https://www.skyatnightmagazine.com/news/will-the-christmas-eve-supermoon-really-be-enormous-and-bright"
+   },
+   {
+    "title": "NASA: What's Up, December 2026 skywatching tips",
+    "url": "https://science.nasa.gov/solar-system/skywatching/whats-up-december-2026-skywatching-tips-from-nasa/"
+   },
+   {
+    "title": "Maritime Safety Queensland: Highest tides 2026 (PDF)",
+    "url": "https://www.msq.qld.gov.au/_/media/tmronline/msqinternet/msqfiles/home/tides/king-tides/highest-tides-2026.pdf"
+   },
+   {
+    "title": "Maritime Safety Queensland: King tides",
+    "url": "https://www.msq.qld.gov.au/Tides/King-tides"
+   },
+   {
+    "title": "Mental Floss: How talking animals became a Christmas legend",
+    "url": "https://www.mentalfloss.com/holidays/christmas/how-talking-animals-became-christmas-legend"
+   },
+   {
+    "title": "Sky Tonight: Moon and Jupiter close approach, 27 December 2026",
+    "url": "https://sky-tonight.com/object/close-approach/Jupiter-Moon-2026-12-27"
+   },
+   {
+    "title": "Star Walk: Stargazing in December, the Christmas sky",
+    "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "laura-word-of-the-year",
+  "title": "Le Robert's word of 2026 is « l'aura », and « prompter » made the top three",
+  "hype": "France spent the year having charisma duels without touching, and the dictionary noticed. Plus a brand new verb for talking to a chatbot.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Words",
+   "Slang"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/laura-word-of-the-year/",
+  "sources": [
+   {
+    "title": "DH (Belga): Aura, prompter et cagnard dans les 10 mots de 2026 selon Le Robert",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/12/15/aura-prompter-et-cagnard-dans-les-10-mots-de-2026-selon-le-robert-MFULKZFUM5EGTK4O6BER45BDXE/"
+   },
+   {
+    "title": "Ouest-France: Aura est le mot de l'année 2026 selon le dictionnaire Le Robert",
+    "url": "https://www.ouest-france.fr/culture/aura-est-le-mot-de-lannee-2026-selon-le-dictionnaire-le-robert-decouvrez-le-top-10-e562d1e2-f718-11f1-b219-3f5f3696a494"
+   },
+   {
+    "title": "Planet.fr: Les dix mots qui résument 2026 selon le dictionnaire Le Robert",
+    "url": "https://www.planet.fr/les-dix-mots-qui-resument-2026-selon-le-dictionnaire-le-robert.3000898.817021.html"
+   },
+   {
+    "title": "BnF: L'origine de l'expression « la trêve des confiseurs »",
+    "url": "https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs"
+   },
+   {
+    "title": "Expressio: Trêve des confiseurs",
+    "url": "https://www.expressio.fr/expressions/treve-des-confiseurs"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "woolworths-online-offline",
+  "title": "Woolies online is off until 2027, and someone priced an AI scam blitz at A$7,500",
+  "hype": "Woolworths has gone to court over the stolen data, and a security firm modelled how cheaply AI could scam 10 million people with it. Here's how to make that money wasted.",
+  "section": "World",
+  "tags": [
+   "Scams",
+   "Australia",
+   "Shopping"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-18/woolworths-online-offline/",
+  "sources": [
+   {
+    "title": "ABC News: Inside a scam monetising the Woolworths hack",
+    "url": "https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046"
+   },
+   {
+    "title": "Starts at 60 (AAP): Woolworths goes to court after claims data up for sale",
+    "url": "https://startsat60.com/media/news/woolworths-goes-to-court-after-claims-data-up-for-sale"
+   },
+   {
+    "title": "Information Age: Woolies offline until 2027 as hack fallout continues",
+    "url": "https://ia.acs.org.au/article/2026/woolies-offline-until-2027-as-hack-fallout-continues.html"
+   },
+   {
+    "title": "Yahoo News: Aussie giant's blow as Woolies stays offline",
+    "url": "https://au.news.yahoo.com/aussie-giant-20m-blow-woolies-232401517.html"
+   },
+   {
+    "title": "Woolworths: Scam alert",
+    "url": "https://www.woolworths.com.au/shop/help/scam-alert"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "slug": "buddy-hatches-again",
   "title": "The terminal pet they swore was dead just hatched again in Claude Code",
