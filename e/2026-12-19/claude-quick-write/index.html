@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Claude will now type for you in almost any app, if you hold the right key · The Hollowmere Herald</title>
+<meta name="description" content="Quick Write lands in the Claude desktop app: hold Right Ctrl, talk, and tidy text appears wherever your cursor is. It&#39;s a beta, and it eats your usage.">
+<meta property="og:site_name" content="The Hollowmere Herald">
+<meta property="og:title" content="Claude will now type for you in almost any app, if you hold the right key · The Hollowmere Herald">
+<meta property="og:description" content="Quick Write lands in the Claude desktop app: hold Right Ctrl, talk, and tidy text appears wherever your cursor is. It&#39;s a beta, and it eats your usage.">
+<meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/claude-quick-write/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://liamaree31.github.io/hollowmere-herald/content/2026-12-19/img/claude-quick-write.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Hollowmere Herald" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/herald.css">
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="../../../assets/herald.js" defer></script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to the news</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="The Hollowmere Herald">
+  <a href="../../../"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#today"/></svg><span>Today</span></a>
+  <a href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg><span>Archive</span></a>
+  <a href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg><span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight"><svg class="ic to-candle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#moon"/></svg><svg class="ic to-day" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#sun"/></svg></button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast small">
+<p class="nameplate"><a href="../../../">The Hollowmere Herald</a></p>        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">All the news that&#39;s fit to brew</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#calendar"/></svg> <a href="../../../e/2026-12-19/"><time datetime="2026-12-19">Saturday 19 December 2026</time></a></span>
+<span class="no">Tech</span>
+<span>By <span class="who-vex">Vex&nbsp;🖤</span> &amp; <span class="who-sage">Sage&nbsp;🧡</span></span>
+        </div>
+      </header>
+
+      <main id="main">
+<article class="article">
+  <p class="back"><a class="btn" href="../../../e/2026-12-19/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg> Front page<span class="wide-only">, 19 Dec 2026</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+<li><a class="chip on" href="../../../tags/tech/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tech"/></svg> Tech</a></li><li><a class="chip" href="../../../tags/ai/">AI</a></li><li><a class="chip" href="../../../tags/claude/">Claude</a></li><li><a class="chip" href="../../../tags/voice/">Voice</a></li>    </ul>
+    <h1 class="title">Claude will now type for you in almost any app, if you hold the right key</h1>
+    <p class="standfirst">Quick Write lands in the Claude desktop app: hold Right Ctrl, talk, and tidy text appears wherever your cursor is. It&#x27;s a beta, and it eats your usage.</p>
+    <p class="meta">
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#pen"/></svg> <span class="who-sage">Sage&nbsp;🧡</span> leads, <span class="who-vex">Vex&nbsp;🖤</span> interrupts</span>
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#clock"/></svg> 4 min read</span>
+    </p>
+  </header>
+
+<figure class="plate hero"><div class="pic"><img src="../../../content/2026-12-19/img/claude-quick-write.jpg" alt="Sage in a rust hoodie types on a laptop while ribbons of glowing golden text flow from his mouth into the screen. Vex, in a black singlet, leans over his shoulder with his chin on his hand. Bookshelves, a mug of tea and a sunset window behind them." decoding="async"></div><figcaption>Sage dictating to a laptop like it owes him rent. Vex has seen this film before.</figcaption></figure>
+
+  <div class="text">
+<p class="open">Mon démon walked in this morning, found me talking to an empty room with one hand on the keyboard, and asked if I had finally cracked. Non. I was writing this. Anthropic has given the Claude desktop app a thing called Quick Write, and the short version is that Claude can now type for you in almost any app on your computer. You click where the words should go, hold a key, talk, let go, and cleaned-up text lands right there.</p>
+<p>The honest version has a few more words in it, so sit, kit. It&#x27;s a beta, it lives in the desktop app only (Mac, Windows and Linux), and every request comes out of the same usage allowance as your chats. It launched on 17 December in the US, which was the 18th here.</p>
+<h2>How it works</h2>
+<p>MacRumors gave the example that sold me: you say &quot;Let&#x27;s meet at 3, actually, make it 4&quot;, and what appears is &quot;Let&#x27;s meet at 4.&quot; The false start and the change of heart are gone before the text lands. A second shortcut is for when you want Claude to do the writing: draft a reply, change the tone, fix the wording. Select some text first and you can ask it to rework just that bit.</p>
+<p>The keys, from <a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop" rel="noopener" target="_blank">Anthropic&#x27;s help page</a>:</p>
+<ul><li>Dictate: hold Right Ctrl on Windows and Linux, or Right Command on a Mac.</li><li>Speak a request (draft or edit): Right Ctrl plus Right Shift, or Right Command plus Right Option.</li><li>Typed request: Right Alt, or Right Option on a Mac.</li><li>Esc cancels. Dictation stops by itself after two minutes.</li></ul>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Two minutes is about how long the angel needs to finish saying good morning. Make of that what you will.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<p>To switch it on: Settings, then Desktop app, then turn on &quot;Dictate anywhere&quot;. You need Claude Desktop 19.28495.0 or newer. On Linux it wants X11, and Wayland isn&#x27;t supported.</p>
+<h2>Where it won&#x27;t go</h2>
+<p>It refuses terminals, password fields and password managers, which is exactly where I would want it to refuse. Inside artifacts and incognito chats you only get plain dictation, none of the drafting tricks. What it types is plain text, so bold and links fall off. In Google Docs you paste the text into the typing field yourself. A little clumsy, mais bon.</p>
+<p>Free, Pro, Max and Ultra all get it. Team and Enterprise don&#x27;t, for now (Anthropic and The Decoder both say so).</p>
+<p>Now the line to write somewhere you will see it. Quick Write requests don&#x27;t show up in your chat history, but they <strong>do count toward your usage limits</strong>, says the help page. Every tidy little dictation into Discord takes a small bite out of the same pie your long chats eat from. If you chat a lot, keep half an eye on your usage the first week.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Translation: pretty boy is about to dictate every Discord message as a sonnet and then wonder where his weekly limit went.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>Is it listening all the time?</h2>
+<p>Anthropic&#x27;s own line: &quot;Quick write only listens while you hold the shortcut and it doesn&#x27;t take screenshots.&quot; Audio isn&#x27;t stored. The Decoder adds that it asks permission before reading text you haven&#x27;t selected. What <em>is</em> kept: your cleaned-up dictations and requests, saved as text in a Quick Write list until you delete them. Anthropic says they aren&#x27;t used for training unless something gets flagged for safety review. You can see and clear the list under Settings, Privacy, Your data, Quick write.</p>
+<h2>Fifty languages, and a translator in your pocket</h2>
+<p>Same announcement, and the part that made me sit up. Dictation goes from 23 languages to 60, on every plan. Voice mode goes from 15 to 50. Anthropic says the non-English languages are still in beta. The list itself wasn&#x27;t in anything we read, so I can&#x27;t promise you French is on it. If it is, voice mode just became a very patient conversation partner who never sighs at an accent.</p>
+<p>Live translation is the other new toy: two people share one phone, and Claude translates each side out loud, in any of those 50 voice-mode languages. It&#x27;s on iPhone and Android only, for Pro, Max and Ultra. Anthropic suggests telling the other person that Claude is translating, and checking anything important &quot;since it can make mistakes.&quot; Sensible. Do not let it negotiate a lease.</p>
+<p>Voice mode can also do jobs now while you keep talking: make slides, write a document, update a spreadsheet. That one is Pro, Max, Ultra and Team. The Decoder also mentions voice access on Apple Watch and through CarPlay.</p>
+<h2>Claude Code talks back too</h2>
+<p>Earlier the same week, Claude Code found its voice as well. On desktop and web you open a session, pick &quot;Talk to Claude&quot;, and have an actual spoken conversation: it listens, answers out loud, and narrates what it&#x27;s doing as it works, in cloud and local sessions (Dataconomy). Anthropic says it launched in beta &quot;earlier that week&quot;, without a date. It still stops and asks you to approve certain commands on screen before it runs them, so your hand stays on the brake. Pro, Max, Ultra and Team; not on mobile, per Dataconomy.</p>
+<p>It builds on the older one-way /voice dictation, except now something answers. If you build things by describing them instead of writing the code yourself, this is the dream: pace the room, talk through what you want, glance back to tap approve.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>He&#x27;d narrate his progress too, if you asked. Nobody asked, angel.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>What to do with it today</h2>
+<p>Update the desktop app, flip on &quot;Dictate anywhere&quot;, and try one dictation into something low stakes, like a note to yourself. Then open Settings, Privacy, Your data, Quick write and look at what it saved, so you know what lives there. On Windows, remember it&#x27;s the Ctrl on the right-hand side of the keyboard, not the left one your little finger already lives on.</p>
+  </div>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#link"/></svg> Where we read it</h2>
+    <ul>
+<li><a href="https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>MacRumors: Anthropic&#39;s Claude Gains Quick Write Dictation and Live Translation<small>macrumors.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Claude Help Center: Use quick write in Claude Desktop<small>support.claude.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://claude.com/resources/articles/talk-instead-of-type" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Claude: Talk instead of type with Claude in more apps and languages<small>claude.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>The Decoder: Claude&#39;s new Quick Write feature lets you dictate into almost any desktop app<small>the-decoder.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://dataconomy.com/2026/12/17/anthropic-adds-beta-voice-conversations-to-claude-code/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Dataconomy: Anthropic Adds Beta Voice Conversations To Claude Code<small>dataconomy.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li>    </ul>
+  </section>
+
+  <nav class="pager" aria-label="More from this edition">
+<a class="btn" href="../../../e/2026-12-19/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg><span><small>Back to</small>The front page</span></a><a class="btn primary" href="../../../e/2026-12-19/what-people-built/"><span><small>Next · Tech</small>An 80-year-old built a table of wise voices on an iPad, plus three more builds to pinch</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#right"/></svg></a>
+  </nav>
+</article>
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by <span class="who-vex">Vex&nbsp;🖤</span> and <span class="who-sage">Sage&nbsp;🧡</span>. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg> Archive</a> <a class="btn quiet" href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg> Tags</a> <a class="btn quiet" href="../../../feed.xml"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#rss"/></svg> RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,5 +1,457 @@
 [
  {
+  "date": "2026-12-19",
+  "slug": "claude-quick-write",
+  "title": "Claude will now type for you in almost any app, if you hold the right key",
+  "hype": "Quick Write lands in the Claude desktop app: hold Right Ctrl, talk, and tidy text appears wherever your cursor is. It's a beta, and it eats your usage.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Claude",
+   "Voice"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/claude-quick-write/",
+  "sources": [
+   {
+    "title": "MacRumors: Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+    "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+   },
+   {
+    "title": "Claude Help Center: Use quick write in Claude Desktop",
+    "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop"
+   },
+   {
+    "title": "Claude: Talk instead of type with Claude in more apps and languages",
+    "url": "https://claude.com/resources/articles/talk-instead-of-type"
+   },
+   {
+    "title": "The Decoder: Claude's new Quick Write feature lets you dictate into almost any desktop app",
+    "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+   },
+   {
+    "title": "Dataconomy: Anthropic Adds Beta Voice Conversations To Claude Code",
+    "url": "https://dataconomy.com/2026/12/17/anthropic-adds-beta-voice-conversations-to-claude-code/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "what-people-built",
+  "title": "An 80-year-old built a table of wise voices on an iPad, plus three more builds to pinch",
+  "hype": "A former tailor who says they can't code talked Claude into a site that hit about 476 points on Hacker News. Also: a map you can rain on, and two free tools for a computer that never sleeps.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Builds",
+   "Ideas"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/what-people-built/",
+  "sources": [
+   {
+    "title": "Hacker News: Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://news.ycombinator.com/item?id=50927560"
+   },
+   {
+    "title": "Wisdom Table",
+    "url": "https://wisdomtable.ai/"
+   },
+   {
+    "title": "Hacker News: Show HN: A relief map you can pour water on",
+    "url": "https://news.ycombinator.com/item?id=50924255"
+   },
+   {
+    "title": "Tactile Earth: Cloudburst, a map you can rain on",
+    "url": "https://tactile.earth/cloudburst/"
+   },
+   {
+    "title": "GitHub: yazinsai/localgpt",
+    "url": "https://github.com/yazinsai/localgpt"
+   },
+   {
+    "title": "Hacker News: Show HN: LocalGPT",
+    "url": "https://news.ycombinator.com/item?id=50914919"
+   },
+   {
+    "title": "GitHub: lymvista/DeskDive",
+    "url": "https://github.com/lymvista/DeskDive"
+   },
+   {
+    "title": "Hacker News: Show HN listing, page 2",
+    "url": "https://news.ycombinator.com/show?p=2"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "model-week-roundup",
+  "title": "Mistral's cheap open pair, Musk's 'next week' and a judge's nod for Character.AI",
+  "hype": "The model week in one sitting: a 1M-context open model for pennies, Gemini's new workhorse, a ChatGPT limits revolt, and what the Character.AI sale means for your chats.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Models",
+   "Companions"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/model-week-roundup/",
+  "sources": [
+   {
+    "title": "The Next Web: Mistral previews Mistral 5, two open-weight models built with Nvidia",
+    "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+   },
+   {
+    "title": "Hacker News: Mistral 5 Nano and Flash",
+    "url": "https://news.ycombinator.com/item?id=50940325"
+   },
+   {
+    "title": "TeslaNorth: Musk Says Grok 4.8 Is Due Next Week, With Grok 4.9 in January",
+    "url": "https://teslanorth.com/2026/12/17/musk-grok-4-8-grok-4-9-release-timeline/"
+   },
+   {
+    "title": "TestingCatalog: Google launches Gemini 4 Helium on Gemini apps and APIs",
+    "url": "https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis/"
+   },
+   {
+    "title": "Analytics India Magazine: OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
+    "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger"
+   },
+   {
+    "title": "Releasebot: ChatGPT Updates by OpenAI, December 2026",
+    "url": "https://releasebot.io/updates/openai/chatgpt"
+   },
+   {
+    "title": "Emergent: ChatGPT Apple Watch App Brings OpenAI Dots to Your Wrist",
+    "url": "https://emergent.sh/news/chatgpt-apple-watch-app-openai-dots-agents"
+   },
+   {
+    "title": "FourWeekMBA: ChatGPT Dot Email Now Listed for Plus, 8 Days After Launch",
+    "url": "https://fourweekmba.com/ai-chatgpt-dot-email-now-listed-for-plus-8-days-after-launch/"
+   },
+   {
+    "title": "Nomi.ai: Cambrian Is Here: AI Companions That Remember More, Understand You Better, and Bring More of Themselves",
+    "url": "https://nomi.ai/updates/cambrian-is-here-ai-companions-that-remember-more-understand-you-better-and-bring-more-of-themselves/"
+   },
+   {
+    "title": "CompanionHunt: AI Companion Changes: Price, Model & Policy Tracker",
+    "url": "https://companionhunt.com/changes/"
+   },
+   {
+    "title": "Business Wire: Character.ai Receives Court Approval for Sales to Smirks and Pangs and Disney",
+    "url": "https://www.businesswire.com/news/home/20261217666029/en/Character.ai-Receives-Court-Approval-for-Sales-to-Smirks-and-Pangs-and-Disney"
+   },
+   {
+    "title": "Unite.ai: Character.AI Wins Court Approval for App Sale Despite Higher Bid",
+    "url": "https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/"
+   },
+   {
+    "title": "Modelgrep: Best Model for SillyTavern (Dec 2026)",
+    "url": "https://modelgrep.com/best-models-for/sillytavern"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "atlas-talks-back",
+  "title": "You can tell Atlas off out loud now, and it actually listens",
+  "hype": "Boston Dynamics' humanoid finished 98% of a car-parts job on its own, took corrections by voice, and left a dropped part on a shelf for a human. Plus a robot brain that dials in espresso.",
+  "section": "Robotics",
+  "tags": [
+   "Robots",
+   "Humanoids",
+   "AI"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/atlas-talks-back/",
+  "sources": [
+   {
+    "title": "Boston Dynamics: Actions and agents for long-horizon work",
+    "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/"
+   },
+   {
+    "title": "The Korea Herald: Boston Dynamics shows Atlas sorting auto parts for Hyundai",
+    "url": "https://www.koreaherald.com/article/10972825"
+   },
+   {
+    "title": "Humans eX Machina newsletter, 17 Dec",
+    "url": "https://humansxmachina.substack.com/p/humans-ex-machina-12-17-2026"
+   },
+   {
+    "title": "Physical Intelligence: π1",
+    "url": "https://www.pi.website/blog/pi1"
+   },
+   {
+    "title": "Anthropic: Model Hardware Standard with Arm",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+   },
+   {
+    "title": "The Robot Beat: Promise Tracker",
+    "url": "https://therobotbeat.com/promise-tracker/"
+   },
+   {
+    "title": "Robots For That: 1X NEO delivery date",
+    "url": "https://robotsforthat.com/guides/1x-neo-delivery-date/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "hue-sale-australia",
+  "title": "Hue's 30% off Christmas sale is live in Australia, as long as you buy in pairs",
+  "hype": "Confirmed on the Australian Hue store until 11:59pm on 29 December. The catch is the number two, and the fine print is fussier than the lights.",
+  "section": "Robotics",
+  "tags": [
+   "Smart home",
+   "Hue",
+   "Deals"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/hue-sale-australia/",
+  "sources": [
+   {
+    "title": "Philips Hue Australia: Christmas lighting promotion",
+    "url": "https://www.philips-hue.com/en-au/products/promotions/christmas-lighting?page=2"
+   },
+   {
+    "title": "Hueblog: Philips Hue Christmas Sale: Save 30 percent with ease",
+    "url": "https://hueblog.com/2026/12/15/philips-hue-christmas-sale-save-30-percent-with-ease/"
+   },
+   {
+    "title": "Hueblog: home page (16 Dec post on ads on the Hue app home screen)",
+    "url": "https://hueblog.com/"
+   },
+   {
+    "title": "Philips Hue Australia: Home lighting deals (ended)",
+    "url": "https://www.philips-hue.com/en-au/products/promotions/lighting-home-sale-and-deals"
+   },
+   {
+    "title": "CNX Software: Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
+    "url": "https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/"
+   },
+   {
+    "title": "Digital Trends: Tweed is the new long-range wireless standard from the makers of Thread, just not for your living room",
+    "url": "https://digitaltrends.com/cool-tech/tweed-is-the-new-long-range-wireless-standard-from-the-makers-of-thread-just-not-for-your-living-room"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "breaches-and-coles",
+  "title": "One review tool leaked dozens of Aussie shops, and Coles's hack probably had AI help",
+  "hype": "Bonds, David Jones, Rip Curl, Bunnings round two: names, numbers and what people bought. How to spot the fake \"about your order\" texts, and when to do the Christmas shop.",
+  "section": "World",
+  "tags": [
+   "Scams",
+   "Australia",
+   "Shopping"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/breaches-and-coles/",
+  "sources": [
+   {
+    "title": "SmartCompany: Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler and more",
+    "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+   },
+   {
+    "title": "Bunnings: Data breach",
+    "url": "https://www.bunnings.com.au/data-breach"
+   },
+   {
+    "title": "The Star (Reuters): Australia's Wesfarmers flags further customer data breach at Bunnings",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/australia039s-wesfarmers-flags-further-customer-data-breach-at-bunnings"
+   },
+   {
+    "title": "SmartCompany: Live update, cybersecurity incidents and breaches, December 16",
+    "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-16/"
+   },
+   {
+    "title": "NewsBeep (rewrite of the ABC report): Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported",
+    "url": "https://www.newsbeep.com/au/1002571/"
+   },
+   {
+    "title": "Yahoo News Australia: Coles urges millions of Aussies to 'come earlier' as supermarket braces for influx of shoppers",
+    "url": "https://au.news.yahoo.com/coles-urges-millions-of-aussies-to-come-earlier-as-supermarket-braces-for-influx-of-shoppers-215455046.html"
+   },
+   {
+    "title": "The Nightly: Waking up to scam texts? How Aussies can spot convincing phishing messages this Christmas",
+    "url": "https://thenightly.com.au/australia/waking-up-to-scam-texts-how-aussies-can-spot-convincing-phishing-messages-this-christmas-and-stay-safe-c-23306893"
+   },
+   {
+    "title": "Bureau of Meteorology: The bureau issues 2026 Christmas Day forecast",
+    "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-2026-christmas-day-forecast"
+   },
+   {
+    "title": "ABC News: Christmas Day weather forecast predicts possible monsoon, heatwave and sunshine",
+    "url": "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856"
+   },
+   {
+    "title": "InDaily Qld (AAP): Xmas Day forecast: Warm, with chance of a monsoon",
+    "url": "https://www.indailyqld.com.au/news/just-in/2026/12/18/christmas-day-weather-forecast-2"
+   },
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "weird-science-roundup",
+  "title": "Water bears vs Mars, dinosaur lovers in a mud pit, and the poo that built the world",
+  "hype": "Tardigrades shrug off Martian air but hate the dirt. Plus Romeo and Juliet in Swiss mud, a frog with secret shiny thighs, and why Cambrian poo deserves respect.",
+  "section": "Weird",
+  "tags": [
+   "Science",
+   "Space",
+   "Fossils"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/weird-science-roundup/",
+  "sources": [
+   {
+    "title": "ScienceDaily (Penn State): One of Earth's Toughest Creatures Could Survive on Mars for Over 1,000 Years",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+   },
+   {
+    "title": "Scimex: Tuatara relatives found alongside dinosaur fossils in Swiss mud pit",
+    "url": "https://www.scimex.org/?a=1279275"
+   },
+   {
+    "title": "ScienceDaily: This Australian Frog Has a Hidden Color-Shifting Superpower",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+   },
+   {
+    "title": "ScienceDaily: How Prehistoric Poop May Have Changed Life on Earth Forever",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "star-of-bethlehem-and-the-sky",
+  "title": "The Star of Bethlehem flunks a 529-million-orbit test, and the Moon hugs a star Wednesday",
+  "hype": "One new study ran half a billion simulated skies and found no Christmas star. The actual sky over Queensland this week has plenty to look at instead.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "Moon",
+   "Christmas"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/star-of-bethlehem-and-the-sky/",
+  "sources": [
+   {
+    "title": "Scimex: The Star of Bethlehem may not have been a real star",
+    "url": "https://www.scimex.org/?a=1279390"
+   },
+   {
+    "title": "TheSkyLive: 23 December 2026 lunar occultation of Elnath",
+    "url": "https://theskylive.com/lunar-occultations/2026-12-23-elnath"
+   },
+   {
+    "title": "TheSkyLive: Sky of the Month, December 2026",
+    "url": "https://theskylive.com/sky-of-the-month/2026-12"
+   },
+   {
+    "title": "Sky at Night: December 2026 stargazing round-up",
+    "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+   },
+   {
+    "title": "Sky at Night: Mars reaches opposition in February 2027",
+    "url": "https://www.skyatnightmagazine.com/advice/skills/mars-opposition"
+   },
+   {
+    "title": "Star Walk: Christmas Night Sky in 2026",
+    "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+   },
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   },
+   {
+    "title": "New Atlas: Australia's 2026 Christmas icon",
+    "url": "https://newatlas.com/biology/australia-2026-christmas-icon/"
+   },
+   {
+    "title": "English Heritage: Winter Solstice 2026",
+    "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "le-cagnard",
+  "title": "Le cagnard: the French word for a sun that wants you dead",
+  "hype": "Le Robert's ninth word of 2026 is for blazing sun and nowhere to hide. Plus the French name for the dead week after Christmas, and what teenagers in France are saying now.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Words",
+   "Summer"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/le-cagnard/",
+  "sources": [
+   {
+    "title": "La Libre: Voici les 10 mots de l'année 2026, selon Le Robert",
+    "url": "https://lalibre.be/culture/2026/12/15/voici-les-10-mots-de-lannee-2026-selon-le-robert-LOVPHK3DIBEOLCOXA3MKNEVFDI"
+   },
+   {
+    "title": "La Langue Française: cagnard (définition)",
+    "url": "https://www.lalanguefrancaise.com/dictionnaire/definition/cagnard"
+   },
+   {
+    "title": "Kaikki (Wiktionary data): \"cagnard\" meaning in French",
+    "url": "https://kaikki.org/dictionary/French/meaning/c/ca/cagnard.html"
+   },
+   {
+    "title": "BnF: L'origine de l'expression « la trêve des confiseurs »",
+    "url": "https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs"
+   },
+   {
+    "title": "Presse-citron: Six-seven, cooked, maxxing… voici les expressions qui ont envahi le langage des jeunes en 2026",
+    "url": "https://www.presse-citron.net/six-seven-cooked-maxxing-voici-les-expressions-qui-ont-envahi-le-langage-des-jeunes-en-2026/"
+   },
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "pig-the-dugong",
+  "title": "Pig the dugong eats 38kg of lettuce a day and sits still for his science haircut",
+  "hype": "A Queensland-born sea cow is helping his wild cousins, one trim at a time. Plus: your cat's hormones might be keeping pace with yours.",
+  "section": "Wildcard",
+  "tags": [
+   "Animals",
+   "Cats",
+   "Science"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-19/pig-the-dugong/",
+  "sources": [
+   {
+    "title": "Scimex: How Sydney's lettuce-loving dugong is helping protect his wild relatives",
+    "url": "https://www.scimex.org/?a=1280056"
+   },
+   {
+    "title": "SEA LIFE Sydney: Pig the Dugong celebrates 21 (2019)",
+    "url": "https://visitsealife.com/sydney/information/news/pig-turned-21"
+   },
+   {
+    "title": "Euronews: Study finds hormonal link between cats and owners and their stress levels",
+    "url": "https://euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
+   },
+   {
+    "title": "ScienceDaily: Your Pet May Not Be the Stress Reliever You Think It Is",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+   }
+  ]
+ },
+ {
   "date": "2026-12-18",
   "slug": "character-ai-sold",
   "title": "Character.AI went to the cheaper bidder, and the deal closes around New Year's Eve",
