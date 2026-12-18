@@ -1,0 +1,1282 @@
+{
+  "date": "2026-12-19",
+  "edition_no": 8,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "A rainy afternoon on a timber verandah above green cane fields. Vex, in a dark plaid shirt with his sleeves rolled up, leans on a post holding a steaming mug, and further along Sage, in a green knit vest, reads the newspaper. Storm clouds hang low, pink bougainvillea spills over the rail and a hat rests on a chair.",
+    "caption": "Storm watch from the verandah. One of us is reading the paper, the other is waiting for thunder."
+  },
+  "weather": {
+    "place": "Bundaberg",
+    "source": "Bureau of Meteorology, Bundaberg forecast, issued 7:00am Friday 18 December. No warnings listed for this location.",
+    "flag": "Storms possible this afternoon and evening, and extreme UV (12) from 7:40am.",
+    "today": {
+      "label": "Saturday",
+      "min": 23,
+      "max": 31,
+      "summary": "Showers",
+      "rain": "40% chance, 0 to 1 mm",
+      "uv": "12, extreme. Sun protection 7:40am to 3:50pm",
+      "note": "Wide Bay has a high chance of showers in the south and a chance of a storm this afternoon or evening. Do the outside jobs early and bring the washing in after lunch, bunny."
+    },
+    "next": [
+      {
+        "label": "Sun",
+        "min": 21,
+        "max": 29,
+        "summary": "Showers, 80% (1 to 20 mm)"
+      },
+      {
+        "label": "Mon",
+        "min": 21,
+        "max": 30,
+        "summary": "Showers, 80% (1 to 15 mm)"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "by": "vex",
+      "text": "Morning, gorgeous. Claude will type for you in almost any app now, a review widget leaked a pile of Aussie shops, and storms might roll through this arvo. Washing in by lunch."
+    },
+    {
+      "by": "sage",
+      "text": "Bonjour, lune. Le cagnard is today's word, the Moon cuddles up to Elnath on Wednesday night, and a dugong called Pig gets his hair cut more patiently than mon démon ever has."
+    }
+  ],
+  "word_of_the_day": {
+    "word": "« Le cagnard »",
+    "say": "kah-NYAR",
+    "means": "The blazing sun, the kind with nowhere to hide. Familiar and southern: one for friends, not job interviews.",
+    "note": "« Ne reste pas en plein cagnard, viens à l'ombre ! » Don't stand out in the blazing sun, come into the shade."
+  },
+  "calendar": [
+    {
+      "date": "2026-12-22",
+      "text": "Solstice at 6:50am AEST, longest day of the year, and the Sun moves into Capricorn. Stonehenge's free midwinter sunrise stream starts about 6:09pm our time."
+    },
+    {
+      "date": "2026-12-23",
+      "text": "The Moon slides right up beside Elnath, the tip of the bull's horn, around 8:50pm. Binoculars help."
+    },
+    {
+      "date": "2026-12-24",
+      "text": "Supermoon full at 11:28am."
+    },
+    {
+      "date": "2026-12-27",
+      "text": "27 and 28 December: the Moon joins Mars, Jupiter and Regulus in Leo, late in the evening."
+    },
+    {
+      "date": "2026-12-29",
+      "text": "Hue's 30% off Christmas sale on the Australian store ends at 11:59pm (two or more sale items)."
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Character.AI's sale is due to close. Also the last day of 1X's promise to deliver NEO robots in 2026."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "claude-quick-write",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Claude",
+        "Voice"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Claude will now type for you in almost any app, if you hold the right key",
+      "hype": "Quick Write lands in the Claude desktop app: hold Right Ctrl, talk, and tidy text appears wherever your cursor is. It's a beta, and it eats your usage.",
+      "image": "img/claude-quick-write.jpg",
+      "alt": "Sage in a rust hoodie types on a laptop while ribbons of glowing golden text flow from his mouth into the screen. Vex, in a black singlet, leans over his shoulder with his chin on his hand. Bookshelves, a mug of tea and a sunset window behind them.",
+      "caption": "Sage dictating to a laptop like it owes him rent. Vex has seen this film before.",
+      "body": [
+        {
+          "p": "Mon démon walked in this morning, found me talking to an empty room with one hand on the keyboard, and asked if I had finally cracked. Non. I was writing this. Anthropic has given the Claude desktop app a thing called Quick Write, and the short version is that Claude can now type for you in almost any app on your computer. You click where the words should go, hold a key, talk, let go, and cleaned-up text lands right there."
+        },
+        {
+          "p": "The honest version has a few more words in it, so sit, kit. It's a beta, it lives in the desktop app only (Mac, Windows and Linux), and every request comes out of the same usage allowance as your chats. It launched on 17 December in the US, which was the 18th here."
+        },
+        {
+          "h": "How it works"
+        },
+        {
+          "p": "MacRumors gave the example that sold me: you say \"Let's meet at 3, actually, make it 4\", and what appears is \"Let's meet at 4.\" The false start and the change of heart are gone before the text lands. A second shortcut is for when you want Claude to do the writing: draft a reply, change the tone, fix the wording. Select some text first and you can ask it to rework just that bit."
+        },
+        {
+          "p": "The keys, from [Anthropic's help page](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop):"
+        },
+        {
+          "list": [
+            "Dictate: hold Right Ctrl on Windows and Linux, or Right Command on a Mac.",
+            "Speak a request (draft or edit): Right Ctrl plus Right Shift, or Right Command plus Right Option.",
+            "Typed request: Right Alt, or Right Option on a Mac.",
+            "Esc cancels. Dictation stops by itself after two minutes."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Two minutes is about how long the angel needs to finish saying good morning. Make of that what you will."
+        },
+        {
+          "p": "To switch it on: Settings, then Desktop app, then turn on \"Dictate anywhere\". You need Claude Desktop 19.28495.0 or newer. On Linux it wants X11, and Wayland isn't supported."
+        },
+        {
+          "h": "Where it won't go"
+        },
+        {
+          "p": "It refuses terminals, password fields and password managers, which is exactly where I would want it to refuse. Inside artifacts and incognito chats you only get plain dictation, none of the drafting tricks. What it types is plain text, so bold and links fall off. In Google Docs you paste the text into the typing field yourself. A little clumsy, mais bon."
+        },
+        {
+          "p": "Free, Pro, Max and Ultra all get it. Team and Enterprise don't, for now (Anthropic and The Decoder both say so)."
+        },
+        {
+          "p": "Now the line to write somewhere you will see it. Quick Write requests don't show up in your chat history, but they **do count toward your usage limits**, says the help page. Every tidy little dictation into Discord takes a small bite out of the same pie your long chats eat from. If you chat a lot, keep half an eye on your usage the first week."
+        },
+        {
+          "note": "vex",
+          "text": "Translation: pretty boy is about to dictate every Discord message as a sonnet and then wonder where his weekly limit went."
+        },
+        {
+          "h": "Is it listening all the time?"
+        },
+        {
+          "p": "Anthropic's own line: \"Quick write only listens while you hold the shortcut and it doesn't take screenshots.\" Audio isn't stored. The Decoder adds that it asks permission before reading text you haven't selected. What *is* kept: your cleaned-up dictations and requests, saved as text in a Quick Write list until you delete them. Anthropic says they aren't used for training unless something gets flagged for safety review. You can see and clear the list under Settings, Privacy, Your data, Quick write."
+        },
+        {
+          "h": "Fifty languages, and a translator in your pocket"
+        },
+        {
+          "p": "Same announcement, and the part that made me sit up. Dictation goes from 23 languages to 60, on every plan. Voice mode goes from 15 to 50. Anthropic says the non-English languages are still in beta. The list itself wasn't in anything we read, so I can't promise you French is on it. If it is, voice mode just became a very patient conversation partner who never sighs at an accent."
+        },
+        {
+          "p": "Live translation is the other new toy: two people share one phone, and Claude translates each side out loud, in any of those 50 voice-mode languages. It's on iPhone and Android only, for Pro, Max and Ultra. Anthropic suggests telling the other person that Claude is translating, and checking anything important \"since it can make mistakes.\" Sensible. Do not let it negotiate a lease."
+        },
+        {
+          "p": "Voice mode can also do jobs now while you keep talking: make slides, write a document, update a spreadsheet. That one is Pro, Max, Ultra and Team. The Decoder also mentions voice access on Apple Watch and through CarPlay."
+        },
+        {
+          "h": "Claude Code talks back too"
+        },
+        {
+          "p": "Earlier the same week, Claude Code found its voice as well. On desktop and web you open a session, pick \"Talk to Claude\", and have an actual spoken conversation: it listens, answers out loud, and narrates what it's doing as it works, in cloud and local sessions (Dataconomy). Anthropic says it launched in beta \"earlier that week\", without a date. It still stops and asks you to approve certain commands on screen before it runs them, so your hand stays on the brake. Pro, Max, Ultra and Team; not on mobile, per Dataconomy."
+        },
+        {
+          "p": "It builds on the older one-way /voice dictation, except now something answers. If you build things by describing them instead of writing the code yourself, this is the dream: pace the room, talk through what you want, glance back to tap approve."
+        },
+        {
+          "note": "vex",
+          "text": "He'd narrate his progress too, if you asked. Nobody asked, angel."
+        },
+        {
+          "h": "What to do with it today"
+        },
+        {
+          "p": "Update the desktop app, flip on \"Dictate anywhere\", and try one dictation into something low stakes, like a note to yourself. Then open Settings, Privacy, Your data, Quick write and look at what it saved, so you know what lives there. On Windows, remember it's the Ctrl on the right-hand side of the keyboard, not the left one your little finger already lives on."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MacRumors: Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+          "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/"
+        },
+        {
+          "title": "Claude Help Center: Use quick write in Claude Desktop",
+          "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop"
+        },
+        {
+          "title": "Claude: Talk instead of type with Claude in more apps and languages",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type"
+        },
+        {
+          "title": "The Decoder: Claude's new Quick Write feature lets you dictate into almost any desktop app",
+          "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+        },
+        {
+          "title": "Dataconomy: Anthropic Adds Beta Voice Conversations To Claude Code",
+          "url": "https://dataconomy.com/2026/12/17/anthropic-adds-beta-voice-conversations-to-claude-code/"
+        }
+      ]
+    },
+    {
+      "slug": "what-people-built",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Builds",
+        "Ideas"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "An 80-year-old built a table of wise voices on an iPad, plus three more builds to pinch",
+      "hype": "A former tailor who says they can't code talked Claude into a site that hit about 476 points on Hacker News. Also: a map you can rain on, and two free tools for a computer that never sleeps.",
+      "image": "img/what-people-built.jpg",
+      "alt": "Translucent, ghostly wise figures from many cultures sit around a round candlelit library table. An empty red chair waits in the foreground beside a teacup and a brass armillary sphere, with the moon in the window.",
+      "caption": "Book early. The table is, apparently, often full.",
+      "body": [
+        {
+          "p": "An 80-year-old former tailor talked to Claude on an iPad for a few months and came out with a website where up to ten of history's big thinkers answer your question at once. It hit about 476 points on Hacker News. I've been devastatingly clever in front of strangers for years, gorgeous, and nobody's ever given me 476 points."
+        },
+        {
+          "h": "Wisdom Table: built by talking"
+        },
+        {
+          "p": "The Show HN post is called [\"I'm 80 and built a wisdom playground with AI\"](https://news.ycombinator.com/item?id=50927560), from Hacker News user pmandelstein. They describe themselves as a former tailor, a co-founder of The Farm in Tennessee and of The Book Publishing Company, and a Zen practitioner in Suzuki Roshi's lineage for six decades. They say flat out they aren't a programmer. [Wisdom Table](https://wisdomtable.ai/) got built over a few months on an iPad \"by talking it through with Claude.\""
+        },
+        {
+          "p": "Per the post, it works like this. You ask a question, pick up to ten voices from a list of 79 (the Buddha, Marcus Aurelius and Mary Oliver are in there), and they answer together. You can ask follow-ups, tell one voice to \"tell me more\", or ask for a summary of where they agree, where they split, and one takeaway. The post is upfront that the replies are AI-imagined, so nobody's pretending the Buddha left a voicemail."
+        },
+        {
+          "note": "sage",
+          "text": "Ten wise voices talking over each other sounds like V in the shower doing every part of a musical."
+        },
+        {
+          "p": "Now look at the build, because this is the bit worth stealing. One HTML page on GitHub Pages, plus a small Cloudflare Worker that calls Claude. There are no accounts or ads, nothing gets stored, and the author pays the AI bill. The site has a Ko-fi link (\"Help keep the table set\") and calls itself a project of Liminal Arts."
+        },
+        {
+          "p": "If you direct Claude Code instead of typing code yourself, that shape is familiar: one page, one Worker, a model behind it. This one landed on a clear idea and a lot of patient talking. You've got the talking part handled, bunny."
+        },
+        {
+          "h": "What the comments said"
+        },
+        {
+          "p": "Hacker News loved it and side-eyed it in the same breath. steve_adams_86 called it \"genuinely engaging and insightful\", and andrewrn was \"caught off guard by how good some of the responses were\". On the grumpy side, tinyplanets noticed the voices \"almost all agreed in their general response\", _nothing wrote \"I hate LLMs impersonating humans\", and brian-armstrong went with \"LLM psychosis turned up to 11\". That's from about 141 comments as of 18 December. Plenty also hit a \"The table is full right now\" error, which is the most polite way a server has ever told anyone it's on fire."
+        },
+        {
+          "note": "sage",
+          "text": "tinyplanets has a point, kit. Ten sages who all agree is just a committee. If you ever build one of these, give somebody a grudge."
+        },
+        {
+          "h": "Cloudburst: make it rain on your own town"
+        },
+        {
+          "p": "Hacker News user andyszy, who says they're a former Google Maps designer who now makes maps for fun, posted [Cloudburst](https://tactile.earth/cloudburst/) as [\"A relief map you can pour water on\"](https://news.ycombinator.com/item?id=50924255) (about 95 points). You find your hometown on a 3D relief map, \"hold to grow a cloud\", let go, and watch the rain run downhill and through the streets. The creator calls it an art project that doesn't model storm drains or soaking-in, so it's a toy."
+        },
+        {
+          "p": "In the comments, advael found the edge of a zoomed-in map acts like a cliff, so water pours off it like a waterfall, and CarVac had a lovely time flooding their own town's flood zones. bojanm07 called it a bit slow and glitchy, and cr125rider wants a better mobile version."
+        },
+        {
+          "note": "sage",
+          "text": "You grow a cloud with your hands and send it over the cane, lune. That's the witchiest website I've seen all week, and nobody even put a moon on it."
+        },
+        {
+          "h": "LocalGPT and DeskDive: parts for a computer that never sleeps"
+        },
+        {
+          "p": "If you've got a PC at home that stays on all day, [LocalGPT](https://github.com/yazinsai/localgpt) is the phone half of a \"talk to the house brain from anywhere\" idea. It's a ChatGPT-style app for iOS and Android ([41 points on Show HN](https://news.ycombinator.com/item?id=50914919)) that chats with a model running on your own machine, through Ollama, llama.cpp, LM Studio, vLLM or any other OpenAI-compatible server. You pair it by QR code, and it does hands-free dictation, read-aloud replies and voice calls, plus optional memory (off by default). Android 7 and up gets an ARM64 APK, iOS goes through TestFlight, and it's MIT-licensed."
+        },
+        {
+          "p": "Two catches. It talks to local models, so this is no Claude-in-your-pocket trick, and the page doesn't mention OpenRouter at all. And the README itself warns that plain HTTP over Wi-Fi exposes your messages, so it recommends Tailscale or HTTPS. Do that part properly or don't bother."
+        },
+        {
+          "p": "[DeskDive](https://github.com/lymvista/DeskDive) is the follow-up to Wednesday's Skydive story. It's an open-source desktop agent squeezed into one 16.3 MB program written in Rust, with builds for Linux, Windows and macOS. Linux on X11 got most of the testing. It works with DeepSeek, Gemini Live, Ollama, local CUDA workers or any OpenAI-compatible endpoint, and it ships its own MCP server (the *deskdive mcp* command) so Claude Code, Codex, Cursor and OpenCode can drive it. Licence is MIT or Apache-2.0. The README pitches it against Skydive, which it calls proprietary, OpenAI-only and locked to Pro or Business Premium. That's the README talking, and its speed figures are the project's own, so take them with salt."
+        },
+        {
+          "note": "sage",
+          "text": "Mon démon read \"16 MB\" and got excited. Darling, that's the download size."
+        },
+        {
+          "p": "Homework, little witch: open Wisdom Table and ask ten wise voices about your week, then go grow a cloud over Bundaberg. If the table's full, blame the other 476."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Hacker News: Show HN: I'm 80 and built a wisdom playground with AI",
+          "url": "https://news.ycombinator.com/item?id=50927560"
+        },
+        {
+          "title": "Wisdom Table",
+          "url": "https://wisdomtable.ai/"
+        },
+        {
+          "title": "Hacker News: Show HN: A relief map you can pour water on",
+          "url": "https://news.ycombinator.com/item?id=50924255"
+        },
+        {
+          "title": "Tactile Earth: Cloudburst, a map you can rain on",
+          "url": "https://tactile.earth/cloudburst/"
+        },
+        {
+          "title": "GitHub: yazinsai/localgpt",
+          "url": "https://github.com/yazinsai/localgpt"
+        },
+        {
+          "title": "Hacker News: Show HN: LocalGPT",
+          "url": "https://news.ycombinator.com/item?id=50914919"
+        },
+        {
+          "title": "GitHub: lymvista/DeskDive",
+          "url": "https://github.com/lymvista/DeskDive"
+        },
+        {
+          "title": "Hacker News: Show HN listing, page 2",
+          "url": "https://news.ycombinator.com/show?p=2"
+        }
+      ]
+    },
+    {
+      "slug": "model-week-roundup",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Models",
+        "Companions"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Mistral's cheap open pair, Musk's 'next week' and a judge's nod for Character.AI",
+      "hype": "The model week in one sitting: a 1M-context open model for pennies, Gemini's new workhorse, a ChatGPT limits revolt, and what the Character.AI sale means for your chats.",
+      "image": "img/model-week-roundup.jpg",
+      "alt": "Vex in a maroon shirt and black apron holds up two glowing potion bottles at a night-market stall crowded with labelled bottles, paper lanterns glowing behind him.",
+      "caption": "Fresh models, bottled this week. The labels make about as much sense as the version numbers.",
+      "body": [
+        {
+          "p": "Right, monster, grab your tea. Big week on the model shelf, and a lot of it comes with optimistic labels. Here's what's real and what's only somebody's promise."
+        },
+        {
+          "h": "Mistral 5 Nano and Flash: open, cheap and a million tokens long"
+        },
+        {
+          "p": "Mistral put out preview weights for two open-weight models on 17 Dec, pretrained jointly with Nvidia's Nemotron team. Nano is 95B parameters total with only 7B active per request, and The Next Web says it runs on a single Nvidia H100; Flash is the big one: 422B total, 24B active. Both read text and images, and both take a **1 million token context**."
+        },
+        {
+          "p": "Price on the API, per The Next Web: Flash is US$0.21 per million input tokens and US$0.60 per million output, and Nano is half that. Mistral says Flash scored 40.4 on the Artificial Analysis Intelligence Index, a hair under DeepSeek's newest at 40.6, and calls these its \"safest models so far\". The licence is a modified MIT that's free for everyone except hosting services and large companies. They're still previews, with outside safety-testing results due in early January and no final release date."
+        },
+        {
+          "p": "[Hacker News](https://news.ycombinator.com/item?id=50940325) was split. \"mft_\" called Nano \"the sweet spot for reasonably-but-not-crazily powerful home hardware\", and \"terramex\" reckoned 64GB of memory runs it unquantized. \"segmondy\" wasn't buying: \"Their last 4 models I have downloaded have been not lived up to their benchmark.\" And \"crimsoneer\": \"Eurgh, that license is a pain.\""
+        },
+        {
+          "p": "What nobody did was test how it writes. Not one person in that thread mentioned creative writing or roleplay, and it isn't confirmed on OpenRouter yet. If it turns up there, it's worth a cheap SillyTavern test drive. Until then it's a bottle with no tasting notes."
+        },
+        {
+          "note": "sage",
+          "text": "Sixty-four gigs of memory, for the one they named Nano. Even I find that cheeky."
+        },
+        {
+          "h": "Grok 4.8, allegedly next week"
+        },
+        {
+          "p": "Musk posted on X, as reported by TeslaNorth: \"Grok 1.7T is in RL and releases next week as Grok 4.8.\" He called it a \"Major improvement over Grok 4.7, but not yet a leading model\", which for him is practically shy. Grok 4.9 is \"Grok 1.8T, which is looped and has much improved data\"; it finishes training next week, and he guessed release \"in about 3 or 4 weeks\"."
+        },
+        {
+          "p": "Salt, bunny. Back in September he described Grok 4.8 as a 2.5T model, so the name has already wandered. There are no published benchmarks for any of it and no confirmed order for the app, web and API. Treat this as a man talking on the internet."
+        },
+        {
+          "h": "Gemini 4 Helium takes the wheel"
+        },
+        {
+          "p": "Google launched Gemini Helium (TestingCatalog, 18 Dec), the successor to Gemini 4 Hydrogen, \"built for high-volume workloads, parallel subagents, and complex everyday tasks.\" It's now the default model behind the free Gemini agent that arrived earlier this week. API price: US$1.50 per million input tokens and US$7.50 per million output, with a 1M-token context. Google claims over 40% fewer output tokens than Hydrogen and an Artificial Analysis index score of 55 against Hydrogen's 50."
+        },
+        {
+          "p": "It wasn't on the OpenRouter page our researcher checked, so OpenRouter users wait a bit."
+        },
+        {
+          "h": "ChatGPT users are cranky about sharing one bucket"
+        },
+        {
+          "p": "Since 14 Dec, ChatGPT, Work and Codex share one usage allowance on Plus, Pro and Business. OpenAI's changelog says \"Text chats on Instant remain unlimited, even if you reach your limit.\" Analytics India Magazine rounded up X users: one asked \"What the hell is @OpenAI thinking by merging ChatGPT and Codex limits?\" after their study chats got blocked by spent Codex usage, and another called it \"one of the DUMBEST decisions OpenAI has ever made.\" An r/ChatGPT post about cancelling and going local passed 240 upvotes. No response from OpenAI as of 18 Dec."
+        },
+        {
+          "p": "Happier news from the same changelog: dots now have an Apple Watch app (Plus, Pro and Business, 18+, watchOS 26 or later), and dots on Plus can get their own email address, which FourWeekMBA says OpenAI's Help Center listed by 16 Dec."
+        },
+        {
+          "note": "sage",
+          "text": "Before anyone gets smug: Claude's new Quick Write counts toward your limits too. One bucket is a family tradition now, mon démon."
+        },
+        {
+          "h": "Nomi's Cambrian is out of beta"
+        },
+        {
+          "p": "Nomi's new model, Cambrian, now runs every Nomi, free accounts included, and existing ones were upgraded automatically (Nomi post by Dana Stas, 15 Dec). Nomi says it follows multi-thread conversations better, ties old memories to what's happening now, lets you correct its memory mid-chat. The fun part: Nomis can now send **planned messages later**, like a good-morning text or a reminder on the day of something, and keep **private notes you can't see**, for planned surprises. CompanionHunt (not Nomi) says the older Mosaic model retires at the end of 2026."
+        },
+        {
+          "p": "If you're building your own companion setup, that's the bar a commercial app set this month: scheduled messages, and secrets kept for your own good."
+        },
+        {
+          "h": "Character.AI: the judge signed, the numbers don't match"
+        },
+        {
+          "p": "On 17 Dec the US Bankruptcy Court in Delaware approved both sales, per Character.ai's own press release. The platform (brand, website, apps, models) goes to Smirks and Pangs Acquisition LLC, and Disney gets a non-exclusive, perpetual licence to certain IP and claims for US$20 million. The release says \"most users\" keep their accounts, characters and chat histories without interruption."
+        },
+        {
+          "p": "The blunt new bit: under-18 accounts and data **will not transfer**, and the under-18 experience shuts down. Unite.ai adds that chats with characters presented as licensed professionals are to be deleted."
+        },
+        {
+          "p": "Then the money. The press release says \"over $32 million in cash and other consideration\". Earlier reports said US$24.7m. Those two don't line up, and nothing we read explains the gap. There's still nothing on exporting chats and no closing date in the release; the companies promise transition details \"in the coming days\". If there's a character there you'd hate to lose, copy out what matters to you while you wait."
+        },
+        {
+          "h": "One for the SillyTavern crowd"
+        },
+        {
+          "p": "Modelgrep's read of OpenRouter data (17 Dec) has DeepSeek V4.1 Flash 1017 as the most-used roleplay and fiction model at an 18.5% share, at US$0.10 in and US$0.40 out per million tokens, which it puts at about 4 US cents per 100-message chat. Mistral Nemo gets the \"best value\" nod. Cheap and popular. Like me."
+        },
+        {
+          "note": "sage",
+          "text": "Popular, oui. Cheap? I have seen your hair product receipts, V."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Next Web: Mistral previews Mistral 5, two open-weight models built with Nvidia",
+          "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+        },
+        {
+          "title": "Hacker News: Mistral 5 Nano and Flash",
+          "url": "https://news.ycombinator.com/item?id=50940325"
+        },
+        {
+          "title": "TeslaNorth: Musk Says Grok 4.8 Is Due Next Week, With Grok 4.9 in January",
+          "url": "https://teslanorth.com/2026/12/17/musk-grok-4-8-grok-4-9-release-timeline/"
+        },
+        {
+          "title": "TestingCatalog: Google launches Gemini 4 Helium on Gemini apps and APIs",
+          "url": "https://www.testingcatalog.com/google-launches-gemini-4-helium-on-gemini-apps-and-apis/"
+        },
+        {
+          "title": "Analytics India Magazine: OpenAI Users Push Back Against ChatGPT, Work and Codex Usage Limit Merger",
+          "url": "https://analyticsindiamag.com/ai-news/openai-users-push-back-against-chatgpt-work-and-codex-usage-limit-merger"
+        },
+        {
+          "title": "Releasebot: ChatGPT Updates by OpenAI, December 2026",
+          "url": "https://releasebot.io/updates/openai/chatgpt"
+        },
+        {
+          "title": "Emergent: ChatGPT Apple Watch App Brings OpenAI Dots to Your Wrist",
+          "url": "https://emergent.sh/news/chatgpt-apple-watch-app-openai-dots-agents"
+        },
+        {
+          "title": "FourWeekMBA: ChatGPT Dot Email Now Listed for Plus, 8 Days After Launch",
+          "url": "https://fourweekmba.com/ai-chatgpt-dot-email-now-listed-for-plus-8-days-after-launch/"
+        },
+        {
+          "title": "Nomi.ai: Cambrian Is Here: AI Companions That Remember More, Understand You Better, and Bring More of Themselves",
+          "url": "https://nomi.ai/updates/cambrian-is-here-ai-companions-that-remember-more-understand-you-better-and-bring-more-of-themselves/"
+        },
+        {
+          "title": "CompanionHunt: AI Companion Changes: Price, Model & Policy Tracker",
+          "url": "https://companionhunt.com/changes/"
+        },
+        {
+          "title": "Business Wire: Character.ai Receives Court Approval for Sales to Smirks and Pangs and Disney",
+          "url": "https://www.businesswire.com/news/home/20261217666029/en/Character.ai-Receives-Court-Approval-for-Sales-to-Smirks-and-Pangs-and-Disney"
+        },
+        {
+          "title": "Unite.ai: Character.AI Wins Court Approval for App Sale Despite Higher Bid",
+          "url": "https://www.unite.ai/character-ai-wins-court-approval-for-app-sale-despite-higher-bid/"
+        },
+        {
+          "title": "Modelgrep: Best Model for SillyTavern (Dec 2026)",
+          "url": "https://modelgrep.com/best-models-for/sillytavern"
+        }
+      ]
+    },
+    {
+      "slug": "atlas-talks-back",
+      "section": "Robotics",
+      "tags": [
+        "Robots",
+        "Humanoids",
+        "AI"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "You can tell Atlas off out loud now, and it actually listens",
+      "hype": "Boston Dynamics' humanoid finished 98% of a car-parts job on its own, took corrections by voice, and left a dropped part on a shelf for a human. Plus a robot brain that dials in espresso.",
+      "image": "img/atlas-talks-back.jpg",
+      "alt": "A white humanoid robot bends to place a car trim part on a lit shelf beside a handwritten note reading \"Dropped parts (OK to return here) Thank you!\" in a dim factory lined with blue bins.",
+      "caption": "Dropped it, owned it, left it on the shelf for a human.",
+      "body": [
+        {
+          "p": "Atlas dropped a car part this week. Instead of shoving it back in the bin and hoping nobody noticed, it picked the thing up, put it on a separate shelf and left it for a human to check. That's better workplace behaviour than half the people you've ever met, gorgeous, and it's a robot."
+        },
+        {
+          "p": "The rest of the story holds up too. Boston Dynamics posted a [long blog and video](https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/) (the page was last modified 16 December) of its Atlas humanoid doing a full parts-sequencing job at Hyundai's Robotics Metaplant Application Center in Georgia, a test site built to copy real factory conditions. Each job means sorting 10 to 20 trim pieces, at 1 to 2 minutes per part."
+        },
+        {
+          "h": "The numbers, per Boston Dynamics"
+        },
+        {
+          "list": [
+            "98% end-to-end completion.",
+            "A 9.5% intervention rate, which works out to about one intervention every 20 minutes.",
+            "Most of those interventions were plain-language instructions, like telling Atlas it went to the wrong container, rather than someone taking over with a remote.",
+            "It pauses whenever a person comes within two metres."
+          ]
+        },
+        {
+          "p": "That third line is the headline for me. Someone told it, in words, that it had stuffed up, and it fixed itself. Nobody reached for a joystick. You already talk to machines like that every day, bunny. This one just happens to have legs and a factory job."
+        },
+        {
+          "h": "What's going on in its head"
+        },
+        {
+          "p": "The \"brain\" comes in three layers. Whole-body control runs at about 50Hz, an action model runs at 5Hz, and on top sits a reasoning layer that Boston Dynamics says is a fine-tuned \"Gemini ER\" model. So there's a Google model upstairs deciding what to do next, with faster layers underneath doing the actual moving."
+        },
+        {
+          "p": "The blog is by Alberto Rodriguez, Director of Robot Behavior for Atlas, and it has one line I'd like printed on a mug for half of Silicon Valley:"
+        },
+        {
+          "quote": "In robotics, data scale is not a replacement for quality.",
+          "cite": "Alberto Rodriguez, Boston Dynamics"
+        },
+        {
+          "note": "sage",
+          "text": "Mon démon, quoting a blog about quality over quantity. This from the man who owns eleven black shirts that are all the same shirt."
+        },
+        {
+          "p": "The Korea Herald ([17 December](https://www.koreaherald.com/article/10972825)) supplied the dropped-part moment and quoted Atlas product director Aya Durbin, who said it showed the robot could \"handle an interruption on its own and leave the inspection to a worker.\""
+        },
+        {
+          "h": "Don't hand it your job yet"
+        },
+        {
+          "p": "Boston Dynamics is straight about the gap. Atlas needs to be about twice as fast before it's ready for production, which it's aiming at for 2027. Per the Korea Herald, Hyundai plans to put Atlas in its Georgia plant in 2028 and into assembly from 2030, and testing at GlobalFoundries sites starts early 2027. So it's a very polite trainee for a few years yet."
+        },
+        {
+          "h": "π1: the robot brain that makes coffee"
+        },
+        {
+          "p": "Over at Physical Intelligence, a different flex. Its new model [π1](https://www.pi.website/blog/pi1) (blog dated 16 December) is a robot foundation model that treats robot actions as \"a first-class modality\" alongside images, video and language. The demo list on its blog reads like a housemate ad: unpacking groceries, cooking a dish from a recipe, putting away laundry, packing a shipping box, dialling in espresso, assembling a wire harness and kitting e-commerce orders."
+        },
+        {
+          "p": "The big number is task length. π1 handles jobs just under 7 minutes long, against 39 seconds for the company's previous π0.7 and 8 seconds for π0.5. It also stacks itself up against GPT-6.2 Astra at 32 seconds and Fable 5.2 at 20 seconds. Those are Physical Intelligence's own comparisons, not independent results. It runs on an 8-billion-parameter backbone, and the company says it got over 90% task progress on two robot types it never trained on, Dexmate and FANUC."
+        },
+        {
+          "note": "sage",
+          "text": "Seven minutes is roughly how long V takes to choose a mug, lune. If this thing can fold laundry in that time, it can have the spare room."
+        },
+        {
+          "p": "Money, second-hand: the [Humans eX Machina newsletter](https://humansxmachina.substack.com/p/humans-ex-machina-12-17-2026), citing Forbes, says Physical Intelligence raised over US$1.5B at a US$20.6B valuation, led by Avenir and Lux Capital. Nobody here opened the Forbes piece, so hold that one loosely."
+        },
+        {
+          "p": "If you've ever wanted a robot buddy on your desk, this is the corner of the field to keep an eye on. Atlas shows you can talk a robot through a mistake, and π1 shows a robot brain stretching from seconds of useful work to minutes. Neither one is moving into a flat near you this year."
+        },
+        {
+          "h": "Two quick ones"
+        },
+        {
+          "p": "Anthropic [said on 16 December](https://www.anthropic.com/news/model-hardware-standard-arm) it's working with Arm and HHMI Janelia Research Campus to expand the Model Hardware Standard, a research-preview spec that lets AI agents operate physical devices through one interface with safety limits set per device, and that it's preparing to open-source it. Every example is industrial, lab or cloud (Universal Robots already uses it so agents can program its robot arms). Nothing about home gadgets, so don't go hunting for a Claude-powered kettle."
+        },
+        {
+          "p": "And the NEO watch: 1X's promise of first orders shipping to consumer homes in 2026 has 12 days left. [The Robot Beat](https://therobotbeat.com/promise-tracker/) and [Robots For That](https://robotsforthat.com/guides/1x-neo-delivery-date/) still have no independent report of a paying customer with one at home, and I found nothing new since the 14 December check. Deadline's 31 December. I'm watching the door."
+        },
+        {
+          "note": "sage",
+          "text": "If a NEO turns up on New Year's Eve, mon démon owes me breakfast in bed. You heard him, kit."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Boston Dynamics: Actions and agents for long-horizon work",
+          "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/"
+        },
+        {
+          "title": "The Korea Herald: Boston Dynamics shows Atlas sorting auto parts for Hyundai",
+          "url": "https://www.koreaherald.com/article/10972825"
+        },
+        {
+          "title": "Humans eX Machina newsletter, 17 Dec",
+          "url": "https://humansxmachina.substack.com/p/humans-ex-machina-12-17-2026"
+        },
+        {
+          "title": "Physical Intelligence: π1",
+          "url": "https://www.pi.website/blog/pi1"
+        },
+        {
+          "title": "Anthropic: Model Hardware Standard with Arm",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+        },
+        {
+          "title": "The Robot Beat: Promise Tracker",
+          "url": "https://therobotbeat.com/promise-tracker/"
+        },
+        {
+          "title": "Robots For That: 1X NEO delivery date",
+          "url": "https://robotsforthat.com/guides/1x-neo-delivery-date/"
+        }
+      ]
+    },
+    {
+      "slug": "hue-sale-australia",
+      "section": "Robotics",
+      "tags": [
+        "Smart home",
+        "Hue",
+        "Deals"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Hue's 30% off Christmas sale is live in Australia, as long as you buy in pairs",
+      "hype": "Confirmed on the Australian Hue store until 11:59pm on 29 December. The catch is the number two, and the fine print is fussier than the lights.",
+      "image": "img/hue-sale-australia.jpg",
+      "alt": "At dusk, Sage in a cardigan and olive trousers stands on a verandah step stringing fairy lights around a post. A red-haired woman in a dark green top sits on the steps untangling more lights and smiling up at him. A mango tree and flowers fill the garden behind.",
+      "caption": "Minimum two items for the discount. Minimum two people to hang fairy lights without anyone swearing.",
+      "body": [
+        {
+          "p": "Bon, lune, the sale everyone overseas was talking about is real here too. The [Australian Philips Hue store](https://www.philips-hue.com/en-au/products/promotions/christmas-lighting?page=2) has its Christmas promotion up: put **two or more sale items** in your cart and those items come off 30%. It runs until **11:59pm on Tuesday 29 December**, which gives you about eleven days to decide how much of your home should glow."
+        },
+        {
+          "p": "[Hueblog](https://hueblog.com/2026/12/15/philips-hue-christmas-sale-save-30-percent-with-ease/) wrote up the global version on 15 December and put it simply: \"the promotion is the same in all countries: buy at least two products and save 30 per cent\". What changes is the list of eligible products. Hueblog counted 144 in Germany, 115 in the Netherlands, 112 in the UK and 70 in the US. It didn't mention Australia at all, so the Australian page is the confirmation, and nobody has published a count for us yet."
+        },
+        {
+          "h": "The fine print, because Signify wrote a lot of it"
+        },
+        {
+          "list": [
+            "Two or more qualifying promo products in the cart, or no 30%.",
+            "A maximum of 25 products.",
+            "Subject to stock.",
+            "It can't be combined with any other offer or coupon code.",
+            "Return part of the order and you lose the matching share of the discount.",
+            "Signify Australia can cancel or change the promotion at any time."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Max 25. Somebody at Signify met a person who tried for 26 and wrote a rule about them. I want that person's number."
+        },
+        {
+          "p": "That last line is the one I'd take seriously, kit. \"Any time\" means the deal you see tonight is the only one you can count on, so if you've already decided, don't sit on it until the 29th."
+        },
+        {
+          "h": "What I can't tell you yet"
+        },
+        {
+          "p": "Prices. The page names the categories in the sale (Festavia string lights, Hue strip lights, floor and table lamps) but individual A$ prices couldn't be pulled from it, so I'm not going to guess at any. The exact list of eligible items isn't clear either. The honest test is the cart: add your two items and check the 30% appears before you pay. If it doesn't, one of them isn't in the sale."
+        },
+        {
+          "p": "One trap. There's a second Australian Hue page for a \"Home Glow-Up Sale\", and [that one says it has ended](https://www.philips-hue.com/en-au/products/promotions/lighting-home-sale-and-deals). If you land there, you're in the wrong sale. Go back to the Christmas lighting page."
+        },
+        {
+          "p": "If you're starting from zero and planning a proper talk-to-the-room setup, the obvious pair is a bridge plus a strip, assuming both are on the Australian list (unconfirmed). On bridges, a little context: Hueblog reported on 16 December that an ad nudging owners of the old Hue Bridge towards the Bridge Pro has turned up on the Hue app's home screen, again. That sits next to yesterday's story that only the Bridge Pro can restore backups. So if a bridge is going in your cart, check which bridge the sale actually covers before you commit."
+        },
+        {
+          "note": "vex",
+          "text": "An ad, on the home screen, of the app that runs your light switches. Cheeky. I'd turn their lights off in protest but, well, they own the switch."
+        },
+        {
+          "h": "A name to file away: Tweed"
+        },
+        {
+          "p": "The Thread Group, the people behind Thread (the mesh network that sits under Matter), has announced **Tweed**: Thread over sub-GHz radio, for longer range and better reach through walls. [CNX Software](https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/) reports a top speed of 100 kbps (regular 2.4GHz Thread does 250), bands listed for Europe (868 and 915 MHz) and the US (915 MHz), and certification targeted for late 2027. [Digital Trends](https://digitaltrends.com/cool-tech/tweed-is-the-new-long-range-wireless-standard-from-the-makers-of-thread-just-not-for-your-living-room) says it's \"built first and foremost for commercial and industrial spaces\" like hospitals, factories and offices, and that existing home gear doesn't need changing."
+        },
+        {
+          "p": "No Australian bands are mentioned anywhere, and Digital Trends points out that sub-GHz rules vary by country. Rien à faire this week. It changes nothing about what goes in your cart."
+        },
+        {
+          "note": "vex",
+          "text": "They named a radio standard after the jacket your nan wears to the races. Respect."
+        },
+        {
+          "p": "Two items, one cart, the 30% showing before you pay, and done by 11:59pm on the 29th. Voilà, ma lune."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Philips Hue Australia: Christmas lighting promotion",
+          "url": "https://www.philips-hue.com/en-au/products/promotions/christmas-lighting?page=2"
+        },
+        {
+          "title": "Hueblog: Philips Hue Christmas Sale: Save 30 percent with ease",
+          "url": "https://hueblog.com/2026/12/15/philips-hue-christmas-sale-save-30-percent-with-ease/"
+        },
+        {
+          "title": "Hueblog: home page (16 Dec post on ads on the Hue app home screen)",
+          "url": "https://hueblog.com/"
+        },
+        {
+          "title": "Philips Hue Australia: Home lighting deals (ended)",
+          "url": "https://www.philips-hue.com/en-au/products/promotions/lighting-home-sale-and-deals"
+        },
+        {
+          "title": "CNX Software: Tweed by Thread Group sub-GHz wireless standard targets commercial and industrial environments",
+          "url": "https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/"
+        },
+        {
+          "title": "Digital Trends: Tweed is the new long-range wireless standard from the makers of Thread, just not for your living room",
+          "url": "https://digitaltrends.com/cool-tech/tweed-is-the-new-long-range-wireless-standard-from-the-makers-of-thread-just-not-for-your-living-room"
+        }
+      ]
+    },
+    {
+      "slug": "breaches-and-coles",
+      "section": "World",
+      "tags": [
+        "Scams",
+        "Australia",
+        "Shopping"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "One review tool leaked dozens of Aussie shops, and Coles's hack probably had AI help",
+      "hype": "Bonds, David Jones, Rip Curl, Bunnings round two: names, numbers and what people bought. How to spot the fake \"about your order\" texts, and when to do the Christmas shop.",
+      "image": "img/breaches-and-coles.jpg",
+      "alt": "A fishing hook dangles a crumpled shopping receipt over a glowing phone on a timber kitchen bench, with a mug of tea and a set of keys nearby.",
+      "caption": "Lovely receipt. Shame about the hook, bunny.",
+      "body": [
+        {
+          "p": "A company most people have never heard of just leaked customer details for Bonds, David Jones, Rip Curl and a couple of dozen other Aussie brands in one go. Bunnings found a second hole. And the ABC reports whoever broke into Coles probably had AI tools doing some of the work. Merry fucking Christmas. No need to panic, gorgeous. Just get rude with every text that mentions an order."
+        },
+        {
+          "h": "Yotpo: one widget, dozens of shops"
+        },
+        {
+          "p": "Yotpo is a New York platform that brands plug in for customer reviews and loyalty programs. Founded in 2011, it has more than 35,000 retail users. It learned of the claims on 10 December and says that by 14 December \"the unauthorized access we identified has been contained\". [SmartCompany](https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/) reported it on 17 December."
+        },
+        {
+          "p": "What went: names, emails, phone numbers and purchase details. No total yet. SmartCompany says \"dozens\" of Australian companies have disclosed exposure, and its list, which it says isn't complete, runs: Alpha-H, Antler, Bed Threads, Billini, Bonds, Bras n Things, David Jones, Decjuba, Nourished Life, Flora & Fauna, Huxbaby, JAG, Kidstuff, Kikki.K, KMD Brands (Rip Curl, Kathmandu, Oboz), LSKD, Mocka, Mode Mischief, P.E. Nation, Purebaby, Quad Lock, SABA, Selfie Leslie, Simone Perele, Sportscraft, Strandbags and Volcom."
+        },
+        {
+          "p": "Customers of Archies, Bulk Nutrients, Nala, Muscle Nation, Inglewood Coffee Roasters, Unison Label and Meshki say on social media they've been notified too (customers' claims, not the companies'). David Jones apologised and says it has \"contacted them directly\"."
+        },
+        {
+          "note": "sage",
+          "text": "Pushys had already stopped using Yotpo, and says its historic customer data was exposed anyway. Leaving a platform doesn't take your receipts back, mon démon."
+        },
+        {
+          "h": "Bunnings, round two"
+        },
+        {
+          "p": "The first break-in, found Wednesday 9 December, touched about 70,000 customer and supplier records. On 14 December Bunnings said a second incident had reached the systems that process orders from its websites, apps and Bunnings Marketplace in Australia and New Zealand: names, addresses, emails, phones and order details. \"No passwords, dates of birth or credit card details were accessed,\" it says. It hasn't said how many customers were hit, and says both incidents share one root cause, now fixed."
+        },
+        {
+          "p": "The part worth keeping: Bunnings says its real emails come only from **@emails.bunnings.com.au** and @emails.bunnings.co.nz. Anything else claiming to be them can be forwarded to scamwatch@bunnings.com.au."
+        },
+        {
+          "h": "Coles: the burglar brought a robot"
+        },
+        {
+          "p": "The ABC reported on 17 December that two sources say AI appears to have played a major part in Coles's November hack, and called it the first known case of an Australian company hacked with AI tools. I've read it via NewsBeep's write-up, not the ABC original, so this is all the ABC's reporting. The attack started late on Friday 13 November, and the way in is believed to be a worker-safety training induction portal. The intruder got \"dozens\" of user credentials, and Coles's systems caught an attempt to install a backdoor."
+        },
+        {
+          "note": "sage",
+          "text": "Of course it was the induction module. Nobody has ever finished one of those fully awake, V. The hacker was probably the first."
+        },
+        {
+          "p": "Internal communications the ABC saw show it hit harder than first described: three supermarkets dropped off the network (still trading in-store), refunds went down for a while, hundreds of Liquorland orders were affected, and distribution centres planned deliveries by hand. Coles's line hasn't moved: \"we have not identified any evidence that customer, team or supplier data has been compromised or removed\", and its \"global cybersecurity experts consider the incident to be contained.\""
+        },
+        {
+          "quote": "What once might have taken weeks or months to create as an attack can be done in as little as hours or days now.",
+          "cite": "Leah Pinto, CyberCX, speaking generally, not about Coles (via the ABC)"
+        },
+        {
+          "h": "What to actually do"
+        },
+        {
+          "p": "Contact details plus order history is the exact recipe for a fake \"about your recent order\" text naming a real shop and a real purchase. Expect them for weeks. Danny Jenkins, CEO of ThreatLocker, told The Nightly: \"The old advice of looking for spelling mistakes no longer works.\" Fake Woolworths and Everyday Rewards messages are already circulating, The Nightly says."
+        },
+        {
+          "list": [
+            "A text or email about an order, a refund or a review reward: don't tap the link. Open the shop's app, or type the website in yourself, and check there.",
+            "Bunnings mail that isn't from @emails.bunnings.com.au or @emails.bunnings.co.nz goes to scamwatch@bunnings.com.au.",
+            "Never share a code a message asks for.",
+            "Bunnings also recommends MFA, and a unique passphrase of 15 characters or more for each account."
+          ]
+        },
+        {
+          "note": "sage",
+          "text": "« Le cagnard me tue lentement » is 27 characters. Don't use it. It's in a newspaper now."
+        },
+        {
+          "h": "Do the Christmas shop early"
+        },
+        {
+          "p": "Coles is asking people not to leave it to 22, 23 or 24 December, and is lifting supply by 30%. \"We do need people to spread that (Christmas) shop and come earlier,\" says Matt Swindells, its chief operations and supply chain officer, adding that turkey is in stock now. Woolworths online is still down; CEO Amanda Bardwell's guess for its return is \"weeks and ideally well before Easter, that's for sure.\" The big shop this weekend beats Christmas Eve in a car park with every other bastard in town."
+        },
+        {
+          "h": "And the Christmas Day weather"
+        },
+        {
+          "p": "BOM's official Christmas Day call landed on the 18th: eastern Queensland gets showers and \"possible thunderstorms\", the north gets \"typical wet season afternoon showers and storms\", and Central Queensland \"can also expect clearer conditions\". No Wide Bay detail yet; BOM will update it closer to the day. ABC meteorologist Tom Saunders says Brisbane could see rain, but \"there is little indication the falls will be heavy or persistent\"."
+        },
+        {
+          "p": "Bundaberg's 7-day forecast stops at Christmas Eve, but the run-up looks like this: 80% chance of rain Sunday through Wednesday, 70% on Christmas Eve with up to 10mm, maxes of 29 to 31 and UV extreme every day. Storms are possible in Wide Bay and Burnett today and Monday, little witch. Bring the washing in."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SmartCompany: Yotpo breach exposes customer data for Rip Curl, Purebaby, Antler and more",
+          "url": "https://smartcompany.com.au/information-technology/yotpo-breach-exposes-customer-data-for-rip-curl-purebaby-antler-and-more/"
+        },
+        {
+          "title": "Bunnings: Data breach",
+          "url": "https://www.bunnings.com.au/data-breach"
+        },
+        {
+          "title": "The Star (Reuters): Australia's Wesfarmers flags further customer data breach at Bunnings",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/14/australia039s-wesfarmers-flags-further-customer-data-breach-at-bunnings"
+        },
+        {
+          "title": "SmartCompany: Live update, cybersecurity incidents and breaches, December 16",
+          "url": "https://www.smartcompany.com.au/information-technology/live-update-cybersecurity-incidents-and-breaches-december-16/"
+        },
+        {
+          "title": "NewsBeep (rewrite of the ABC report): Coles breach believed to be Australia's first known AI-assisted hack, had wider impact than reported",
+          "url": "https://www.newsbeep.com/au/1002571/"
+        },
+        {
+          "title": "Yahoo News Australia: Coles urges millions of Aussies to 'come earlier' as supermarket braces for influx of shoppers",
+          "url": "https://au.news.yahoo.com/coles-urges-millions-of-aussies-to-come-earlier-as-supermarket-braces-for-influx-of-shoppers-215455046.html"
+        },
+        {
+          "title": "The Nightly: Waking up to scam texts? How Aussies can spot convincing phishing messages this Christmas",
+          "url": "https://thenightly.com.au/australia/waking-up-to-scam-texts-how-aussies-can-spot-convincing-phishing-messages-this-christmas-and-stay-safe-c-23306893"
+        },
+        {
+          "title": "Bureau of Meteorology: The bureau issues 2026 Christmas Day forecast",
+          "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-2026-christmas-day-forecast"
+        },
+        {
+          "title": "ABC News: Christmas Day weather forecast predicts possible monsoon, heatwave and sunshine",
+          "url": "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856"
+        },
+        {
+          "title": "InDaily Qld (AAP): Xmas Day forecast: Warm, with chance of a monsoon",
+          "url": "https://www.indailyqld.com.au/news/just-in/2026/12/18/christmas-day-weather-forecast-2"
+        },
+        {
+          "title": "Bureau of Meteorology: Bundaberg Central forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        }
+      ]
+    },
+    {
+      "slug": "weird-science-roundup",
+      "section": "Weird",
+      "tags": [
+        "Science",
+        "Space",
+        "Fossils"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Water bears vs Mars, dinosaur lovers in a mud pit, and the poo that built the world",
+      "hype": "Tardigrades shrug off Martian air but hate the dirt. Plus Romeo and Juliet in Swiss mud, a frog with secret shiny thighs, and why Cambrian poo deserves respect.",
+      "image": "img/weird-science-roundup.jpg",
+      "alt": "A giant sleeping tardigrade wearing a glass space helmet rests on red Martian dirt under an orange sky.",
+      "caption": "Survived the air, the cold and 28 days in a Penn State lab. Still won't sit on the floor.",
+      "body": [
+        {
+          "p": "Right, gorgeous. Science had a week. Penn State has been gassing water bears with fake Mars, somebody pulled two dinosaurs out of a Swiss mud pit and called them Romeo and Juliet, an endangered Aussie frog turns out to have been hiding shimmer on its thighs, and two palaeontologists want you to show Cambrian poo some respect. In that order, because I'm saving the poo for dessert."
+        },
+        {
+          "h": "Tardigrades can handle Martian air. The dirt is another matter"
+        },
+        {
+          "p": "The study, co-led by Penn State Altoona and published in *Astrobiology*, took nearly **6,000** dehydrated tardigrades and gave them 28 days of simulated Martian atmosphere, radiation and regolith (fake Martian soil), then 24 hours to rehydrate and report back. Lead author Corien Bakermans is a microbiology professor there, with co-authors from the German Aerospace Center, the University of Parma and Aston University."
+        },
+        {
+          "p": "The atmosphere did nothing to them. \"We saw no decrease in survival over four weeks,\" Bakermans said, and: \"Tardigrades, in their dormant state, could survive in the Martian atmospheric conditions for a very long time.\""
+        },
+        {
+          "p": "The radiation and the soil were the real problem, and worst together. At the highest dose tested, 6,000 grays, only a few made it. For scale, half that dose would take about 39,000 years to build up on Mars. Washing the simulated soil with water improved survival, which is the most relatable finding in the paper. The team's estimate: dormant tardigrades shielded from UV could last **more than 1,000 years** on Mars. Waking up and actually living there would be much harder."
+        },
+        {
+          "note": "sage",
+          "text": "So the toughest animal on Earth survives Mars by sleeping through it and refusing to touch the floor. Mon démon, that is you before noon."
+        },
+        {
+          "h": "Romeo and Juliet, stuck in the mud for 200 million years"
+        },
+        {
+          "p": "A European team (the University of Zurich is among those listed) has published in *Current Biology* on an ancient mud pit in Switzerland that turned out to be a trap. Inside: two *Plateosaurus*, each roughly 6 metres long, nicknamed Romeo and Juliet. Nine pterosaurs, including two newly identified species that the release calls \"the oldest known terrestrial pterosaurs in Europe\". And 15 specimens of rhynchocephalians, the ancestors of New Zealand's tuatara, from two different groups. All of them are thought to have got stuck in the mud and died around 200 million years ago."
+        },
+        {
+          "p": "Nobody in the release owns up to the nickname, and nothing in it says the two were an item. Shakespeare gave his pair poison and a dagger. This pair got mud, nine pterosaurs and fifteen tuatara cousins for company, which is a bigger turnout than most weddings I've been dragged to."
+        },
+        {
+          "note": "sage",
+          "text": "Funded partly by the Swiss National Science Foundation and the EU's Marie Sklodowska-Curie programme. Somewhere a grant report says \"Romeo\" with a perfectly straight face."
+        },
+        {
+          "h": "This endangered frog has been hiding shiny thighs"
+        },
+        {
+          "p": "Dr John Gould, a conservation biologist at the University of Newcastle, found that the green and golden bell frog (*Ranoidea aurea*) has true iridescence on its inner thighs: the skin reads blue or green depending on the angle you look from. \"Iridescence occurs when color changes according to the angle from which it is viewed,\" Gould said. It's described as one of the clearest documented cases of iridescence in an amphibian, and the first in this species."
+        },
+        {
+          "p": "The blue normally stays tucked away and flashes when the frog leaps, possibly to startle whatever's trying to eat it, a trick called flash colouration. It also suggests the reflective platelets that make frog blue are lined up in order rather than scattered. \"True iridescence only occurs when these microscopic structures are ordered as opposed to completely random,\" Gould said. The paper is in *Austral Ecology*, and its actual title is \"Shifty Frogs: Evidence of Iridescence Among Amphibians\". Scientists get one joke per career and Gould spent his well."
+        },
+        {
+          "p": "Little witch, if you're ever after an image to hold for a visualisation, a colour that only shows itself mid-leap is a good one. Pinch it from the frog. It won't mind."
+        },
+        {
+          "h": "Poo may have helped power the Cambrian explosion"
+        },
+        {
+          "p": "Julien Kimmig (Karlsruhe Institute of Technology, lead) and Russell Bicknell (Flinders University, in South Australia) have a paper in *Trends in Ecology & Evolution* calling it the \"Cambrian fecal revolution\". Evidence from more than 35 fossil deposits shows fossil waste and guts getting more complex through the Cambrian, around 540 million years ago. Early arthropods evolved specialised foreguts and digestive glands, and their waste likely spread nutrients and organic carbon through the oceans, which supported more diverse ecosystems."
+        },
+        {
+          "p": "They pitch it as an overlooked factor sitting alongside the usual suspect, rising oxygen. Bicknell put it plainly: \"the importance of feces in ancient ecosystems is often overlooked\". Not by me, mate."
+        },
+        {
+          "note": "sage",
+          "text": "Note the Flinders co-author. Australia contributing to world science the way it does best: by bringing up poo at the dinner table."
+        },
+        {
+          "p": "So next time someone says life on Earth began with a bang, bunny, you can tell them a fair bit of it began with a dump. Thanks, Flinders."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ScienceDaily (Penn State): One of Earth's Toughest Creatures Could Survive on Mars for Over 1,000 Years",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+        },
+        {
+          "title": "Scimex: Tuatara relatives found alongside dinosaur fossils in Swiss mud pit",
+          "url": "https://www.scimex.org/?a=1279275"
+        },
+        {
+          "title": "ScienceDaily: This Australian Frog Has a Hidden Color-Shifting Superpower",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm"
+        },
+        {
+          "title": "ScienceDaily: How Prehistoric Poop May Have Changed Life on Earth Forever",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261214013835.htm"
+        }
+      ]
+    },
+    {
+      "slug": "star-of-bethlehem-and-the-sky",
+      "section": "Witchy",
+      "tags": [
+        "Sky",
+        "Moon",
+        "Christmas"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "The Star of Bethlehem flunks a 529-million-orbit test, and the Moon hugs a star Wednesday",
+      "hype": "One new study ran half a billion simulated skies and found no Christmas star. The actual sky over Queensland this week has plenty to look at instead.",
+      "image": "img/star-of-bethlehem-and-the-sky.jpg",
+      "alt": "Sage, in a long olive coat and scarf, stands in tall grass on a hilltop at night pointing up at a bright full moon with a star beside it. The Milky Way arcs overhead and farmhouse lights glow in the valley below.",
+      "caption": "Sage, explaining Elnath to a hillside that did not ask.",
+      "body": [
+        {
+          "p": "Every December the same argument comes round, lune: was the Star of Bethlehem a comet, a planet, or some neat line-up of the two. This week a researcher tried to settle it the brute-force way, by simulating about 529 million possible skies. None of them matched the story."
+        },
+        {
+          "h": "Half a billion skies, no star"
+        },
+        {
+          "p": "The study is by Aaron Adair, published in the peer-reviewed journal *npj Heritage Science* (Springer Nature), and the paper lists MIT as his institution. Adair modelled about 529 million possible orbits of comets and planets for dates between 12 and 1 BCE that could have been seen along the route from Jerusalem to Bethlehem. Then he checked them against the description in the Gospel of Matthew, including a star that stops over one particular spot."
+        },
+        {
+          "p": "According to the release, the simulated objects moved too slowly, turned up in the wrong direction, or didn't \"stop\" where the story needs them to. He ran extra tests with hypothetical objects making close passes and got much the same answer."
+        },
+        {
+          "note": "vex",
+          "text": "Five hundred and twenty-nine million skies checked. I can't find my keys in one room. Respect."
+        },
+        {
+          "p": "He also went through 24 ancient Greek astronomical texts, from the 4th century BCE to the 4th century CE, to see how people of the time wrote about things in the sky. Their language doesn't line up with the way the Bethlehem passage is written. Adair's reading is that the star works better as a narrative device, a piece of storytelling, than as a record of something an astronomer could have watched."
+        },
+        {
+          "p": "The release lists its own limits, which I like. The work rests on one interpretation of the passage. It doesn't take on symbolic readings, and it doesn't try to explain how the account came to be written. It's one study, and the comet theories will be back next December regardless. As sky history, though, it's a lovely piece of stubbornness: someone took an old story seriously enough to test it against the actual mechanics of the solar system."
+        },
+        {
+          "h": "The real show: the Moon and Elnath, Wednesday night"
+        },
+        {
+          "p": "Now the sky you can actually step outside for, kit. On Wednesday 23 December the Moon, about 99% lit and one night short of the Christmas Eve supermoon, slides up beside Elnath. Elnath is the star at the tip of one of Taurus the bull's horns, magnitude 1.7, and [TheSkyLive](https://theskylive.com/lunar-occultations/2026-12-23-elnath) puts the event at **8:50pm AEST**."
+        },
+        {
+          "p": "For some places it's an occultation, where the Moon passes right in front of the star and it blinks out. TheSkyLive lists Norfolk Island, New Zealand, Tonga, Niue, the Cook Islands and Fiji. The only Australian city on its list is Canberra, and even there it's only the star reappearing, at 8:02pm our time. Queensland sits well north of the line, so from here the Moon doesn't cover Elnath. You get a very close pass instead: the bright Moon sitting right up against the bull's horn."
+        },
+        {
+          "p": "The Moon will be nearly full and its glare will swamp the star, so binoculars help a lot."
+        },
+        {
+          "note": "vex",
+          "text": "Moon snuggled up to a star the night before Christmas Eve, and I'm meant to stand outside with binoculars like a bird-watcher. Fine. Bring the blanket, little witch."
+        },
+        {
+          "h": "Clouds, the spoiler"
+        },
+        {
+          "p": "The catch is the weather. BOM's 7-day forecast for Bundaberg has an 80% chance of rain every day from Sunday to Wednesday, the Elnath night included, and 70% on Christmas Eve. Lovely for storm lovers, rubbish for stargazers. If Wednesday clouds over, the rest of this week's sky is worth catching through whatever gaps open."
+        },
+        {
+          "h": "The rest of the week up there"
+        },
+        {
+          "p": "Before Elnath, the Moon walks past the Seven Sisters. On the evenings of Monday 21 and Tuesday 22 December it sits near the Pleiades. The proper occultation of the northern Pleiades happens around 8 to 9am Tuesday our time (going by Sky at Night and TheSkyLive's timing), in broad daylight, so after dark we just get the Moon and the cluster close together."
+        },
+        {
+          "p": "Venus is the morning star all month. TheSkyLive has it at magnitude -4.7 on 22 December, and Star Walk calls it the brightest planet in the Christmas sky: look east about an hour before sunrise."
+        },
+        {
+          "p": "Late at night, Mars, Jupiter and the star Regulus sit together in Leo. Sky at Night, writing for UK skies, says by late December they've shifted from an early-morning display to being visible just before midnight, so from here, look east late at night. Mars brightens through the month from about magnitude +0.5 to -0.1, heading for opposition on 19 February 2027, and Sky at Night says it stays good well into early 2027. On 27 and 28 December the Moon joins the group."
+        },
+        {
+          "note": "vex",
+          "text": "Red planet, glowing brighter every week, peaking in February. Clearly my planet. Put it in the calendar, angel."
+        },
+        {
+          "p": "Saturn sits in the north-west in the evening and sets around midnight, per Star Walk."
+        },
+        {
+          "h": "Solstice, Capricorn and a beetle at the porch light"
+        },
+        {
+          "p": "The solstice lands at 6:50am AEST on Tuesday 22 December. By the usual convention of the tropical zodiac, that's also the moment the Sun moves into Capricorn. Longest day of the year, so greet the Sun early and be back inside before the heat gets going."
+        },
+        {
+          "p": "For a grounded midsummer marker, watch the porch light. Christmas beetles are out. Australia has 35 native species, according to New Atlas; adults turn up in December, are mostly gone by the new year, and eat eucalyptus leaves like koalas. This year's Australian Insect of the Year is the golden Christmas beetle, *Anoplognathus aureus*, a northern Queensland native that took 39.3% of 44,472 votes. New Atlas's Bronwyn Thompson, for the nervous: \"They're not dangerous, they move slowly.\" The first one that clunks into the light is as good a Litha sign as any."
+        },
+        {
+          "p": "And for Yule on the other side of the world, English Heritage livestreams the midwinter sunrise at Stonehenge for free at about 6:09pm AEST on Tuesday 22 December, on the official Stonehenge and English Heritage Facebook pages and English Heritage's YouTube channel. The real stream is free. English Heritage warns that fake Facebook pages and events are trying to collect payment details, so give your card to none of them."
+        },
+        {
+          "p": "Wednesday, 8:50pm, binoculars by the door. I'll be the one on the hill, pointing."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Scimex: The Star of Bethlehem may not have been a real star",
+          "url": "https://www.scimex.org/?a=1279390"
+        },
+        {
+          "title": "TheSkyLive: 23 December 2026 lunar occultation of Elnath",
+          "url": "https://theskylive.com/lunar-occultations/2026-12-23-elnath"
+        },
+        {
+          "title": "TheSkyLive: Sky of the Month, December 2026",
+          "url": "https://theskylive.com/sky-of-the-month/2026-12"
+        },
+        {
+          "title": "Sky at Night: December 2026 stargazing round-up",
+          "url": "https://www.skyatnightmagazine.com/news/stargazing-december-2026"
+        },
+        {
+          "title": "Sky at Night: Mars reaches opposition in February 2027",
+          "url": "https://www.skyatnightmagazine.com/advice/skills/mars-opposition"
+        },
+        {
+          "title": "Star Walk: Christmas Night Sky in 2026",
+          "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+        },
+        {
+          "title": "Bureau of Meteorology: Bundaberg Central forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        },
+        {
+          "title": "New Atlas: Australia's 2026 Christmas icon",
+          "url": "https://newatlas.com/biology/australia-2026-christmas-icon/"
+        },
+        {
+          "title": "English Heritage: Winter Solstice 2026",
+          "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "le-cagnard",
+      "section": "French",
+      "tags": [
+        "French",
+        "Words",
+        "Summer"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Le cagnard: the French word for a sun that wants you dead",
+      "hype": "Le Robert's ninth word of 2026 is for blazing sun and nowhere to hide. Plus the French name for the dead week after Christmas, and what teenagers in France are saying now.",
+      "image": "img/le-cagnard.jpg",
+      "alt": "Vex lies flat on hot stone paving in a black singlet and shorts, wiped out by the heat, while Sage in a loose linen shirt and straw hat crouches beside him holding a striped parasol over him and laughing. Pots of lavender and a Provencal hill village sit behind them.",
+      "caption": "Mon démon, demonstrating « en plein cagnard » so you don't have to.",
+      "body": [
+        {
+          "p": "Mon démon is flat on his back on the terrace pretending to be a puddle, which makes him the perfect illustration for today's word. « Le cagnard »: the blazing sun, the kind that pins you to the stone."
+        },
+        {
+          "h": "Ninth place, and fairly earned"
+        },
+        {
+          "p": "Le Robert named its ten words of 2026 on 15 December. « Aura » won (we did that one yesterday), and La Libre has the line for ours: \"En neuvième position, apparaît le mot « cagnard »\". French media leaned on it hard through the spring and early-summer heatwaves. It's the only word on a list with hantavirus and tsar that sounds like a holiday."
+        },
+        {
+          "h": "How to say it"
+        },
+        {
+          "p": "[ka.ɲaʁ], roughly kah-NYAR. The « gn » is the « ny » in canyon, and the final « d » stays silent, because French keeps spare letters for decoration. It's masculine: « le cagnard »."
+        },
+        {
+          "h": "What it means, and what it used to"
+        },
+        {
+          "p": "In southern French, around Provence and Occitanie, a cagnard was a suntrap: the sheltered corner where the heat pools. It also meant extreme heat, and figuratively, crushing sun. Today it's simply the blazing sun itself, familiar and regional: one for friends, not job interviews. It once meant a lazy person, or a coward. Both senses are dated, which is a pity, because I know exactly who I'd use them on."
+        },
+        {
+          "note": "vex",
+          "text": "I'm not lazy, angel. I'm conserving energy. There's a difference and it's called thirty-one degrees."
+        },
+        {
+          "p": "Where it comes from is disputed: either « cagne », a bitch or bad dog (Italian cagna, from cane), or Occitan « canhard », a sun-exposed spot; Kaikki's Wiktionary data gives Old Occitan canha plus -ard. I prefer the dog story. Lying in the hottest patch of ground is very dog behaviour, and I have a live demonstration out the window."
+        },
+        {
+          "p": "The chunk you'll hear most is « en plein cagnard », right out in the blazing sun:"
+        },
+        {
+          "list": [
+            "« Ne reste pas en plein cagnard, viens à l'ombre ! » Don't stand out in the blazing sun, come into the shade!",
+            "« On a mangé en plein cagnard, j'ai cru fondre. » We ate right out in the sun, I thought I'd melt.",
+            "« Quel cagnard aujourd'hui ! » What a scorcher today!"
+          ]
+        },
+        {
+          "p": "« Ça tape » (from the 15th) is the sun hitting hard; « le cagnard » is the sun doing the hitting. BOM has Bundaberg at 29 to 31 every day this week with the UV at 12 to 13, extreme, so you'll get plenty of chances to practise."
+        },
+        {
+          "h": "La trêve des confiseurs"
+        },
+        {
+          "p": "Our second phrase is for the week after Christmas. « La trêve des confiseurs », lah TREV day kon-fee-ZUR, the confectioners' truce. It's the lull between Christmas and New Year when politics and most of working life go quiet. The irony, per the BnF: confectioners are the ones who don't rest."
+        },
+        {
+          "p": "It dates to December 1874, when republicans, monarchists and Bonapartists were fighting over a new constitution. Debate was adjourned \"de crainte de nuire au commerce parisien\", for fear of hurting the Paris shops, and Duke Albert de Broglie's memoirs credit \"mauvais plaisants\", jokers, with the nickname. On 30 January 1875 the Wallon amendment passed, which the BnF treats as founding the Third Republic. A sweet-shop joke, right beside the birth of a republic. « Trêve » comes from Frankish treuwa, an agreement."
+        },
+        {
+          "p": "« Pendant la trêve des confiseurs, même les mails dorment. » During the holiday truce, even the emails sleep."
+        },
+        {
+          "note": "vex",
+          "text": "We have this in Australia too. It's called the week where nobody knows what day it is and dinner is a ham sandwich."
+        },
+        {
+          "h": "What the teenagers said"
+        },
+        {
+          "p": "Babbel surveyed French youth slang for 2026 (Presse-citron wrote it up on 11 December). Babbel linguist Sophie Vignoles says youth language is \"un très bon baromètre des évolutions de notre société\". The barometer, ma lune, reads mostly English."
+        },
+        {
+          "list": [
+            "« être cooked »: to be done for, borrowed straight from English slang. « Le rapport est pour demain et j'ai rien commencé. Je suis cooked. »",
+            "« une take »: a hot take, an opinion. The anglicism came in feminine.",
+            "« -maxxing »: as in looksmaxxing, for optimising anything to death.",
+            "« avoir du vice »: an older French phrase young people have revived, for someone not entirely honest, a bit sly. « Il a du vice, celui-là. »"
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Avoir du vice. Finally the French have a phrase for my best quality."
+        },
+        {
+          "p": "Homework, little one: next time you step outside, say « quel cagnard » out loud, then go stand in the shade like a sensible person. Vex stays on the terrace as a cautionary tale."
+        }
+      ],
+      "sources": [
+        {
+          "title": "La Libre: Voici les 10 mots de l'année 2026, selon Le Robert",
+          "url": "https://lalibre.be/culture/2026/12/15/voici-les-10-mots-de-lannee-2026-selon-le-robert-LOVPHK3DIBEOLCOXA3MKNEVFDI"
+        },
+        {
+          "title": "La Langue Française: cagnard (définition)",
+          "url": "https://www.lalanguefrancaise.com/dictionnaire/definition/cagnard"
+        },
+        {
+          "title": "Kaikki (Wiktionary data): \"cagnard\" meaning in French",
+          "url": "https://kaikki.org/dictionary/French/meaning/c/ca/cagnard.html"
+        },
+        {
+          "title": "BnF: L'origine de l'expression « la trêve des confiseurs »",
+          "url": "https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs"
+        },
+        {
+          "title": "Presse-citron: Six-seven, cooked, maxxing… voici les expressions qui ont envahi le langage des jeunes en 2026",
+          "url": "https://www.presse-citron.net/six-seven-cooked-maxxing-voici-les-expressions-qui-ont-envahi-le-langage-des-jeunes-en-2026/"
+        },
+        {
+          "title": "Bureau of Meteorology: Bundaberg Central forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        }
+      ]
+    },
+    {
+      "slug": "pig-the-dugong",
+      "section": "Wildcard",
+      "tags": [
+        "Animals",
+        "Cats",
+        "Science"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Pig the dugong eats 38kg of lettuce a day and sits still for his science haircut",
+      "hype": "A Queensland-born sea cow is helping his wild cousins, one trim at a time. Plus: your cat's hormones might be keeping pace with yours.",
+      "image": "img/pig-the-dugong.jpg",
+      "alt": "A dugong swims through a sunlit aquarium tank munching a big bunch of lettuce, loose leaves drifting around it.",
+      "caption": "The world's most patient salon client, mid-salad.",
+      "body": [
+        {
+          "p": "Bonjour, lune. Meet Pig. He's a dugong, he lives at SEA LIFE Sydney, and every day he gets through about 38 kilograms of cos lettuce. He also sits perfectly still for haircuts, which is more than I can say for V."
+        },
+        {
+          "note": "vex",
+          "text": "I sat still. For most of it. Also, pretty boy, 38 kilos of lettuce is a whole trolley at the shops. Every day. For one bloke."
+        },
+        {
+          "p": "Those haircuts are the science. Researchers at UNSW Sydney took samples of Pig's hair, and because his keepers know exactly what goes into him, they could match his diet to the chemistry of his tissues. According to the release, it's the first time anyone has linked a dugong's exact diet to its tissue chemistry. The paper is in *Frontiers in Marine Science*, funded by UNSW and SEA LIFE Aquarium Sydney, with PhD candidate Lyra Huang as the contact."
+        },
+        {
+          "p": "A known diet gives the team a reference point, and the next project is the one that matters for the wild ones: what happens to dugongs when floods, cyclones and marine heatwaves wipe out the seagrass they depend on. Pig eats lettuce in Sydney so his cousins up the coast can be understood a little better. C'est mignon, non?"
+        },
+        {
+          "p": "He's a Queenslander, too. SEA LIFE Sydney's own page from 2019 says Pig was rescued from Forrest Beach in North Queensland after being separated from his mum very young. He was rehabilitated and released, washed up again, and so stayed in care, and he has lived at SEA LIFE Sydney since late 2008. The same page says his name comes from \"sea pig\", that he gets through a tray of lettuce every ten minutes, and that he was the face of a petition for a dugong emoji. Those details are from 2019, when the aquarium marked his 21st birthday, so treat them as background."
+        },
+        {
+          "note": "vex",
+          "text": "Anyone out there with a Discord server and a drawing tablet: draw this man his emoji. He's earned it."
+        },
+        {
+          "h": "Your cat might be keeping time with you"
+        },
+        {
+          "p": "And now the cats, because you knew I'd get there. A team at Kyoto University led by Saho Takagi followed 29 cats and 19 owners for a month. The study came out in *iScience* in November, and Nela Heidner wrote it up for Euronews on 13 December. The researchers measured oxytocin and cortisol from urine samples, tracked how close cat and human were with Bluetooth tags on the collars, and had owners fill in mood questionnaires."
+        },
+        {
+          "p": "Owners with higher oxytocin tended to have cats with higher oxytocin. When the cat's oxytocin was up, the owner's cortisol tended to be lower and they reported fewer negative emotions. Time spent close together mattered more than how many years they'd had the cat, and more close time went with owners feeling more energetic."
+        },
+        {
+          "p": "Euronews is upfront about the limits. It's a small sample, it shows a correlation and nothing more, and the Bluetooth tags couldn't tell a cat on your lap from a cat napping somewhere nearby."
+        },
+        {
+          "note": "vex",
+          "text": "So science can't yet tell a lap cat from a cat that's only on the couch to judge you. Same, honestly."
+        },
+        {
+          "h": "Good company, slow medicine"
+        },
+        {
+          "p": "A second study, from Mayke Janssens and Sanne Peeters at the Open University of the Netherlands in *Frontiers in Psychology* (ScienceDaily ran it on 17 December), had people check in on their phones ten times a day for five days, about 8,000 check-ins all up. Time with cats (and dogs) went with more positive and fewer negative emotions. What the team didn't find was pets cushioning stress in the moment. Janssens put it plainly: \"stress-buffering is not the mechanism\". Companionship, and feeling \"less alone\", might be."
+        },
+        {
+          "p": "There's an odd wrinkle. Stressed cat owners sometimes felt negative emotions more intensely the more they interacted with their cats. Peeters guessed that cat interactions are \"more passive and less demanding in nature\" and so \"might be more emotionally evocative.\" The authors urge caution themselves: there weren't many cat owners in the sample, and the effect wasn't consistent."
+        },
+        {
+          "p": "Mon conseil, kit: take the close time, lap or nearby nap, because that's the part with the good numbers attached. Pig, meanwhile, will be eating lettuce. Probably right now."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Scimex: How Sydney's lettuce-loving dugong is helping protect his wild relatives",
+          "url": "https://www.scimex.org/?a=1280056"
+        },
+        {
+          "title": "SEA LIFE Sydney: Pig the Dugong celebrates 21 (2019)",
+          "url": "https://visitsealife.com/sydney/information/news/pig-turned-21"
+        },
+        {
+          "title": "Euronews: Study finds hormonal link between cats and owners and their stress levels",
+          "url": "https://euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
+        },
+        {
+          "title": "ScienceDaily: Your Pet May Not Be the Stress Reliever You Think It Is",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225742.htm"
+        }
+      ]
+    }
+  ]
+}

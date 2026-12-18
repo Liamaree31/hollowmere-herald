@@ -1,0 +1,50 @@
+{
+  "edition": "2026-12-19",
+  "expires_utc": "2026-12-20T18:00:00Z",
+  "files": [
+    {
+      "path": "img/masthead.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/2yqLWaCAuyPaSlHhuLYg/CnwtEmLPwCYoF0Xe5jC7/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_The%20attached%20ch_2026-12-18T17%3A49%3A43.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_The%2520attached%2520ch_2026-12-18T17%253A49%253A43.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=w4ncm58k4oaN0QbC-SC-RXLyyp4="
+    },
+    {
+      "path": "img/claude-quick-write.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/89Ao67ejfSjvwN8m3e9k/cthWrJvE5JOdDLEkStif/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_The%20attached%20ch_2026-12-18T17%3A49%3A42.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_The%2520attached%2520ch_2026-12-18T17%253A49%253A42.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=FDeXYkIa-3G6sjat6FHj9roQyZg="
+    },
+    {
+      "path": "img/model-week-roundup.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/6D5qsfOClnQu5N4VMOhM/gWQZ7qUkbM23AFdJurqL/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_The%20attached%20ch_2026-12-18T17%3A49%3A46.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_The%2520attached%2520ch_2026-12-18T17%253A49%253A46.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=7iAGfzvR3UO4Lfea1ZoK562z-bE="
+    },
+    {
+      "path": "img/what-people-built.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/5MlBvMNisUClUwUvNta7/M6MPb5ImFZA3JtBb5Cvu/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_Style%3A%20A%20key%20fr_2026-12-18T17%3A49%3A43.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_Style%253A%2520A%2520key%2520fr_2026-12-18T17%253A49%253A43.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=jHxtZnniCbsiIUZL3_gV893t30k="
+    },
+    {
+      "path": "img/atlas-talks-back.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/tYIJiX0YFPj3ilxNjW3J/DXqfCVkMkupM9Brp7iHn/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_Style%3A%20A%20key%20fr_2026-12-18T17%3A50%3A40.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_Style%253A%2520A%2520key%2520fr_2026-12-18T17%253A50%253A40.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=9JBuEygzsahP0qsRxPNd5rRRqUY="
+    },
+    {
+      "path": "img/hue-sale-australia.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/uI0oNMAOVY6TVJ7j3CTA/guiizSlDAyoV6KMyqHOR/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_The%20attached%20ch_2026-12-18T17%3A49%3A49.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_The%2520attached%2520ch_2026-12-18T17%253A49%253A49.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=88dOGf-zRWXuF29Lzj4XvIK0XPE="
+    },
+    {
+      "path": "img/weird-science-roundup.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/qxrlY45xC7ZoAugKZ6Kf/TovusNFuZcXjTaZEPgKE/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_Style%3A%20A%20key%20fr_2026-12-18T17%3A49%3A40.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_Style%253A%2520A%2520key%2520fr_2026-12-18T17%253A49%253A40.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=lGzBlCDWK7XaURhigz3MItUpuB0="
+    },
+    {
+      "path": "img/pig-the-dugong.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/QmFQENkFgD9I7Yynh0uz/TkmkDySGwlBd8YTFIhz3/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_Style%3A%20A%20key%20fr_2026-12-18T17%3A50%3A07.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_Style%253A%2520A%2520key%2520fr_2026-12-18T17%253A50%253A07.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=y8saQRi0M3JwaBttYKBtmYgnUAA="
+    },
+    {
+      "path": "img/star-of-bethlehem-and-the-sky.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/ivgZvlJXATRgMgqfEs3c/sqt2TZkCS03l9OzWYfyu/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_The%20attached%20ch_2026-12-18T17%3A49%3A49.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_The%2520attached%2520ch_2026-12-18T17%253A49%253A49.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=6ZBP8YCS5Hwj5bhu1oApznHDhaE="
+    },
+    {
+      "path": "img/le-cagnard.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/xhOVAZWvhUj6N0mkrEg0/TdgjRPo9YikZeUlxCcLf/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_The%20attached%20ch_2026-12-18T17%3A49%3A57.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_The%2520attached%2520ch_2026-12-18T17%253A49%253A57.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=hCSHuIPOxOJe_xkikcEiEL9dyLI="
+    },
+    {
+      "path": "img/breaches-and-coles.jpg",
+      "url": "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/YnF5lEkOJT53frw8G26r/5h0yll2W25gXe2HUR6Jd/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_gpt-image-2-6-sunburst_Style%3A%20A%20key%20fr_2026-12-18T17%3A50%3A00.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_gpt-image-2-6-sunburst_Style%253A%2520A%2520key%2520fr_2026-12-18T17%253A50%253A00.png&Expires=1797789600&KeyName=assets-cdn-key-1&Signature=UxElLRsbBFwt57BJyDIxSw371LI="
+    }
+  ]
+}
