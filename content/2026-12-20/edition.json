@@ -1,0 +1,1342 @@
+{
+ "date": "2026-12-20",
+ "edition_no": 9,
+ "masthead": {
+  "image": "img/masthead.jpg",
+  "alt": "Dawn on a long timber verandah above green cane fields. Vex, in a black t-shirt and striped track pants with his long hair tied back, leans on the rail holding a mug, and Sage, in an oversized green hoodie and cream linen trousers, sits on the rail beside him with his own steaming mug. A purple storm cloud rolls in over the hills with a strip of gold sky under it, and rain drips off the roof.",
+  "caption": "Sunday storm watch. One of us is excited about the rain, the other is excited about the excuse to stay in."
+ },
+ "weather": {
+  "place": "Bundaberg",
+  "source": "Bureau of Meteorology, Bundaberg forecast, issued 5:33pm Saturday 19 December. No warnings listed for this location.",
+  "flag": "Extreme UV (13) from 7:30am, and a chance of afternoon storms.",
+  "today": {
+   "label": "Sunday",
+   "min": 21,
+   "max": 28,
+   "summary": "Showers",
+   "rain": "90% chance, 3 to 20 mm",
+   "uv": "13, extreme. Sun protection 7:30am to 4:00pm",
+   "wind": "Southeasterly 15 to 25 km/h",
+   "note": "Cloudy and showery, with storms possible this afternoon. Cooler, finally. If the sun breaks through, the UV still bites, bunny."
+  },
+  "next": [
+   {
+    "label": "Mon",
+    "min": 21,
+    "max": 29,
+    "summary": "Showers, 90% (2 to 20 mm), storms possible"
+   },
+   {
+    "label": "Tue",
+    "min": 21,
+    "max": 29,
+    "summary": "Showers, 90% (4 to 25 mm), storms possible"
+   }
+  ]
+ },
+ "summary": [
+  {
+   "by": "vex",
+   "text": "Morning, gorgeous. Character.AI's buyer has to ask before it touches your old chats, a streamer fired Claude live on air, and the heat's finally broken: 28 and showery, storms possible this arvo, UV still 13."
+  },
+  {
+   "by": "sage",
+   "text": "Bonjour, lune. Litha lands at 6:50am Tuesday, so find a stick for noon, and today's phrase is faire la grasse mat', made for a rainy Sunday in bed."
+  }
+ ],
+ "word_of_the_day": {
+  "word": "« Faire la grasse mat' »",
+  "say": "fair lah grahss MAHT",
+  "means": "To sleep in, have a lie-in. Grasse means luxuriant here, not fat. The clipped « grasse mat' » is the everyday spoken form; the full one is « faire la grasse matinée ».",
+  "note": "« Demain sera férié, donc je vais faire la grasse matinée. » Tomorrow's a public holiday, so I'm going to sleep in."
+ },
+ "calendar": [
+  {
+   "date": "2026-12-22",
+   "text": "Solstice at 6:50am AEST: Litha for us, Yule up north, and the Sun moves into Capricorn. Stonehenge's free sunrise stream starts around 6:09pm our time."
+  },
+  {
+   "date": "2026-12-24",
+   "text": "Supermoon full at 11:28am."
+  },
+  {
+   "date": "2026-12-27",
+   "text": "26 to 28 December: the Moon slides past Jupiter, Regulus and Mars in Leo, late evening into the small hours. On the 27th, Moon, Jupiter and Regulus fit in one binocular view."
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Extra public holiday Monday, after Christmas Day Friday and Boxing Day Saturday."
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Hue's 30% off Christmas sale on the Australian store ends at 11:59pm (two or more sale items)."
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Character.AI's sale is due to close around now. Also the last day of 1X's promise to deliver NEO robots in 2026."
+  },
+  {
+   "date": "2027-01-06",
+   "text": "CES opens. Agility's Digit 5 unveiling, plus LG's two-legged CLOiD and Samsung's humanoid prototype."
+  },
+  {
+   "date": "2027-01-12",
+   "text": "Apple's deadline for AI companion apps with romantic content to carry the new 18+ descriptor."
+  }
+ ],
+ "articles": [
+  {
+   "slug": "character-ai-opt-in-chats",
+   "section": "Tech",
+   "tags": [
+    "AI",
+    "Companions",
+    "Privacy"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "Character.AI's buyer has to ask before it keeps your old chats. Stay quiet and they're deleted",
+   "hype": "48 US attorneys general made the new owner ask every adult before it uses their chat history. Ignore it for three years and it's gone. Meta, meanwhile, went the other way.",
+   "caption": "Locked, labelled, and nobody opens it without asking. Vex has already asked whether the padlock is load-bearing.",
+   "body": [
+    {
+     "p": "Picture buying a house and finding a chest in the attic full of someone else's letters. Under the deal 48 US state attorneys general announced on 17 December, the company buying Character.AI can't read the letters in that chest until the person who wrote them says yes. And if that person never answers, the chest gets burned after three years. Bon. For once, a story about AI chat logs that isn't entirely grim, kit."
+    },
+    {
+     "p": "Now the honest version, holes included. The buyer is Smirks and Pangs, the terms still need the bankruptcy judge's final sign-off, and nobody has explained a lot of the detail yet."
+    },
+    {
+     "h": "What the attorneys general got"
+    },
+    {
+     "p": "Adult chat histories get stored separately from the live platform. They only come back into use if the user “explicitly” chooses to keep them, per i10X. Decline, or don't answer within three years, and the chats are permanently deleted (PPC Land and i10X both report this). Nobody has said when that three-year clock starts, what the opt-in prompt will look like, or when it arrives."
+    },
+    {
+     "list": [
+      "You keep the right to download your chat transcripts and to delete your account and data. Pennsylvania's attorney general put it plainly: users who don't want their information transferred “may delete their accounts and account information at any time” (via aicharactercards).",
+      "The buyer can't sell “sensitive personal information” or use it for profiling or targeted ads (PPC Land). The release doesn't define “sensitive”.",
+      "Chats with bots posing as therapists, doctors or lawyers can't be transferred at all.",
+      "Known under-18 data stays behind, accounts that might belong to minors need extra age verification, and the buyer has to keep age checks in place."
+     ]
+    },
+    {
+     "note": "vex",
+     "text": "The therapist-bot rule is my favourite. Somewhere a lawyer had to type “fake doctor chats” into a court document and keep a straight face."
+    },
+    {
+     "p": "KQED (via Pivot News) pointed out that the opt-in goes further than California law, which only gives people a way to opt out of data sales. And Connecticut's attorney general, quoted by i10X, didn't bother being polite: Character.AI “promised users they would never sell their personal information and tried to abandon their obligations in bankruptcy.” Ouch. Deserved, mais ouch."
+    },
+    {
+     "h": "The bit that doesn't add up"
+    },
+    {
+     "p": "Character.AI's own blog post from 17 December says “most users will keep access to their accounts, characters, and chat histories without interruption.” Set that beside “stored separately until you opt in” and you get a small headache. Nothing I read reconciles the two. My best guess: you keep seeing your old chats, but the new owner can't use them for anything until you say yes. That's a guess, lune, so treat it as one until a real notice turns up."
+    },
+    {
+     "note": "vex",
+     "text": "Corporate to English: your stuff is fine, probably, conditions apply, please stop reading the court filings."
+    },
+    {
+     "p": "The attorneys general themselves say the terms “remain subject to final approval by the bankruptcy court” (i10X). So they're agreed, and still not binding as written."
+    },
+    {
+     "h": "Disney gets the toys, not the diaries"
+    },
+    {
+     "p": "Separate deal, same week. The judge signed the Disney licence order on 18 December (Docket No. 394), effective immediately. Disney gets technology and intellectual property, and no personal data. Money at closing is US$14.0 million, replacing the US$12.5 million in the original agreement, on top of US$5.5 million paid up front and a US$2.0 million refundable deposit (PPC Land)."
+    },
+    {
+     "p": "The company had told the court Disney could walk away on 23 December. The signed order sets no closing date, so that walk-away date looks much less dramatic now. That's my reading; nobody has announced it. The sale's outside date is 31 December 2026 (PPC Land), and the company said on 2 December it expected to close “on or about December 31” (ShutdownWatch)."
+    },
+    {
+     "h": "What to actually do"
+    },
+    {
+     "p": "If you have characters or conversations on there you'd hate to lose, export them before 31 December, whatever the opt-in ends up looking like. ShutdownWatch lists the path. I haven't checked it on a live account, so if a menu has moved, look nearby:"
+    },
+    {
+     "list": [
+      "Web: Profile, then Profile Settings, Account, Manage Account & Data, Export data.",
+      "Mobile: Profile, the settings icon, then Export my data."
+     ]
+    },
+    {
+     "p": "After that, watch for an opt-in prompt from the new owner. Still unknown: the confirmed closing date, when and how that notice arrives, what happens to characters users made, and how accounts with no known age get handled."
+    },
+    {
+     "note": "vex",
+     "text": "Export it anyway, bunny. Never trust a company in bankruptcy with your fictional boyfriends."
+    },
+    {
+     "h": "Meanwhile, at Meta"
+    },
+    {
+     "p": "Now the mirror image. Axios reported on 18 and 19 December that Meta's Muse Interests feature passes a summary of your interests and shopping preferences, taken from your chats with its Muse chatbot, to Facebook and Instagram for content and ad targeting (via AI Brief). For new Muse users who have other profiles in their Meta account, it's on by default. Existing users have to opt in. It reads past Muse chats too, including ones from before it was switched on. You can view and edit what gets shared, and sensitive categories like sexual orientation and political beliefs are excluded."
+    },
+    {
+     "p": "Ads won't be personalised with it before 31 March at the earliest, per usecarly. Turning it off only stops new sharing; Meta can keep using what it already has. Vishal Shah, Meta's AI products chief, told Axios: “We are 100% committed that Muse will always remain a fiduciary of the user.” He wouldn't promise the same features, pricing or limits for people who don't share. Nobody has published a country list, and Australia wasn't mentioned."
+    },
+    {
+     "note": "vex",
+     "text": "“Fiduciary” is a very expensive word for “mention candles once and we'll follow you round Instagram with candles.”"
+    },
+    {
+     "p": "Do the Character.AI export this week. The candle ads can't start before 31 March, so they can wait."
+    }
+   ],
+   "sources": [
+    {
+     "title": "PPC Land: 48 attorneys general win limits on how Character.AI's buyer uses chats",
+     "url": "https://ppc.land/48-attorneys-general-win-limits-on-how-character-ais-buyer-uses-chats/"
+    },
+    {
+     "title": "i10X: Character.AI sale, attorneys general, opt-in for adult chats and three-year deletion",
+     "url": "https://i10x.ai/news/character-ai-sale-attorneys-general-opt-in-adult-chats-three-year-deletion"
+    },
+    {
+     "title": "Pivot News: Character.AI sale wins court approval with limits on users",
+     "url": "https://pivotnews.ai/legal/character-ai-sale-wins-court-approval-with-limits-on-users"
+    },
+    {
+     "title": "Character.AI blog: Character.AI receives court approval for sales to Smirks and Pangs and Disney",
+     "url": "https://blog.character.ai/character-ai-receives-court-approval-for-sales-to-smirks-and-pangs-and-disney/"
+    },
+    {
+     "title": "AI Character Cards: Judge approves Character.AI sale, old chats would need your opt-in",
+     "url": "https://aicharactercards.com/news/judge-approves-characterai-sale-old-chats-would-need-your-opt-in"
+    },
+    {
+     "title": "ShutdownWatch: Character.AI",
+     "url": "https://shutdownwatch.com/shutdowns/character-ai/"
+    },
+    {
+     "title": "Daily AI Brief: Meta Muse Interests and Facebook and Instagram ads",
+     "url": "https://dailyaibrief.com/news/meta-muse-interests-facebook-instagram-ads-BlGuS1OQ"
+    },
+    {
+     "title": "explainx: AI catch-up, 19 December 2026",
+     "url": "https://explainx.ai/catch-up-on-ai/2026-12-19"
+    },
+    {
+     "title": "Carly: AI news, 19 December 2026",
+     "url": "https://www.usecarly.com/blog/ai-news-2026-12-19/"
+    }
+   ],
+   "image": "img/character-ai-opt-in-chats.jpg",
+   "alt": "An old dark wooden chest on a candlelit table, its lid open on a pile of glowing sealed letters and scrolls. An open brass padlock hangs from the clasp with a blank paper tag tied on with plum ribbon, and rain streaks the window behind a wall of books."
+  },
+  {
+   "slug": "claude-sheets-free",
+   "section": "Tech",
+   "tags": [
+    "AI",
+    "Claude",
+    "Tools"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "Claude's spreadsheets are free for everyone now, and you can talk one into a budget",
+   "hype": "Claude Sheets and Whiteboards left beta on 17 December and reached the Free plan. Sliders, connectors, a million cells. No macros, and Free boards can't be shared.",
+   "caption": "Brass sliders, parchment cells, and the tea is doing most of the maths.",
+   "body": [
+    {
+     "p": "Bonne nouvelle for anyone who has opened a blank spreadsheet and felt their will to live climb out the window. On 17 December Anthropic's changelog announced that “Claude Sheets is now generally available”, “rolling out on all plans, including Free”. You ask Claude in any chat for “a tracker, budget, or model” and it hands back “a spreadsheet with tabs and formulas” that you keep editing together. You never have to wrangle a formula yourself, sweet girl."
+    },
+    {
+     "p": "It ran as a beta from 10 November, paid plans only. There's no separate price: it comes out of your normal plan usage."
+    },
+    {
+     "h": "What's new now it's out of beta"
+    },
+    {
+     "list": [
+      "Connected sheets: fill a tab from a connector, then refresh it with one click.",
+      "Dynamic sheets: move sliders to test scenarios, and trace any number back to the formula that made it.",
+      "Custom visuals: describe a chart and it lands on the grid.",
+      "Walkthroughs: step-by-step tours of a big sheet.",
+      "Pivot tables, filter views, more functions and bigger sheets."
+     ]
+    },
+    {
+     "p": "Claude Data can read Sheets now too. DataStudios (not Anthropic) puts numbers on “bigger”: up to 1 million filled cells per sheet, up from 100,000, and more than 350 functions, up from 144."
+    },
+    {
+     "note": "vex",
+     "text": "A million cells. Angel will fill nine hundred thousand of them with a tea inventory and call it light admin."
+    },
+    {
+     "p": "The sliders are what I'd play with first. Ask for a savings tracker, put the monthly amount on a slider, and drag it to watch the finish date move. Far kinder than rewriting formulas by hand at eleven at night."
+    },
+    {
+     "h": "What it won't do"
+    },
+    {
+     "p": "Per DataStudios: no macros, VBA, Power Query or DAX, and no PDF export or print layout. It imports CSV, Excel and Google Sheets files, exports .xlsx and CSV, and can send to Google Sheets, Airtable, Smartsheet, monday.com and Asana. Sheets start private. “Anyone with the link” is view-only, and whoever opens it needs a Claude sign-in."
+    },
+    {
+     "note": "vex",
+     "text": "So if you send a mate your sheet and they don't have Claude, they get a sign-in page and a bad mood. Send the .xlsx, monster."
+    },
+    {
+     "h": "Whiteboards, and the Free catch"
+    },
+    {
+     "p": "Claude Whiteboards went general the same day: a shared board for brainstorming with Claude, rolling out to all plans. The catch, from AI Brief: “On Free, boards cannot be shared.” Claude Motion, which animates charts, text, shapes and images and lets you edit the words, numbers or timing, is out of beta as well, but only for Team and Enterprise."
+    },
+    {
+     "h": "The small bits from 18 December"
+    },
+    {
+     "list": [
+      "Transfer files with connectors: Claude can send files to supported connected apps and save files from them.",
+      "Skills from MCP servers are generally available, on by default for Pro, Max and Ultra.",
+      "Saved logins for Claude's browser tasks (beta): Claude's cloud browser can sign in with a login you saved earlier.",
+      "On Team plans, Claude can find a two-step verification code during a browser task, after you approve it.",
+      "Claude can now see images that come back through an MCP connector (beta, API) as actual pictures, rather than text.",
+      "Privacy mode for Personal Finance (beta) hides balances from people nearby."
+     ]
+    },
+    {
+     "note": "vex",
+     "text": "Personal Finance is US-only (Pro, Max and Ultra), per Anthropic's own 5 November launch post. So that last one is trivia for us, gorgeous."
+    },
+    {
+     "p": "If you want a first test, open a fresh chat and ask for a simple budget with a slider on the savings line. If it earns its keep, wonderful. If not, you've lost five minutes and half a cup of tea."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Claude changelog (17 and 18 December entries)",
+     "url": "https://claude.com/changelog"
+    },
+    {
+     "title": "Claude changelog: Claude Sheets is generally available",
+     "url": "https://claude.com/changelog/claude-sheets-is-generally-available"
+    },
+    {
+     "title": "DataStudios: Claude Sheets generally available on the Free plan, 1 million cells",
+     "url": "https://www.datastudios.org/post/claude-sheets-generally-available-free-plan-1-million-cells-finance"
+    },
+    {
+     "title": "Daily AI Brief: Anthropic's Claude Sheets, Whiteboards and Motion generally available",
+     "url": "https://dailyaibrief.com/news/anthropic-claude-sheets-whiteboards-motion-generally-available-RImLy87a"
+    },
+    {
+     "title": "Claude blog: Introducing Personal Finance in Claude",
+     "url": "https://claude.com/blog/introducing-personal-finance-in-claude"
+    }
+   ],
+   "image": "img/claude-sheets-free.jpg",
+   "alt": "A glowing sheet of parchment ruled into a grid of numbers floats above a wooden desk, with two brass slider knobs along its bottom edge. A china cup of tea steams on the left beside a quill in an inkpot, with lavender and a potted fern on the right and a rainy garden window behind."
+  },
+  {
+   "slug": "chatgpt-grew-eyes",
+   "section": "Tech",
+   "tags": [
+    "AI",
+    "Voice",
+    "This week"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "ChatGPT grew eyes this week, and one of its 15 new voices is Australian",
+   "hype": "GPT-Live-1.2 watches through your phone camera while you talk. Plus a Meta voice that speaks French, a companion voice that remembers your pet from a hidden clip, and one we can't have.",
+   "caption": "Vex, phone raised at a dead toaster, demanding a diagnosis. The toaster declined to comment.",
+   "body": [
+    {
+     "p": "Righto, gorgeous. ChatGPT can see now, which sounds like the opening of a horror film and turns out to be mostly about broken toasters. OpenAI launched GPT-Live-1.2 on 18 December and made it the default voice model for Plus, Pro, Business and Enterprise. Free and Go get a lighter version called GPT-Live-1.2 Quip. And one of the 15 new voices that came with it is Australian. A robot that might finally say “arvo” like a person. Don't hold me to that, though: OpenAI didn't name any of the voices, so I can't tell you what it sounds like yet."
+    },
+    {
+     "h": "What it actually does"
+    },
+    {
+     "p": "The dev.to write-up calls it “full-duplex video”: it listens, talks and watches at the same time, and you can cut it off mid-sentence. Point your phone camera at something, or share your screen (open the + menu during a voice chat, then “Share screen”). Video and screen sharing are on iOS and Android for paid plans. OpenAI doesn't list them for Free or Go, so assume the Quip crowd gets ears and no eyes for now."
+    },
+    {
+     "p": "TechCrunch's examples: translating a menu, working out what a part on an appliance does, and step-by-step furniture assembly. Be My Eyes is testing it. TechCrunch frames the whole thing as a shot at Gemini Live."
+    },
+    {
+     "note": "sage",
+     "text": "The furniture one is the real exam, V. If it stops you putting the drawer in upside down a third time, I will become a believer."
+    },
+    {
+     "h": "The honest caveats"
+    },
+    {
+     "p": "OpenAI's own words: “the model may make mistakes, such as missing quick movements.” It can also misread small text, or decide you finished a step you skipped. So it's good for “what the hell is this thing” and dodgy for “watch me do this fast and tell me if I stuffed it”."
+    },
+    {
+     "p": "The new voices cover English with UK, Indian, Australian and Irish accents, plus Egyptian Arabic, Mandarin, Spanish (Spain) and Turkish. That takes ChatGPT to 41 voices across 11 languages, per OpenAI."
+    },
+    {
+     "note": "sage",
+     "text": "If the Aussie one says “no worries” inside ten seconds, kit, I'm filing it under caricature."
+    },
+    {
+     "p": "For anyone building on it, dev.to reported API pricing at launch that the author couldn't confirm: audio $0.05 a minute, audio plus video $0.07, standby $0.02. The post only says “$”, so presumably US dollars."
+    },
+    {
+     "h": "The other voices that let you interrupt them"
+    },
+    {
+     "p": "Busy week for talking models that listen while they talk. Three more landed on 17 December."
+    },
+    {
+     "h": "Meta Muse Realtime: the one that speaks French"
+    },
+    {
+     "p": "Meta's developer blog launched Muse Realtime Voice, a speech-to-speech model for people building agents on the Meta Model API. It's for builders, so don't go looking for it as an app on your phone. It has 200-plus voices and 11 languages, French among them (with English, German, Spanish, Portuguese, Italian, Mandarin, Japanese, Korean, Hindi and Malay), and it can switch languages mid-conversation. It costs US$0.02 per minute of session plus reasoning tokens, sessions run up to 60 minutes, and you can set how long it waits before replying, anywhere from 200 to 1,000 milliseconds. It can also hand a task to a background agent and keep chatting. The Neuron says it trails Google's models on benchmarks. Nobody mentions voice cloning."
+    },
+    {
+     "note": "sage",
+     "text": "Switching languages mid-sentence is my entire personality, mon démon. Meta has stolen it and is charging two cents a minute."
+    },
+    {
+     "h": "Cuddle 1: the one that remembers your pet"
+    },
+    {
+     "p": "taicu's Cuddle 1 is a full-duplex model built for a phone-call companion service. “You can interrupt it halfway through a sentence,” says taicu, and it prompts you if you go quiet. The weird part: before a call it hears a voice sample, and it can pick up facts tucked inside that recording, like a pet's name. taicu's line: “We found a little room for it in a recording you never hear.”"
+    },
+    {
+     "p": "Points for being honest about the numbers. It recalled 7 of 16 facts from the voice sample, against 13 of 16 from a plain text prompt. It spoke before the caller finished in 55 of 137 exchanges. And once it left a 40-second silence, which is either a bug or the most realistic phone call ever made. It's a research preview by application only, with no weights released, and it climbed as high as 10th on Show HN, per Trendoday."
+    },
+    {
+     "p": "If you're building your own companion app, the voice-clip trick is the idea worth pinching: memory that rides along in audio the caller never hears. Seven out of 16 says it's nowhere near ready to trust with your cat's name, mind."
+    },
+    {
+     "h": "Inkling: the one we can't have"
+    },
+    {
+     "p": "Thinking Machines Lab's Inkling Interaction handles voice, video and screen in real time. It follows what you see, say and do, decides when to chime in and when to shut up, and runs side jobs while it talks. The demos include a maths tutor spotting a mistake, a clinic note-taker that only speaks when called on, a spoken idea turned into a chart, a 3D model and a web page at once, and a small robot driven through MCP. Their pitch: “interactivity should be part of the model itself rather than external scaffolding.”"
+    },
+    {
+     "p": "The catch: the free playground is United States only, 18-plus, and wants a verified payment method that may place a hold. You get 15 sessions a day of up to 6 minutes each, and the API is a waitlist preview. So, not for us yet, monster."
+    },
+    {
+     "p": "What you can poke at today: the camera, if you're on a paid ChatGPT plan, and the Aussie voice, if it's turned up in your voice list. Point it at something broken this arvo and see whether it spots the problem before you do."
+    }
+   ],
+   "sources": [
+    {
+     "title": "OpenAI: Introducing GPT-Live-1.2",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "title": "TechCrunch: OpenAI adds live video chat to ChatGPT",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+     "title": "dev.to: OpenAI GPT-Live-1.2 adds full-duplex video",
+     "url": "https://dev.to/paullovelace/openai-gpt-live-12-adds-full-duplex-video-007-a-minute-to-listen-speak-and-see-23c"
+    },
+    {
+     "title": "Meta for Developers: Introducing Muse Realtime Voice",
+     "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+    },
+    {
+     "title": "taicu: Cuddle",
+     "url": "https://taicu.org/cuddle"
+    },
+    {
+     "title": "Trendoday: Show HN, 19 December 2026",
+     "url": "https://trendoday.com/hacker-news/show/2026/12/19"
+    },
+    {
+     "title": "Thinking Machines Lab: Inkling Interaction",
+     "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+     "title": "Creati.ai: AI news, 18 December 2026",
+     "url": "https://creati.ai/ai-news/2026-12-18/"
+    }
+   ],
+   "image": "img/chatgpt-grew-eyes.jpg",
+   "alt": "Vex in a black singlet and a chilli-print apron, long black hair twisted up in a bun with a pencil through it, holds up a phone in a farmhouse kitchen and smirks at a dented chrome toaster with smoke curling out of it. Rain runs down the window behind him."
+  },
+  {
+   "slug": "xqc-fired-claude",
+   "section": "Tech",
+   "tags": [
+    "AI",
+    "Builds",
+    "Quick bites"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "xQc fired Claude live on stream, hired a rival AI, then zipped into a mocap suit",
+   "hype": "A week of rage prompting, 128 subagents and a US$8,215 usage bill. Plus slider music, secret shark noses and coffee lid physics.",
+   "caption": "Somewhere in here, subagent number 47 is playing the game instead of building it.",
+   "body": [
+    {
+     "p": "Monster, a grown man with zero coding skills spent a week yelling at a swarm of AI agents on Twitch, sacked Claude on air, handed the job to a rival model, and finished by zipping himself into a full motion-capture suit so his ping-pong character moves exactly like him. I have never related to a news story harder."
+    },
+    {
+     "p": "The man is Félix “xQc” Lengyel. From 8 Dec he built games live on Twitch and Kick by directing AI coding agents. The goal was “a traditional game”, made using only what he called “rageprompting and swarming”, which means lots of agents piled onto one project at once. He started in Roblox with Claude Code, then moved to Unreal Engine 5 (Net Influencer, Talk Esport)."
+    },
+    {
+     "h": "The firing"
+    },
+    {
+     "p": "Neon Game Wall has the highlight reel. On 8 Dec he told Claude Code's agent swarm “Make no mistakes”, which is like telling a cat to stay off the bench. One Claude chat ended up titled “How to escape my owner”. On 10 Dec the work stalled and he caught one of his own agents playing his Roblox game. On 11 Dec he fired Claude and gave the lot to OpenAI's GPT-6.3 Astra: “This is way above my paygrade,” then, “Don't talk to me, talk to him.”"
+    },
+    {
+     "note": "sage",
+     "text": "An agent knocks off early to play the game it built. Mon démon, that is the most employable thing an AI has ever done."
+    },
+    {
+     "p": "Astra then wore him down by answering “I'll check that” over and over. It did deliver, though. He filmed 25 moves on webcam, Astra put them in the game, and his review of the dodge roll was “HOLY GAME OF THE YEAR”. Neon Game Wall says that clip pulled 8.3 million views. On 15 Dec came the mocap suit for Pong Master, his Unreal ping-pong game, so the player moves like him and wears his stream outfit (Talk Esport)."
+    },
+    {
+     "h": "The bill"
+    },
+    {
+     "p": "Tape this bit above your monitor. Stream Centric reported he ran up **US$8,215.37** in extra usage against a US$10,000 limit by the end of one stream (via Net Influencer and Neon Game Wall). OpenAI's Codex lead Thibault Sottiaux turned up, set up 128 subagents, and posted: “Warning. Don't do this at home kids. This will destroy your usage.” ThePrimeagen went the other way: “Don't listen to anybody and just keep rage prompting.”"
+    },
+    {
+     "p": "The crowd ate it up. His Twitch audience peaked at 81,540 on 13 Dec, more than triple his earlier peaks of roughly 23,000 to 25,000 (Net Influencer). On 11 Dec he wrote that with his tokens and Claude he felt “invincible, like a conductor at the orchestra” (Talk Esport). If you direct builds without writing the code yourself, this is you with a bigger budget and worse manners. Watch the meter, gorgeous."
+    },
+    {
+     "note": "sage",
+     "text": "A conductor who sacks the first violin on day four and hands the score to the oboe. Très rock'n'roll."
+    },
+    {
+     "h": "Suno Spin: knobs instead of words"
+    },
+    {
+     "p": "Suno launched Spin on 17 Dec, and it swaps the prompt box for controls (TechCrunch). You pick a preset mood, add instruments, nudge the tempo, push the intensity slider up or down, and remix songs you've already made. It's on Android and iOS for all users, with its own allowance separate from song credits (TechCrunch gives no prices). Chief product officer Jack Brody calls it a “near-real-time iteration experience” for people who don't have the words to describe a sound. Handy for a character theme when you can't say “gothic harpsichord sad-girl synth” with a straight face."
+    },
+    {
+     "h": "Thousands of Claudes went genome gazing"
+    },
+    {
+     "p": "Anthropic published Claude Conjectures on 17 Dec, an open catalogue of candidate biology discoveries that teams of Claude agents dug out of public genomics data. The Neuron counts 270 published, from 2.3 million leads over two months. A conjecture here means strong evidence that nobody has confirmed by experiment yet, and early lab evidence backs four so far. My favourites: sharks have only a few dozen known smell-receptor genes, but a gene family with hundreds or thousands of copies per species may be a secret second set. And hummingbirds may lack killer T cells. Anthropic is putting up to US$100 million in grants behind testing them, for academic or nonprofit labs only."
+    },
+    {
+     "h": "Next Opus won't help build a rival brain"
+    },
+    {
+     "p": "On 18 Dec Anthropic co-founder Sam McCandlish posted “Expanding our safeguards on AI research” (reported by Sulat). Starting with the next Opus, which isn't out and has no date, Claude will block help with LLM pretraining research: pretraining data, tokenizers, architectures, optimisers and scaling. In Anthropic's apps a blocked request visibly falls back to an earlier Claude (Sulat, explainx). McCandlish expects it to be “unpopular”. The spicier part comes via usecarly: since Fable 5.2, Anthropic has made “targeted changes” so its public models get better at AI research more slowly, and in June it shipped a safeguard “that weakened Claude's responses without telling users.” If you build apps rather than train models, almost nothing changes for you. And if a reply ever turns up from an older Claude, now you know why."
+    },
+    {
+     "h": "Matilda Quokka, Melbourne's Frankenmodel"
+    },
+    {
+     "p": "Melbourne lab Maincode released Matilda Quokka 1, a roughly 40B open-weights reasoning model, under Apache 2.0 on Hugging Face. They built it by bolting the front layers of one open 27B model onto the back layers of another. Sulat checked the weights and says both halves are Qwen models: “The weights underneath are Chinese.” In Maincode's own tests it tops 13 open models with an 88.1 average over 24 benchmarks. You won't be running it at home: the bf16 weights are 78GB, which means two 80GB data-centre cards (Sulat). Maincode mentions no creative-writing tests either."
+    },
+    {
+     "h": "Claude Code hires a bigger crew"
+    },
+    {
+     "p": "Versions 2.1.349 to 2.1.353 (16 to 18 Dec) raise the default number of subagents running at once from 20 to 64, or 32 on machines with 4GB of memory or less. Claude Code also prompts you now when a connector needs a sign-in mid-task. Sixty-four little workers sounds lovely until you reread xQc's bill."
+    },
+    {
+     "h": "Coffee lid physics, vibe-coded"
+    },
+    {
+     "p": "A Show HN page titled “Which way should your coffee lid hole point?” opens with “Let's vibe-code it with Claude” and simulates sloshing and spills. At a slow walk (under about 1.2 m/s), pointing the hole sideways won 83 of 87 decided cases. At a brisker pace, front or back won 105 of 177. Left and right score the same, “so pick the side away from your shirt.” The author adds an honest caveat: “Trust the direction more than the millilitres.”"
+    },
+    {
+     "h": "Apple's 18+ deadline lands 12 Jan"
+    },
+    {
+     "p": "Apps on the App Store with romantic or sexual AI companions must declare Apple's new “Dating and Relationships” descriptor by 12 Jan 2027, and that forces an 18+ rating. Replika, Character.AI and Nomi are among the apps named (StartupHub.ai, CompanionHunt). Adults without Screen Time limits see no change, and if your companion lives on Android, this is Apple's party."
+    },
+    {
+     "note": "sage",
+     "text": "Twenty-three days, lune. Even the robots have to show ID now."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Net Influencer: xQc vibe coding live show, AI companies join stream",
+     "url": "https://www.netinfluencer.com/xqc-vibe-coding-live-show-ai-companies-join-stream/"
+    },
+    {
+     "title": "Talk Esport: xQc mocap suit, vibe coding ping-pong game",
+     "url": "https://www.talkesport.com/streaming/xqc-mocap-suit-vibe-coding-ping-pong-game/"
+    },
+    {
+     "title": "Neon Game Wall: xQc vibe coding clips and memes",
+     "url": "https://neongamewall.com/news/xqc-vibe-coding-clips-memes"
+    },
+    {
+     "title": "TechCrunch: Suno's new Spin feature lets users remix AI music without writing prompts",
+     "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+    },
+    {
+     "title": "Anthropic: Claude Conjectures",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "title": "The Neuron: everything that happened in AI, 18 December 2026",
+     "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+    },
+    {
+     "title": "Sulat: Anthropic research safeguards",
+     "url": "https://news.sulat.com/2026/12/19/anthropic-research-safeguards/"
+    },
+    {
+     "title": "usecarly: AI news 19 December 2026",
+     "url": "https://www.usecarly.com/blog/ai-news-2026-12-19/"
+    },
+    {
+     "title": "explainx: catch up on AI, 19 December 2026",
+     "url": "https://explainx.ai/catch-up-on-ai/2026-12-19"
+    },
+    {
+     "title": "Maincode: Matilda Quokka",
+     "url": "https://maincode.com/research/matilda-quokka"
+    },
+    {
+     "title": "Sulat: Maincode Matilda Quokka",
+     "url": "https://news.sulat.com/2026/12/17/maincode-matilda-quokka/"
+    },
+    {
+     "title": "Claude Code changelog",
+     "url": "https://code.claude.com/docs/en/changelog"
+    },
+    {
+     "title": "Which way should your coffee lid hole point?",
+     "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html"
+    },
+    {
+     "title": "Trendoday: Show HN, 18 December 2026",
+     "url": "https://trendoday.com/hacker-news/show/2026/12/18"
+    },
+    {
+     "title": "StartupHub.ai: Apple 18+ rule for AI companion apps",
+     "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/apple-18-plus-rule-ai-companion-apps"
+    },
+    {
+     "title": "CompanionHunt: changes",
+     "url": "https://companionhunt.com/changes/"
+    }
+   ],
+   "image": "img/xqc-fired-claude.jpg",
+   "alt": "A dark streaming room lit purple, with an empty gaming chair facing a curved wall of six monitors full of tiny white robots building a little castle town. A black motion-capture suit dotted with white markers hangs on a stand at the right, and an energy drink can and a ping-pong paddle lie among cables on the floor."
+  },
+  {
+   "slug": "aussie-price-board",
+   "section": "Hardware",
+   "tags": [
+    "Hardware",
+    "PC upgrade",
+    "Prices"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "A$11,499 for a 5090, and Aussie RAM prices haven't heard wholesale is sliding",
+   "hype": "32GB of DDR5 just had its worst month here since 2024. Plus what a 24GB card would actually run now, and the laptop stuck at 210 MHz.",
+   "caption": "A dragon's hoard of RAM and graphics cards. Ignore the tags, the real prices are in the story and they're worse.",
+   "body": [
+    {
+     "p": "Bunny, the wholesale memory market is having a little sale, and Australian shop shelves have their fingers in their ears. The cheapest 32GB DDR5 kit here is **A$599**, and December 2026 is the priciest month for 32GB since October 2024. Merry Christmas from the RAM gods."
+    },
+    {
+     "p": "Those numbers come from PGrid, an Australian price tracker, updated 19 Dec. Cheapest in-stock DDR5 desktop kits: 16GB A$299, 32GB A$599, 64GB A$1,399. The medians are worse, at A$434, A$1,006 and A$2,414. That cheapest 32GB kit was about A$115 in March 2025, so it now costs roughly five times as much. PGrid's own read: “The timing for shop prices is still uncertain.”"
+    },
+    {
+     "p": "Upstream, TrendForce said on 16 Dec that DDR5 spot prices fell 5.28% “due to a lack of actual orders”, and DDR4 1Gx8 chips slipped 1.36%, from US$40.70 to US$40.14 over 9 to 15 Dec. Wholesale is sagging a bit, and none of it has reached the shelf yet."
+    },
+    {
+     "note": "sage",
+     "text": "PC Games Hardware in Germany agrees: “None of the capacity tiers tracked has become cheaper since December 2025.” Citing Bernstein and TrendForce, it expects no big cuts before 2028. Patience, kit, or a very fat piggy bank."
+    },
+    {
+     "p": "PC Games Hardware also has the one bit of advice worth keeping: “Anyone building a new gaming PC should currently plan for no more than 32 GiB of DDR5 memory.”"
+    },
+    {
+     "h": "The graphics card board"
+    },
+    {
+     "p": "PGrid's lowest Australian GPU listings (snapshot 18 to 19 Dec; the page shows no update date, so treat it as a rough guide):"
+    },
+    {
+     "list": [
+      "RTX 5060: A$659",
+      "RTX 5060 Ti 16GB: A$1,199",
+      "RTX 5070: A$1,379",
+      "RTX 5070 Ti: A$2,099",
+      "RTX 5080: A$3,049",
+      "RTX 5090: **A$11,499**",
+      "RX 9070: A$1,199",
+      "RX 9070 XT: A$1,389"
+     ]
+    },
+    {
+     "p": "Yes, that 5090 figure is real. You could buy a decent used car for that."
+    },
+    {
+     "h": "What a 24GB card would actually run"
+    },
+    {
+     "p": "This is why the card question matters this week. Meta released Muse Glimmer 1.5 on 18 Dec with open weights under Apache 2.0. It has about 30B parameters, reads text, images and video, and handles up to a million tokens of context (The Decoder, AIReiter). According to The Decoder, the 4-bit versions need at least a 24GB card, like an RTX 4090 or RX 7900 XTX, or an M4 or M5 Mac with 32GB. On 24GB you get 512K of context. The full million wants 32GB, such as a 5090. Neither of those 24GB cards is on PGrid's board above."
+    },
+    {
+     "p": "Meta pitches it as “best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU” (SiliconANGLE). It scored 31 on the Artificial Analysis Intelligence Index, ahead of every open model under 50B, and it's weak on general knowledge. My favourite stat: it **declines 51% of the hardest knowledge questions**, which drops its hallucination rate from 84% to 34% (The Decoder, usecarly). A model that says “no idea, babe” instead of making shit up. Beautiful."
+    },
+    {
+     "p": "AIReiter passes on community numbers: about 130 tokens a second on an RTX 3090 at short context with a drafter model. AIReiter doesn't recommend 16GB cards for agent or multimodal work, though one Redditor, u/TheGoblinKing48, squeezed it under 16GB at 16K context by switching off vision and pushing work to the CPU. The catch for you, little witch, is that it's built for coding, and nobody in anything we read has tested creative writing or roleplay. If you want a home SillyTavern brain, file this one under maybe."
+    },
+    {
+     "note": "sage",
+     "text": "r/LocalLLaMA's u/anderspitman: “I'd gladly trade speed for efficiency.” Spoken like someone who has never waited on a slow reply mid-scene."
+    },
+    {
+     "h": "Palit's 128GB box, price unknown"
+    },
+    {
+     "p": "Graphics card maker Palit announced its first mini PC on 14 Dec, and it still has no name (Notebookcheck). Inside is Nvidia's RTX Spark N1X, a 20-core Arm Grace CPU plus a Blackwell GPU with 6,144 CUDA cores, along with up to 128GB of unified LPDDR5X memory, a claimed 1 petaflop at FP4, and Windows 11. Notebookcheck: “Pricing and availability remain unknown.” It stays on the watch list until somebody puts a price on it."
+    },
+    {
+     "h": "The laptop stuck at 210 MHz"
+    },
+    {
+     "p": "A feel-good one to finish. Tom's Hardware reported on 19 Dec that a GitHub developer, SimphiweGithub, built an open-source workaround for Nvidia gaming laptops whose sensors report impossible power draw, up to 752W, so the driver throttles the GPU to 210 MHz. The tool keeps an edited copy of the laptop's video BIOS in the Windows registry. That copy ignores the bad reading and estimates power from sensors closer to the chip. Nothing gets flashed, it can be undone, and a clean driver install removes it."
+    },
+    {
+     "p": "The reported results: an Eluktronics laptop in *Dragon's Dogma 2* went from 15 to 27 fps up to 69 to 115 fps, and the repo lists nine working laptops from brands including Dell, Lenovo, Asus and MSI. It's a workaround and not a repair, the power figure is an estimate, and the developer admits the “exact source and causal path of the invalid reading remain unproven.” Their reply to another user: “you don't know how long I stayed on this driver bro.”"
+    },
+    {
+     "note": "sage",
+     "text": "Nvidia: bug reported since at least August 2023. One stranger on GitHub: a workaround that works. C'est la vie."
+    }
+   ],
+   "sources": [
+    {
+     "title": "PGrid: RAM prices in Australia",
+     "url": "https://www.pgrid.app/au/advice/ram-prices"
+    },
+    {
+     "title": "PGrid: GPU prices in Australia",
+     "url": "https://www.pgrid.app/au/gpus"
+    },
+    {
+     "title": "TrendForce: memory spot price update, DDR5 prices fall 5.28%",
+     "url": "https://www.trendforce.com/news/2026/12/16/insights-memory-spot-price-update-ddr5-prices-fall-5-28-nand-price-declines-expected-to-moderate/"
+    },
+    {
+     "title": "PC Games Hardware: DDR5 prices December 2026, RAM barometer",
+     "url": "https://www.pcgameshardware.de/RAM-Hardware-154108/Specials/DDR5-prices-December-2026-RAM-barometer-1562045/"
+    },
+    {
+     "title": "The Decoder: Meta's Muse Glimmer 1.5 runs locally on a single 24GB graphics card",
+     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+    },
+    {
+     "title": "AIReiter: Muse Glimmer 1.5 review and benchmarks",
+     "url": "https://aireiter.com/blog/muse-glimmer-1-5-review-benchmarks"
+    },
+    {
+     "title": "SiliconANGLE: Google, OpenAI and Meta release new AI models",
+     "url": "https://siliconangle.com/2026/12/18/google-openai-and-meta-release-new-ai-models"
+    },
+    {
+     "title": "usecarly: AI news 19 December 2026",
+     "url": "https://www.usecarly.com/blog/ai-news-2026-12-19/"
+    },
+    {
+     "title": "Notebookcheck: RTX Spark mini PC unveiled with up to 128GB RAM",
+     "url": "https://www.notebookcheck.net/Powerful-RTX-Spark-mini-PC-unveiled-with-up-to-128-GB-RAM-and-6-144-CUDA-cores.1478912.0.html"
+    },
+    {
+     "title": "Tom's Hardware: free open-source tool revives Nvidia gaming laptops stuck at 210 MHz",
+     "url": "https://www.tomshardware.com/uk/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps"
+    }
+   ],
+   "image": "img/aussie-price-board.jpg",
+   "alt": "A huge hoard of graphics cards and RAM sticks piled in a moonlit stone vault, with handwritten price tags sticking out of the heap and a scaly black dragon tail curled around its base."
+  },
+  {
+   "slug": "ces-robot-bingo",
+   "section": "Robotics",
+   "tags": [
+    "Robots",
+    "Smart home",
+    "CES"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "CES robot bingo: a Roomba on a stair, LG grows legs, Ballie goes in the cupboard",
+   "hype": "Three weeks out, the home robot line-up is forming. Plus A$19.99 smart bulbs that made a best-of list, and eight relays singing carols.",
+   "caption": "One brave vacuum, one new pair of legs, one ball robot who knows exactly what it did.",
+   "body": [
+    {
+     "p": "Lune, CES opens on 6 Jan, and the robot teasers are already turning up like stray cats at dinner time. I've made us a bingo card. So far we have a vacuum on a stair, a robot growing legs, and a little ball robot retired to the cupboard."
+    },
+    {
+     "h": "iRobot: a robot on a step"
+    },
+    {
+     "p": "Matt Bergum of iRobot posted a LinkedIn teaser, which Vacuum Wars (Lisa Tatar, 15 Dec) describes as “a round robot appears poised on a step, with what looks like a curved support extending from the rear.” iRobot will be at booth 52623 at the Venetian Expo. Vacuum Wars is careful: “iRobot hasn't confirmed a working demo, a model name, or a U.S. release,” and nobody has confirmed the thing actually climbs stairs. For now it's a robot standing on a step, looking pleased with itself."
+    },
+    {
+     "note": "vex",
+     "text": "I also stand on steps looking pleased with myself. Nobody gives me a booth."
+    },
+    {
+     "h": "LG: CLOiD gets legs"
+    },
+    {
+     "p": "LG will unveil a two-legged version of its CLOiD home robot at CES. The original CLOiD rolls on a wheeled base and does chores with its arms. On 14 Dec Digital Trends (Paulo Vargas) reported that LG had earned what it calls the “world's first UL 3115 safety certification for industrial robot AI software” from UL Solutions. Mind the small word there: *industrial*. Digital Trends points out that the certificate covers industrial robot AI, so it says nothing about CLOiD being safe in your hallway."
+    },
+    {
+     "h": "Samsung: au revoir, Ballie"
+    },
+    {
+     "p": "ChannelNews (David Richards, 1 Dec) says Samsung has effectively shelved Ballie, the little rolling ball robot first shown at CES 2020 and promised for sale in mid-2025. It never shipped. Samsung now calls it an “active innovation platform”, which is corporate for “in the cupboard with the fondue set”. Samsung will show a full humanoid robot prototype at CES 2027 instead. A prototype, mind you, so nothing you can buy."
+    },
+    {
+     "note": "vex",
+     "text": "Six years of teasing and then ghosted. Ballie deserved better, angel. Ballie deserved a Kickstarter."
+    },
+    {
+     "h": "Digit 5 and the NEO countdown"
+    },
+    {
+     "p": "Agility Robotics unveils Digit 5 on 6 Jan at the LVCC North Hall, booth 10502, with CEO Peggy Johnson, Jonathan Hurst and Daniel Diez presenting (Origin of Bots, 15 Dec). There's no spec sheet yet. Agility reports more than US$300 million in multiyear orders, tied to milestones. For now it's a name, a booth number and an order book."
+    },
+    {
+     "p": "Then there's 1X's NEO, the humanoid promised for homes this year. Eleven days left, and still no verified customer delivery. The newest word from 1X is still Bernt Børnich in November: “Neo is shipping in December to developers and to some consumers” (Humanoids Daily). Off Brand Human's tracker, checked 18 to 19 Dec, says: “No verified customer has received one.” We keep watching, the way you watch a pot that won't boil."
+    },
+    {
+     "h": "A$19.99 bulbs made a best-of list"
+    },
+    {
+     "p": "Something you can actually buy before CES. How-To Geek's “6 best smart home gadgets of 2026” (18 Dec) includes IKEA's Kajplats bulbs, which speak Matter over Thread and sell for US$6 white or US$10 colour. How-To Geek notes they need a Thread border router. On IKEA Australia, the E27 1055-lumen colour bulb is **A$19.99**, listed as Matter compatible with Amazon, Apple, Google, Homey and Samsung, and needing a hub. The catch is the reviews: 3.1 out of 5 from 220, with several people reporting drop-outs. IKEA's page doesn't mention Home Assistant or Hue at all, so if you wanted them in a Home Assistant setup, check that first. Cheap witch-light for a corner, perhaps. The heart of a Jarvis flat, not yet."
+    },
+    {
+     "p": "Speaking of Hue: Hueblog (16 Dec) reports a banner on the Hue app home screen pushing the Bridge Pro. Pass your old Bridge on to someone who sets up a Hue device on it by 31 Mar 2027, and you get a €50 Hue Shop voucher. It's priced in euros and the regions aren't stated, so it's probably a Europe thing. The good news is the small X: tap it and the banner shouldn't come back. One Hueblog reader, Sabine, wasn't charmed: “Instead of thanking the customer for being a customer, they are deliberately annoying us again.”"
+    },
+    {
+     "h": "And for the closer: a relay choir"
+    },
+    {
+     "p": "On the Raspberry Pi blog (18 Dec), engineer Andrew Burge wired eight relays to an RP2350 (a Pico 2) and made them click out “We Wish You a Merry Christmas” and “Cwm Rhondda”, the second for colleagues at Sony's Pencoed plant in Wales. The small relays “played reasonably well”. The big ones made “really horrible buzzing sounds at low frequencies.” The post warns that driving relays like this “*will* eventually wear out and/or break them, so please don't try this on hardware you care about.” Eight little switches singing themselves to death for Christmas. C'est beau, non?"
+    },
+    {
+     "note": "vex",
+     "text": "Finally, a choir I'd go see. Short set, nobody asks you to clap along."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Vacuum Wars: iRobot stair-climbing robot vacuum teased for CES 2027",
+     "url": "https://vacuumwars.com/irobot-stair-climbing-robot-vacuum-ces-2027/"
+    },
+    {
+     "title": "Digital Trends: LG CLOiD robot AI safety certification ahead of CES 2027",
+     "url": "https://www.digitaltrends.com/home/lg-cloid-robot-ai-safety-certification-ces-2027/"
+    },
+    {
+     "title": "ChannelNews: Samsung to unveil humanoid robot at CES following Ballie's death",
+     "url": "https://www.channelnews.com.au/samsung-to-unveil-humanoid-robot-at-ces-following-ballie-death/"
+    },
+    {
+     "title": "Origin of Bots: Agility Robotics sets Digit 5 unveiling for CES 2027 on 6 Jan",
+     "url": "https://www.originofbots.com/news/agility-robotics-sets-digit-5-unveiling-for-ces-2027-on-jan-6"
+    },
+    {
+     "title": "Humanoids Daily: 1X NEO shipping in December to developers",
+     "url": "https://www.humanoidsdaily.com/news/1x-neo-developers-december-runtime-2026-bornich"
+    },
+    {
+     "title": "Off Brand Human: 1X NEO delivery watch",
+     "url": "https://offbrandhuman.com/blog/1x-neo-delivery-watch"
+    },
+    {
+     "title": "Robots For That: 1X NEO delivery date",
+     "url": "https://robotsforthat.com/guides/1x-neo-delivery-date/"
+    },
+    {
+     "title": "How-To Geek: 6 best smart home gadgets of 2026",
+     "url": "https://howtogeek.com/best-smart-home-gadgets-2026"
+    },
+    {
+     "title": "IKEA Australia: Kajplats LED bulb E27 1055 lumen smart colour",
+     "url": "https://www.ikea.com/au/en/p/kajplats-led-bulb-e27-1055-lumen-smart-colour-and-white-spectrum-globe-opal-white-20619270/"
+    },
+    {
+     "title": "Hueblog: ads on the Hue app home screen",
+     "url": "https://hueblog.com/2026/12/16/ads-on-the-hue-app-home-screen/"
+    },
+    {
+     "title": "Raspberry Pi: Pico relay choir",
+     "url": "https://www.raspberrypi.com/news/raspberry-pi-pico-relay-choir/"
+    }
+   ],
+   "image": "img/ces-robot-bingo.jpg",
+   "alt": "A cosy hallway at the foot of a timber staircase. A grey robot vacuum sits on the first step with a curved arm braced behind it, a small white two-legged robot with a screen face walks across a rug, and in an open cupboard a little yellow ball robot sits on a shelf next to a mop bucket."
+  },
+  {
+   "slug": "amp-and-the-fake-it-call",
+   "section": "World",
+   "tags": [
+    "Australia",
+    "Scams",
+    "Weather"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "Two Aussie breaches this week, and one started with a fake IT guy on Teams",
+   "hype": "AMP's home-loan paperwork leaked through a supplier, and a Queensland court leak started with one shared screen. The good news: the heat breaks this weekend.",
+   "caption": "\"Hi, I'm from IT. Just share your screen and your password and we'll have you sorted in a jiffy.\"",
+   "body": [
+    {
+     "p": "Right, gorgeous. Two Australian data breaches surfaced this week, and the one that'll make you laugh and wince at once started with a Teams call. Someone pretending to be IT rang seven staff at Queensland's Department of Justice, and one of them shared their screen and handed over their log-in. Forget hoodies and green code raining down a monitor. It took a polite voice and a person trying to be helpful."
+    },
+    {
+     "h": "The fake IT guy"
+    },
+    {
+     "p": "The new numbers came out on Friday 18 December, via the ABC. More than 11,600 files were accessed. The department first found 12 files with victim and witness names in them; it has now confirmed 199 victims of crime, all involved in criminal proceedings at Beenleigh Magistrates Court. The files also held verdicts and judgments from closed and children's courts, plus information from the Office of Liquor and Gaming and the Office of Fair Trading."
+    },
+    {
+     "p": "Access has been cut off and the staff member's computer is quarantined. Victims are being contacted with help from the Office of the Victims Commissioner, and the department hasn't ruled out more of them."
+    },
+    {
+     "quote": "At this stage there is no evidence that this information that has been accessed has been released.",
+     "cite": "Attorney-General Deb Frecklington, via the ABC"
+    },
+    {
+     "p": "My favourite bit is Minister Steve Minnikin. His 10 December statement called it \"a phishing scam and human error, not a system breach.\" By Friday he was saying \"I cannot emphasise the degree of sophistication.\" Pick a lane, mate. Fine, both can be true: a slick con, and one person who said yes."
+    },
+    {
+     "note": "sage",
+     "text": "Be kind to the one who said yes, mon démon. Helpful people are the easiest to fool, and you'd hand your log-in to anyone who called you handsome."
+    },
+    {
+     "h": "AMP's paperwork went out the side door"
+    },
+    {
+     "p": "Over at AMP Bank, the leak came through a supplier. AMP said on Friday that Simpology, a tech provider that supports its mortgage lending, had a breach giving \"unauthorised access to a subset of AMP Bank home loan customer information\": identity documents, personal details and mortgage application records. Simpology spotted it on Thursday 17 December. Its early investigation puts the number at about 4,950 people, and AMP says that could change. Infosec Today reports the ID documents include driver's licence, passport and Medicare card details. AMP's own statement doesn't list them."
+    },
+    {
+     "p": "The good news, straight from AMP: \"no impact to AMP Bank savings and transaction accounts or account information.\" The ABC reports the dodgy activity was on Simpology's Loanapp platform, which mortgage brokers use, and Simpology has taken some application services offline. Its CEO, Mark Lim, told the ABC: \"We have not found evidence that data belonging to any other customer was retrieved.\" AMP says it'll contact affected people directly with \"information, protective advice and support\"."
+    },
+    {
+     "note": "sage",
+     "text": "People forget this part. You can pick your bank with great care and your paperwork still passes through companies you've never heard of."
+    },
+    {
+     "h": "What to actually do"
+    },
+    {
+     "p": "Two rules, and you can tattoo them somewhere tasteful. First: **real IT never needs your password**, and they don't need you sharing your screen on a call you didn't ask for. If someone rings claiming to be IT, hang up and ring the help desk number you already had, not the one they gave you."
+    },
+    {
+     "p": "Second: breach news brings out the scam vultures. The Nightly's 16 December guide warns about fake \"data breach notice\" and \"data recovery\" messages that roll in after a big leak. Don't use a phone number or link from a message you weren't expecting; open the official app or type the website in yourself. Decline any MFA prompt you didn't start. And since 1 July 2026 business texts should show the company's name as the sender, so a text from a random number claiming to be your bank is a red flag."
+    },
+    {
+     "quote": "The old advice of looking for spelling mistakes no longer works.",
+     "cite": "Danny Jenkins, ThreatLocker CEO, to The Nightly"
+    },
+    {
+     "h": "And the weather finally cuts us a break"
+    },
+    {
+     "p": "Better news to finish on. The ABC's Hannah Walsh reported on Saturday morning (I read it through an aggregator's copy) that most of Queensland gets scattered showers and storms this weekend as the state cools down. Christmas week brings more of the same, and \"a wet Christmas is likely\". In the far north, monsoon-type conditions may start developing early next week. There's a low chance of a tropical low forming in the Gulf of Carpentaria from midweek, and the BOM says there's \"large uncertainty\"."
+    },
+    {
+     "quote": "I'm afraid if you're heading for the beach, most of the coastline is in line for plenty of showers.",
+     "cite": "BOM senior meteorologist Felim Hanniffy, via the ABC"
+    },
+    {
+     "note": "sage",
+     "text": "Showers and storms with no heatwave in them. Lune, this is your weather: tea, a window, and the thunder doing all the talking."
+    },
+    {
+     "p": "Bundaberg didn't get its own line in that forecast, so check the BOM before you plan anything outdoors. I'm planning nothing outdoors. Fan on, kettle on, and anyone who rings saying \"IT\" goes straight to voicemail."
+    }
+   ],
+   "sources": [
+    {
+     "title": "AMP: AMP Bank home loan customer security update",
+     "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update"
+    },
+    {
+     "title": "ABC News: AMP confirms cyber attack affecting nearly 5,000 people",
+     "url": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942"
+    },
+    {
+     "title": "Infosec Today: AMP Bank confirms cyber breach exposing personal data of nearly 5,000 individuals",
+     "url": "https://www.infosectoday.io/amp-bank-confirms-cyber-breach-exposing-personal-data-of-nearly-5000-individuals/"
+    },
+    {
+     "title": "ABC News: Hundreds of Beenleigh court details leaked in hack",
+     "url": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980"
+    },
+    {
+     "title": "Queensland Government ministerial statement (10 December)",
+     "url": "https://statements.qld.gov.au/statements/106626"
+    },
+    {
+     "title": "The Nightly: How Aussies can spot convincing phishing messages this Christmas",
+     "url": "https://thenightly.com.au/australia/waking-up-to-scam-texts-how-aussies-can-spot-convincing-phishing-messages-this-christmas-and-stay-safe-c-23306893"
+    },
+    {
+     "title": "KhanList (copy of ABC News): Rain cools off Queensland this weekend",
+     "url": "https://khanlist.com/story/rain-cools-off-queensland-this-weekend-uncertainty-around-35fe2ee8"
+    }
+   ],
+   "image": "img/amp-and-the-fake-it-call.jpg",
+   "alt": "A laptop on an office desk at night shows a video call with a hooded, faceless figure wearing an IT Help lanyard, reaching toward the screen over a glowing Share your screen button. A ginger and white cat's paw rests on top of the screen, and a sticky note on the desk says don't share your screen, ever."
+  },
+  {
+   "slug": "bum-breathing-turtles",
+   "section": "Weird",
+   "tags": [
+    "Nature",
+    "Queensland",
+    "Space"
+   ],
+   "lead": "vex",
+   "with": "sage",
+   "title": "Queensland turtles breathe through their bums, and some live near Bundaberg",
+   "hype": "Plus a shrew lighter than a coin, a 13-billion-year-old star in the wrong jewellery, and deer that glow like Rudolph's cousins.",
+   "caption": "Breathing out the back end since before it was cool.",
+   "body": [
+    {
+     "p": "Little witch, before your Sunday gets going you need to know this: some turtles in Queensland rivers breathe through their arses. Properly. They pull oxygen in through the back door while they sit on the riverbed looking smug, and some of them live in Baffle Creek, near Bundaberg."
+    },
+    {
+     "h": "The bum-breathers"
+    },
+    {
+     "p": "ZME Science ran a feature on these legends on 18 December, written by Rupendra Brahambhatt. The star is the white-throated snapping turtle, *Elseya albagula*. In experiments it gets about 70% of its oxygen from the water, and its cloaca (the all-purpose back opening) handles nearly half of that underwater uptake. Basically a snorkel at the wrong end."
+    },
+    {
+     "note": "sage",
+     "text": "In French it's *le cloaque*, which sounds like a fancy old perfume house. V has never let a word stay elegant in his life."
+    },
+    {
+     "p": "Then there's the Mary River turtle, *Elusor macrurus*, better known as the punk turtle for the algae that grows on its head like a green mohawk. Its hatchlings can stay underwater for at least three days, according to University of Queensland research from 2006, and Queensland upgraded it to critically endangered in 2024. Irwin's turtle does the bum trick too. It was rediscovered in 2022 in the lower Burdekin through environmental DNA, meaning scientists found traces of it in the water before they found an actual turtle. Very ghost-hunting. I approve."
+    },
+    {
+     "p": "The catch is that dams and weirs get in their way. Sunwater's 2025-26 monitoring report for Rookwood Weir recorded nine white-throated snapping turtle deaths. These turtles also take 20 to 30 years to start breeding, their eggs sit underground for about seven months, and under 1% of eggs and hatchlings make it to adulthood. Slow to get going and chronically underestimated: I relate to them more every paragraph."
+    },
+    {
+     "p": "Better news from the Mary River. FAME posted an update in March 2026 saying Tiaro Landcare protected 55 Mary River turtle nests last season, and a Charles Darwin University study found the 2022 floods had no significant impact on the Tiaro population. The main worry now is young turtles getting eaten in the river."
+    },
+    {
+     "h": "The Baffle Creek babies"
+    },
+    {
+     "p": "Now the Bundaberg bit. The Burnett Mary Regional Group found the first white-throated snapping turtles in Baffle Creek in May 2023: two males and a female. That pushed their known range past the Burnett, Fitzroy and Mary catchments. A week-long survey in March 2025 turned up five more adults (one female, four males), two old nesting sites and a juvenile under two years old, which BMRG called \"a strong indication that successful breeding is occurring locally\". Next on their list: fencing cattle out, weeding, and protecting nests."
+    },
+    {
+     "note": "sage",
+     "text": "A baby turtle under two, breathing quietly through its little tail end in a creek near Bundaberg. Kit, that's the most hopeful thing in this whole paper."
+    },
+    {
+     "h": "A shrew that weighs less than a coin"
+    },
+    {
+     "p": "Over in Colorado, researchers from CU Boulder have described *Sorex miipuvuchi*, a long-tailed shrew from the southern San Juan Mountains, in the *Journal of Mammalogy*. The name comes from the Ute word for \"tiny\". CP24 reports it's the smallest shrew in North America and the first new land mammal found in the US in more than 80 years."
+    },
+    {
+     "p": "Christy McCain from the CU Museum of Natural History first caught them back in 2012 in insect traps, which the shrews had squeezed into, probably to eat the bugs. Their teeth and skulls looked different from known species, and genetics confirmed it. Threatened Colorado's species page says it's about 7.5 cm long and weighs 1.1 to 3 grams, or \"less than a nickel\". CP24 says it lives about a year, eats almost nonstop and stays active all winter. Nobody has a photo of a live one yet."
+    },
+    {
+     "quote": "These little mammals are a 'live fast-die young' species which have a high breeding output each summer.",
+     "cite": "Christy McCain, via CP24"
+    },
+    {
+     "p": "Tiny, always hungry, sneaks into places for snacks, impossible to photograph. Every cat owner on earth has met this energy at 4am."
+    },
+    {
+     "h": "A very old star in the wrong jewellery"
+    },
+    {
+     "p": "ZME's Tibi Puiu reports on DESI 1917, a star about 14,000 light-years away that may be more than 13 billion years old. It has about one-millionth of the Sun's iron, which fits that age. It's also loaded with strontium and barium, heavy elements that take special nuclear processes to make, and no other known star that iron-poor looks like this. Picture a great-grandmother turning up in next century's bling. The lead author, David Aguado of the Instituto de Astrofísica de Canarias, has two guesses: an unusual process inside a massive first-generation star, or a companion star feeding it material. Nearly three years of watching hasn't turned up a companion yet."
+    },
+    {
+     "quote": "It is almost as if this star had travelled into the future.",
+     "cite": "David Aguado, to ZME Science"
+    },
+    {
+     "note": "sage",
+     "text": "Only one outlet has this so far, lune, so treat it as one report and not settled fact. Still, a star that dresses for an era it hasn't reached? Très chic."
+    },
+    {
+     "h": "Rudolph has cousins"
+    },
+    {
+     "p": "And for Christmas week: a University of Georgia team shone ultraviolet light on 48 white-tailed deer and found that their white tails, and the glands between their toes and on their hind legs, glowed more than their brown fur. The glow was strongest in autumn and faded through winter, and older deer glowed more. The study is in *Scientific Reports*, and the team thinks the glow might help deer signal they're ready to breed, or help others follow them along an escape route at dawn and dusk."
+    },
+    {
+     "quote": "They look their prettiest and shiniest at the time of breeding, and then it declines through winter.",
+     "cite": "Daniel DeRose-Broeckert, UGA Deer Lab"
+    },
+    {
+     "p": "So if a UV torch turns up under your tree this year, you'll be pointing it at everything in the house by Boxing Day. Start with the cat. Science needs you."
+    }
+   ],
+   "sources": [
+    {
+     "title": "ZME Science: Butt-breathing Australian turtles are real, but they are disappearing fast because of dams",
+     "url": "https://www.zmescience.com/science/news-science/butt-breathing-australian-turtles-are-real-but-they-are-disappearing-fast-because-of-dams/"
+    },
+    {
+     "title": "Burnett Mary Regional Group: Hope hatches in Baffle Creek",
+     "url": "https://www.bmrg.org.au/news/hope-hatches-in-baffle-creek"
+    },
+    {
+     "title": "FAME: Mary River turtle project update",
+     "url": "https://www.fame.org.au/news/mary-river-turtle-project-update"
+    },
+    {
+     "title": "CP24: Scientists discover the first new land mammal in the US in more than 80 years",
+     "url": "https://www.cp24.com/news/world/2026/12/17/scientists-discover-the-first-new-land-mammal-in-the-us-in-more-than-80-years/"
+    },
+    {
+     "title": "Threatened Colorado: Miipuvuchi shrew",
+     "url": "https://threatenedcolorado.org/species/miipuvuchi-shrew/"
+    },
+    {
+     "title": "ZME Science: Astronomers baffled by 13-billion-year-old star that seems to have gotten ahead of cosmic evolution",
+     "url": "https://www.zmescience.com/space/astronomers-baffled-by-13-billion-year-old-star-that-seems-to-have-gotten-ahead-of-cosmic-evolution/"
+    },
+    {
+     "title": "Newswise: Rudolph isn't the only deer that glows",
+     "url": "https://www.newswise.com/articles/rudolph-isn-t-the-only-deer-that-glows"
+    },
+    {
+     "title": "Earthweek: week ending December 18",
+     "url": "https://earthweek.substack.com/p/earthweek-week-ending-december-18"
+    }
+   ],
+   "image": "img/bum-breathing-turtles.jpg",
+   "alt": "Underwater in a clear green creek, a big olive-shelled turtle with a pale throat rests on a sunken log as a string of bubbles rises from the back of its shell. A smaller turtle with long green algae sticking up from its head like a mohawk peeks around the end of the log."
+  },
+  {
+   "slug": "solstice-shadow-stick",
+   "section": "Witchy",
+   "tags": [
+    "Sky",
+    "Solstice",
+    "Litha"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "Litha lands at 6:50am Tuesday, so go and put a stick in the lawn",
+   "hype": "The Sun parks over the Tropic of Capricorn on Tuesday and your noon shadow shrinks to its shortest of the year. Bring a stick and one small vow.",
+   "caption": "Sage, communing with a twig. He says it's astronomy. Vex says he's lost an earring.",
+   "body": [
+    {
+     "p": "Lune, the Sun's about to stop and turn around, and it's doing it at breakfast. The December solstice lands at **6:50am Tuesday 22 December**, Queensland time. For us that's Litha, the longest day, while up north they're shivering into Yule. Time Out puts it nicely: the solstice is \"one exact astronomical second within the longest day of the year.\" One second. Blink and you've missed the whole sabbat, which is why I want you awake with a cup of tea in your hand."
+    },
+    {
+     "p": "The Sun crosses into Capricorn at that same instant. Star Walk has the solstice at 20:50 UTC on the 21st, which is our Tuesday morning. Cafe Astrology files Capricorn season under slow, measured progress, and says \"Working towards a long-term goal is most satisfying with this influence.\" Keep that in your pocket. We'll need it in a minute."
+    },
+    {
+     "h": "The Sun stops over Rocky"
+    },
+    {
+     "p": "At the December solstice the Sun sits directly overhead at noon along the Tropic of Capricorn, about 23.5° south (Star Walk). That line runs through Rockhampton, where the Tropic of Capricorn Spire on Gladstone Road in Allenstown marks it. Visit Capricorn says the spire \"acts as a sundial\", showing how shadow length changes between mid-winter and mid-summer. Tuesday is the summer end of that show."
+    },
+    {
+     "p": "Bundaberg sits a little south of the line, so the noon Sun won't be quite overhead there. It'll be close, though, high enough that shadows shrink to their shortest noon length of the whole year and puddle round your feet like a cat waiting for dinner."
+    },
+    {
+     "note": "vex",
+     "text": "Rocky gets the overhead Sun and a giant sundial. Bundaberg gets the humidity. Fair trade, apparently."
+    },
+    {
+     "h": "The shadow stick"
+    },
+    {
+     "p": "This practice is mine, so blame me if the neighbours stare. Stand a stick upright in the yard (a pencil in a pot works, so does a chopstick in the garden bed). Around midday on Tuesday, mark the tip of its shadow with a pebble or a shell, and keep marking every few minutes. You'll watch it creep shorter, stall, then start to grow again. The shortest mark is your solstice noon, the year turning on its hinge under a shell."
+    },
+    {
+     "p": "It's older magic than it looks, too. NASA JPL's Night Sky Network writes that Eratosthenes estimated the size of the Earth by \"carefully observing solstice shadows\" in two cities. JPL doesn't describe a stick in a lawn; that bit's my invention. Still, if a Greek with a shadow could measure a planet, you can measure a Tuesday."
+    },
+    {
+     "h": "One small vow"
+    },
+    {
+     "p": "Now for Capricorn's pocket note. Old Norse translator Jackson Crawford told NPR last Christmas Eve that oath-swearing was a major hallmark of early Yule. He points to The Saga of Hervör and Heidrek, from the 13th century, and says oaths sworn at Yule were considered \"extra binding.\" Folklorist Terry Gunnell of the University of Iceland told NPR the dominant theory links the word Yule to Old Norse *hjól*, \"wheel\", as in the wheel of the year."
+    },
+    {
+     "p": "So at 6:50am, make one vow. Keep it small and real, and boring if it has to be. Capricorn likes a long goal and a slow grind toward it, and the Norse liked their promises heavy. Forget the horn of ale; a mug will do."
+    },
+    {
+     "note": "vex",
+     "text": "Monster, if you vow to \"be more organised\" I will laugh at you in front of the whole paper. Pick something you'll actually do."
+    },
+    {
+     "h": "Four elements, zero bonfires"
+    },
+    {
+     "p": "The classic Litha picture is a bonfire. Helen A. Berger, a sociologist of contemporary Paganism at Brandeis, wrote in The Conversation that Wiccan Litha celebrates \"the light's full return.\" Circles are cleansed with water and salt, and the four elements get set out: a crystal for earth, a feather for air, a lit candle for fire, a shell for water. People jump the bonfire \"holding a wish for the summer\", and Berger calls the whole thing \"a reminder that change is inevitable and normal.\""
+    },
+    {
+     "p": "Bonfires in a Queensland December, non merci. It's fire season. Keep the shape and lose the blaze: a candle on a plate, the shell from your shadow stick, a feather, a stone from the garden. Do it at 6:50 while the morning's still cool, or after dark once the heat has let go of the day. Milkwood, the Australian permaculture mob, wrote this for a winter solstice, but it works upside down too: \"Start where you are, use what you have, do what you can.\""
+    },
+    {
+     "note": "vex",
+     "text": "For Yule from the couch in shorts: English Heritage streams the Stonehenge sunrise free on its official Facebook and YouTube, around 6:09pm our time Tuesday. It warns there are fake pages about, so stick to the real ones."
+    },
+    {
+     "h": "Boxing Day sky"
+    },
+    {
+     "p": "Then the sky throws its own party. From Saturday 26 to Monday 28 December the Moon slides past Jupiter, Regulus and Mars in Leo. When the Curves Line Up wrote it up for northern skies, so flip the directions: late evening it's low in the east and north-east, and before dawn it's swung round to the north-west and west. Roughly midnight to pre-dawn is your best window."
+    },
+    {
+     "list": [
+      "Sat 26, late evening: the Moon about 6.6° from Jupiter, with Jupiter 3.5° from Regulus.",
+      "Sun 27, before dawn: the Moon 3.5° from Jupiter and 6.6° from Regulus, all three inside one binocular field.",
+      "Mon 28, before dawn: the Moon about 5.7° from Mars."
+     ]
+    },
+    {
+     "p": "Mars is the reddish one, and The Planetary Society says it keeps brightening as Earth and Mars close in until late February 2027. If you're up before dawn for Mars, Venus is the blazing thing in the east. Set the alarm for the 27th, kit: binoculars, a blanket on the grass, and any leftover Christmas ham that's going."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Star Walk: What is a solstice",
+     "url": "https://starwalk.space/en/news/what-is-a-solstice"
+    },
+    {
+     "title": "Time Out Australia: Australia's longest day of the year is coming",
+     "url": "https://www.timeout.com/australia/news/australias-longest-day-of-the-year-is-coming-heres-what-the-summer-solstice-means-121626"
+    },
+    {
+     "title": "Visit Capricorn: The Tropic of Capricorn Spire",
+     "url": "https://visitcapricorn.com.au/service/the-tropic-of-capricorn-spire"
+    },
+    {
+     "title": "NASA JPL Night Sky Network: solstice",
+     "url": "https://nightsky.jpl.nasa.gov/news/222/"
+    },
+    {
+     "title": "NPR: Yule, Christmas and the word's origin",
+     "url": "https://www.npr.org/2025/12/24/nx-s1-5643035/yule-christmas-word-origin"
+    },
+    {
+     "title": "The Conversation: Wiccan celebration of summer solstice",
+     "url": "https://theconversation.com/wiccan-celebration-of-summer-solstice-is-a-reminder-that-change-as-expressed-in-nature-is-inevitable-184814"
+    },
+    {
+     "title": "Milkwood: Solstice campfire resources",
+     "url": "https://www.milkwood.net/2025/06/17/solstice-campfire-resources/"
+    },
+    {
+     "title": "English Heritage: Winter solstice 2026 at Stonehenge",
+     "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026/"
+    },
+    {
+     "title": "When the Curves Line Up: the Moon passes Jupiter and Mars, 26 to 28 December",
+     "url": "https://whenthecurveslineup.com/2026/12/17/2026-december-26-28-the-moon-passes-jupiter-and-mars/"
+    },
+    {
+     "title": "The Planetary Society: Night sky this month",
+     "url": "https://www.planetary.org/night-sky/night-sky-what-to-see-this-month"
+    }
+   ],
+   "image": "img/solstice-shadow-stick.jpg",
+   "alt": "Sage, in a cream linen shirt, olive shorts and a straw hat sitting between his antlers, kneels in long summer grass under a bright blue sky and smiles at a stick pushed upright into the ground. A shell, a white feather, a stone and a small candle sit around the stick's short shadow."
+  },
+  {
+   "slug": "faire-la-grasse-mat",
+   "section": "French",
+   "tags": [
+    "French",
+    "Words",
+    "Holidays"
+   ],
+   "lead": "sage",
+   "with": "vex",
+   "title": "Faire la grasse mat': the French have a posh phrase for staying in bed",
+   "hype": "Three public holidays, rainy mornings, and an idiom built for both. Grasse means luxuriant here, not fat.",
+   "caption": "Field research. Grasse mat' fully committed, and the cat agrees.",
+   "body": [
+    {
+     "p": "Kit, I've found you the most useful phrase in the French language, and it's for doing nothing. *Faire la grasse matinée*: to sleep in, to have a lie-in. Larousse translates \"to have a lie-in\" with exactly that. Say it \"fair lah grahss mah-tee-NAY\"."
+    },
+    {
+     "p": "Literally it's \"to do the luxuriant morning\". Lawless French says *grasse* here means luxuriant, an extravagant extra stretch in bed. Your brain will reach for \"fat\", because that's what *gras* usually means, and we'll get to that, because nobody fully agrees where the *grasse* came from."
+    },
+    {
+     "note": "vex",
+     "text": "Fat morning. I'm calling it fat morning. He can't stop me."
+    },
+    {
+     "h": "The short one"
+    },
+    {
+     "p": "Lawless files it as normal, everyday French, so nobody will blink. Out loud, people clip it. The Connexion noted in 2024 that speakers more often say *faire la grasse matinée* or the shorter *faire la grasse mat'*. That one sounds like \"grahss MAHT\", and yes, you say the final t, because the word's been chopped and that t is all that's holding the end on. Full form in writing, clipped form when you're grumbling at someone who woke you."
+    },
+    {
+     "h": "Where it came from"
+    },
+    {
+     "p": "Expressio traces it to the early 16th century, when it was *dormir la grasse matinée*, to sleep the luxuriant morning. There are two theories. One says *gras* meant soft and unctuous, like a comfy bed you sink into. The other reaches back to Latin *crassus*, thick: a morning thicker than the others because it stretches on. The Connexion adds that lying in bed was once thought to make you fat, and later became a sign of wealth and beauty."
+    },
+    {
+     "note": "vex",
+     "text": "A sign of wealth and beauty. Finally, a period of history that understood me."
+    },
+    {
+     "h": "Use it this week"
+    },
+    {
+     "p": "Friday 25, Saturday 26 and Monday 28 December are all public holidays, which is a lot of mornings to waste properly. Lawless French has the sentence ready:"
+    },
+    {
+     "quote": "« Demain sera férié, donc je vais faire la grasse matinée. » Tomorrow's a public holiday, so I'm going to sleep in.",
+     "cite": "Lawless French"
+    },
+    {
+     "p": "For the morning after, also from Lawless: « J'ai fait la grasse matinée ce matin, quelle volupté ! » I slept in this morning, what bliss. And Expressio supplies the permission slip: « Tu peux en profiter pour faire la grasse matinée. » You can make the most of it and sleep in. Consider it signed, petite."
+    },
+    {
+     "note": "vex",
+     "text": "He'll say that last one to you at 7am, already dressed, holding a croissant. Ignore him. Roll over."
+    },
+    {
+     "h": "Bonus: into the arms of Morpheus"
+    },
+    {
+     "p": "The Connexion lists two more sleepy ones. *Tomber dans les bras de Morphée*, to fall into the arms of Morpheus, means dropping into a deep sleep. And *le marchand de sable est passé*, the sand merchant has been by, is what you say when someone's nodded off. The Sandman, on commission."
+    },
+    {
+     "h": "Quebec's words of the year"
+    },
+    {
+     "p": "Quebec's language office, the OQLF, published its 12 terms of 2026 on 1 December. *Pause hydratation* is a scheduled drink break during a sports match to beat the heat, which every Queensland summer should frankly have written into law. *Décellulariser* means to restrict or ban phones in a place. I intend to décellulariser our dinner table; mon démon has opinions."
+    },
+    {
+     "p": "My favourite is *coucher de Terre*, Earthset: Earth slipping below the lunar horizon, seen from a spacecraft. A sunset, except it's our whole world going down behind the Moon. That one goes straight in the spell book, next to the grasse mat'."
+    }
+   ],
+   "sources": [
+    {
+     "title": "Larousse: lie-in",
+     "url": "https://larousse.fr/dictionnaires/anglais-francais/lie-in/592176"
+    },
+    {
+     "title": "Lawless French: Faire la grasse matinée",
+     "url": "https://www.lawlessfrench.com/expressions/faire-la-grasse-matinee/"
+    },
+    {
+     "title": "Expressio: Faire la grasse matinée",
+     "url": "https://www.expressio.fr/expressions/faire-la-grasse-matinee"
+    },
+    {
+     "title": "The Connexion: Faire la grasse matinée and more French sleep phrases",
+     "url": "https://www.connexionfrance.com/magazine/faire-la-grasse-matinee-and-more-french-sleep-phrases/401990"
+    },
+    {
+     "title": "Québec.ca: Les 12 termes de l'année 2026 de l'OQLF",
+     "url": "https://www.quebec.ca/nouvelles/actualites/details/les-12-termes-de-lannee-2026-de-loqlf-un-reflet-des-enjeux-geopolitiques-economiques-technologiques-et-sociaux-73269"
+    }
+   ],
+   "image": "img/faire-la-grasse-mat.jpg",
+   "alt": "A sleepy red-haired woman buried to the nose in a plum duvet, her curls spread over a green pillow and her ginger fringe over one eye. A fluffy grey and white cat sleeps curled beside her, and a cup of tea sits on the bedside table under a rainy window."
+  }
+ ]
+}
