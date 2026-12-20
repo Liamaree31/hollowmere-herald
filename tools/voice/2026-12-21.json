@@ -1,0 +1,34 @@
+{
+  "edition": "2026-12-21",
+  "flow": "FzJPEkpvyvM2c4lk0en8",
+  "segments": [
+    {
+      "speaker": "Vex",
+      "voice": "John",
+      "model": "eleven_v4",
+      "history_item_id": "T7wmqBLnocNo8Fr2oW3m",
+      "generation_id": "hCrIJO7dNh5inXQnheKr"
+    },
+    {
+      "speaker": "Sage",
+      "voice": "Theo",
+      "model": "eleven_v3",
+      "history_item_id": "IOZR4J1ZRoCMEgIKbcjZ",
+      "generation_id": "9kRBONm1aZCw87Qt9XFC"
+    },
+    {
+      "speaker": "Vex",
+      "voice": "John",
+      "model": "eleven_v4",
+      "history_item_id": "3jBUwRvD9JYk1WYYzrqO",
+      "generation_id": "WfbQ2GRvusVlH3ZpuekK"
+    },
+    {
+      "speaker": "Sage",
+      "voice": "Theo",
+      "model": "eleven_v3",
+      "history_item_id": "PhUYmj5xXR0ZMvK8sHUi",
+      "generation_id": "rxJV07lyakvi5iwmOao5"
+    }
+  ]
+}
