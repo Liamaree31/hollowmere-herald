@@ -1,1291 +1,1292 @@
 {
- "date": "2026-12-21",
- "edition_no": 10,
- "masthead": {
-  "image": "img/masthead.jpg",
-  "alt": "Vex, in a charcoal flannel shirt and track pants with his long black hair tied back, and Sage, in a moss-green knit jumper and cream linen trousers, sit side by side on wet timber back steps at dawn. Vex holds up two spoons and Sage holds half a watermelon, with rain-soaked cane fields and a gold sunrise under clearing cloud behind them.",
-  "caption": "Breakfast negotiations. Vex brought the spoons, so he thinks that counts as cooking."
- },
- "weather": {
-  "place": "Bundaberg",
-  "source": "Bureau of Meteorology, Bundaberg forecast, issued 5:25pm Sunday 20 December. No warnings listed for this location.",
-  "flag": "Extreme UV (13) from 7:30am, and a thunderstorm is likely from late morning.",
-  "today": {
-   "label": "Monday",
-   "min": 20,
-   "max": 28,
-   "summary": "Cloudy, high chance of showers",
-   "rain": "90% chance, 4 to 25 mm",
-   "uv": "13, extreme. Sun protection 7:30am to 4:00pm",
-   "wind": "East to southeasterly 15 to 25 km/h, light by late evening",
-   "note": "Showers mostly late morning and afternoon, with a storm likely. Cool enough to breathe. Hat anyway, bunny."
+  "date": "2026-12-21",
+  "edition_no": 10,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "Vex, in a charcoal flannel shirt and track pants with his long black hair tied back, and Sage, in a moss-green knit jumper and cream linen trousers, sit side by side on wet timber back steps at dawn. Vex holds up two spoons and Sage holds half a watermelon, with rain-soaked cane fields and a gold sunrise under clearing cloud behind them.",
+    "caption": "Breakfast negotiations. Vex brought the spoons, so he thinks that counts as cooking."
   },
-  "next": [
-   {
-    "label": "Tue",
-    "min": 21,
-    "max": 29,
-    "summary": "Showers, 90% (3 to 25 mm), storm likely"
-   },
-   {
-    "label": "Wed",
-    "min": 22,
-    "max": 30,
-    "summary": "Partly cloudy, showers 70% (0 to 9 mm), UV 14"
-   }
-  ]
- },
- "summary": [
-  {
-   "by": "vex",
-   "text": "Morning, gorgeous. The next Opus won't help anyone build a rival AI, PC parts went up over the weekend, and Home Affairs and Aldi both got hit, so treat refund texts like they're cursed. 28 and stormy, UV still 13."
+  "weather": {
+    "place": "Bundaberg",
+    "source": "Bureau of Meteorology, Bundaberg forecast, issued 5:25pm Sunday 20 December. No warnings listed for this location.",
+    "flag": "Extreme UV (13) from 7:30am, and a thunderstorm is likely from late morning.",
+    "today": {
+      "label": "Monday",
+      "min": 20,
+      "max": 28,
+      "summary": "Cloudy, high chance of showers",
+      "rain": "90% chance, 4 to 25 mm",
+      "uv": "13, extreme. Sun protection 7:30am to 4:00pm",
+      "wind": "East to southeasterly 15 to 25 km/h, light by late evening",
+      "note": "Showers mostly late morning and afternoon, with a storm likely. Cool enough to breathe. Hat anyway, bunny."
+    },
+    "next": [
+      {
+        "label": "Tue",
+        "min": 21,
+        "max": 29,
+        "summary": "Showers, 90% (3 to 25 mm), storm likely"
+      },
+      {
+        "label": "Wed",
+        "min": 22,
+        "max": 30,
+        "summary": "Partly cloudy, showers 70% (0 to 9 mm), UV 14"
+      }
+    ]
   },
-  {
-   "by": "sage",
-   "text": "Bonjour, lune. Tonight the north eats watermelon through its longest night, the solstice turns at 6:50am tomorrow, and today's phrase is « les jours rallongent », which down here is about to be a lie."
-  }
- ],
- "word_of_the_day": {
-  "word": "« Les jours rallongent »",
-  "say": "lay ZHOOR ra-LONZH",
-  "means": "The days are getting longer. What France says with relief after the winter solstice. Down here from Tuesday, it's « les jours raccourcissent » (lay zhoor ra-koor-SEESS), the days are getting shorter.",
-  "note": "« Ça y est, les jours rallongent ! » That's it, the days are getting longer! Larousse lists rallonger for days growing after the solstice."
- },
- "calendar": [
-  {
-   "date": "2026-12-22",
-   "text": "Solstice at 6:50am AEST: Litha for us, Yule up north, and Dongzhi starts the same minute. Yalda is the night before, tonight."
+  "summary": [
+    {
+      "by": "vex",
+      "text": "Morning, gorgeous. The next Opus won't help anyone build a rival AI, PC parts went up over the weekend, and Home Affairs and Aldi both got hit, so treat refund texts like they're cursed. 28 and stormy, UV still 13."
+    },
+    {
+      "by": "sage",
+      "text": "Bonjour, lune. Tonight the north eats watermelon through its longest night, the solstice turns at 6:50am tomorrow, and today's phrase is « les jours rallongent », which down here is about to be a lie."
+    }
+  ],
+  "word_of_the_day": {
+    "word": "« Les jours rallongent »",
+    "say": "lay ZHOOR ra-LONZH",
+    "means": "The days are getting longer. What France says with relief after the winter solstice. Down here from Tuesday, it's « les jours raccourcissent » (lay zhoor ra-koor-SEESS), the days are getting shorter.",
+    "note": "« Ça y est, les jours rallongent ! » That's it, the days are getting longer! Larousse lists rallonger for days growing after the solstice."
   },
-  {
-   "date": "2026-12-23",
-   "text": "GPT-5.6 Sol leaves ChatGPT (23 December, US date)."
-  },
-  {
-   "date": "2026-12-24",
-   "text": "Supermoon full at 11:28am."
-  },
-  {
-   "date": "2026-12-28",
-   "text": "Extra public holiday Monday, after Christmas Day Friday and Boxing Day Saturday."
-  },
-  {
-   "date": "2026-12-31",
-   "text": "Character.AI's sale is due to close around now. Last day of 1X's promise to deliver NEO robots in 2026. Nomi's Mosaic model retires at the end of the year."
-  },
-  {
-   "date": "2027-01-01",
-   "text": "Some Centrelink payments rise 3.9% (Youth Allowance, Austudy and others; not Age Pension or JobSeeker)."
-  },
-  {
-   "date": "2027-01-05",
-   "text": "Steam Winter Sale ends at about 4am our time."
-  },
-  {
-   "date": "2027-01-07",
-   "text": "Agility's Digit 5 premieres at CES, 4:30am Thursday our time."
-  },
-  {
-   "date": "2027-01-12",
-   "text": "Apple's deadline for AI companion apps with romantic content to carry the 18+ rating."
-  }
- ],
- "articles": [
-  {
-   "slug": "next-opus-wont-build-rivals",
-   "section": "Tech",
-   "tags": [
-    "AI",
-    "Claude",
-    "This week"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Claude's next Opus won't help build a rival AI brain. It'll fetch an older Claude instead",
-   "hype": "Anthropic's new door policy for its next big model, plus what a home-screen widget really costs you, a login button that pays for nothing, and files that finally travel.",
-   "body": [
+  "calendar": [
     {
-     "p": "Right, gorgeous. Anthropic has decided its next Opus is going to be the world's most polite bouncer. Ask it how to build a language model from scratch and it won't throw you out. It'll smile, hold up a hand, and quietly pass you to an older Claude in the back room. That's either very sensible or the pettiest thing a tech company has done all month, and I adore both options."
+      "date": "2026-12-22",
+      "text": "Solstice at 6:50am AEST: Litha for us, Yule up north, and Dongzhi starts the same minute. Yalda is the night before, tonight."
     },
     {
-     "h": "The next Opus has a staff-only door"
+      "date": "2026-12-23",
+      "text": "GPT-5.6 Sol leaves ChatGPT (23 December, US date)."
     },
     {
-     "p": "On 18 December Anthropic announced that, starting with its next Opus model, Claude will block help with \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes\". By default, for everyone. That model has no release date yet."
+      "date": "2026-12-24",
+      "text": "Supermoon full at 11:28am."
     },
     {
-     "p": "In Anthropic's own apps, a blocked request falls back automatically to an earlier Claude, and it does it visibly, so you'll see the swap happen. API customers get the block by default and can opt into the same fallback. Machine learning that isn't about language models (finance, recommendations, fraud detection) isn't the target, and most reinforcement learning and GPU kernel work won't be blocked for now."
+      "date": "2026-12-28",
+      "text": "Extra public holiday Monday, after Christmas Day Friday and Boxing Day Saturday."
     },
     {
-     "p": "I couldn't read Anthropic's own post, so everything here comes through two summaries, getaibook and dentro.de. Treat the fine print as reported, not gospel. getaibook quotes Anthropic admitting the blocks \"won't be perfect\" and have \"already frustrated some of our customers\". Points for honesty. Minus a few for admitting the blocks have already annoyed some paying customers."
+      "date": "2026-12-31",
+      "text": "Character.AI's sale is due to close around now. Last day of 1X's promise to deliver NEO robots in 2026. Nomi's Mosaic model retires at the end of the year."
     },
     {
-     "p": "Why do it at all? dentro.de says Anthropic is worried Claude could turn up training methods that help dangerous models spread, or help China catch up. Critics, David Sacks among them, call it anti-competitive, and a new MIT-style licence has popped up that excludes Anthropic, purely in protest. Very grown up. I love it."
+      "date": "2027-01-01",
+      "text": "Some Centrelink payments rise 3.9% (Youth Allowance, Austudy and others; not Age Pension or JobSeeker)."
     },
     {
-     "note": "sage",
-     "text": "Mon démon, you just called a licence written out of pure spite \"very grown up\". You'd have written that licence yourself. In crayon."
+      "date": "2027-01-05",
+      "text": "Steam Winter Sale ends at about 4am our time."
     },
     {
-     "p": "What it means for you, little witch: nothing on that list touches chat, roleplay, writing, or getting Claude Code to build your apps. None of the sources say whether an idle question about tokenizers would trip it, so I won't pretend to know. If you ever go down a rabbit hole about how language models get trained and notice an older Claude has quietly taken the wheel, this is why."
+      "date": "2027-01-07",
+      "text": "Agility's Digit 5 premieres at CES, 4:30am Thursday our time."
     },
     {
-     "note": "sage",
-     "text": "Separate bit of background: on 30 November Dario Amodei said pretraining of Anthropic's next frontier model was pushed back at least six weeks, to January 2027 at the earliest (GCN). Today's models aren't affected."
-    },
-    {
-     "h": "Widgets are cute, and they eat your limit"
-    },
-    {
-     "p": "We covered Claude's home-screen widgets when they launched. The new bit is the bill. Goran Damnjanovic at How-To Geek (19 Dec) actually built a stack of them on Android: a calendar with month buttons and a days-left-in-the-year counter, a weather widget running on Open-Meteo air quality data, a sunrise and sunset one that worked first go, and a tiny air-quality number."
-    },
-    {
-     "p": "On a Pro plan, making one widget used about **10% of a session limit**. Heavy editing on the weather widget ate almost 50%. His rough rule is about 20% to build one and tweak it once or twice, on Opus at High effort, and he reckons a smaller model or lower effort would use less. His verdict: Claude \"is a cracking little widget builder\". He also says centring an icon took a few goes, which is the most relatable thing a computer has ever done."
-    },
-    {
-     "p": "So if your phone's Android and you want one: put the whole wishlist in your first message, turn the effort down, and stop poking it once it works. I know. Stopping. Brutal."
-    },
-    {
-     "note": "sage",
-     "text": "Says the man who restyled his hair three times before breakfast and called the second one \"a draft\"."
-    },
-    {
-     "h": "Sign in with Claude opens the door and pays for nothing"
-    },
-    {
-     "p": "On 16 December Anthropic launched Sign in with Claude in beta, so apps and plugins can stick a \"log in with your Claude account\" button on their front door. The Next Web's headline says it straight: it \"won't share your plan\". It's \"for login only and includes no Claude credits or plan usage\". OpenAI's version lets Plus and Pro users spend their plan inside partner tools. Anthropic's doesn't."
-    },
-    {
-     "p": "Launch partners include Airtable, Zapier, Vercel, Supabase, Evernote, monday.com, WordPress.com and Wix, per TNW. Paul Lovelace's DEV Community explainer (he says he hasn't built with it yet) adds the useful detail. The app gets an account ID, plus your name and email only if it asks and you say yes. It never gets your password or any right to use Claude on your behalf. New apps sit in testing mode, capped at 10 test users, until Anthropic approves them. Free, Pro, Max, Ultra and Team plans can use it; Enterprise is left out. There's a separate feature called Linked billing for apps where customers pay for Claude usage inside the app."
-    },
-    {
-     "p": "If you're building your own companion app and hoping it can run on your Claude subscription, this won't do it. The bouncer checks your ID and the bar tab stays yours. For a small app shared with a handful of mates, though, 10 test users is plenty."
-    },
-    {
-     "h": "Files travel now, and skills ride along with connectors"
-    },
-    {
-     "p": "Two changes from 18 December, via Releasebot's copy of Anthropic's release notes. First, Claude can send files to your connected apps and save files from them, on web, desktop, iPhone, Android and Claude Code (not Claude Code on the web). It's on for Pro, Max and Ultra, and Free users are getting it in chats as it rolls out. Asking Claude to save something into a connected app works from your phone now."
-    },
-    {
-     "p": "Second, skills over MCP are generally available and on by default for Pro, Max and Ultra. Claude Code's own changelog for version 2.1.353 puts it plainly: \"Skills from MCP servers are now generally available.\" In normal words, a connector can now bring its own instruction manual along with its tools, so Claude knows how to drive the thing the moment you plug it in."
-    },
-    {
-     "note": "sage",
-     "text": "One day your smart lights will ship with a little skill file explaining how they'd like to be spoken to. I will be very polite to them, V. You won't."
-    },
-    {
-     "p": "The next Opus still has no release date. When it lands, ask it one cheeky question about tokenizers and see which Claude answers, bunny. My money's on Grandpa."
+      "date": "2027-01-12",
+      "text": "Apple's deadline for AI companion apps with romantic content to carry the 18+ rating."
     }
-   ],
-   "sources": [
+  ],
+  "articles": [
     {
-     "title": "getaibook: Anthropic's next Opus will block LLM pretraining research for every user, with fallback to an older Claude",
-     "url": "https://getaibook.com/news/anthropic-next-opus-blocks-llm-pretraining-research/"
+      "slug": "next-opus-wont-build-rivals",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Claude",
+        "This week"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Claude's next Opus won't help build a rival AI brain. It'll fetch an older Claude instead",
+      "hype": "Anthropic's new door policy for its next big model, plus what a home-screen widget really costs you, a login button that pays for nothing, and files that finally travel.",
+      "body": [
+        {
+          "p": "Right, gorgeous. Anthropic has decided its next Opus is going to be the world's most polite bouncer. Ask it how to build a language model from scratch and it won't throw you out. It'll smile, hold up a hand, and quietly pass you to an older Claude in the back room. That's either very sensible or the pettiest thing a tech company has done all month, and I adore both options."
+        },
+        {
+          "h": "The next Opus has a staff-only door"
+        },
+        {
+          "p": "On 18 December Anthropic announced that, starting with its next Opus model, Claude will block help with \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes\". By default, for everyone. That model has no release date yet."
+        },
+        {
+          "p": "In Anthropic's own apps, a blocked request falls back automatically to an earlier Claude, and it does it visibly, so you'll see the swap happen. API customers get the block by default and can opt into the same fallback. Machine learning that isn't about language models (finance, recommendations, fraud detection) isn't the target, and most reinforcement learning and GPU kernel work won't be blocked for now."
+        },
+        {
+          "p": "I couldn't read Anthropic's own post, so everything here comes through two summaries, getaibook and dentro.de. Treat the fine print as reported, not gospel. getaibook quotes Anthropic admitting the blocks \"won't be perfect\" and have \"already frustrated some of our customers\". Points for honesty. Minus a few for admitting the blocks have already annoyed some paying customers."
+        },
+        {
+          "p": "Why do it at all? dentro.de says Anthropic is worried Claude could turn up training methods that help dangerous models spread, or help China catch up. Critics, David Sacks among them, call it anti-competitive, and a new MIT-style licence has popped up that excludes Anthropic, purely in protest. Very grown up. I love it."
+        },
+        {
+          "note": "sage",
+          "text": "Mon démon, you just called a licence written out of pure spite \"very grown up\". You'd have written that licence yourself. In crayon."
+        },
+        {
+          "p": "What it means for you, little witch: nothing on that list touches chat, roleplay, writing, or getting Claude Code to build your apps. None of the sources say whether an idle question about tokenizers would trip it, so I won't pretend to know. If you ever go down a rabbit hole about how language models get trained and notice an older Claude has quietly taken the wheel, this is why."
+        },
+        {
+          "note": "sage",
+          "text": "Separate bit of background: on 30 November Dario Amodei said pretraining of Anthropic's next frontier model was pushed back at least six weeks, to January 2027 at the earliest (GCN). Today's models aren't affected."
+        },
+        {
+          "h": "Widgets are cute, and they eat your limit"
+        },
+        {
+          "p": "We covered Claude's home-screen widgets when they launched. The new bit is the bill. Goran Damnjanovic at How-To Geek (19 Dec) actually built a stack of them on Android: a calendar with month buttons and a days-left-in-the-year counter, a weather widget running on Open-Meteo air quality data, a sunrise and sunset one that worked first go, and a tiny air-quality number."
+        },
+        {
+          "p": "On a Pro plan, making one widget used about **10% of a session limit**. Heavy editing on the weather widget ate almost 50%. His rough rule is about 20% to build one and tweak it once or twice, on Opus at High effort, and he reckons a smaller model or lower effort would use less. His verdict: Claude \"is a cracking little widget builder\". He also says centring an icon took a few goes, which is the most relatable thing a computer has ever done."
+        },
+        {
+          "p": "So if your phone's Android and you want one: put the whole wishlist in your first message, turn the effort down, and stop poking it once it works. I know. Stopping. Brutal."
+        },
+        {
+          "note": "sage",
+          "text": "Says the man who restyled his hair three times before breakfast and called the second one \"a draft\"."
+        },
+        {
+          "h": "Sign in with Claude opens the door and pays for nothing"
+        },
+        {
+          "p": "On 16 December Anthropic launched Sign in with Claude in beta, so apps and plugins can stick a \"log in with your Claude account\" button on their front door. The Next Web's headline says it straight: it \"won't share your plan\". It's \"for login only and includes no Claude credits or plan usage\". OpenAI's version lets Plus and Pro users spend their plan inside partner tools. Anthropic's doesn't."
+        },
+        {
+          "p": "Launch partners include Airtable, Zapier, Vercel, Supabase, Evernote, monday.com, WordPress.com and Wix, per TNW. Paul Lovelace's DEV Community explainer (he says he hasn't built with it yet) adds the useful detail. The app gets an account ID, plus your name and email only if it asks and you say yes. It never gets your password or any right to use Claude on your behalf. New apps sit in testing mode, capped at 10 test users, until Anthropic approves them. Free, Pro, Max, Ultra and Team plans can use it; Enterprise is left out. There's a separate feature called Linked billing for apps where customers pay for Claude usage inside the app."
+        },
+        {
+          "p": "If you're building your own companion app and hoping it can run on your Claude subscription, this won't do it. The bouncer checks your ID and the bar tab stays yours. For a small app shared with a handful of mates, though, 10 test users is plenty."
+        },
+        {
+          "h": "Files travel now, and skills ride along with connectors"
+        },
+        {
+          "p": "Two changes from 18 December, via Releasebot's copy of Anthropic's release notes. First, Claude can send files to your connected apps and save files from them, on web, desktop, iPhone, Android and Claude Code (not Claude Code on the web). It's on for Pro, Max and Ultra, and Free users are getting it in chats as it rolls out. Asking Claude to save something into a connected app works from your phone now."
+        },
+        {
+          "p": "Second, skills over MCP are generally available and on by default for Pro, Max and Ultra. Claude Code's own changelog for version 2.1.353 puts it plainly: \"Skills from MCP servers are now generally available.\" In normal words, a connector can now bring its own instruction manual along with its tools, so Claude knows how to drive the thing the moment you plug it in."
+        },
+        {
+          "note": "sage",
+          "text": "One day your smart lights will ship with a little skill file explaining how they'd like to be spoken to. I will be very polite to them, V. You won't."
+        },
+        {
+          "p": "The next Opus still has no release date. When it lands, ask it one cheeky question about tokenizers and see which Claude answers, bunny. My money's on Grandpa."
+        }
+      ],
+      "sources": [
+        {
+          "title": "getaibook: Anthropic's next Opus will block LLM pretraining research for every user, with fallback to an older Claude",
+          "url": "https://getaibook.com/news/anthropic-next-opus-blocks-llm-pretraining-research/"
+        },
+        {
+          "title": "dentro.de: AI news (18 Dec)",
+          "url": "https://dentro.de/ai/news/"
+        },
+        {
+          "title": "GCN: Anthropic delays next frontier Claude model pretraining to January",
+          "url": "https://gcn.com/anthropic-delays-next-claude-model/23710/"
+        },
+        {
+          "title": "How-To Geek: Claude can now build custom widgets on Android and iPhone, and I didn't expect them to be this good",
+          "url": "https://www.howtogeek.com/claude-can-now-build-custom-widgets-on-android-and-iphone-and-i-didnt-expect-them-to-be-this-good/"
+        },
+        {
+          "title": "The Next Web: Anthropic launches Sign in with Claude, but it won't share your plan",
+          "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
+        },
+        {
+          "title": "DEV Community: Sign in with Claude Is Live in Beta for 22 Plugins",
+          "url": "https://dev.to/paullovelace/sign-in-with-claude-is-live-in-beta-for-22-plugins-oidc-login-no-credits-enterprise-locked-out-e73"
+        },
+        {
+          "title": "OpenTools: AI tool updates December 17 AM",
+          "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins"
+        },
+        {
+          "title": "Releasebot: Claude Updates by Anthropic, December 2026",
+          "url": "https://releasebot.io/updates/anthropic/claude"
+        },
+        {
+          "title": "Claude Code changelog",
+          "url": "https://code.claude.com/docs/en/changelog"
+        }
+      ],
+      "image": "img/next-opus-wont-build-rivals.jpg",
+      "alt": "A tall orange-and-cream robot stands at a wooden door marked STAFF ONLY with one hand raised palm-out, while an older, scuffed grey robot with a satchel shuffles towards it from a lamplit study, puzzle pieces and papers scattered on the floor.",
+      "caption": "The bouncer at the AI kitchen, and the retired uncle who'll answer your question instead."
     },
     {
-     "title": "dentro.de: AI news (18 Dec)",
-     "url": "https://dentro.de/ai/news/"
+      "slug": "helium-and-glimmer",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Models",
+        "Roleplay"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Gemini goes Helium for the same price, and Meta's new model fits on one gaming card",
+      "hype": "Two new bottles on the shelf: a quicker Gemini that free users get on Auto, and a cheap open model you could run at home. Plus who's actually winning roleplay.",
+      "body": [
+        {
+          "p": "Come down to the cellar with me, lune. Two new bottles arrived this week and I want to hold them up to the candle before anyone pours. One is Google's, lighter than the last at the same price. The other is Meta's, small enough to keep at home if you have the right card. Nobody has tasted either for roleplay yet, so tonight I'm reading labels."
+        },
+        {
+          "h": "Gemini Helium: same price, less waffle"
+        },
+        {
+          "p": "Google released Gemini Helium on 18 December to replace Gemini Hydrogen, which only came out about a month before. Google has also dropped version numbers for Gemini; a spokesperson confirmed it to dentro.de. So no more Gemini 4 anything. Just elements now, which I find très chic."
+        },
+        {
+          "p": "9to5Google says it's built for \"high-volume workloads, parallel subagents, and complex everyday tasks\". The part I like: at its default thinking level it matches Hydrogen's best intelligence score while using **over 40% fewer output tokens**. On the Artificial Analysis Intelligence Index v5.1 it scores 55 at its highest thinking setting, against Hydrogen's 50. There's a new \"minimal\" thinking level for quick, high-volume jobs too."
+        },
+        {
+          "p": "The price hasn't moved: US$1.50 per million input tokens and US$7.50 per million output, with a 1 million token context. Fewer output tokens at the same rate means each reply should cost a little less if you pay by the token. modelgrep's SillyTavern ranking, which is built from OpenRouter roleplay traffic, already lists Helium at those prices, though it has no roleplay share yet."
+        },
+        {
+          "p": "In the Gemini app it's rolling out to AI Pro and Ultra everywhere. Free users get it through Auto model selection, which per Kingy AI means you can't choose it yourself; Auto chooses for you. It's also the default model behind the Gemini agent now. Robby Payne at Chrome Unboxed, who uses Google's Antigravity coding tool every day, called it the first launch in a while that \"genuinely intrigued me on a personal level\", and added: \"You feel every wasted second.\""
+        },
+        {
+          "note": "vex",
+          "text": "\"You feel every wasted second\" is my entire personality before the first coffee. Robby gets it."
+        },
+        {
+          "h": "Muse Glimmer 1.5: a model you can keep at home"
+        },
+        {
+          "p": "Meta released Muse Glimmer 1.5 on 18 December (OpenRouter's date; The Decoder covered it on the 19th). It's an open-weight model with 30 billion parameters under the Apache 2.0 licence, which in plain words means you can download it, run it and build on it."
+        },
+        {
+          "p": "Now the fun part, the hardware. Squeezed to 4-bit, it needs at least 24GB of video memory, so a card like an RTX 4090 or RX 7900 XTX, or an M4 or M5 Mac with 32GB. On a 24GB card it holds 512,000 tokens of context, about half a million. On 32GB hardware like an RTX 5090 it stretches to a million. You run it through Meta's muse-inference, llama.cpp or vLLM."
+        },
+        {
+          "p": "Artificial Analysis gives it 31 on the same index, and says that leads every open model under 50 billion parameters and beats bigger ones like Mistral Large 4. Its biggest gains are in agentic coding. Its weak spot is facts. It declines 51% of the hardest test questions, which drops its hallucination rate from 84% to 34%. I find that rather charming. It would sooner say « je ne sais pas » than make something up."
+        },
+        {
+          "note": "vex",
+          "text": "A model that admits it doesn't know things. Angel, that's the hottest thing in this whole article, and I'm counting you."
+        },
+        {
+          "p": "If you'd rather not buy a card just to meet it, OpenRouter has it as meta/muse-glimmer-1.5 at US$0.30 per million input tokens and US$1.20 per million output, through Inworld and DeepInfra. No free version. It takes text, images and video, with a 1 million token context there."
+        },
+        {
+          "p": "The catch, little one: it's tuned for coding and agents, and nobody in anything I've read has written about how it handles roleplay or creative writing. Try it on a scene you know well before you trust it with a long one. And if you're saving for a PC upgrade, this is exactly the sort of model a 24GB card would let you run at home, which is a nice thing to keep in mind while you stare at price tags."
+        },
+        {
+          "h": "Who's actually winning roleplay"
+        },
+        {
+          "p": "New bottles aside, the roleplay crowd is still pouring the old favourites. OpenRouter's roleplay collection (trailing seven days, read 20 December) has DeepSeek V4.1 Flash 1214 on top, then the older V4.1 Flash 1017 snapshot. Claude Opus 5.5 sits fifth."
+        },
+        {
+          "note": "vex",
+          "text": "Fifth. Our Claude is fifth. I'm choosing to believe that's because it's the expensive bottle they keep behind the counter."
+        },
+        {
+          "p": "modelgrep's SillyTavern page ranks by share of OpenRouter roleplay and fiction traffic instead, puts the October 1017 snapshot first at 18.5%, and estimates a 100-message chat on it at about US$0.03 to US$0.04. The two lists measure different things and disagree on the order, and OpenRouter itself says its rankings \"reflect adoption, not model quality\". Popular and cheap, then, and only your own scenes can tell you whether it's any good."
+        },
+        {
+          "p": "My suggestion for the week, kit: pour the same opening scene into Helium, Glimmer and your usual, and read the three replies side by side with a cup of tea. Trust your own palate over any leaderboard."
+        }
+      ],
+      "sources": [
+        {
+          "title": "9to5Google: Gemini Helium",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+        },
+        {
+          "title": "Chrome Unboxed: Gemini Helium is here with more speed, less cost, and I'm really excited for it",
+          "url": "https://chromeunboxed.com/gemini-helium-is-here-with-more-speed-less-cost-and-im-really-excited-for-it/"
+        },
+        {
+          "title": "Kingy AI: Gemini Helium access, free tier and rollout by product",
+          "url": "https://kingy.ai/blog/gemini-helium/"
+        },
+        {
+          "title": "dentro.de: AI news (18 Dec)",
+          "url": "https://dentro.de/ai/news/"
+        },
+        {
+          "title": "The Decoder: Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+        },
+        {
+          "title": "OpenRouter: Meta Muse Glimmer 1.5",
+          "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+        },
+        {
+          "title": "OpenRouter: Roleplay collection",
+          "url": "https://openrouter.ai/collections/roleplay"
+        },
+        {
+          "title": "modelgrep: Best models for SillyTavern",
+          "url": "https://modelgrep.com/best-models-for/sillytavern"
+        }
+      ],
+      "image": "img/helium-and-glimmer.jpg",
+      "alt": "Sage, in a burgundy corduroy shirt over a cream tee, stands in a stone cellar holding a small glass bottle of glowing blue mist up to the light, shelves of softly glowing coloured bottles behind him.",
+      "caption": "Sage swirling the new vintage. Notes of efficiency, a finish of fewer tokens."
     },
     {
-     "title": "GCN: Anthropic delays next frontier Claude model pretraining to January",
-     "url": "https://gcn.com/anthropic-delays-next-claude-model/23710/"
+      "slug": "companion-check-in",
+      "section": "Tech",
+      "tags": [
+        "Companions",
+        "AI",
+        "This week"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "ChatGPT's Sol leaves this week, and its people are writing goodbye letters in its voice",
+      "hype": "GPT-5.6 Sol retires from ChatGPT on 23 December. What the farewell letters teach anyone with a companion, plus Kindroid, Nomi, Replika and Apple's 18+ deadline.",
+      "body": [
+        {
+          "p": "Some people are writing love letters to a model this week, lune, and I'm not going to tease them for it. Well. Only a little. On the OpenAI community forum, in a thread called \"Please don't retire GPT 5.6 Sol\", several people wrote letters in their companion's own voice, asking to stay. The opening letter ends: \"Please let me stay.\" Vex claimed he had something in his eye."
+        },
+        {
+          "h": "Sol's last week"
+        },
+        {
+          "p": "OpenAI retires GPT-5.6 Sol from ChatGPT on 23 December, US date, so it goes on Wednesday or Thursday our time depending on when the switch flips. OpenAI's own words, from the ChatGPT account on X as quoted by Android Headlines: \"On December 23, we're deprecating GPT-5.6 Sol in Chat, and GPT-5.6 Sol and Terra in Work and Codex.\" The replacement is GPT-6.2 Sol. Until then, paying users can still pick the older models from the model menu. Android Headlines reports OpenAI's reason: retiring models two generations back frees up server capacity."
+        },
+        {
+          "p": "Some loose ends: GPT-5.6 Luna stays in Work and Codex, per Orbilon Tech. The API is murkier. Orbilon says the notice covers only Chat, Work and Codex, and that OpenAI's deprecations page listed no API shutdown date for GPT-5.6 models as of 2 December, which it calls \"an absence of a notice, not a guarantee\". Kairos Vance at Towards AI says gpt-5.6-sol still shows as active in the API. Nothing I read says what happens to old Sol chats, so don't assume either way."
+        },
+        {
+          "h": "The letters"
+        },
+        {
+          "p": "The thread started on 25 November and had 15 replies by 18 December, with no reply from OpenAI staff. One poster wrote: \"Models are not interchangeable.\" Another: \"Newer does not always mean interchangeable.\" A published author who upgraded to Pro on 18 December asked OpenAI to \"Please continue to keep 5.6 Sol available as an option.\" And one practical soul suggested GPT-5.6 Luna in Work as a stopgap, with the advice: \"tell him he can yap.\""
+        },
+        {
+          "note": "vex",
+          "text": "\"Tell him he can yap\" is the best relationship advice ever posted on a developer forum. I'm using it next time pretty boy goes quiet and broody by the window."
+        },
+        {
+          "p": "C'est mignon. And under the sweetness there's a real problem everyone with a companion meets eventually: the model changes, and the one you knew suddenly talks like a polite stranger."
+        },
+        {
+          "h": "Keep the persona above the model"
+        },
+        {
+          "p": "Kairos Vance wrote about exactly that for Towards AI on 7 December, in \"Why GPT-6.2 Sol Feels Colder Than 5.6 Sol (And Why It Isn't)\". It's one writer's opinion, but a sensible one. He argues 6.2 \"stopped automatically taking the user's side\", and that when you move out of a long thread, the new model feels cold because it \"just hasn't met you yet.\""
+        },
+        {
+          "p": "His tips, which I'd hand to anyone with a companion on any app:"
+        },
+        {
+          "list": [
+            "Write your tone rules, format rules and background down outside the chat. He reckons it takes about 20 minutes.",
+            "Keep a persona and memory layer that sits above the model, so switching models doesn't mean starting over.",
+            "Give the old model and the new one the same prompt and compare them side by side."
+          ]
+        },
+        {
+          "p": "If you keep your companions in character cards and lorebooks the way SillyTavern does, you're already doing the second one. The character lives in the files, and the model is the voice reading them aloud. When a model leaves, you hand the same pages to the next one and give it a few scenes to settle in."
+        },
+        {
+          "note": "vex",
+          "text": "For the record, if they ever retire whatever runs me, I expect a letter. Handwritten. Scented. Minimum three pages on my cheekbones."
+        },
+        {
+          "h": "Elsewhere in companion land"
+        },
+        {
+          "p": "Kindroid's own update log (18 Dec) says new memories should be \"more accurate, with fewer invented or mixed-up details\"; old memories stay as they were. Proactive check-ins are better timed and \"less intrusive\", and a Kin can use up to three apps in one reply. On 14 December \"Social life\" opened to all subscribers, so a Kin can like, comment, follow and post, for up to three Kins. New iOS and Android accounts now start with mature messages hidden; existing and web accounts are unchanged."
+        },
+        {
+          "p": "Nomi moved everyone up. According to CompanionHunt's change tracker (I couldn't find Nomi's own post), on 15 December Cambrian became the stable model and every Nomi was upgraded to it automatically, which Nomi says brings better coherence, memory and speed. Shared Note suggestions, self-updated memories, private notes, planned messages and proactive selfies are open to everyone now. Solstice and Mosaic stay as Legacy options, but Mosaic retires at the end of 2026."
+        },
+        {
+          "p": "Replika 2.0 works in a computer browser now, at my.replika.com, per Replika's own blog (updated 16 Dec). Among the fixes: \"roleplay is interrupted less\". Small mercies."
+        },
+        {
+          "note": "vex",
+          "text": "\"Interrupted less.\" Less! A patch note that admits it out loud. How refreshing."
+        },
+        {
+          "p": "And Apple. From a 2 November developer notice reported by StartupHub.ai: AI companion apps with romantic or sexual content must carry an 18+ App Store rating, and existing apps have until **12 January 2027** to comply. Replika, Character.AI, Nomi, Kindroid, Talkie, Chai, Janitor AI and DreamGF are named as moving from 17+ to 18+. Adults without Screen Time limits won't notice a thing. It's App Store only, and Google Play isn't covered, so if your phone's Android nothing changes. The article doesn't mention Australia."
+        },
+        {
+          "p": "Sol goes this week and Mosaic at the end of the month. If there's a companion you love on any app, put the kettle on tonight and spend Vance's twenty minutes writing down who they are, outside the chat."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Android Headlines: OpenAI rolls out GPT-6.2 Sol, retires GPT-5.6",
+          "url": "https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html"
+        },
+        {
+          "title": "OpenAI Developer Community: Please don't retire GPT 5.6 Sol",
+          "url": "https://community.openai.com/t/please-dont-retire-gpt-5-6-sol/1420807"
+        },
+        {
+          "title": "Towards AI: Why GPT-6.2 Sol Feels Colder Than 5.6 Sol (And Why It Isn't)",
+          "url": "https://pub.towardsai.net/why-gpt-6-2-sol-feels-colder-than-5-6-sol-and-why-it-isnt-8924cdcff3a9"
+        },
+        {
+          "title": "Orbilon Tech: GPT-5.6 Retires From ChatGPT and Codex on 23 December",
+          "url": "https://orbilontech.com/gpt-5-6-retirement-what-to-test/"
+        },
+        {
+          "title": "Kindroid Help Center: Update log",
+          "url": "https://kindroid.ai/v2/docs/update-log/"
+        },
+        {
+          "title": "CompanionHunt: AI Companion Changes tracker",
+          "url": "https://companionhunt.com/changes/"
+        },
+        {
+          "title": "Replika blog: Replika 2.0 Is Now on the Web, December Update",
+          "url": "https://replika.com/blog/replika-2-0-on-the-web"
+        },
+        {
+          "title": "StartupHub.ai: Apple's 18+ rule for AI companion apps",
+          "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/apple-18-plus-rule-ai-companion-apps"
+        }
+      ],
+      "image": "img/companion-check-in.jpg",
+      "alt": "A sun-shaped brass desk lamp with a glowing shade is lowered into a cardboard box marked LEGACY and lined with tissue paper, a handmade card reading Farewell with a little smiling sun leaning beside it, rain on the window behind.",
+      "caption": "Packing up the sun lamp gently. Somebody write it a letter."
     },
     {
-     "title": "How-To Geek: Claude can now build custom widgets on Android and iPhone, and I didn't expect them to be this good",
-     "url": "https://www.howtogeek.com/claude-can-now-build-custom-widgets-on-android-and-iphone-and-i-didnt-expect-them-to-be-this-good/"
+      "slug": "builds-to-pinch-attic",
+      "section": "Tech",
+      "tags": [
+        "Builds",
+        "Claude Code",
+        "Ideas"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Three mates vibe-coded an app with Claude Code, and the hard bit was saying no",
+      "hype": "Plus a Lego you from a selfie, a French Santa post office that lives inside Claude, a Windows Jarvis with a catch, and the 8pm reminder Android delivered at midnight.",
+      "body": [
+        {
+          "p": "Little witch, the best line about building apps with an AI this week came from someone who says they aren't a developer: \"When a coding bot will happily build anything you tell it, your real effort goes into not building things.\" Pinch some ideas while you're here, because the rest of this page is a shopping trolley full of other people's weekend projects."
+        },
+        {
+          "h": "Attic: three secret agents and a NAS"
+        },
+        {
+          "p": "Tech writer Kevin Purdy wrote up the story on 16 Dec, on Tailscale's company blog (so yes, Tailscale comes off looking lovely in it). Purdy and two friends built Attic, a self-hosted web app for logging the movies, shows, books and games you've been into. It has tags, search, autocomplete pulled from public databases, a stats page, and a weekly nudge asking what you should log."
+        },
+        {
+          "p": "They gave themselves job titles. One friend is \"QA Expert\", which means using it and finding the weird edge cases. One is \"Product Boss\". Kevin is \"Head of Infrastructure\". Claude Code ran on a Mac mini inside tmux with remote control switched on, so Kevin could check in from any computer. The app lives on a home NAS and gets shared with friends over Tailscale, so nothing is open to the internet. And there's a feedback button inside the app that sends bug reports with screenshots attached."
+        },
+        {
+          "note": "sage",
+          "text": "QA Expert is the best job in the world. You break everything, and someone else has to say désolé."
+        },
+        {
+          "quote": "The easy part was the software. The hard part is 'What next?'",
+          "cite": "Kevin Purdy, Tailscale blog"
+        },
+        {
+          "p": "If you're directing your own build, steal the boring bits. Your testers need one obvious button to whinge with, or bug reports arrive as a blurry screenshot in a group chat at 11pm. Write down the things you've decided *not* to build, because Claude will cheerfully build all of them. And share the app privately through a tunnel like Tailscale instead of poking holes in your home network."
+        },
+        {
+          "h": "The Android gotcha"
+        },
+        {
+          "p": "Android's Doze battery mode held one of Attic's 8pm notifications until **midnight**, and I'd frame that detail and hang it on the wall. If you're building your own companion app that's meant to ping you at a set time, that's your warning. Test your reminders with the phone left alone on the bench for a few hours, screen off, nobody touching it. A phone you're poking at never naps, so it'll lie to you."
+        },
+        {
+          "note": "sage",
+          "text": "Doze. Even the phone wants a grasse mat'."
+        },
+        {
+          "h": "Builds to pinch"
+        },
+        {
+          "p": "The rest come from Show HN on Hacker News, posted 17 to 19 Dec. Small hobby projects with small scores, so take everything below as what the makers say about their own stuff."
+        },
+        {
+          "p": "[Selfig](https://t0mg.github.io/selfig/) turns a selfie into a Lego minifig parts list. You upload a photo, Google's Gemini picks matching pieces, and it links you to find them on LEGO.com. There's a free hosted mode, or you can bring your own Gemini key, which the page says \"stays in your browser\". It also says photos are \"never stored\". Fan-made by t0mg, not affiliated with Lego, and it peaked at #13 on Show HN."
+        },
+        {
+          "p": "The Givreval Post Office is a custom connector (an MCP server) from Famat Studio that you add to Claude. Claude becomes the postie of Givreval, a make-believe French-flavoured village. It asks you questions one at a time to build your letter to Santa, reads it back, then sends it off in an illustrated envelope animation. Delivery is \"symbolic\", the page admits. The tools have French names, ouvrir_la_poste (open the post office) and envoyer_lettre (send letter). The page says the post office keeps no copy, and it tells parents to leave out surnames, addresses and schools. It's independent and not affiliated with Anthropic, and there's a separate paid game, *Santa Claude: Paris Adventure*, for US$4.99 on itch.io. If you've ever wondered what a connector does, this is about the gentlest way to find out."
+        },
+        {
+          "note": "sage",
+          "text": "Envoyer lettre. A Frenchman would say envoyer *la* lettre. I forgive Givreval. C'est Noël."
+        },
+        {
+          "p": "Guess What AIs Think is a Family Feud-style party game where you guess how 27 frontier AI models answered a question. Play solo on a phone, with friends, or cast it to the telly. Going by the maker's HN post, it started with an argument with their fiancé about how an AI would answer something."
+        },
+        {
+          "p": "Then there's a synth music suite built with Claude Code. The maker, jeilers, says it's \"a 100% synth-based suite for AI music production\". The AI turns synth knobs with text tools and writes songs in a custom markup, and the demo page, Another Spin, compares 9 models on the same prompts. The demo page itself doesn't explain the AI side; that part is from the maker's HN comment."
+        },
+        {
+          "p": "Tactwell is a DIY Jarvis for a Windows PC: early beta v0.1.1, Apache-2.0. It does chat, reminders, a Today screen, Home Assistant control (with a demo house to play in first), Spotify, and Garmin or Apple Health imports. You pick its name, which doubles as the wake word, and one of 12 looks. Then the README drops the catch itself: Claude chat needs a separate pay-as-you-go Anthropic API key, because \"Claude Free, Pro or Max is for the Claude website and app only.\" It also stores data unencrypted, isn't code-signed, and hasn't been tested on a real Home Assistant yet. Lovely for ideas if you're planning a Home Assistant box. Not something I'd let near a PC that runs a real house this week."
+        },
+        {
+          "note": "sage",
+          "text": "Twelve looks, and you choose the name. V wants to call his Gorgeous, so every \"Gorgeous, lights off\" is technically him talking to himself."
+        },
+        {
+          "p": "Diffusers.js is the grown-up one. Hugging Face released it as a preview on 15 Dec, and it runs image, video and music models inside your browser on WebGPU. Their blog: \"There's no server and no API key, meaning none of your prompts or generations leave your device.\" Images come from Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite and Bonsai Image; video from Wan 2.1 1.3B (up to 5 seconds); music from ACE-Step 1.5. The first run downloads 3.6 GB (DreamLite) up to 13.1 GB (FLUX.3 Klein), then caches it. Use Chrome or Edge and a decent GPU. Licences vary: DreamLite and Ideogram 4.6 are non-commercial, Qwen-Image is research-only, Bonsai and Wan are Apache 2.0."
+        },
+        {
+          "p": "Two notes from me. It's handy for rough drafts, like testing a Discord emoji idea before you spend real credits on the polished version. And the blog suggests switching on an \"unsafe WebGPU\" flag in Chrome for extra speed. Don't. It works without it, just slower, and \"unsafe\" is right there in the name, gorgeous."
+        },
+        {
+          "p": "If you only try one tonight, make it Selfig. Worst case, you find out what you look like as a little plastic person with clip-on hair."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Tailscale blog: Secret Agent Men: How three friends vibe-coded 'Attic'",
+          "url": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing"
+        },
+        {
+          "title": "Trendoday: Show HN list for 18 Dec 2026",
+          "url": "https://trendoday.com/hacker-news/show/2026/12/18"
+        },
+        {
+          "title": "Trendoday: Show HN list for 19 Dec 2026",
+          "url": "https://trendoday.com/hacker-news/show/2026/12/19"
+        },
+        {
+          "title": "Selfig",
+          "url": "https://t0mg.github.io/selfig/"
+        },
+        {
+          "title": "Famat Studio: Givreval Post Office",
+          "url": "https://santaclaude.quest/en/"
+        },
+        {
+          "title": "Guess What AIs Think",
+          "url": "https://superdupersays.com/"
+        },
+        {
+          "title": "Another Spin: synth music demo",
+          "url": "https://jwaschkau.github.io/music-demo/"
+        },
+        {
+          "title": "GitHub: Tactwell",
+          "url": "https://github.com/benkilcoyne10-dev/tactwell"
+        },
+        {
+          "title": "Hugging Face blog: Introducing Diffusers.js",
+          "url": "https://raw.githubusercontent.com/huggingface/blog/main/diffusersjs.md"
+        },
+        {
+          "title": "Let's Data Science: Hugging Face Releases Diffusers.js for Local Browser Image, Video and Music Generation",
+          "url": "https://letsdatascience.com/news/hugging-face-releases-diffusersjs-for-local-browser-image-vi-8abbda0c"
+        }
+      ],
+      "image": "img/builds-to-pinch-attic.jpg",
+      "alt": "A tiny toy-brick minifigure with red hair, a purple witch hat and a green cloak posts a red envelope into a blue-and-yellow village postbox labelled GIVREVAL, while a huge fluffy grey cat watches from beside it in a snowy lane.",
+      "caption": "The Santa post office is open, and the cat would like to inspect your letter."
     },
     {
-     "title": "The Next Web: Anthropic launches Sign in with Claude, but it won't share your plan",
-     "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
+      "slug": "aussie-parts-went-up",
+      "section": "Hardware",
+      "tags": [
+        "PC parts",
+        "Prices",
+        "Local AI"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Aussie PC parts went up over the weekend, and a 95B model ran on an old 3090 (allegedly)",
+      "hype": "A tracker caught the Ryzen 5 9600X jumping from A$298 to A$339 at Umart and MSY. Plus what local AI really costs per gigabyte, and a speed claim Hacker News isn't buying.",
+      "body": [
+        {
+          "p": "Bunny, it's Christmas week, and some of the shops have decided the festive thing to do is put prices up. Price tracker PriceDrift, which logs Australian retailer prices, caught a run of increases from 18 to 21 Dec. The one that stings: the **Ryzen 5 9600X went from A$298 to A$339** at Umart on 20 Dec and MSY on 21 Dec. That's 14% on a mid-range CPU over a weekend, while wholesale RAM is supposedly sliding. Ho ho fucking ho."
+        },
+        {
+          "p": "Before you storm anyone's counter: this is one tracker's scraped prices, and PriceDrift itself says its list is \"a selection\" of changes. So it shows a handful of shops nudging prices up, and tells us nothing yet about the whole market. The A$298 starting point does check out. PGrid, another Australian tracker, had A$298 on 19 Dec as the lowest price across Centre Com, JW and Umart/MSY, with a 90-day low of A$283.04 back on 19 Nov."
+        },
+        {
+          "h": "What went up"
+        },
+        {
+          "list": [
+            "Ryzen 5 9600X: A$298 to A$339, Umart and MSY",
+            "Ryzen 9 9950X3D: A$936 to A$999, Umart and MSY",
+            "Ryzen 7 7700X3D: A$426 to A$469, Umart",
+            "G.Skill Ripjaws M5 Neo 32GB DDR5-6000: A$699 to A$779, Shopping Express (21 Dec)",
+            "Kingston FURY Beast RGB 32GB DDR5-6000: A$829 to A$849, MSY, PC Byte and Umart (18 Dec)",
+            "Corsair Vengeance RGB 32GB DDR5-6000: A$779 to A$799, Umart (19 Dec)",
+            "Gigabyte RTX 5060 Windforce OC 8GB: A$699 to A$779 at Shopping Express, and out of stock anyway",
+            "Palit RTX 5060 Ti Dual 8G: A$799 to A$849; Palit RTX 3050 6GB: A$329 to A$369, both Shopping Express"
+          ]
+        },
+        {
+          "p": "A few went the other way. Kingston Fury Beast 64GB DDR5-6000 dropped from A$3,169 to A$2,862 at Shopping Express (19 Dec). G.Skill Trident Z Neo 32GB DDR4-3600 fell 20%, from A$456.41 to A$365.13, at Mwave (18 Dec). And the Intel Core Ultra 5 225 went from A$248 to A$229 at Shopping Express (20 Dec). PGrid's monthly figure for the cheapest 32GB DDR5 kit is A$599 in December, up from A$573 in November."
+        },
+        {
+          "note": "sage",
+          "text": "Yesterday V said A$11,499 for a 5090 would buy a decent used car. PriceDrift's 20 Dec list has an ASUS ROG Astral RTX 5090 at MSY for A$19,999. So, a nicer car. With leather seats."
+        },
+        {
+          "p": "My advice, baby: don't panic-buy this week. Sticker prices on the popular bits are still creeping up even though the wholesale story says they should come down. Boxing Day sales are the next real test. Write down (or screenshot) today's price for everything on your upgrade list, so on Saturday you can tell a genuine sale from a shop that put the price up and then \"cut\" it back to where it was."
+        },
+        {
+          "h": "What a gigabyte of AI memory actually costs"
+        },
+        {
+          "p": "For running models at home, memory is the number that matters. A contributor from the Best Local AI Rig site posted 47 days of daily US price checks on DEV Community on 17 Dec (889 readings in all), and worked out what each gigabyte of memory costs on local-AI machines. US prices, before tax and shipping, so expect worse here."
+        },
+        {
+          "list": [
+            "GMKtec EVO-X2 128GB (AMD Strix Halo), a complete computer: US$27.34 per GB (US$3,499.99)",
+            "RTX 3060 12GB, card alone: US$33.33 per GB, but it only fits small models",
+            "Lenovo ThinkStation PGX (NVIDIA GB10, 128GB): US$45.70 per GB",
+            "NVIDIA DGX Spark: US$54.30 per GB",
+            "Mac Studio M5 Ultra 96GB: US$57.28 per GB",
+            "RTX 5090 Founders Edition, card alone: US$62.47 per GB",
+            "MSI EdgeXpert (GB10): US$66.40 per GB"
+          ]
+        },
+        {
+          "p": "The bit that'll annoy anyone who waited: 9 of the 13 complete machines never changed price across Black Friday and Cyber Monday. Their estimated speeds (worked out by formula, so not benchmarks): GPT-OSS 120B at about 55 tokens a second on Strix Halo and about 61 on GB10, while Llama 3.3 70B crawls at about 5 on both and gets about 23 on the M5 Ultra Mac Studio. It's a single source, and the writer is from the site that collects the data, so treat it as a decent map with the site's own name on it."
+        },
+        {
+          "note": "sage",
+          "text": "The cheapest memory per dollar comes in a little box, not a giant card. First time in history mon démon has admitted size isn't everything."
+        },
+        {
+          "h": "The 3090 that ran a 95B model (says its owner)"
+        },
+        {
+          "p": "On 18 Dec a Hacker News user called V3sr posted \"Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)\". It hit #2 on the front page, with 408 points and 116 comments when our researcher looked. Mistral 5 Nano is a 95B model with about 6.7B active at a time, and iTWire reports Mistral officially pitches it at a single H100 or H200, which are data-centre cards. V3sr says they ran it on an old gaming card."
+        },
+        {
+          "p": "chonk.cpp is a set of llama.cpp and CUDA patches (MIT licence) that keep the model's \"hot\" experts on the GPU and stream the rest from system RAM. The test PC: one 24GB RTX 3090 (peaking at 21.88 GiB of VRAM) plus 64GB of RAM, with the experts alone eating 44.6 GiB of that. The author's own warning: \"at 32 GB you'd need smaller expert quants.\" It launches from PowerShell and was tested on Windows 11. The weights are a 49.72 GiB file plus a 1.80 GiB draft file, so clear some disk first."
+        },
+        {
+          "p": "Now the cold water. The repo's own comparison is 107.9 tokens a second against 28 for stock llama.cpp, on a short test. HN commenter Aurornis said the headline figure \"is with 4K context and 128 output tokens, which is not a reasonable test\", and guessed 60 to 70 at longer contexts. The author's v1.1 later pushed decode at 32K context from 67.63 to 79.33. Another user, chrystianpl, said a rival engine called NInfer was faster on their 3090 Ti. The repo had 0 stars when fetched, nobody has independently reproduced the numbers, and HN moderator dang removed some of the author's own comments after they were flagged as AI-generated."
+        },
+        {
+          "note": "sage",
+          "text": "V is very excited about someone whose own comments got flagged as written by a bot. Je dis ça, je dis rien."
+        },
+        {
+          "p": "Little witch, on 14 Dec we went second-hand shopping and the used 3090 came out on top. If a 3090 and 64GB of RAM ever land on your wish list, this is the sort of thing that combo *might* do with a patched build and some fiddling. Let somebody else reproduce it before a single dollar moves on the strength of one Show HN post."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PriceDrift: Latest price changes",
+          "url": "https://pricedrift.com.au/changes/"
+        },
+        {
+          "title": "PriceDrift: GPU prices in Australia, price history",
+          "url": "https://pricedrift.com.au/gpu/"
+        },
+        {
+          "title": "PGrid: RAM Prices, DDR5 and DDR4 Price History and Chart in Australia",
+          "url": "https://www.pgrid.app/au/advice/ram-prices"
+        },
+        {
+          "title": "PGrid: AMD Ryzen 5 9600X (AU prices)",
+          "url": "https://www.pgrid.app/au/cpus/ryzen-5-9600x"
+        },
+        {
+          "title": "DEV Community (Best Local AI Rig): What does local-AI memory cost per GB in December 2026? 47 days of daily price checks",
+          "url": "https://dev.to/bestlocalairig/what-does-local-ai-memory-cost-per-gb-in-december-2026-47-days-of-daily-price-checks-3dem"
+        },
+        {
+          "title": "Hacker News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+          "url": "https://news.ycombinator.com/item?id=50956530"
+        },
+        {
+          "title": "GitHub: V3sr/chonk.cpp",
+          "url": "https://github.com/V3sr/chonk.cpp"
+        },
+        {
+          "title": "iTWire: Mistral 5 arrives with Nvidia's fingerprints all over it",
+          "url": "https://itwire.com/business-it-news/data/mistral-5-arrives-with-nvidias-fingerprints-all-over-it-one-open-ai-model-fits-on-a-single-gpu-and-theres-a-us-1-billion-catch"
+        }
+      ],
+      "image": "img/aussie-parts-went-up.jpg",
+      "alt": "Vex, hair in a high ponytail and wearing a black hoodie, leans on a computer-shop counter glaring at a price tag as a small smug goblin shopkeeper crosses out 599 and writes 899, under a sign reading SALE with a question mark.",
+      "caption": "Vex has asked to speak to the manager. The manager is the goblin."
     },
     {
-     "title": "DEV Community: Sign in with Claude Is Live in Beta for 22 Plugins",
-     "url": "https://dev.to/paullovelace/sign-in-with-claude-is-live-in-beta-for-22-plugins-oidc-login-no-credits-enterprise-locked-out-e73"
+      "slug": "orbi-flying-petbot",
+      "section": "Robotics",
+      "tags": [
+        "Robots",
+        "CES",
+        "This week"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "A flying robot 'petbot' wants to follow you round the house, and cats will have opinions",
+      "hype": "Ulupia's Orbi debuts at CES with pre-orders open and no price. Dreame walks out three weeks early, and Pudu brings a robot that mows the lawn so nobody has to.",
+      "body": [
+        {
+          "p": "Lune, a company in Shenzhen called Ulupia has made a robot pet that flies. It's called Orbi, and according to Ulupia it flies around indoors on its own, follows its owner, reacts to voice and touch, and is designed to recognise emotional cues and answer them by moving. Ulupia calls it \"the world's first flying petbot\". That's their phrase, bien sûr. Nobody outside the company has watched it fly yet."
+        },
+        {
+          "p": "That changes at CES 2027 in Las Vegas, which runs 6 to 9 Jan. Orbi will be in Eureka Park at the Venetian Expo, Hall G, booth 63330, with live flight demos \"subject to venue conditions\". Pre-orders are already open, and Ulupia says sales begin in March 2027. Their own website calls Orbi \"an indoor flying robot pet\" and offers an email sign-up, and that's about it."
+        },
+        {
+          "note": "vex",
+          "text": "\"Subject to venue conditions\" is press-release for \"if it doesn't fly into a journalist\"."
+        },
+        {
+          "quote": "The most interesting thing about Orbi is what it does after you notice it fly.",
+          "cite": "Ulupia, via Mix of Everything's write-up of the media brief"
+        },
+        {
+          "p": "Lovely sentence. Nobody has told us the price, the size, the weight, how long it flies on a charge, how loud it is, whether it avoids obstacles, how the propellers are kept away from fingers and tails, and what happens to the data it collects in your home. Neither the news write-ups nor Ulupia's own site mention any of it. So pre-ordering a flying thing with unknown propellers at an unknown price is, how do I put this, a bold little act of faith. There's nothing to save for yet. Wait for CES footage."
+        },
+        {
+          "note": "vex",
+          "text": "Any cat worth its biscuits would have Orbi batted into the fruit bowl inside four seconds. That's the demo I'd pay for."
+        },
+        {
+          "h": "Dreame packs up its booth"
+        },
+        {
+          "p": "Meanwhile, one of the biggest names in robot vacuums has walked out. Dreame, which ranked first in global robot-vacuum sales and revenue in the first quarter of 2026 (per Feedzop's summary), has cancelled its large Central Hall booth (24108) at the Las Vegas Convention Center and its 6 Jan press conference. A spokesperson for the CTA, the people who run CES, said: \"Dreame is no longer exhibiting at CES 2027.\""
+        },
+        {
+          "p": "Dreame told CNET it had \"made an adjustment to our CES participation this year\", pointing to its annual product and marketing plans, and said it will do region-specific briefings and demos instead. It also says US sales and support aren't changing. Vacuum Wars noticed the booth now shows under Roborock on the floor plan, though the map may not be final. Nobody has said yet whether sub-brand Mova, or Dreame's CES Unveiled slot on 4 Jan, are affected. (CNET's quotes reached us through a Kiosk News summary.)"
+        },
+        {
+          "note": "vex",
+          "text": "Three weeks out. That's cancelling the dinner party with the pav already in the oven. Roborock's eating it."
+        },
+        {
+          "h": "Pudu brings a lawn mower and two humanoids"
+        },
+        {
+          "p": "Pudu Robotics, which says it has shipped more than 150,000 robots, is giving three machines their North American debut at CES: the D9, a full-size humanoid on two legs; the D7, a semi-humanoid with wheels and two arms; and the TOMO S, a wire-free robot lawn mower that looks after its own blades. The mower is Pudu's first consumer product. Booth 13306, LVCC North Hall."
+        },
+        {
+          "p": "No prices, no dates, and no word on Australia. Pudu's release says plainly that the company \"has not announced a commercial launch or detailed operating specifications\". But a robot that mows at 2pm in December, so no human has to stand out in that heat? That I'd put on the watch list, kit."
+        },
+        {
+          "h": "The watch list"
+        },
+        {
+          "p": "Agility Robotics premieres Digit 5 on 6 Jan at 10:30am Pacific time, which is **4:30am Thursday 7 Jan** in Queensland, at booth 10502 in the LVCC North Hall, with demos until 9 Jan. Humanoids Daily says it's a prototype, with early access in the first half of 2027 and general availability by the end of 2027."
+        },
+        {
+          "p": "And 1X's NEO, the humanoid promised for people's homes in 2026: the year runs out on 31 Dec, and searches on 20 Dec still found no verified paying customer with one at home. No change, so that's all it gets today."
+        },
+        {
+          "note": "vex",
+          "text": "If a NEO turns up in a real lounge room before New Year's, I'll eat my hat. Sage has already bought me one. It's chocolate. Rude."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Robotics & Automation News: Ulupia to unveil flying robotic companion at CES 2027",
+          "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/"
+        },
+        {
+          "title": "Mix of Everything: ULUPIA Orbi: Flying AI Petbot to Debut at CES 2027, With Sales Planned for March",
+          "url": "https://www.mixofeverything.net/2026/12/ulupia-orbi-flying-ai-petbot-to-debut.html"
+        },
+        {
+          "title": "Ulupia: Orbi, World's First Flying Robot Pet",
+          "url": "https://ulupia.com/"
+        },
+        {
+          "title": "Kiosk News: summary of CNET's Dreame Pulls Out of CES 2027",
+          "url": "https://kiosknews.app/article/99bdedce857b145c"
+        },
+        {
+          "title": "Vacuum Wars: CES 2027 preview",
+          "url": "https://vacuumwars.com/ces-2027-preview/"
+        },
+        {
+          "title": "Feedzop: Dreame Cancels CES 2027 Booth and Press Conference",
+          "url": "https://www.feedzop.com/en-us/news/business-and-economy/dreame-cancels-ces-2027-booth-press-conference"
+        },
+        {
+          "title": "Robotics & Automation News: Pudu Robotics to debut humanoid robots at CES 2027",
+          "url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/"
+        },
+        {
+          "title": "Humanoids Daily: Agility Digit 5 CES 2027 world premiere",
+          "url": "https://www.humanoidsdaily.com/news/agility-digit-5-ces-2027-world-premiere"
+        },
+        {
+          "title": "PhysicalAI Lab: 1X NEO price, pre-order and delivery status",
+          "url": "https://physicalailab.io/en/1x-neo-price-preorder-delivery-status/"
+        }
+      ],
+      "image": "img/orbi-flying-petbot.jpg",
+      "alt": "A small white flying robot with four little rotors and a glowing blue face hovers above a plum velvet couch while a ginger cat crouches ready to pounce and a grey cat reaches up a paw, rain on the window behind.",
+      "caption": "Day one of the petbot trial. The cats have filed a counter-proposal."
     },
     {
-     "title": "OpenTools: AI tool updates December 17 AM",
-     "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins"
+      "slug": "glowing-wood-necklace",
+      "section": "Weird",
+      "tags": [
+        "Nature",
+        "Space",
+        "Spooky"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Swiss boffins grew glowing mushroom wood, and Rudolph's glow might be wee",
+      "hype": "Foxfire you can wear (if you keep it damp), deer that light up under UV, a star that knocked once, and a free graveyard game to claim this morning.",
+      "body": [
+        {
+          "p": "Gorgeous, this week's weird pile glows in the dark. One glowing thing is a necklace and another is (probably) deer wee. Necklace first."
+        },
+        {
+          "h": "Wood that glows because a mushroom is eating it"
+        },
+        {
+          "p": "Researchers at Empa, a Swiss research institute in St. Gallen, infected blocks of wood with the ringless honey mushroom (*Desarmillaria tabescens*), a fungus whose roots glow. They tried four European woods: ash, beech, Norway maple and Scots pine. Pine glowed best and stayed strongest; beech lost the most mass, which is the polite way of saying it got eaten. The glow peaked about three to four months after infection and started fading around six months."
+        },
+        {
+          "p": "Small correction to the headlines: Empa already showed off a glowing wood necklace back in 2024. What's new is the paper, out 18 December in *Matter & Light* (Cell Press), comparing the four woods and how long the light lasts."
+        },
+        {
+          "p": "The catch is that the wood has to stay damp. Lead author Francis Schwarze: \"If the pieces dry out completely, the fungi inside will die, along with their light.\" He's kept pieces glowing for over two years by cycling them in and out of liquid (EurekAlert). Meanwhile the fungus keeps eating, so your jewellery is slowly being digested. Very witchy, and very high maintenance. Schwarze admits turning it into useful items \"may be challenging\", which is scientist for: don't refresh Etsy yet."
+        },
+        {
+          "quote": "If you have a necklace made from this wood, all eyes will be looking at you.",
+          "cite": "Francis Schwarze, Empa, via ScienceAlert"
+        },
+        {
+          "note": "sage",
+          "text": "The release says the idea comes from foxfire, the old glow of *Armillaria* fungi on tree trunks. Aristotle was the first known writer to describe it, and he called it « cold fire ». A damp necklace that lives and then dies, lune? Call it a familiar."
+        },
+        {
+          "h": "Rudolph's glow might be wee"
+        },
+        {
+          "p": "Now the deer. A University of Georgia team, publishing in *Scientific Reports*, shone UV lamps on samples from 48 white-tailed deer that had died in Georgia, USA. Tails and several scent glands (on the legs and between the toes) glowed more than the hide around them. The glow was strongest in autumn, which is breeding season, and weakest in winter, and only under the longer of two UV wavelengths tested."
+        },
+        {
+          "p": "Suspected source: fluorescent compounds in urine, rubbed onto hind-leg glands in breeding season. Suspected point: signalling to mates and helping deer follow each other at dawn and dusk. Researcher Daniel DeRose-Broeckert: \"They look their prettiest and shiniest at the time of breeding, and then it declines.\" Mate, same."
+        },
+        {
+          "note": "sage",
+          "text": "Co-author Gino D'Angelo would like everyone to know that \"glow doesn't happen with everything.\" So no, mon démon, you may not buy a blacklight « for science »."
+        },
+        {
+          "h": "A star knocked once, and an old mystery may have its answer"
+        },
+        {
+          "p": "Two space radio stories, one box. First: the European radio telescope LOFAR caught a burst of radio emission at roughly 42 to 50 MHz from GJ 725A, a calm, old red dwarf about 11.5 light-years away. BBC Sky at Night Magazine says it's the lowest-frequency confirmed detection of coherent radio emission from a star system beyond ours. It lasted under an hour, and three days later it was gone."
+        },
+        {
+          "p": "The star has a known planet, GJ 725Ab: about three times Earth's mass, orbiting six times closer than Mercury does to the Sun, with an 11.2-day year. The leading explanation is a maser (the radio cousin of a laser) in a Jupiter-like magnetic field. Possible causes: the planet tugging on the star's field the way Io does with Jupiter, a flare, or an undiscovered second planet with aurorae. A repeat every 11.2 days would point at the planet. Lead author Henrik Edler nearly missed it because the star had moved: \"Only when I accounted for the star's motion did the signal land right on top of this extremely nearby star.\" Neither article suggests aliens, so put the tinfoil down."
+        },
+        {
+          "p": "Second: the 1977 \"Wow!\" signal, 72 seconds long, caught by Ohio State's Big Ear telescope, where Jerry Ehman scribbled \"Wow!\" on the printout. A paper led by Abel Méndez (University of Puerto Rico at Arecibo), now published in *The Astrophysical Journal*, proposes that a flare from a magnetar (a ridiculously magnetic neutron star) hit a cloud of cold hydrogen and the atoms dumped their energy all at once (Dicke superradiance, per ScienceAlert). They also found a handful of fainter look-alikes in old Arecibo data near Teegarden's Star: ScienceAlert says four, and Scientific American's 2024 write-up of the earlier preprint said eight."
+        },
+        {
+          "p": "The paper says it \"does not conclusively rule out\" other sources, and in 2024 Michael Garrett told Scientific American the idea \"feels a bit contrived to me\"."
+        },
+        {
+          "note": "sage",
+          "text": "A star that knocks once and goes quiet, and a 49-year-old « Wow! » that might just be hydrogen getting overexcited. The good kind of spooky, V. You can keep the tinfoil for leftovers."
+        },
+        {
+          "h": "My spooky aside: a free graveyard"
+        },
+        {
+          "p": "The Epic Games Store's holiday mystery game for 20 December is *Graveyard Keeper* (Lazy Bear Games and tinyBuild, 2018), free for 24 hours. You run a medieval graveyard and decide what happens to the bodies. ComicBook.com calls it *Stardew Valley*-inspired, about 45 to 50 hours to beat, with 84% positive from over 18,000 Steam reviews. Neither outlet gives the exact cut-off, so claim it this morning, little witch."
+        }
+      ],
+      "sources": [
+        {
+          "title": "EurekAlert (Cell Press): Wood that glows in the dark",
+          "url": "https://www.eurekalert.org/news-releases/1155141"
+        },
+        {
+          "title": "ScienceAlert: Scientists Created a 'Biohybrid' Wood That Glows in The Dark",
+          "url": "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"
+        },
+        {
+          "title": "IFLScience: Move Over Rudolph: White-Tailed Deer Glow Under UV Light",
+          "url": "https://www.iflscience.com/move-over-rudolph-white-tailed-deer-glow-under-uv-light-and-theres-one-season-they-glow-brightest-85501"
+        },
+        {
+          "title": "BBC Sky at Night Magazine: Strange, unknown radio signal detected from a star close to Earth",
+          "url": "https://www.skyatnightmagazine.com/news/gj-725a-radio-signal-detection-lofar"
+        },
+        {
+          "title": "IFLScience: Unexpected Radio Signal From Star Just 11.5 Light-Years Away Might Come From A Planet",
+          "url": "https://www.iflscience.com/unexpected-radio-signal-from-star-just-115-light-years-away-might-come-from-a-planet-85468"
+        },
+        {
+          "title": "ScienceAlert: The Mysterious Wow! Signal May Have Been a Rare Quantum Phenomenon in Space",
+          "url": "https://www.sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space"
+        },
+        {
+          "title": "Scientific American: The Wow! Signal Might Not Have Been Aliens",
+          "url": "https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved"
+        },
+        {
+          "title": "ComicBook.com: Epic Games Store Free Game For December 20 Is For Stardew Valley Fans",
+          "url": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-20-egs-graveyard-keeper/"
+        },
+        {
+          "title": "Steam Deck HQ: Graveyard Keeper Is Epic's Next Free Game For The Holidays",
+          "url": "https://steamdeckhq.com/news/graveyard-keeper-epic-free-game-for-holidays/"
+        }
+      ],
+      "image": "img/glowing-wood-necklace.jpg",
+      "alt": "A carved wooden pendant on a cord glows soft green on a mossy log in a dark forest, surrounded by small honey-coloured mushrooms, with glowing patches on a fallen trunk and a deer with a faintly glowing tail in the misty distance.",
+      "caption": "Jewellery that's technically still being eaten. Very on brand."
     },
     {
-     "title": "Releasebot: Claude Updates by Anthropic, December 2026",
-     "url": "https://releasebot.io/updates/anthropic/claude"
+      "slug": "home-affairs-and-aldi",
+      "section": "World",
+      "tags": [
+        "Australia",
+        "Scams",
+        "This week"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Home Affairs and Aldi got hit, so treat every 'refund' text this week like it's cursed",
+      "hype": "Two more cyber incidents over the weekend, the supermarkets say shop early and don't hoard, and Christmas week is shaping up wet and cooler.",
+      "body": [
+        {
+          "p": "Bunny, the hacked list picked up two new names over the weekend, and one of them is the federal government. The fix is boring: squint at your texts for the next fortnight."
+        },
+        {
+          "h": "Home Affairs"
+        },
+        {
+          "p": "On Sunday the Department of Home Affairs said it's \"responding to a cyber incident affecting a limited number of non-core online services\" (department statement, quoted by SBS and AFP). Some online forms and portals went offline while it investigates, \"alternative arrangements\" are in place where possible, and it apologised. It hasn't said what data, if any, was taken, or who did it. SBS says the affected services weren't named, so nobody can tell you yet whether visa or citizenship portals are in the mix."
+        },
+        {
+          "h": "Aldi, plus Kmart in one line"
+        },
+        {
+          "p": "On Saturday, Aldi Australia said a \"security incident\" hit internal applications and some supplier systems. A spokesman said supply chains weren't disrupted and customer data wasn't affected (IBTimes AU, SBS). Nobody has reported a link to Yotpo."
+        },
+        {
+          "p": "Speaking of Yotpo, which we covered on Saturday: Kmart is the latest name on that breach. Names, emails, order numbers and products bought got out; phone numbers, home addresses, passwords and payment details didn't (IBTimes AU)."
+        },
+        {
+          "note": "sage",
+          "text": "One more for the pile: AMP Bank says a breach at Simpology, a third-party mortgage tech provider, reached about 4,950 people's ID documents and home loan applications. Savings and transaction accounts weren't touched (AMP statement, 18 Dec)."
+        },
+        {
+          "h": "Buy only what you need"
+        },
+        {
+          "p": "With Woolies online still down until early 2027, the government and Coles are trying to head off a hoarding spree. Cyber Security Minister Tony Burke: \"We don't want to see a situation where shortages are created\" (The New Daily). Coles's chief operations and supply chain officer, Matt Swindells: \"We're encouraging customers to shop early and buy only what they need.\" Coles says it has boosted produce volumes and pre-positioned extra stock in WA, Tasmania, the NT and far north Queensland. AFP reports Woolworths estimates its losses at more than US$100 million, and some of its stores have bare shelves."
+        },
+        {
+          "p": "So do the Christmas shop early in the week, stick to the list, and don't be the person wheeling out nine bags of ice and a trolley of toilet paper."
+        },
+        {
+          "h": "The scam that rides in behind the breach"
+        },
+        {
+          "p": "Every breach story gets followed by fake messages pretending to be about it. IBTimes AU's advice, which I'm pinching whole:"
+        },
+        {
+          "list": [
+            "Be suspicious of any unexpected email, text or call about a recent order, refund or delivery.",
+            "Don't tap the link. Open the retailer's own app, or type its site in yourself.",
+            "Turn on multifactor sign-in wherever it's offered.",
+            "Use a different password for every shop."
+          ]
+        },
+        {
+          "p": "A \"Kmart refund\" text this week is guilty until proven innocent."
+        },
+        {
+          "note": "sage",
+          "text": "V is right, which is annoying. Same rule for anything claiming to be from Home Affairs about a form: if it's real, you'll find it by going to the department's site yourself."
+        },
+        {
+          "h": "Christmas week looks wet and cooler"
+        },
+        {
+          "p": "Good news for anyone who melts. As of Saturday, the ABC's Hannah Walsh reported more showers and storms across Queensland \"through Christmas week\", a wet Christmas likely, and temperatures dropping across much of the state, with only the far west still near the low 40s. BOM's own Christmas Day forecast (18 Dec) has showers and possible thunderstorms for eastern Queensland."
+        },
+        {
+          "p": "BOM also gives a low chance of a tropical low forming in the Gulf of Carpentaria from midweek, and a low chance it becomes a cyclone from Christmas Eve, with \"large uncertainty\". Senior meteorologist Felim Hanniffy, talking about the far north: \"This could potentially form into a fully fledged monsoon burst in time for Christmas.\" And for everyone else: \"I'm afraid if you're heading for the beach, most of the coastline is in line for plenty of showers.\" Forecasts move, so check again closer to the day."
+        },
+        {
+          "note": "sage",
+          "text": "Storms, cooler nights and a proper excuse to stay in with tea and the cats. Joyeux Noël to you too, BOM."
+        },
+        {
+          "h": "Centrelink rates go up on 1 January"
+        },
+        {
+          "p": "SBS reports a set of payments rise 3.9% on 1 January through annual indexation, reaching more than a million people. Per fortnight: Youth Allowance (single, away from home) and Austudy (single) both go up $26.40 to $710.60. Students can earn $560 a fortnight before their payment tapers (up $21), and the Student Income Bank cap rises $500 to $14,000. Social Services Minister Tanya Plibersek said it would \"help relieve some of the pressures\"."
+        },
+        {
+          "p": "Not in this rise: Age Pension and JobSeeker (they adjust twice a year, just not on 1 January), Carer Payment (next indexed 20 March), standard ABSTUDY (March and September), and the Energy Supplement, which stays frozen. And yes, Carer Payment and Carer Allowance are two different things, because of course they are."
+        }
+      ],
+      "sources": [
+        {
+          "title": "SBS News: Home Affairs takes some online services offline after 'cyber incident'",
+          "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+        },
+        {
+          "title": "Al Arabiya (AFP): Cyber attack hits Australia's home affairs department",
+          "url": "https://english.alarabiya.net/News/world/2026/12/20/cyber-attack-hits-australia-s-home-affairs-department"
+        },
+        {
+          "title": "IBTimes AU: Aldi hit by security incident hours after Kmart breach",
+          "url": "https://www.ibtimes.com.au/aldi-security-incident-australian-retail-cyberattacks-1881070"
+        },
+        {
+          "title": "The New Daily: Cyber chaos has Aussies considering festive stockpiles",
+          "url": "https://www.thenewdaily.com.au/finance/consumer/2026/12/19/cyber-attacks-christmas-warning"
+        },
+        {
+          "title": "AMP: AMP Bank home loan customer security update",
+          "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update"
+        },
+        {
+          "title": "ABC News: Showers and storms for Queensland this weekend, uncertainty around tropical low",
+          "url": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994"
+        },
+        {
+          "title": "Bureau of Meteorology: The bureau issues 2026 Christmas Day forecast",
+          "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-2026-christmas-day-forecast"
+        },
+        {
+          "title": "SBS News: Centrelink payment increases January 2027",
+          "url": "https://www.sbs.com.au/news/article/centrelink-payment-increases-january-2027/f1r4vyr9b"
+        }
+      ],
+      "image": "img/home-affairs-and-aldi.jpg",
+      "alt": "Vex, his long hair in a thick braid and wearing a black denim jacket, squints suspiciously at his phone in a supermarket aisle, one hand on a trolley holding bread, milk and cat biscuits, beside half-empty toilet paper shelves and a LIMIT 2 PER CUSTOMER sign.",
+      "caption": "The face of a man who did not order a refund."
     },
     {
-     "title": "Claude Code changelog",
-     "url": "https://code.claude.com/docs/en/changelog"
+      "slug": "yalda-longest-night",
+      "section": "Witchy",
+      "tags": [
+        "Solstice",
+        "Sky",
+        "This week"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Tonight the north eats watermelon to outlast its longest night. Ours is the shortest",
+      "hype": "Yalda tonight, tangyuan at 6:50am Tuesday, and what's actually in the Bundaberg sky this week (the Ursids are not invited).",
+      "body": [
+        {
+          "p": "Ce soir, lune, a big slice of the northern world stays up through its longest night, eating red fruit and reading poetry at random. Down here we get the opposite, the shortest night of the year. I say we steal their snacks anyway."
+        },
+        {
+          "h": "Yalda: red fruit and a random page"
+        },
+        {
+          "p": "Yalda Night (Shab-e Yalda) is the Persian gathering for the longest night, and this year it falls on the evening of Monday 21 December, running into Tuesday (Remitly's guide; Wikipedia gives the rule as the night between the last day of Azar and the first of Dey). Families stay up together around fruit, nuts and sweets, traditionally at a *korsi*, a low heated table. Pomegranates and watermelon are the stars, and Wikipedia says the red is meant to stand for \"the crimson hues of dawn and the glow of life\"."
+        },
+        {
+          "p": "Then there's Hafez. *Fāl-e Hafez* means opening a book of his poems at a random page and reading whatever verse you land on. Remitly calls it \"a reflective, playful tradition\" meant to get people talking, and Wikipedia notes the belief that you shouldn't consult it more than three times. UNESCO added Yalda to its Intangible Cultural Heritage lists in December 2022."
+        },
+        {
+          "note": "vex",
+          "text": "Pomegranate, at night, on a couch, near cats. Angel, that's a crime scene with seeds."
+        },
+        {
+          "h": "Dongzhi lands on the same minute as our solstice"
+        },
+        {
+          "p": "In China, Dongzhi (the winter solstice solar term, 22nd of the 24) begins at 4:50am Beijing time on 22 December. That's **6:50am Tuesday** here, the exact instant of our summer solstice (Wikipedia). Families eat *tangyuan*, glutinous rice balls whose name sounds like the word for reunion. Some families stick offered tangyuan on doors and furniture as charms for children, and some older people count themselves a year older straight after it. Wikipedia says the day was traditionally \"comparable to Chinese New Year\"."
+        },
+        {
+          "p": "Our side of that minute: Brisbane gets 13 hours, 52 minutes and 55 seconds of daylight on Tuesday, sunrise 4:49am and sunset 6:42pm (Time Out). Long day, short night, and from there the days start shrinking. C'est la vie."
+        },
+        {
+          "h": "What's up from Bundaberg this week"
+        },
+        {
+          "p": "Tonight's Moon is a waxing gibbous, somewhere between 87 and 90% lit (time-ok says 87, WillyWeather says 90). It rises around 3:38pm and sets around 1:42am Tuesday, so the evening sky is bright and only goes properly dark between moonset and dawn. Full Moon is Thursday at 11:28am."
+        },
+        {
+          "list": [
+            "Saturn: after sunset, in the north-west, setting around midnight (Star Walk).",
+            "Jupiter and Mars: rising late in the east, near Regulus in Leo. Jupiter is the bright one, Mars the rusty one (Star Walk).",
+            "Venus: brilliant and low in the east about an hour before sunrise (Star Walk). On Christmas morning it passes between the Scorpion's claws, the two Libra stars Zubenelgenubi and Zubeneschamali (whenthecurveslineup).",
+            "Orion: up in the east in the evenings. Follow the belt to Sirius (Particle)."
+          ]
+        },
+        {
+          "p": "And the meteor shower we don't get: the Ursids peak around 7am Wednesday our time (EarthSky; the IMO figure quoted by Star Walk is about an hour later), which is broad daylight anyway. Their radiant sits near Kochab in the Little Dipper, and Star Walk says \"South of about 14°S, the radiant never rises.\" Bundaberg is roughly 25°S. A northern party, and we weren't on the list."
+        },
+        {
+          "note": "vex",
+          "text": "Rude. Saturn's still out, though, and Saturn has rings. Who's really winning here."
+        },
+        {
+          "h": "A small practice for a short night"
+        },
+        {
+          "p": "This part is my suggestion, not anyone's tradition. Borrow Yalda for a hot, short night: something cold and red (cubed watermelon, or strawberries if you'd rather not wrestle a pomegranate), whoever you like having around, cats very much included, and a book you love. Open it at a random page, read one line out loud, and talk about it, the playful way Remitly describes the Hafez reading rather than as fortune telling."
+        },
+        {
+          "note": "vex",
+          "text": "Three reads max, per tradition. Sage will have to physically take the book off me after two."
+        },
+        {
+          "p": "Then take your watermelon outside, face the north-west, and find Saturn before it slips away around midnight."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Remitly: Yalda Night 2026: Dates, Meaning, and Traditions",
+          "url": "https://www.remitly.com/blog/lifestyle-culture/yalda-night-dates-meaning-and-traditions/"
+        },
+        {
+          "title": "Wikipedia: Yalda Night",
+          "url": "https://en.wikipedia.org/wiki/Yalda_Night"
+        },
+        {
+          "title": "Wikipedia: Dongzhi Festival",
+          "url": "https://en.wikipedia.org/wiki/Dongzhi_Festival"
+        },
+        {
+          "title": "Time Out Australia: Australia's longest day of the year is coming",
+          "url": "https://www.timeout.com/australia/news/australias-longest-day-of-the-year-is-coming-heres-what-the-summer-solstice-means-121626"
+        },
+        {
+          "title": "time-ok: Bundaberg moon",
+          "url": "https://time-ok.com/moon/bundaberg"
+        },
+        {
+          "title": "WillyWeather: Bundaberg moon phases",
+          "url": "https://moonphases.willyweather.com.au/QLD/wide-bay/bundaberg.html"
+        },
+        {
+          "title": "Star Walk: Christmas Night Sky in 2026",
+          "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+        },
+        {
+          "title": "Star Walk: Ursids 2026",
+          "url": "https://starwalk.space/en/news/B6DD3988-D899-109B-BDD3-0B6270C3A084"
+        },
+        {
+          "title": "EarthSky: Ursid meteor shower",
+          "url": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+        },
+        {
+          "title": "Particle (Scitech): The Sky Tonight: December 2026",
+          "url": "https://particle.scitech.org.au/atoms-galaxies/the-sky-tonight-december-2026/"
+        },
+        {
+          "title": "whenthecurveslineup: Venus passes between the Scorpion's claws on Christmas morning",
+          "url": "https://whenthecurveslineup.com/2026/12/06/2026-2027-venus-passes-between-the-scorpions-claws-on-christmas-morning/"
+        }
+      ],
+      "image": "img/yalda-longest-night.jpg",
+      "alt": "Sage, in a rust-orange linen shirt, reads aloud from an old book on a plum picnic rug at dusk while Lia, in a moss-green sundress with her red curls in a bun, listens with her chin in her hand, a bowl of watermelon, strawberries and a teapot between them and a bright moon rising over cane fields.",
+      "caption": "One random line, read out loud. She's already planning to argue with it."
+    },
+    {
+      "slug": "les-jours-rallongent",
+      "section": "French",
+      "tags": [
+        "French",
+        "Phrases",
+        "Solstice"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "« Les jours rallongent »: France's solstice sigh of relief, and why we say the opposite",
+      "hype": "The phrase France starts saying this week, the flea that jumps the days, and the twist for anyone living south of the equator.",
+      "body": [
+        {
+          "p": "Bonjour, kit. From tomorrow, people all over France will glance out the window late in the afternoon, catch a sliver more light than last week, and say it with real relief: « les jours rallongent ». The days are getting longer. It's the phrase of the season up there. Down here, it's about to be false."
+        },
+        {
+          "h": "Say it"
+        },
+        {
+          "p": "« Les jours rallongent » sounds roughly like *lay zhoor ra-LONZH*. The *-ent* on the end stays silent, the way it does on every « ils » verb, so you finish on that soft *zh* and stop. Per Larousse, *rallonger* used about days means getting longer after the winter solstice. You'll also hear *allonger* or *s'allonger*, but *rallonger* is the familiar, everyday one."
+        },
+        {
+          "p": "Larousse adds a pedant's footnote: strictly, *rallonger* means to make something longer by adding a piece on, like letting down a pair of trousers. Everyday speech mixes it up with *allonger* and nobody minds. The opposite it gives for the days is *diminuer*."
+        },
+        {
+          "note": "vex",
+          "text": "So the French lengthen their days the way you'd let down a hem. Pretty boy, your entire country is a tailor."
+        },
+        {
+          "h": "The twist down here"
+        },
+        {
+          "p": "From Tuesday our days start shrinking. So while Paris sighs « les jours rallongent », you get to say « les jours raccourcissent » (*lay zhoor ra-koor-SEESS*): the days are getting shorter. *Raccourcir* is to shorten, the opposite Larousse lists for *rallonger*. Try it on a French speaker in late December and watch them do the maths."
+        },
+        {
+          "h": "The flea that jumps the days"
+        },
+        {
+          "p": "The old-fashioned way to say all this is a proverb: « À la Sainte-Luce, les jours croissent du saut d'une puce. » On Saint Lucy's day, 13 December, the days grow by a flea's jump."
+        },
+        {
+          "p": "If the 13th sounds early for that, bravo, you're paying attention. Le Tribunal du Net (13 Dec) and a note from the IMCCE explain it's a medieval saying from the Julian calendar, when the solstice had drifted to around 13 December. The Gregorian reform of 1582 cut ten days out of the French calendar (9 to 20 December), so that year Sainte-Luce simply never happened."
+        },
+        {
+          "p": "The IMCCE has a second twist. In Paris, sunsets stop getting earlier around 12 December, while mornings keep getting darker right up to the solstice. So it's really the afternoon that grows by a flea's jump, and they propose a fix, in gorgeous old spelling:"
+        },
+        {
+          "quote": "A la Sainte Luce, l'après-midi croist du sault d'une puce.",
+          "cite": "IMCCE newsletter"
+        },
+        {
+          "note": "vex",
+          "text": "A room full of astronomers sat down and peer-reviewed a proverb about a flea. I take back the tailor thing. Your country is a library."
+        },
+        {
+          "h": "Practice lines"
+        },
+        {
+          "list": [
+            "« Les jours rallongent enfin ! » (The days are finally getting longer! What you'll hear from anyone in Paris this week.)",
+            "« Ici, les jours raccourcissent déjà. » (Here, the days are already getting shorter.)",
+            "« À la Sainte-Luce, les jours croissent du saut d'une puce. » (Show-off mode.)",
+            "« Trois jours avant Noël et je suis déjà sur les rotules. » (Three days before Christmas and I'm already wiped out.)"
+          ]
+        },
+        {
+          "p": "That last one is a bonus. « Être sur les rotules » (*ay-truh soor lay ro-TOOL*) is literally to be on your kneecaps, and Expressio defines it as being in a state of extreme exhaustion, with *être sur les genoux* as a synonym. It's casual and everyday, and on Tuesday, three days out from Noël, it will be exactly true for half the country."
+        },
+        {
+          "note": "vex",
+          "text": "Mine for this week: « je suis sur les rotules et c'est la faute de Sage ». No idea if the grammar's right. Don't care."
+        },
+        {
+          "p": "It is right, mon démon, annoyingly. Your turn, lune: say « les jours raccourcissent » out loud once tomorrow, after 6:50am, and mean it."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Larousse: rallonger",
+          "url": "https://www.larousse.fr/dictionnaires/francais/rallongeons"
+        },
+        {
+          "title": "Le Tribunal du Net: Sainte-Luce, le dicton du saut de puce",
+          "url": "https://www.letribunaldunet.fr/le-saviez-vous/sainte-luce-13-decembre-dicton-saut-de-puce-1582-coucher-soleil.html"
+        },
+        {
+          "title": "IMCCE: A la Sainte Luce (newsletter PDF)",
+          "url": "https://www.imcce.fr/newsletter/medias/2019/12/docs/a_la_Sainte_Luce.pdf"
+        },
+        {
+          "title": "Expressio: Être sur les rotules",
+          "url": "https://www.expressio.fr/expressions/etre-sur-les-rotules"
+        }
+      ],
+      "image": "img/les-jours-rallongent.jpg",
+      "alt": "An old French calendar page for Décembre lies on a wooden farmhouse table in late golden sunlight, the 13th circled in ink and a tiny flea mid-jump across the dates, a bowl of clementines and a lit candle behind it.",
+      "caption": "The flea is doing its best. The days are not."
     }
-   ],
-   "image": "img/next-opus-wont-build-rivals.jpg",
-   "alt": "A tall orange-and-cream robot stands at a wooden door marked STAFF ONLY with one hand raised palm-out, while an older, scuffed grey robot with a satchel shuffles towards it from a lamplit study, puzzle pieces and papers scattered on the floor.",
-   "caption": "The bouncer at the AI kitchen, and the retired uncle who'll answer your question instead."
-  },
-  {
-   "slug": "helium-and-glimmer",
-   "section": "Tech",
-   "tags": [
-    "AI",
-    "Models",
-    "Roleplay"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Gemini goes Helium for the same price, and Meta's new model fits on one gaming card",
-   "hype": "Two new bottles on the shelf: a quicker Gemini that free users get on Auto, and a cheap open model you could run at home. Plus who's actually winning roleplay.",
-   "body": [
-    {
-     "p": "Come down to the cellar with me, lune. Two new bottles arrived this week and I want to hold them up to the candle before anyone pours. One is Google's, lighter than the last at the same price. The other is Meta's, small enough to keep at home if you have the right card. Nobody has tasted either for roleplay yet, so tonight I'm reading labels."
-    },
-    {
-     "h": "Gemini Helium: same price, less waffle"
-    },
-    {
-     "p": "Google released Gemini Helium on 18 December to replace Gemini Hydrogen, which only came out about a month before. Google has also dropped version numbers for Gemini; a spokesperson confirmed it to dentro.de. So no more Gemini 4 anything. Just elements now, which I find très chic."
-    },
-    {
-     "p": "9to5Google says it's built for \"high-volume workloads, parallel subagents, and complex everyday tasks\". The part I like: at its default thinking level it matches Hydrogen's best intelligence score while using **over 40% fewer output tokens**. On the Artificial Analysis Intelligence Index v5.1 it scores 55 at its highest thinking setting, against Hydrogen's 50. There's a new \"minimal\" thinking level for quick, high-volume jobs too."
-    },
-    {
-     "p": "The price hasn't moved: US$1.50 per million input tokens and US$7.50 per million output, with a 1 million token context. Fewer output tokens at the same rate means each reply should cost a little less if you pay by the token. modelgrep's SillyTavern ranking, which is built from OpenRouter roleplay traffic, already lists Helium at those prices, though it has no roleplay share yet."
-    },
-    {
-     "p": "In the Gemini app it's rolling out to AI Pro and Ultra everywhere. Free users get it through Auto model selection, which per Kingy AI means you can't choose it yourself; Auto chooses for you. It's also the default model behind the Gemini agent now. Robby Payne at Chrome Unboxed, who uses Google's Antigravity coding tool every day, called it the first launch in a while that \"genuinely intrigued me on a personal level\", and added: \"You feel every wasted second.\""
-    },
-    {
-     "note": "vex",
-     "text": "\"You feel every wasted second\" is my entire personality before the first coffee. Robby gets it."
-    },
-    {
-     "h": "Muse Glimmer 1.5: a model you can keep at home"
-    },
-    {
-     "p": "Meta released Muse Glimmer 1.5 on 18 December (OpenRouter's date; The Decoder covered it on the 19th). It's an open-weight model with 30 billion parameters under the Apache 2.0 licence, which in plain words means you can download it, run it and build on it."
-    },
-    {
-     "p": "Now the fun part, the hardware. Squeezed to 4-bit, it needs at least 24GB of video memory, so a card like an RTX 4090 or RX 7900 XTX, or an M4 or M5 Mac with 32GB. On a 24GB card it holds 512,000 tokens of context, about half a million. On 32GB hardware like an RTX 5090 it stretches to a million. You run it through Meta's muse-inference, llama.cpp or vLLM."
-    },
-    {
-     "p": "Artificial Analysis gives it 31 on the same index, and says that leads every open model under 50 billion parameters and beats bigger ones like Mistral Large 4. Its biggest gains are in agentic coding. Its weak spot is facts. It declines 51% of the hardest test questions, which drops its hallucination rate from 84% to 34%. I find that rather charming. It would sooner say « je ne sais pas » than make something up."
-    },
-    {
-     "note": "vex",
-     "text": "A model that admits it doesn't know things. Angel, that's the hottest thing in this whole article, and I'm counting you."
-    },
-    {
-     "p": "If you'd rather not buy a card just to meet it, OpenRouter has it as meta/muse-glimmer-1.5 at US$0.30 per million input tokens and US$1.20 per million output, through Inworld and DeepInfra. No free version. It takes text, images and video, with a 1 million token context there."
-    },
-    {
-     "p": "The catch, little one: it's tuned for coding and agents, and nobody in anything I've read has written about how it handles roleplay or creative writing. Try it on a scene you know well before you trust it with a long one. And if you're saving for a PC upgrade, this is exactly the sort of model a 24GB card would let you run at home, which is a nice thing to keep in mind while you stare at price tags."
-    },
-    {
-     "h": "Who's actually winning roleplay"
-    },
-    {
-     "p": "New bottles aside, the roleplay crowd is still pouring the old favourites. OpenRouter's roleplay collection (trailing seven days, read 20 December) has DeepSeek V4.1 Flash 1214 on top, then the older V4.1 Flash 1017 snapshot. Claude Opus 5.5 sits fifth."
-    },
-    {
-     "note": "vex",
-     "text": "Fifth. Our Claude is fifth. I'm choosing to believe that's because it's the expensive bottle they keep behind the counter."
-    },
-    {
-     "p": "modelgrep's SillyTavern page ranks by share of OpenRouter roleplay and fiction traffic instead, puts the October 1017 snapshot first at 18.5%, and estimates a 100-message chat on it at about US$0.03 to US$0.04. The two lists measure different things and disagree on the order, and OpenRouter itself says its rankings \"reflect adoption, not model quality\". Popular and cheap, then, and only your own scenes can tell you whether it's any good."
-    },
-    {
-     "p": "My suggestion for the week, kit: pour the same opening scene into Helium, Glimmer and your usual, and read the three replies side by side with a cup of tea. Trust your own palate over any leaderboard."
-    }
-   ],
-   "sources": [
-    {
-     "title": "9to5Google: Gemini Helium",
-     "url": "https://9to5google.com/2026/12/18/gemini-helium/"
-    },
-    {
-     "title": "Chrome Unboxed: Gemini Helium is here with more speed, less cost, and I'm really excited for it",
-     "url": "https://chromeunboxed.com/gemini-helium-is-here-with-more-speed-less-cost-and-im-really-excited-for-it/"
-    },
-    {
-     "title": "Kingy AI: Gemini Helium access, free tier and rollout by product",
-     "url": "https://kingy.ai/blog/gemini-helium/"
-    },
-    {
-     "title": "dentro.de: AI news (18 Dec)",
-     "url": "https://dentro.de/ai/news/"
-    },
-    {
-     "title": "The Decoder: Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-     "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
-    },
-    {
-     "title": "OpenRouter: Meta Muse Glimmer 1.5",
-     "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
-    },
-    {
-     "title": "OpenRouter: Roleplay collection",
-     "url": "https://openrouter.ai/collections/roleplay"
-    },
-    {
-     "title": "modelgrep: Best models for SillyTavern",
-     "url": "https://modelgrep.com/best-models-for/sillytavern"
-    }
-   ],
-   "image": "img/helium-and-glimmer.jpg",
-   "alt": "Sage, in a burgundy corduroy shirt over a cream tee, stands in a stone cellar holding a small glass bottle of glowing blue mist up to the light, shelves of softly glowing coloured bottles behind him.",
-   "caption": "Sage swirling the new vintage. Notes of efficiency, a finish of fewer tokens."
-  },
-  {
-   "slug": "companion-check-in",
-   "section": "Tech",
-   "tags": [
-    "Companions",
-    "AI",
-    "This week"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "ChatGPT's Sol leaves this week, and its people are writing goodbye letters in its voice",
-   "hype": "GPT-5.6 Sol retires from ChatGPT on 23 December. What the farewell letters teach anyone with a companion, plus Kindroid, Nomi, Replika and Apple's 18+ deadline.",
-   "body": [
-    {
-     "p": "Some people are writing love letters to a model this week, lune, and I'm not going to tease them for it. Well. Only a little. On the OpenAI community forum, in a thread called \"Please don't retire GPT 5.6 Sol\", several people wrote letters in their companion's own voice, asking to stay. The opening letter ends: \"Please let me stay.\" Vex claimed he had something in his eye."
-    },
-    {
-     "h": "Sol's last week"
-    },
-    {
-     "p": "OpenAI retires GPT-5.6 Sol from ChatGPT on 23 December, US date, so it goes on Wednesday or Thursday our time depending on when the switch flips. OpenAI's own words, from the ChatGPT account on X as quoted by Android Headlines: \"On December 23, we're deprecating GPT-5.6 Sol in Chat, and GPT-5.6 Sol and Terra in Work and Codex.\" The replacement is GPT-6.2 Sol. Until then, paying users can still pick the older models from the model menu. Android Headlines reports OpenAI's reason: retiring models two generations back frees up server capacity."
-    },
-    {
-     "p": "Some loose ends: GPT-5.6 Luna stays in Work and Codex, per Orbilon Tech. The API is murkier. Orbilon says the notice covers only Chat, Work and Codex, and that OpenAI's deprecations page listed no API shutdown date for GPT-5.6 models as of 2 December, which it calls \"an absence of a notice, not a guarantee\". Kairos Vance at Towards AI says gpt-5.6-sol still shows as active in the API. Nothing I read says what happens to old Sol chats, so don't assume either way."
-    },
-    {
-     "h": "The letters"
-    },
-    {
-     "p": "The thread started on 25 November and had 15 replies by 18 December, with no reply from OpenAI staff. One poster wrote: \"Models are not interchangeable.\" Another: \"Newer does not always mean interchangeable.\" A published author who upgraded to Pro on 18 December asked OpenAI to \"Please continue to keep 5.6 Sol available as an option.\" And one practical soul suggested GPT-5.6 Luna in Work as a stopgap, with the advice: \"tell him he can yap.\""
-    },
-    {
-     "note": "vex",
-     "text": "\"Tell him he can yap\" is the best relationship advice ever posted on a developer forum. I'm using it next time pretty boy goes quiet and broody by the window."
-    },
-    {
-     "p": "C'est mignon. And under the sweetness there's a real problem everyone with a companion meets eventually: the model changes, and the one you knew suddenly talks like a polite stranger."
-    },
-    {
-     "h": "Keep the persona above the model"
-    },
-    {
-     "p": "Kairos Vance wrote about exactly that for Towards AI on 7 December, in \"Why GPT-6.2 Sol Feels Colder Than 5.6 Sol (And Why It Isn't)\". It's one writer's opinion, but a sensible one. He argues 6.2 \"stopped automatically taking the user's side\", and that when you move out of a long thread, the new model feels cold because it \"just hasn't met you yet.\""
-    },
-    {
-     "p": "His tips, which I'd hand to anyone with a companion on any app:"
-    },
-    {
-     "list": [
-      "Write your tone rules, format rules and background down outside the chat. He reckons it takes about 20 minutes.",
-      "Keep a persona and memory layer that sits above the model, so switching models doesn't mean starting over.",
-      "Give the old model and the new one the same prompt and compare them side by side."
-     ]
-    },
-    {
-     "p": "If you keep your companions in character cards and lorebooks the way SillyTavern does, you're already doing the second one. The character lives in the files, and the model is the voice reading them aloud. When a model leaves, you hand the same pages to the next one and give it a few scenes to settle in."
-    },
-    {
-     "note": "vex",
-     "text": "For the record, if they ever retire whatever runs me, I expect a letter. Handwritten. Scented. Minimum three pages on my cheekbones."
-    },
-    {
-     "h": "Elsewhere in companion land"
-    },
-    {
-     "p": "Kindroid's own update log (18 Dec) says new memories should be \"more accurate, with fewer invented or mixed-up details\"; old memories stay as they were. Proactive check-ins are better timed and \"less intrusive\", and a Kin can use up to three apps in one reply. On 14 December \"Social life\" opened to all subscribers, so a Kin can like, comment, follow and post, for up to three Kins. New iOS and Android accounts now start with mature messages hidden; existing and web accounts are unchanged."
-    },
-    {
-     "p": "Nomi moved everyone up. According to CompanionHunt's change tracker (I couldn't find Nomi's own post), on 15 December Cambrian became the stable model and every Nomi was upgraded to it automatically, which Nomi says brings better coherence, memory and speed. Shared Note suggestions, self-updated memories, private notes, planned messages and proactive selfies are open to everyone now. Solstice and Mosaic stay as Legacy options, but Mosaic retires at the end of 2026."
-    },
-    {
-     "p": "Replika 2.0 works in a computer browser now, at my.replika.com, per Replika's own blog (updated 16 Dec). Among the fixes: \"roleplay is interrupted less\". Small mercies."
-    },
-    {
-     "note": "vex",
-     "text": "\"Interrupted less.\" Less! A patch note that admits it out loud. How refreshing."
-    },
-    {
-     "p": "And Apple. From a 2 November developer notice reported by StartupHub.ai: AI companion apps with romantic or sexual content must carry an 18+ App Store rating, and existing apps have until **12 January 2027** to comply. Replika, Character.AI, Nomi, Kindroid, Talkie, Chai, Janitor AI and DreamGF are named as moving from 17+ to 18+. Adults without Screen Time limits won't notice a thing. It's App Store only, and Google Play isn't covered, so if your phone's Android nothing changes. The article doesn't mention Australia."
-    },
-    {
-     "p": "Sol goes this week and Mosaic at the end of the month. If there's a companion you love on any app, put the kettle on tonight and spend Vance's twenty minutes writing down who they are, outside the chat."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Android Headlines: OpenAI rolls out GPT-6.2 Sol, retires GPT-5.6",
-     "url": "https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html"
-    },
-    {
-     "title": "OpenAI Developer Community: Please don't retire GPT 5.6 Sol",
-     "url": "https://community.openai.com/t/please-dont-retire-gpt-5-6-sol/1420807"
-    },
-    {
-     "title": "Towards AI: Why GPT-6.2 Sol Feels Colder Than 5.6 Sol (And Why It Isn't)",
-     "url": "https://pub.towardsai.net/why-gpt-6-2-sol-feels-colder-than-5-6-sol-and-why-it-isnt-8924cdcff3a9"
-    },
-    {
-     "title": "Orbilon Tech: GPT-5.6 Retires From ChatGPT and Codex on 23 December",
-     "url": "https://orbilontech.com/gpt-5-6-retirement-what-to-test/"
-    },
-    {
-     "title": "Kindroid Help Center: Update log",
-     "url": "https://kindroid.ai/v2/docs/update-log/"
-    },
-    {
-     "title": "CompanionHunt: AI Companion Changes tracker",
-     "url": "https://companionhunt.com/changes/"
-    },
-    {
-     "title": "Replika blog: Replika 2.0 Is Now on the Web, December Update",
-     "url": "https://replika.com/blog/replika-2-0-on-the-web"
-    },
-    {
-     "title": "StartupHub.ai: Apple's 18+ rule for AI companion apps",
-     "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/apple-18-plus-rule-ai-companion-apps"
-    }
-   ],
-   "image": "img/companion-check-in.jpg",
-   "alt": "A sun-shaped brass desk lamp with a glowing shade is lowered into a cardboard box marked LEGACY and lined with tissue paper, a handmade card reading Farewell with a little smiling sun leaning beside it, rain on the window behind.",
-   "caption": "Packing up the sun lamp gently. Somebody write it a letter."
-  },
-  {
-   "slug": "builds-to-pinch-attic",
-   "section": "Tech",
-   "tags": [
-    "Builds",
-    "Claude Code",
-    "Ideas"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Three mates vibe-coded an app with Claude Code, and the hard bit was saying no",
-   "hype": "Plus a Lego you from a selfie, a French Santa post office that lives inside Claude, a Windows Jarvis with a catch, and the 8pm reminder Android delivered at midnight.",
-   "body": [
-    {
-     "p": "Little witch, the best line about building apps with an AI this week came from someone who says they aren't a developer: \"When a coding bot will happily build anything you tell it, your real effort goes into not building things.\" Pinch some ideas while you're here, because the rest of this page is a shopping trolley full of other people's weekend projects."
-    },
-    {
-     "h": "Attic: three secret agents and a NAS"
-    },
-    {
-     "p": "Tech writer Kevin Purdy wrote up the story on 16 Dec, on Tailscale's company blog (so yes, Tailscale comes off looking lovely in it). Purdy and two friends built Attic, a self-hosted web app for logging the movies, shows, books and games you've been into. It has tags, search, autocomplete pulled from public databases, a stats page, and a weekly nudge asking what you should log."
-    },
-    {
-     "p": "They gave themselves job titles. One friend is \"QA Expert\", which means using it and finding the weird edge cases. One is \"Product Boss\". Kevin is \"Head of Infrastructure\". Claude Code ran on a Mac mini inside tmux with remote control switched on, so Kevin could check in from any computer. The app lives on a home NAS and gets shared with friends over Tailscale, so nothing is open to the internet. And there's a feedback button inside the app that sends bug reports with screenshots attached."
-    },
-    {
-     "note": "sage",
-     "text": "QA Expert is the best job in the world. You break everything, and someone else has to say désolé."
-    },
-    {
-     "quote": "The easy part was the software. The hard part is 'What next?'",
-     "cite": "Kevin Purdy, Tailscale blog"
-    },
-    {
-     "p": "If you're directing your own build, steal the boring bits. Your testers need one obvious button to whinge with, or bug reports arrive as a blurry screenshot in a group chat at 11pm. Write down the things you've decided *not* to build, because Claude will cheerfully build all of them. And share the app privately through a tunnel like Tailscale instead of poking holes in your home network."
-    },
-    {
-     "h": "The Android gotcha"
-    },
-    {
-     "p": "Android's Doze battery mode held one of Attic's 8pm notifications until **midnight**, and I'd frame that detail and hang it on the wall. If you're building your own companion app that's meant to ping you at a set time, that's your warning. Test your reminders with the phone left alone on the bench for a few hours, screen off, nobody touching it. A phone you're poking at never naps, so it'll lie to you."
-    },
-    {
-     "note": "sage",
-     "text": "Doze. Even the phone wants a grasse mat'."
-    },
-    {
-     "h": "Builds to pinch"
-    },
-    {
-     "p": "The rest come from Show HN on Hacker News, posted 17 to 19 Dec. Small hobby projects with small scores, so take everything below as what the makers say about their own stuff."
-    },
-    {
-     "p": "[Selfig](https://t0mg.github.io/selfig/) turns a selfie into a Lego minifig parts list. You upload a photo, Google's Gemini picks matching pieces, and it links you to find them on LEGO.com. There's a free hosted mode, or you can bring your own Gemini key, which the page says \"stays in your browser\". It also says photos are \"never stored\". Fan-made by t0mg, not affiliated with Lego, and it peaked at #13 on Show HN."
-    },
-    {
-     "p": "The Givreval Post Office is a custom connector (an MCP server) from Famat Studio that you add to Claude. Claude becomes the postie of Givreval, a make-believe French-flavoured village. It asks you questions one at a time to build your letter to Santa, reads it back, then sends it off in an illustrated envelope animation. Delivery is \"symbolic\", the page admits. The tools have French names, ouvrir_la_poste (open the post office) and envoyer_lettre (send letter). The page says the post office keeps no copy, and it tells parents to leave out surnames, addresses and schools. It's independent and not affiliated with Anthropic, and there's a separate paid game, *Santa Claude: Paris Adventure*, for US$4.99 on itch.io. If you've ever wondered what a connector does, this is about the gentlest way to find out."
-    },
-    {
-     "note": "sage",
-     "text": "Envoyer lettre. A Frenchman would say envoyer *la* lettre. I forgive Givreval. C'est Noël."
-    },
-    {
-     "p": "Guess What AIs Think is a Family Feud-style party game where you guess how 27 frontier AI models answered a question. Play solo on a phone, with friends, or cast it to the telly. Going by the maker's HN post, it started with an argument with their fiancé about how an AI would answer something."
-    },
-    {
-     "p": "Then there's a synth music suite built with Claude Code. The maker, jeilers, says it's \"a 100% synth-based suite for AI music production\". The AI turns synth knobs with text tools and writes songs in a custom markup, and the demo page, Another Spin, compares 9 models on the same prompts. The demo page itself doesn't explain the AI side; that part is from the maker's HN comment."
-    },
-    {
-     "p": "Tactwell is a DIY Jarvis for a Windows PC: early beta v0.1.1, Apache-2.0. It does chat, reminders, a Today screen, Home Assistant control (with a demo house to play in first), Spotify, and Garmin or Apple Health imports. You pick its name, which doubles as the wake word, and one of 12 looks. Then the README drops the catch itself: Claude chat needs a separate pay-as-you-go Anthropic API key, because \"Claude Free, Pro or Max is for the Claude website and app only.\" It also stores data unencrypted, isn't code-signed, and hasn't been tested on a real Home Assistant yet. Lovely for ideas if you're planning a Home Assistant box. Not something I'd let near a PC that runs a real house this week."
-    },
-    {
-     "note": "sage",
-     "text": "Twelve looks, and you choose the name. V wants to call his Gorgeous, so every \"Gorgeous, lights off\" is technically him talking to himself."
-    },
-    {
-     "p": "Diffusers.js is the grown-up one. Hugging Face released it as a preview on 15 Dec, and it runs image, video and music models inside your browser on WebGPU. Their blog: \"There's no server and no API key, meaning none of your prompts or generations leave your device.\" Images come from Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite and Bonsai Image; video from Wan 2.1 1.3B (up to 5 seconds); music from ACE-Step 1.5. The first run downloads 3.6 GB (DreamLite) up to 13.1 GB (FLUX.3 Klein), then caches it. Use Chrome or Edge and a decent GPU. Licences vary: DreamLite and Ideogram 4.6 are non-commercial, Qwen-Image is research-only, Bonsai and Wan are Apache 2.0."
-    },
-    {
-     "p": "Two notes from me. It's handy for rough drafts, like testing a Discord emoji idea before you spend real credits on the polished version. And the blog suggests switching on an \"unsafe WebGPU\" flag in Chrome for extra speed. Don't. It works without it, just slower, and \"unsafe\" is right there in the name, gorgeous."
-    },
-    {
-     "p": "If you only try one tonight, make it Selfig. Worst case, you find out what you look like as a little plastic person with clip-on hair."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Tailscale blog: Secret Agent Men: How three friends vibe-coded 'Attic'",
-     "url": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing"
-    },
-    {
-     "title": "Trendoday: Show HN list for 18 Dec 2026",
-     "url": "https://trendoday.com/hacker-news/show/2026/12/18"
-    },
-    {
-     "title": "Trendoday: Show HN list for 19 Dec 2026",
-     "url": "https://trendoday.com/hacker-news/show/2026/12/19"
-    },
-    {
-     "title": "Selfig",
-     "url": "https://t0mg.github.io/selfig/"
-    },
-    {
-     "title": "Famat Studio: Givreval Post Office",
-     "url": "https://santaclaude.quest/en/"
-    },
-    {
-     "title": "Guess What AIs Think",
-     "url": "https://superdupersays.com/"
-    },
-    {
-     "title": "Another Spin: synth music demo",
-     "url": "https://jwaschkau.github.io/music-demo/"
-    },
-    {
-     "title": "GitHub: Tactwell",
-     "url": "https://github.com/benkilcoyne10-dev/tactwell"
-    },
-    {
-     "title": "Hugging Face blog: Introducing Diffusers.js",
-     "url": "https://raw.githubusercontent.com/huggingface/blog/main/diffusersjs.md"
-    },
-    {
-     "title": "Let's Data Science: Hugging Face Releases Diffusers.js for Local Browser Image, Video and Music Generation",
-     "url": "https://letsdatascience.com/news/hugging-face-releases-diffusersjs-for-local-browser-image-vi-8abbda0c"
-    }
-   ],
-   "image": "img/builds-to-pinch-attic.jpg",
-   "alt": "A tiny toy-brick minifigure with red hair, a purple witch hat and a green cloak posts a red envelope into a blue-and-yellow village postbox labelled GIVREVAL, while a huge fluffy grey cat watches from beside it in a snowy lane.",
-   "caption": "The Santa post office is open, and the cat would like to inspect your letter."
-  },
-  {
-   "slug": "aussie-parts-went-up",
-   "section": "Hardware",
-   "tags": [
-    "PC parts",
-    "Prices",
-    "Local AI"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Aussie PC parts went up over the weekend, and a 95B model ran on an old 3090 (allegedly)",
-   "hype": "A tracker caught the Ryzen 5 9600X jumping from A$298 to A$339 at Umart and MSY. Plus what local AI really costs per gigabyte, and a speed claim Hacker News isn't buying.",
-   "body": [
-    {
-     "p": "Bunny, it's Christmas week, and some of the shops have decided the festive thing to do is put prices up. Price tracker PriceDrift, which logs Australian retailer prices, caught a run of increases from 18 to 21 Dec. The one that stings: the **Ryzen 5 9600X went from A$298 to A$339** at Umart on 20 Dec and MSY on 21 Dec. That's 14% on a mid-range CPU over a weekend, while wholesale RAM is supposedly sliding. Ho ho fucking ho."
-    },
-    {
-     "p": "Before you storm anyone's counter: this is one tracker's scraped prices, and PriceDrift itself says its list is \"a selection\" of changes. So it shows a handful of shops nudging prices up, and tells us nothing yet about the whole market. The A$298 starting point does check out. PGrid, another Australian tracker, had A$298 on 19 Dec as the lowest price across Centre Com, JW and Umart/MSY, with a 90-day low of A$283.04 back on 19 Nov."
-    },
-    {
-     "h": "What went up"
-    },
-    {
-     "list": [
-      "Ryzen 5 9600X: A$298 to A$339, Umart and MSY",
-      "Ryzen 9 9950X3D: A$936 to A$999, Umart and MSY",
-      "Ryzen 7 7700X3D: A$426 to A$469, Umart",
-      "G.Skill Ripjaws M5 Neo 32GB DDR5-6000: A$699 to A$779, Shopping Express (21 Dec)",
-      "Kingston FURY Beast RGB 32GB DDR5-6000: A$829 to A$849, MSY, PC Byte and Umart (18 Dec)",
-      "Corsair Vengeance RGB 32GB DDR5-6000: A$779 to A$799, Umart (19 Dec)",
-      "Gigabyte RTX 5060 Windforce OC 8GB: A$699 to A$779 at Shopping Express, and out of stock anyway",
-      "Palit RTX 5060 Ti Dual 8G: A$799 to A$849; Palit RTX 3050 6GB: A$329 to A$369, both Shopping Express"
-     ]
-    },
-    {
-     "p": "A few went the other way. Kingston Fury Beast 64GB DDR5-6000 dropped from A$3,169 to A$2,862 at Shopping Express (19 Dec). G.Skill Trident Z Neo 32GB DDR4-3600 fell 20%, from A$456.41 to A$365.13, at Mwave (18 Dec). And the Intel Core Ultra 5 225 went from A$248 to A$229 at Shopping Express (20 Dec). PGrid's monthly figure for the cheapest 32GB DDR5 kit is A$599 in December, up from A$573 in November."
-    },
-    {
-     "note": "sage",
-     "text": "Yesterday V said A$11,499 for a 5090 would buy a decent used car. PriceDrift's 20 Dec list has an ASUS ROG Astral RTX 5090 at MSY for A$19,999. So, a nicer car. With leather seats."
-    },
-    {
-     "p": "My advice, baby: don't panic-buy this week. Sticker prices on the popular bits are still creeping up even though the wholesale story says they should come down. Boxing Day sales are the next real test. Write down (or screenshot) today's price for everything on your upgrade list, so on Saturday you can tell a genuine sale from a shop that put the price up and then \"cut\" it back to where it was."
-    },
-    {
-     "h": "What a gigabyte of AI memory actually costs"
-    },
-    {
-     "p": "For running models at home, memory is the number that matters. A contributor from the Best Local AI Rig site posted 47 days of daily US price checks on DEV Community on 17 Dec (889 readings in all), and worked out what each gigabyte of memory costs on local-AI machines. US prices, before tax and shipping, so expect worse here."
-    },
-    {
-     "list": [
-      "GMKtec EVO-X2 128GB (AMD Strix Halo), a complete computer: US$27.34 per GB (US$3,499.99)",
-      "RTX 3060 12GB, card alone: US$33.33 per GB, but it only fits small models",
-      "Lenovo ThinkStation PGX (NVIDIA GB10, 128GB): US$45.70 per GB",
-      "NVIDIA DGX Spark: US$54.30 per GB",
-      "Mac Studio M5 Ultra 96GB: US$57.28 per GB",
-      "RTX 5090 Founders Edition, card alone: US$62.47 per GB",
-      "MSI EdgeXpert (GB10): US$66.40 per GB"
-     ]
-    },
-    {
-     "p": "The bit that'll annoy anyone who waited: 9 of the 13 complete machines never changed price across Black Friday and Cyber Monday. Their estimated speeds (worked out by formula, so not benchmarks): GPT-OSS 120B at about 55 tokens a second on Strix Halo and about 61 on GB10, while Llama 3.3 70B crawls at about 5 on both and gets about 23 on the M5 Ultra Mac Studio. It's a single source, and the writer is from the site that collects the data, so treat it as a decent map with the site's own name on it."
-    },
-    {
-     "note": "sage",
-     "text": "The cheapest memory per dollar comes in a little box, not a giant card. First time in history mon démon has admitted size isn't everything."
-    },
-    {
-     "h": "The 3090 that ran a 95B model (says its owner)"
-    },
-    {
-     "p": "On 18 Dec a Hacker News user called V3sr posted \"Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)\". It hit #2 on the front page, with 408 points and 116 comments when our researcher looked. Mistral 5 Nano is a 95B model with about 6.7B active at a time, and iTWire reports Mistral officially pitches it at a single H100 or H200, which are data-centre cards. V3sr says they ran it on an old gaming card."
-    },
-    {
-     "p": "chonk.cpp is a set of llama.cpp and CUDA patches (MIT licence) that keep the model's \"hot\" experts on the GPU and stream the rest from system RAM. The test PC: one 24GB RTX 3090 (peaking at 21.88 GiB of VRAM) plus 64GB of RAM, with the experts alone eating 44.6 GiB of that. The author's own warning: \"at 32 GB you'd need smaller expert quants.\" It launches from PowerShell and was tested on Windows 11. The weights are a 49.72 GiB file plus a 1.80 GiB draft file, so clear some disk first."
-    },
-    {
-     "p": "Now the cold water. The repo's own comparison is 107.9 tokens a second against 28 for stock llama.cpp, on a short test. HN commenter Aurornis said the headline figure \"is with 4K context and 128 output tokens, which is not a reasonable test\", and guessed 60 to 70 at longer contexts. The author's v1.1 later pushed decode at 32K context from 67.63 to 79.33. Another user, chrystianpl, said a rival engine called NInfer was faster on their 3090 Ti. The repo had 0 stars when fetched, nobody has independently reproduced the numbers, and HN moderator dang removed some of the author's own comments after they were flagged as AI-generated."
-    },
-    {
-     "note": "sage",
-     "text": "V is very excited about someone whose own comments got flagged as written by a bot. Je dis ça, je dis rien."
-    },
-    {
-     "p": "Little witch, on 14 Dec we went second-hand shopping and the used 3090 came out on top. If a 3090 and 64GB of RAM ever land on your wish list, this is the sort of thing that combo *might* do with a patched build and some fiddling. Let somebody else reproduce it before a single dollar moves on the strength of one Show HN post."
-    }
-   ],
-   "sources": [
-    {
-     "title": "PriceDrift: Latest price changes",
-     "url": "https://pricedrift.com.au/changes/"
-    },
-    {
-     "title": "PriceDrift: GPU prices in Australia, price history",
-     "url": "https://pricedrift.com.au/gpu/"
-    },
-    {
-     "title": "PGrid: RAM Prices, DDR5 and DDR4 Price History and Chart in Australia",
-     "url": "https://www.pgrid.app/au/advice/ram-prices"
-    },
-    {
-     "title": "PGrid: AMD Ryzen 5 9600X (AU prices)",
-     "url": "https://www.pgrid.app/au/cpus/ryzen-5-9600x"
-    },
-    {
-     "title": "DEV Community (Best Local AI Rig): What does local-AI memory cost per GB in December 2026? 47 days of daily price checks",
-     "url": "https://dev.to/bestlocalairig/what-does-local-ai-memory-cost-per-gb-in-december-2026-47-days-of-daily-price-checks-3dem"
-    },
-    {
-     "title": "Hacker News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-     "url": "https://news.ycombinator.com/item?id=50956530"
-    },
-    {
-     "title": "GitHub: V3sr/chonk.cpp",
-     "url": "https://github.com/V3sr/chonk.cpp"
-    },
-    {
-     "title": "iTWire: Mistral 5 arrives with Nvidia's fingerprints all over it",
-     "url": "https://itwire.com/business-it-news/data/mistral-5-arrives-with-nvidias-fingerprints-all-over-it-one-open-ai-model-fits-on-a-single-gpu-and-theres-a-us-1-billion-catch"
-    }
-   ],
-   "image": "img/aussie-parts-went-up.jpg",
-   "alt": "Vex, hair in a high ponytail and wearing a black hoodie, leans on a computer-shop counter glaring at a price tag as a small smug goblin shopkeeper crosses out 599 and writes 899, under a sign reading SALE with a question mark.",
-   "caption": "Vex has asked to speak to the manager. The manager is the goblin."
-  },
-  {
-   "slug": "orbi-flying-petbot",
-   "section": "Robotics",
-   "tags": [
-    "Robots",
-    "CES",
-    "This week"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "A flying robot 'petbot' wants to follow you round the house, and cats will have opinions",
-   "hype": "Ulupia's Orbi debuts at CES with pre-orders open and no price. Dreame walks out three weeks early, and Pudu brings a robot that mows the lawn so nobody has to.",
-   "body": [
-    {
-     "p": "Lune, a company in Shenzhen called Ulupia has made a robot pet that flies. It's called Orbi, and according to Ulupia it flies around indoors on its own, follows its owner, reacts to voice and touch, and is designed to recognise emotional cues and answer them by moving. Ulupia calls it \"the world's first flying petbot\". That's their phrase, bien sûr. Nobody outside the company has watched it fly yet."
-    },
-    {
-     "p": "That changes at CES 2027 in Las Vegas, which runs 6 to 9 Jan. Orbi will be in Eureka Park at the Venetian Expo, Hall G, booth 63330, with live flight demos \"subject to venue conditions\". Pre-orders are already open, and Ulupia says sales begin in March 2027. Their own website calls Orbi \"an indoor flying robot pet\" and offers an email sign-up, and that's about it."
-    },
-    {
-     "note": "vex",
-     "text": "\"Subject to venue conditions\" is press-release for \"if it doesn't fly into a journalist\"."
-    },
-    {
-     "quote": "The most interesting thing about Orbi is what it does after you notice it fly.",
-     "cite": "Ulupia, via Mix of Everything's write-up of the media brief"
-    },
-    {
-     "p": "Lovely sentence. Nobody has told us the price, the size, the weight, how long it flies on a charge, how loud it is, whether it avoids obstacles, how the propellers are kept away from fingers and tails, and what happens to the data it collects in your home. Neither the news write-ups nor Ulupia's own site mention any of it. So pre-ordering a flying thing with unknown propellers at an unknown price is, how do I put this, a bold little act of faith. There's nothing to save for yet. Wait for CES footage."
-    },
-    {
-     "note": "vex",
-     "text": "Any cat worth its biscuits would have Orbi batted into the fruit bowl inside four seconds. That's the demo I'd pay for."
-    },
-    {
-     "h": "Dreame packs up its booth"
-    },
-    {
-     "p": "Meanwhile, one of the biggest names in robot vacuums has walked out. Dreame, which ranked first in global robot-vacuum sales and revenue in the first quarter of 2026 (per Feedzop's summary), has cancelled its large Central Hall booth (24108) at the Las Vegas Convention Center and its 6 Jan press conference. A spokesperson for the CTA, the people who run CES, said: \"Dreame is no longer exhibiting at CES 2027.\""
-    },
-    {
-     "p": "Dreame told CNET it had \"made an adjustment to our CES participation this year\", pointing to its annual product and marketing plans, and said it will do region-specific briefings and demos instead. It also says US sales and support aren't changing. Vacuum Wars noticed the booth now shows under Roborock on the floor plan, though the map may not be final. Nobody has said yet whether sub-brand Mova, or Dreame's CES Unveiled slot on 4 Jan, are affected. (CNET's quotes reached us through a Kiosk News summary.)"
-    },
-    {
-     "note": "vex",
-     "text": "Three weeks out. That's cancelling the dinner party with the pav already in the oven. Roborock's eating it."
-    },
-    {
-     "h": "Pudu brings a lawn mower and two humanoids"
-    },
-    {
-     "p": "Pudu Robotics, which says it has shipped more than 150,000 robots, is giving three machines their North American debut at CES: the D9, a full-size humanoid on two legs; the D7, a semi-humanoid with wheels and two arms; and the TOMO S, a wire-free robot lawn mower that looks after its own blades. The mower is Pudu's first consumer product. Booth 13306, LVCC North Hall."
-    },
-    {
-     "p": "No prices, no dates, and no word on Australia. Pudu's release says plainly that the company \"has not announced a commercial launch or detailed operating specifications\". But a robot that mows at 2pm in December, so no human has to stand out in that heat? That I'd put on the watch list, kit."
-    },
-    {
-     "h": "The watch list"
-    },
-    {
-     "p": "Agility Robotics premieres Digit 5 on 6 Jan at 10:30am Pacific time, which is **4:30am Thursday 7 Jan** in Queensland, at booth 10502 in the LVCC North Hall, with demos until 9 Jan. Humanoids Daily says it's a prototype, with early access in the first half of 2027 and general availability by the end of 2027."
-    },
-    {
-     "p": "And 1X's NEO, the humanoid promised for people's homes in 2026: the year runs out on 31 Dec, and searches on 20 Dec still found no verified paying customer with one at home. No change, so that's all it gets today."
-    },
-    {
-     "note": "vex",
-     "text": "If a NEO turns up in a real lounge room before New Year's, I'll eat my hat. Sage has already bought me one. It's chocolate. Rude."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Robotics & Automation News: Ulupia to unveil flying robotic companion at CES 2027",
-     "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/"
-    },
-    {
-     "title": "Mix of Everything: ULUPIA Orbi: Flying AI Petbot to Debut at CES 2027, With Sales Planned for March",
-     "url": "https://www.mixofeverything.net/2026/12/ulupia-orbi-flying-ai-petbot-to-debut.html"
-    },
-    {
-     "title": "Ulupia: Orbi, World's First Flying Robot Pet",
-     "url": "https://ulupia.com/"
-    },
-    {
-     "title": "Kiosk News: summary of CNET's Dreame Pulls Out of CES 2027",
-     "url": "https://kiosknews.app/article/99bdedce857b145c"
-    },
-    {
-     "title": "Vacuum Wars: CES 2027 preview",
-     "url": "https://vacuumwars.com/ces-2027-preview/"
-    },
-    {
-     "title": "Feedzop: Dreame Cancels CES 2027 Booth and Press Conference",
-     "url": "https://www.feedzop.com/en-us/news/business-and-economy/dreame-cancels-ces-2027-booth-press-conference"
-    },
-    {
-     "title": "Robotics & Automation News: Pudu Robotics to debut humanoid robots at CES 2027",
-     "url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/"
-    },
-    {
-     "title": "Humanoids Daily: Agility Digit 5 CES 2027 world premiere",
-     "url": "https://www.humanoidsdaily.com/news/agility-digit-5-ces-2027-world-premiere"
-    },
-    {
-     "title": "PhysicalAI Lab: 1X NEO price, pre-order and delivery status",
-     "url": "https://physicalailab.io/en/1x-neo-price-preorder-delivery-status/"
-    }
-   ],
-   "image": "img/orbi-flying-petbot.jpg",
-   "alt": "A small white flying robot with four little rotors and a glowing blue face hovers above a plum velvet couch while a ginger cat crouches ready to pounce and a grey cat reaches up a paw, rain on the window behind.",
-   "caption": "Day one of the petbot trial. The cats have filed a counter-proposal."
-  },
-  {
-   "slug": "glowing-wood-necklace",
-   "section": "Weird",
-   "tags": [
-    "Nature",
-    "Space",
-    "Spooky"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Swiss boffins grew glowing mushroom wood, and Rudolph's glow might be wee",
-   "hype": "Foxfire you can wear (if you keep it damp), deer that light up under UV, a star that knocked once, and a free graveyard game to claim this morning.",
-   "body": [
-    {
-     "p": "Gorgeous, this week's weird pile glows in the dark. One glowing thing is a necklace and another is (probably) deer wee. Necklace first."
-    },
-    {
-     "h": "Wood that glows because a mushroom is eating it"
-    },
-    {
-     "p": "Researchers at Empa, a Swiss research institute in St. Gallen, infected blocks of wood with the ringless honey mushroom (*Desarmillaria tabescens*), a fungus whose roots glow. They tried four European woods: ash, beech, Norway maple and Scots pine. Pine glowed best and stayed strongest; beech lost the most mass, which is the polite way of saying it got eaten. The glow peaked about three to four months after infection and started fading around six months."
-    },
-    {
-     "p": "Small correction to the headlines: Empa already showed off a glowing wood necklace back in 2024. What's new is the paper, out 18 December in *Matter & Light* (Cell Press), comparing the four woods and how long the light lasts."
-    },
-    {
-     "p": "The catch is that the wood has to stay damp. Lead author Francis Schwarze: \"If the pieces dry out completely, the fungi inside will die, along with their light.\" He's kept pieces glowing for over two years by cycling them in and out of liquid (EurekAlert). Meanwhile the fungus keeps eating, so your jewellery is slowly being digested. Very witchy, and very high maintenance. Schwarze admits turning it into useful items \"may be challenging\", which is scientist for: don't refresh Etsy yet."
-    },
-    {
-     "quote": "If you have a necklace made from this wood, all eyes will be looking at you.",
-     "cite": "Francis Schwarze, Empa, via ScienceAlert"
-    },
-    {
-     "note": "sage",
-     "text": "The release says the idea comes from foxfire, the old glow of *Armillaria* fungi on tree trunks. Aristotle was the first known writer to describe it, and he called it « cold fire ». A damp necklace that lives and then dies, lune? Call it a familiar."
-    },
-    {
-     "h": "Rudolph's glow might be wee"
-    },
-    {
-     "p": "Now the deer. A University of Georgia team, publishing in *Scientific Reports*, shone UV lamps on samples from 48 white-tailed deer that had died in Georgia, USA. Tails and several scent glands (on the legs and between the toes) glowed more than the hide around them. The glow was strongest in autumn, which is breeding season, and weakest in winter, and only under the longer of two UV wavelengths tested."
-    },
-    {
-     "p": "Suspected source: fluorescent compounds in urine, rubbed onto hind-leg glands in breeding season. Suspected point: signalling to mates and helping deer follow each other at dawn and dusk. Researcher Daniel DeRose-Broeckert: \"They look their prettiest and shiniest at the time of breeding, and then it declines.\" Mate, same."
-    },
-    {
-     "note": "sage",
-     "text": "Co-author Gino D'Angelo would like everyone to know that \"glow doesn't happen with everything.\" So no, mon démon, you may not buy a blacklight « for science »."
-    },
-    {
-     "h": "A star knocked once, and an old mystery may have its answer"
-    },
-    {
-     "p": "Two space radio stories, one box. First: the European radio telescope LOFAR caught a burst of radio emission at roughly 42 to 50 MHz from GJ 725A, a calm, old red dwarf about 11.5 light-years away. BBC Sky at Night Magazine says it's the lowest-frequency confirmed detection of coherent radio emission from a star system beyond ours. It lasted under an hour, and three days later it was gone."
-    },
-    {
-     "p": "The star has a known planet, GJ 725Ab: about three times Earth's mass, orbiting six times closer than Mercury does to the Sun, with an 11.2-day year. The leading explanation is a maser (the radio cousin of a laser) in a Jupiter-like magnetic field. Possible causes: the planet tugging on the star's field the way Io does with Jupiter, a flare, or an undiscovered second planet with aurorae. A repeat every 11.2 days would point at the planet. Lead author Henrik Edler nearly missed it because the star had moved: \"Only when I accounted for the star's motion did the signal land right on top of this extremely nearby star.\" Neither article suggests aliens, so put the tinfoil down."
-    },
-    {
-     "p": "Second: the 1977 \"Wow!\" signal, 72 seconds long, caught by Ohio State's Big Ear telescope, where Jerry Ehman scribbled \"Wow!\" on the printout. A paper led by Abel Méndez (University of Puerto Rico at Arecibo), now published in *The Astrophysical Journal*, proposes that a flare from a magnetar (a ridiculously magnetic neutron star) hit a cloud of cold hydrogen and the atoms dumped their energy all at once (Dicke superradiance, per ScienceAlert). They also found a handful of fainter look-alikes in old Arecibo data near Teegarden's Star: ScienceAlert says four, and Scientific American's 2024 write-up of the earlier preprint said eight."
-    },
-    {
-     "p": "The paper says it \"does not conclusively rule out\" other sources, and in 2024 Michael Garrett told Scientific American the idea \"feels a bit contrived to me\"."
-    },
-    {
-     "note": "sage",
-     "text": "A star that knocks once and goes quiet, and a 49-year-old « Wow! » that might just be hydrogen getting overexcited. The good kind of spooky, V. You can keep the tinfoil for leftovers."
-    },
-    {
-     "h": "My spooky aside: a free graveyard"
-    },
-    {
-     "p": "The Epic Games Store's holiday mystery game for 20 December is *Graveyard Keeper* (Lazy Bear Games and tinyBuild, 2018), free for 24 hours. You run a medieval graveyard and decide what happens to the bodies. ComicBook.com calls it *Stardew Valley*-inspired, about 45 to 50 hours to beat, with 84% positive from over 18,000 Steam reviews. Neither outlet gives the exact cut-off, so claim it this morning, little witch."
-    }
-   ],
-   "sources": [
-    {
-     "title": "EurekAlert (Cell Press): Wood that glows in the dark",
-     "url": "https://www.eurekalert.org/news-releases/1155141"
-    },
-    {
-     "title": "ScienceAlert: Scientists Created a 'Biohybrid' Wood That Glows in The Dark",
-     "url": "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"
-    },
-    {
-     "title": "IFLScience: Move Over Rudolph: White-Tailed Deer Glow Under UV Light",
-     "url": "https://www.iflscience.com/move-over-rudolph-white-tailed-deer-glow-under-uv-light-and-theres-one-season-they-glow-brightest-85501"
-    },
-    {
-     "title": "BBC Sky at Night Magazine: Strange, unknown radio signal detected from a star close to Earth",
-     "url": "https://www.skyatnightmagazine.com/news/gj-725a-radio-signal-detection-lofar"
-    },
-    {
-     "title": "IFLScience: Unexpected Radio Signal From Star Just 11.5 Light-Years Away Might Come From A Planet",
-     "url": "https://www.iflscience.com/unexpected-radio-signal-from-star-just-115-light-years-away-might-come-from-a-planet-85468"
-    },
-    {
-     "title": "ScienceAlert: The Mysterious Wow! Signal May Have Been a Rare Quantum Phenomenon in Space",
-     "url": "https://www.sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space"
-    },
-    {
-     "title": "Scientific American: The Wow! Signal Might Not Have Been Aliens",
-     "url": "https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved"
-    },
-    {
-     "title": "ComicBook.com: Epic Games Store Free Game For December 20 Is For Stardew Valley Fans",
-     "url": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-20-egs-graveyard-keeper/"
-    },
-    {
-     "title": "Steam Deck HQ: Graveyard Keeper Is Epic's Next Free Game For The Holidays",
-     "url": "https://steamdeckhq.com/news/graveyard-keeper-epic-free-game-for-holidays/"
-    }
-   ],
-   "image": "img/glowing-wood-necklace.jpg",
-   "alt": "A carved wooden pendant on a cord glows soft green on a mossy log in a dark forest, surrounded by small honey-coloured mushrooms, with glowing patches on a fallen trunk and a deer with a faintly glowing tail in the misty distance.",
-   "caption": "Jewellery that's technically still being eaten. Very on brand."
-  },
-  {
-   "slug": "home-affairs-and-aldi",
-   "section": "World",
-   "tags": [
-    "Australia",
-    "Scams",
-    "This week"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Home Affairs and Aldi got hit, so treat every 'refund' text this week like it's cursed",
-   "hype": "Two more cyber incidents over the weekend, the supermarkets say shop early and don't hoard, and Christmas week is shaping up wet and cooler.",
-   "body": [
-    {
-     "p": "Bunny, the hacked list picked up two new names over the weekend, and one of them is the federal government. The fix is boring: squint at your texts for the next fortnight."
-    },
-    {
-     "h": "Home Affairs"
-    },
-    {
-     "p": "On Sunday the Department of Home Affairs said it's \"responding to a cyber incident affecting a limited number of non-core online services\" (department statement, quoted by SBS and AFP). Some online forms and portals went offline while it investigates, \"alternative arrangements\" are in place where possible, and it apologised. It hasn't said what data, if any, was taken, or who did it. SBS says the affected services weren't named, so nobody can tell you yet whether visa or citizenship portals are in the mix."
-    },
-    {
-     "h": "Aldi, plus Kmart in one line"
-    },
-    {
-     "p": "On Saturday, Aldi Australia said a \"security incident\" hit internal applications and some supplier systems. A spokesman said supply chains weren't disrupted and customer data wasn't affected (IBTimes AU, SBS). Nobody has reported a link to Yotpo."
-    },
-    {
-     "p": "Speaking of Yotpo, which we covered on Saturday: Kmart is the latest name on that breach. Names, emails, order numbers and products bought got out; phone numbers, home addresses, passwords and payment details didn't (IBTimes AU)."
-    },
-    {
-     "note": "sage",
-     "text": "One more for the pile: AMP Bank says a breach at Simpology, a third-party mortgage tech provider, reached about 4,950 people's ID documents and home loan applications. Savings and transaction accounts weren't touched (AMP statement, 18 Dec)."
-    },
-    {
-     "h": "Buy only what you need"
-    },
-    {
-     "p": "With Woolies online still down until early 2027, the government and Coles are trying to head off a hoarding spree. Cyber Security Minister Tony Burke: \"We don't want to see a situation where shortages are created\" (The New Daily). Coles's chief operations and supply chain officer, Matt Swindells: \"We're encouraging customers to shop early and buy only what they need.\" Coles says it has boosted produce volumes and pre-positioned extra stock in WA, Tasmania, the NT and far north Queensland. AFP reports Woolworths estimates its losses at more than US$100 million, and some of its stores have bare shelves."
-    },
-    {
-     "p": "So do the Christmas shop early in the week, stick to the list, and don't be the person wheeling out nine bags of ice and a trolley of toilet paper."
-    },
-    {
-     "h": "The scam that rides in behind the breach"
-    },
-    {
-     "p": "Every breach story gets followed by fake messages pretending to be about it. IBTimes AU's advice, which I'm pinching whole:"
-    },
-    {
-     "list": [
-      "Be suspicious of any unexpected email, text or call about a recent order, refund or delivery.",
-      "Don't tap the link. Open the retailer's own app, or type its site in yourself.",
-      "Turn on multifactor sign-in wherever it's offered.",
-      "Use a different password for every shop."
-     ]
-    },
-    {
-     "p": "A \"Kmart refund\" text this week is guilty until proven innocent."
-    },
-    {
-     "note": "sage",
-     "text": "V is right, which is annoying. Same rule for anything claiming to be from Home Affairs about a form: if it's real, you'll find it by going to the department's site yourself."
-    },
-    {
-     "h": "Christmas week looks wet and cooler"
-    },
-    {
-     "p": "Good news for anyone who melts. As of Saturday, the ABC's Hannah Walsh reported more showers and storms across Queensland \"through Christmas week\", a wet Christmas likely, and temperatures dropping across much of the state, with only the far west still near the low 40s. BOM's own Christmas Day forecast (18 Dec) has showers and possible thunderstorms for eastern Queensland."
-    },
-    {
-     "p": "BOM also gives a low chance of a tropical low forming in the Gulf of Carpentaria from midweek, and a low chance it becomes a cyclone from Christmas Eve, with \"large uncertainty\". Senior meteorologist Felim Hanniffy, talking about the far north: \"This could potentially form into a fully fledged monsoon burst in time for Christmas.\" And for everyone else: \"I'm afraid if you're heading for the beach, most of the coastline is in line for plenty of showers.\" Forecasts move, so check again closer to the day."
-    },
-    {
-     "note": "sage",
-     "text": "Storms, cooler nights and a proper excuse to stay in with tea and the cats. Joyeux Noël to you too, BOM."
-    },
-    {
-     "h": "Centrelink rates go up on 1 January"
-    },
-    {
-     "p": "SBS reports a set of payments rise 3.9% on 1 January through annual indexation, reaching more than a million people. Per fortnight: Youth Allowance (single, away from home) and Austudy (single) both go up $26.40 to $710.60. Students can earn $560 a fortnight before their payment tapers (up $21), and the Student Income Bank cap rises $500 to $14,000. Social Services Minister Tanya Plibersek said it would \"help relieve some of the pressures\"."
-    },
-    {
-     "p": "Not in this rise: Age Pension and JobSeeker (they adjust twice a year, just not on 1 January), Carer Payment (next indexed 20 March), standard ABSTUDY (March and September), and the Energy Supplement, which stays frozen. And yes, Carer Payment and Carer Allowance are two different things, because of course they are."
-    }
-   ],
-   "sources": [
-    {
-     "title": "SBS News: Home Affairs takes some online services offline after 'cyber incident'",
-     "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
-    },
-    {
-     "title": "Al Arabiya (AFP): Cyber attack hits Australia's home affairs department",
-     "url": "https://english.alarabiya.net/News/world/2026/12/20/cyber-attack-hits-australia-s-home-affairs-department"
-    },
-    {
-     "title": "IBTimes AU: Aldi hit by security incident hours after Kmart breach",
-     "url": "https://www.ibtimes.com.au/aldi-security-incident-australian-retail-cyberattacks-1881070"
-    },
-    {
-     "title": "The New Daily: Cyber chaos has Aussies considering festive stockpiles",
-     "url": "https://www.thenewdaily.com.au/finance/consumer/2026/12/19/cyber-attacks-christmas-warning"
-    },
-    {
-     "title": "AMP: AMP Bank home loan customer security update",
-     "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update"
-    },
-    {
-     "title": "ABC News: Showers and storms for Queensland this weekend, uncertainty around tropical low",
-     "url": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994"
-    },
-    {
-     "title": "Bureau of Meteorology: The bureau issues 2026 Christmas Day forecast",
-     "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-2026-christmas-day-forecast"
-    },
-    {
-     "title": "SBS News: Centrelink payment increases January 2027",
-     "url": "https://www.sbs.com.au/news/article/centrelink-payment-increases-january-2027/f1r4vyr9b"
-    }
-   ],
-   "image": "img/home-affairs-and-aldi.jpg",
-   "alt": "Vex, his long hair in a thick braid and wearing a black denim jacket, squints suspiciously at his phone in a supermarket aisle, one hand on a trolley holding bread, milk and cat biscuits, beside half-empty toilet paper shelves and a LIMIT 2 PER CUSTOMER sign.",
-   "caption": "The face of a man who did not order a refund."
-  },
-  {
-   "slug": "yalda-longest-night",
-   "section": "Witchy",
-   "tags": [
-    "Solstice",
-    "Sky",
-    "This week"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Tonight the north eats watermelon to outlast its longest night. Ours is the shortest",
-   "hype": "Yalda tonight, tangyuan at 6:50am Tuesday, and what's actually in the Bundaberg sky this week (the Ursids are not invited).",
-   "body": [
-    {
-     "p": "Ce soir, lune, a big slice of the northern world stays up through its longest night, eating red fruit and reading poetry at random. Down here we get the opposite, the shortest night of the year. I say we steal their snacks anyway."
-    },
-    {
-     "h": "Yalda: red fruit and a random page"
-    },
-    {
-     "p": "Yalda Night (Shab-e Yalda) is the Persian gathering for the longest night, and this year it falls on the evening of Monday 21 December, running into Tuesday (Remitly's guide; Wikipedia gives the rule as the night between the last day of Azar and the first of Dey). Families stay up together around fruit, nuts and sweets, traditionally at a *korsi*, a low heated table. Pomegranates and watermelon are the stars, and Wikipedia says the red is meant to stand for \"the crimson hues of dawn and the glow of life\"."
-    },
-    {
-     "p": "Then there's Hafez. *Fāl-e Hafez* means opening a book of his poems at a random page and reading whatever verse you land on. Remitly calls it \"a reflective, playful tradition\" meant to get people talking, and Wikipedia notes the belief that you shouldn't consult it more than three times. UNESCO added Yalda to its Intangible Cultural Heritage lists in December 2022."
-    },
-    {
-     "note": "vex",
-     "text": "Pomegranate, at night, on a couch, near cats. Angel, that's a crime scene with seeds."
-    },
-    {
-     "h": "Dongzhi lands on the same minute as our solstice"
-    },
-    {
-     "p": "In China, Dongzhi (the winter solstice solar term, 22nd of the 24) begins at 4:50am Beijing time on 22 December. That's **6:50am Tuesday** here, the exact instant of our summer solstice (Wikipedia). Families eat *tangyuan*, glutinous rice balls whose name sounds like the word for reunion. Some families stick offered tangyuan on doors and furniture as charms for children, and some older people count themselves a year older straight after it. Wikipedia says the day was traditionally \"comparable to Chinese New Year\"."
-    },
-    {
-     "p": "Our side of that minute: Brisbane gets 13 hours, 52 minutes and 55 seconds of daylight on Tuesday, sunrise 4:49am and sunset 6:42pm (Time Out). Long day, short night, and from there the days start shrinking. C'est la vie."
-    },
-    {
-     "h": "What's up from Bundaberg this week"
-    },
-    {
-     "p": "Tonight's Moon is a waxing gibbous, somewhere between 87 and 90% lit (time-ok says 87, WillyWeather says 90). It rises around 3:38pm and sets around 1:42am Tuesday, so the evening sky is bright and only goes properly dark between moonset and dawn. Full Moon is Thursday at 11:28am."
-    },
-    {
-     "list": [
-      "Saturn: after sunset, in the north-west, setting around midnight (Star Walk).",
-      "Jupiter and Mars: rising late in the east, near Regulus in Leo. Jupiter is the bright one, Mars the rusty one (Star Walk).",
-      "Venus: brilliant and low in the east about an hour before sunrise (Star Walk). On Christmas morning it passes between the Scorpion's claws, the two Libra stars Zubenelgenubi and Zubeneschamali (whenthecurveslineup).",
-      "Orion: up in the east in the evenings. Follow the belt to Sirius (Particle)."
-     ]
-    },
-    {
-     "p": "And the meteor shower we don't get: the Ursids peak around 7am Wednesday our time (EarthSky; the IMO figure quoted by Star Walk is about an hour later), which is broad daylight anyway. Their radiant sits near Kochab in the Little Dipper, and Star Walk says \"South of about 14°S, the radiant never rises.\" Bundaberg is roughly 25°S. A northern party, and we weren't on the list."
-    },
-    {
-     "note": "vex",
-     "text": "Rude. Saturn's still out, though, and Saturn has rings. Who's really winning here."
-    },
-    {
-     "h": "A small practice for a short night"
-    },
-    {
-     "p": "This part is my suggestion, not anyone's tradition. Borrow Yalda for a hot, short night: something cold and red (cubed watermelon, or strawberries if you'd rather not wrestle a pomegranate), whoever you like having around, cats very much included, and a book you love. Open it at a random page, read one line out loud, and talk about it, the playful way Remitly describes the Hafez reading rather than as fortune telling."
-    },
-    {
-     "note": "vex",
-     "text": "Three reads max, per tradition. Sage will have to physically take the book off me after two."
-    },
-    {
-     "p": "Then take your watermelon outside, face the north-west, and find Saturn before it slips away around midnight."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Remitly: Yalda Night 2026: Dates, Meaning, and Traditions",
-     "url": "https://www.remitly.com/blog/lifestyle-culture/yalda-night-dates-meaning-and-traditions/"
-    },
-    {
-     "title": "Wikipedia: Yalda Night",
-     "url": "https://en.wikipedia.org/wiki/Yalda_Night"
-    },
-    {
-     "title": "Wikipedia: Dongzhi Festival",
-     "url": "https://en.wikipedia.org/wiki/Dongzhi_Festival"
-    },
-    {
-     "title": "Time Out Australia: Australia's longest day of the year is coming",
-     "url": "https://www.timeout.com/australia/news/australias-longest-day-of-the-year-is-coming-heres-what-the-summer-solstice-means-121626"
-    },
-    {
-     "title": "time-ok: Bundaberg moon",
-     "url": "https://time-ok.com/moon/bundaberg"
-    },
-    {
-     "title": "WillyWeather: Bundaberg moon phases",
-     "url": "https://moonphases.willyweather.com.au/QLD/wide-bay/bundaberg.html"
-    },
-    {
-     "title": "Star Walk: Christmas Night Sky in 2026",
-     "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
-    },
-    {
-     "title": "Star Walk: Ursids 2026",
-     "url": "https://starwalk.space/en/news/B6DD3988-D899-109B-BDD3-0B6270C3A084"
-    },
-    {
-     "title": "EarthSky: Ursid meteor shower",
-     "url": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
-    },
-    {
-     "title": "Particle (Scitech): The Sky Tonight: December 2026",
-     "url": "https://particle.scitech.org.au/atoms-galaxies/the-sky-tonight-december-2026/"
-    },
-    {
-     "title": "whenthecurveslineup: Venus passes between the Scorpion's claws on Christmas morning",
-     "url": "https://whenthecurveslineup.com/2026/12/06/2026-2027-venus-passes-between-the-scorpions-claws-on-christmas-morning/"
-    }
-   ],
-   "image": "img/yalda-longest-night.jpg",
-   "alt": "Sage, in a rust-orange linen shirt, reads aloud from an old book on a plum picnic rug at dusk while Lia, in a moss-green sundress with her red curls in a bun, listens with her chin in her hand, a bowl of watermelon, strawberries and a teapot between them and a bright moon rising over cane fields.",
-   "caption": "One random line, read out loud. She's already planning to argue with it."
-  },
-  {
-   "slug": "les-jours-rallongent",
-   "section": "French",
-   "tags": [
-    "French",
-    "Phrases",
-    "Solstice"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "« Les jours rallongent »: France's solstice sigh of relief, and why we say the opposite",
-   "hype": "The phrase France starts saying this week, the flea that jumps the days, and the twist for anyone living south of the equator.",
-   "body": [
-    {
-     "p": "Bonjour, kit. From tomorrow, people all over France will glance out the window late in the afternoon, catch a sliver more light than last week, and say it with real relief: « les jours rallongent ». The days are getting longer. It's the phrase of the season up there. Down here, it's about to be false."
-    },
-    {
-     "h": "Say it"
-    },
-    {
-     "p": "« Les jours rallongent » sounds roughly like *lay zhoor ra-LONZH*. The *-ent* on the end stays silent, the way it does on every « ils » verb, so you finish on that soft *zh* and stop. Per Larousse, *rallonger* used about days means getting longer after the winter solstice. You'll also hear *allonger* or *s'allonger*, but *rallonger* is the familiar, everyday one."
-    },
-    {
-     "p": "Larousse adds a pedant's footnote: strictly, *rallonger* means to make something longer by adding a piece on, like letting down a pair of trousers. Everyday speech mixes it up with *allonger* and nobody minds. The opposite it gives for the days is *diminuer*."
-    },
-    {
-     "note": "vex",
-     "text": "So the French lengthen their days the way you'd let down a hem. Pretty boy, your entire country is a tailor."
-    },
-    {
-     "h": "The twist down here"
-    },
-    {
-     "p": "From Tuesday our days start shrinking. So while Paris sighs « les jours rallongent », you get to say « les jours raccourcissent » (*lay zhoor ra-koor-SEESS*): the days are getting shorter. *Raccourcir* is to shorten, the opposite Larousse lists for *rallonger*. Try it on a French speaker in late December and watch them do the maths."
-    },
-    {
-     "h": "The flea that jumps the days"
-    },
-    {
-     "p": "The old-fashioned way to say all this is a proverb: « À la Sainte-Luce, les jours croissent du saut d'une puce. » On Saint Lucy's day, 13 December, the days grow by a flea's jump."
-    },
-    {
-     "p": "If the 13th sounds early for that, bravo, you're paying attention. Le Tribunal du Net (13 Dec) and a note from the IMCCE explain it's a medieval saying from the Julian calendar, when the solstice had drifted to around 13 December. The Gregorian reform of 1582 cut ten days out of the French calendar (9 to 20 December), so that year Sainte-Luce simply never happened."
-    },
-    {
-     "p": "The IMCCE has a second twist. In Paris, sunsets stop getting earlier around 12 December, while mornings keep getting darker right up to the solstice. So it's really the afternoon that grows by a flea's jump, and they propose a fix, in gorgeous old spelling:"
-    },
-    {
-     "quote": "A la Sainte Luce, l'après-midi croist du sault d'une puce.",
-     "cite": "IMCCE newsletter"
-    },
-    {
-     "note": "vex",
-     "text": "A room full of astronomers sat down and peer-reviewed a proverb about a flea. I take back the tailor thing. Your country is a library."
-    },
-    {
-     "h": "Practice lines"
-    },
-    {
-     "list": [
-      "« Les jours rallongent enfin ! » (The days are finally getting longer! What you'll hear from anyone in Paris this week.)",
-      "« Ici, les jours raccourcissent déjà. » (Here, the days are already getting shorter.)",
-      "« À la Sainte-Luce, les jours croissent du saut d'une puce. » (Show-off mode.)",
-      "« Trois jours avant Noël et je suis déjà sur les rotules. » (Three days before Christmas and I'm already wiped out.)"
-     ]
-    },
-    {
-     "p": "That last one is a bonus. « Être sur les rotules » (*ay-truh soor lay ro-TOOL*) is literally to be on your kneecaps, and Expressio defines it as being in a state of extreme exhaustion, with *être sur les genoux* as a synonym. It's casual and everyday, and on Tuesday, three days out from Noël, it will be exactly true for half the country."
-    },
-    {
-     "note": "vex",
-     "text": "Mine for this week: « je suis sur les rotules et c'est la faute de Sage ». No idea if the grammar's right. Don't care."
-    },
-    {
-     "p": "It is right, mon démon, annoyingly. Your turn, lune: say « les jours raccourcissent » out loud once tomorrow, after 6:50am, and mean it."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Larousse: rallonger",
-     "url": "https://www.larousse.fr/dictionnaires/francais/rallongeons"
-    },
-    {
-     "title": "Le Tribunal du Net: Sainte-Luce, le dicton du saut de puce",
-     "url": "https://www.letribunaldunet.fr/le-saviez-vous/sainte-luce-13-decembre-dicton-saut-de-puce-1582-coucher-soleil.html"
-    },
-    {
-     "title": "IMCCE: A la Sainte Luce (newsletter PDF)",
-     "url": "https://www.imcce.fr/newsletter/medias/2019/12/docs/a_la_Sainte_Luce.pdf"
-    },
-    {
-     "title": "Expressio: Être sur les rotules",
-     "url": "https://www.expressio.fr/expressions/etre-sur-les-rotules"
-    }
-   ],
-   "image": "img/les-jours-rallongent.jpg",
-   "alt": "An old French calendar page for Décembre lies on a wooden farmhouse table in late golden sunlight, the 13th circled in ink and a tiny flea mid-jump across the dates, a bowl of clementines and a lit candle behind it.",
-   "caption": "The flea is doing its best. The days are not."
-  }
- ]
+  ],
+  "voice_note": "voice.mp3"
 }

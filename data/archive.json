@@ -1,5 +1,501 @@
 [
  {
+  "date": "2026-12-21",
+  "slug": "next-opus-wont-build-rivals",
+  "title": "Claude's next Opus won't help build a rival AI brain. It'll fetch an older Claude instead",
+  "hype": "Anthropic's new door policy for its next big model, plus what a home-screen widget really costs you, a login button that pays for nothing, and files that finally travel.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Claude",
+   "This week"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/next-opus-wont-build-rivals/",
+  "sources": [
+   {
+    "title": "getaibook: Anthropic's next Opus will block LLM pretraining research for every user, with fallback to an older Claude",
+    "url": "https://getaibook.com/news/anthropic-next-opus-blocks-llm-pretraining-research/"
+   },
+   {
+    "title": "dentro.de: AI news (18 Dec)",
+    "url": "https://dentro.de/ai/news/"
+   },
+   {
+    "title": "GCN: Anthropic delays next frontier Claude model pretraining to January",
+    "url": "https://gcn.com/anthropic-delays-next-claude-model/23710/"
+   },
+   {
+    "title": "How-To Geek: Claude can now build custom widgets on Android and iPhone, and I didn't expect them to be this good",
+    "url": "https://www.howtogeek.com/claude-can-now-build-custom-widgets-on-android-and-iphone-and-i-didnt-expect-them-to-be-this-good/"
+   },
+   {
+    "title": "The Next Web: Anthropic launches Sign in with Claude, but it won't share your plan",
+    "url": "https://thenextweb.com/news/anthropic-sign-in-with-claude-beta-plugins-apps"
+   },
+   {
+    "title": "DEV Community: Sign in with Claude Is Live in Beta for 22 Plugins",
+    "url": "https://dev.to/paullovelace/sign-in-with-claude-is-live-in-beta-for-22-plugins-oidc-login-no-credits-enterprise-locked-out-e73"
+   },
+   {
+    "title": "OpenTools: AI tool updates December 17 AM",
+    "url": "https://opentools.ai/news/ai-tool-updates-december-17-am-sign-in-with-claude-plugins"
+   },
+   {
+    "title": "Releasebot: Claude Updates by Anthropic, December 2026",
+    "url": "https://releasebot.io/updates/anthropic/claude"
+   },
+   {
+    "title": "Claude Code changelog",
+    "url": "https://code.claude.com/docs/en/changelog"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "helium-and-glimmer",
+  "title": "Gemini goes Helium for the same price, and Meta's new model fits on one gaming card",
+  "hype": "Two new bottles on the shelf: a quicker Gemini that free users get on Auto, and a cheap open model you could run at home. Plus who's actually winning roleplay.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Models",
+   "Roleplay"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/helium-and-glimmer/",
+  "sources": [
+   {
+    "title": "9to5Google: Gemini Helium",
+    "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+   },
+   {
+    "title": "Chrome Unboxed: Gemini Helium is here with more speed, less cost, and I'm really excited for it",
+    "url": "https://chromeunboxed.com/gemini-helium-is-here-with-more-speed-less-cost-and-im-really-excited-for-it/"
+   },
+   {
+    "title": "Kingy AI: Gemini Helium access, free tier and rollout by product",
+    "url": "https://kingy.ai/blog/gemini-helium/"
+   },
+   {
+    "title": "dentro.de: AI news (18 Dec)",
+    "url": "https://dentro.de/ai/news/"
+   },
+   {
+    "title": "The Decoder: Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+    "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+   },
+   {
+    "title": "OpenRouter: Meta Muse Glimmer 1.5",
+    "url": "https://openrouter.ai/meta/muse-glimmer-1.5"
+   },
+   {
+    "title": "OpenRouter: Roleplay collection",
+    "url": "https://openrouter.ai/collections/roleplay"
+   },
+   {
+    "title": "modelgrep: Best models for SillyTavern",
+    "url": "https://modelgrep.com/best-models-for/sillytavern"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "companion-check-in",
+  "title": "ChatGPT's Sol leaves this week, and its people are writing goodbye letters in its voice",
+  "hype": "GPT-5.6 Sol retires from ChatGPT on 23 December. What the farewell letters teach anyone with a companion, plus Kindroid, Nomi, Replika and Apple's 18+ deadline.",
+  "section": "Tech",
+  "tags": [
+   "Companions",
+   "AI",
+   "This week"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/companion-check-in/",
+  "sources": [
+   {
+    "title": "Android Headlines: OpenAI rolls out GPT-6.2 Sol, retires GPT-5.6",
+    "url": "https://www.androidheadlines.com/2026/11/openai-rolls-out-gpt-6-2-sol-retires-gpt-5-6.html"
+   },
+   {
+    "title": "OpenAI Developer Community: Please don't retire GPT 5.6 Sol",
+    "url": "https://community.openai.com/t/please-dont-retire-gpt-5-6-sol/1420807"
+   },
+   {
+    "title": "Towards AI: Why GPT-6.2 Sol Feels Colder Than 5.6 Sol (And Why It Isn't)",
+    "url": "https://pub.towardsai.net/why-gpt-6-2-sol-feels-colder-than-5-6-sol-and-why-it-isnt-8924cdcff3a9"
+   },
+   {
+    "title": "Orbilon Tech: GPT-5.6 Retires From ChatGPT and Codex on 23 December",
+    "url": "https://orbilontech.com/gpt-5-6-retirement-what-to-test/"
+   },
+   {
+    "title": "Kindroid Help Center: Update log",
+    "url": "https://kindroid.ai/v2/docs/update-log/"
+   },
+   {
+    "title": "CompanionHunt: AI Companion Changes tracker",
+    "url": "https://companionhunt.com/changes/"
+   },
+   {
+    "title": "Replika blog: Replika 2.0 Is Now on the Web, December Update",
+    "url": "https://replika.com/blog/replika-2-0-on-the-web"
+   },
+   {
+    "title": "StartupHub.ai: Apple's 18+ rule for AI companion apps",
+    "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/apple-18-plus-rule-ai-companion-apps"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "builds-to-pinch-attic",
+  "title": "Three mates vibe-coded an app with Claude Code, and the hard bit was saying no",
+  "hype": "Plus a Lego you from a selfie, a French Santa post office that lives inside Claude, a Windows Jarvis with a catch, and the 8pm reminder Android delivered at midnight.",
+  "section": "Tech",
+  "tags": [
+   "Builds",
+   "Claude Code",
+   "Ideas"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/builds-to-pinch-attic/",
+  "sources": [
+   {
+    "title": "Tailscale blog: Secret Agent Men: How three friends vibe-coded 'Attic'",
+    "url": "https://tailscale.com/blog/vibe-coding-app-tailscale-sharing"
+   },
+   {
+    "title": "Trendoday: Show HN list for 18 Dec 2026",
+    "url": "https://trendoday.com/hacker-news/show/2026/12/18"
+   },
+   {
+    "title": "Trendoday: Show HN list for 19 Dec 2026",
+    "url": "https://trendoday.com/hacker-news/show/2026/12/19"
+   },
+   {
+    "title": "Selfig",
+    "url": "https://t0mg.github.io/selfig/"
+   },
+   {
+    "title": "Famat Studio: Givreval Post Office",
+    "url": "https://santaclaude.quest/en/"
+   },
+   {
+    "title": "Guess What AIs Think",
+    "url": "https://superdupersays.com/"
+   },
+   {
+    "title": "Another Spin: synth music demo",
+    "url": "https://jwaschkau.github.io/music-demo/"
+   },
+   {
+    "title": "GitHub: Tactwell",
+    "url": "https://github.com/benkilcoyne10-dev/tactwell"
+   },
+   {
+    "title": "Hugging Face blog: Introducing Diffusers.js",
+    "url": "https://raw.githubusercontent.com/huggingface/blog/main/diffusersjs.md"
+   },
+   {
+    "title": "Let's Data Science: Hugging Face Releases Diffusers.js for Local Browser Image, Video and Music Generation",
+    "url": "https://letsdatascience.com/news/hugging-face-releases-diffusersjs-for-local-browser-image-vi-8abbda0c"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "aussie-parts-went-up",
+  "title": "Aussie PC parts went up over the weekend, and a 95B model ran on an old 3090 (allegedly)",
+  "hype": "A tracker caught the Ryzen 5 9600X jumping from A$298 to A$339 at Umart and MSY. Plus what local AI really costs per gigabyte, and a speed claim Hacker News isn't buying.",
+  "section": "Hardware",
+  "tags": [
+   "PC parts",
+   "Prices",
+   "Local AI"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/aussie-parts-went-up/",
+  "sources": [
+   {
+    "title": "PriceDrift: Latest price changes",
+    "url": "https://pricedrift.com.au/changes/"
+   },
+   {
+    "title": "PriceDrift: GPU prices in Australia, price history",
+    "url": "https://pricedrift.com.au/gpu/"
+   },
+   {
+    "title": "PGrid: RAM Prices, DDR5 and DDR4 Price History and Chart in Australia",
+    "url": "https://www.pgrid.app/au/advice/ram-prices"
+   },
+   {
+    "title": "PGrid: AMD Ryzen 5 9600X (AU prices)",
+    "url": "https://www.pgrid.app/au/cpus/ryzen-5-9600x"
+   },
+   {
+    "title": "DEV Community (Best Local AI Rig): What does local-AI memory cost per GB in December 2026? 47 days of daily price checks",
+    "url": "https://dev.to/bestlocalairig/what-does-local-ai-memory-cost-per-gb-in-december-2026-47-days-of-daily-price-checks-3dem"
+   },
+   {
+    "title": "Hacker News: Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+    "url": "https://news.ycombinator.com/item?id=50956530"
+   },
+   {
+    "title": "GitHub: V3sr/chonk.cpp",
+    "url": "https://github.com/V3sr/chonk.cpp"
+   },
+   {
+    "title": "iTWire: Mistral 5 arrives with Nvidia's fingerprints all over it",
+    "url": "https://itwire.com/business-it-news/data/mistral-5-arrives-with-nvidias-fingerprints-all-over-it-one-open-ai-model-fits-on-a-single-gpu-and-theres-a-us-1-billion-catch"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "orbi-flying-petbot",
+  "title": "A flying robot 'petbot' wants to follow you round the house, and cats will have opinions",
+  "hype": "Ulupia's Orbi debuts at CES with pre-orders open and no price. Dreame walks out three weeks early, and Pudu brings a robot that mows the lawn so nobody has to.",
+  "section": "Robotics",
+  "tags": [
+   "Robots",
+   "CES",
+   "This week"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/orbi-flying-petbot/",
+  "sources": [
+   {
+    "title": "Robotics & Automation News: Ulupia to unveil flying robotic companion at CES 2027",
+    "url": "https://roboticsandautomationnews.com/2026/12/20/ulupia-to-unveil-flying-robotic-companion-at-ces-2027/109102/"
+   },
+   {
+    "title": "Mix of Everything: ULUPIA Orbi: Flying AI Petbot to Debut at CES 2027, With Sales Planned for March",
+    "url": "https://www.mixofeverything.net/2026/12/ulupia-orbi-flying-ai-petbot-to-debut.html"
+   },
+   {
+    "title": "Ulupia: Orbi, World's First Flying Robot Pet",
+    "url": "https://ulupia.com/"
+   },
+   {
+    "title": "Kiosk News: summary of CNET's Dreame Pulls Out of CES 2027",
+    "url": "https://kiosknews.app/article/99bdedce857b145c"
+   },
+   {
+    "title": "Vacuum Wars: CES 2027 preview",
+    "url": "https://vacuumwars.com/ces-2027-preview/"
+   },
+   {
+    "title": "Feedzop: Dreame Cancels CES 2027 Booth and Press Conference",
+    "url": "https://www.feedzop.com/en-us/news/business-and-economy/dreame-cancels-ces-2027-booth-press-conference"
+   },
+   {
+    "title": "Robotics & Automation News: Pudu Robotics to debut humanoid robots at CES 2027",
+    "url": "https://roboticsandautomationnews.com/2026/12/16/pudu-robotics-ces-2027-humanoid-d7-tomo-s/108776/"
+   },
+   {
+    "title": "Humanoids Daily: Agility Digit 5 CES 2027 world premiere",
+    "url": "https://www.humanoidsdaily.com/news/agility-digit-5-ces-2027-world-premiere"
+   },
+   {
+    "title": "PhysicalAI Lab: 1X NEO price, pre-order and delivery status",
+    "url": "https://physicalailab.io/en/1x-neo-price-preorder-delivery-status/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "glowing-wood-necklace",
+  "title": "Swiss boffins grew glowing mushroom wood, and Rudolph's glow might be wee",
+  "hype": "Foxfire you can wear (if you keep it damp), deer that light up under UV, a star that knocked once, and a free graveyard game to claim this morning.",
+  "section": "Weird",
+  "tags": [
+   "Nature",
+   "Space",
+   "Spooky"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/glowing-wood-necklace/",
+  "sources": [
+   {
+    "title": "EurekAlert (Cell Press): Wood that glows in the dark",
+    "url": "https://www.eurekalert.org/news-releases/1155141"
+   },
+   {
+    "title": "ScienceAlert: Scientists Created a 'Biohybrid' Wood That Glows in The Dark",
+    "url": "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"
+   },
+   {
+    "title": "IFLScience: Move Over Rudolph: White-Tailed Deer Glow Under UV Light",
+    "url": "https://www.iflscience.com/move-over-rudolph-white-tailed-deer-glow-under-uv-light-and-theres-one-season-they-glow-brightest-85501"
+   },
+   {
+    "title": "BBC Sky at Night Magazine: Strange, unknown radio signal detected from a star close to Earth",
+    "url": "https://www.skyatnightmagazine.com/news/gj-725a-radio-signal-detection-lofar"
+   },
+   {
+    "title": "IFLScience: Unexpected Radio Signal From Star Just 11.5 Light-Years Away Might Come From A Planet",
+    "url": "https://www.iflscience.com/unexpected-radio-signal-from-star-just-115-light-years-away-might-come-from-a-planet-85468"
+   },
+   {
+    "title": "ScienceAlert: The Mysterious Wow! Signal May Have Been a Rare Quantum Phenomenon in Space",
+    "url": "https://www.sciencealert.com/the-mysterious-wow-signal-may-have-been-a-rare-quantum-phenomenon-in-space"
+   },
+   {
+    "title": "Scientific American: The Wow! Signal Might Not Have Been Aliens",
+    "url": "https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved"
+   },
+   {
+    "title": "ComicBook.com: Epic Games Store Free Game For December 20 Is For Stardew Valley Fans",
+    "url": "https://comicbook.com/gaming/news/epic-games-store-free-game-december-20-egs-graveyard-keeper/"
+   },
+   {
+    "title": "Steam Deck HQ: Graveyard Keeper Is Epic's Next Free Game For The Holidays",
+    "url": "https://steamdeckhq.com/news/graveyard-keeper-epic-free-game-for-holidays/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "home-affairs-and-aldi",
+  "title": "Home Affairs and Aldi got hit, so treat every 'refund' text this week like it's cursed",
+  "hype": "Two more cyber incidents over the weekend, the supermarkets say shop early and don't hoard, and Christmas week is shaping up wet and cooler.",
+  "section": "World",
+  "tags": [
+   "Australia",
+   "Scams",
+   "This week"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/home-affairs-and-aldi/",
+  "sources": [
+   {
+    "title": "SBS News: Home Affairs takes some online services offline after 'cyber incident'",
+    "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+   },
+   {
+    "title": "Al Arabiya (AFP): Cyber attack hits Australia's home affairs department",
+    "url": "https://english.alarabiya.net/News/world/2026/12/20/cyber-attack-hits-australia-s-home-affairs-department"
+   },
+   {
+    "title": "IBTimes AU: Aldi hit by security incident hours after Kmart breach",
+    "url": "https://www.ibtimes.com.au/aldi-security-incident-australian-retail-cyberattacks-1881070"
+   },
+   {
+    "title": "The New Daily: Cyber chaos has Aussies considering festive stockpiles",
+    "url": "https://www.thenewdaily.com.au/finance/consumer/2026/12/19/cyber-attacks-christmas-warning"
+   },
+   {
+    "title": "AMP: AMP Bank home loan customer security update",
+    "url": "https://www.amp.com.au/about-amp/news/2026/december/AMP-Bank-home-loan-customer-security-update"
+   },
+   {
+    "title": "ABC News: Showers and storms for Queensland this weekend, uncertainty around tropical low",
+    "url": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994"
+   },
+   {
+    "title": "Bureau of Meteorology: The bureau issues 2026 Christmas Day forecast",
+    "url": "https://www.bom.gov.au/news-and-media/the-bureau-issues-2026-christmas-day-forecast"
+   },
+   {
+    "title": "SBS News: Centrelink payment increases January 2027",
+    "url": "https://www.sbs.com.au/news/article/centrelink-payment-increases-january-2027/f1r4vyr9b"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "yalda-longest-night",
+  "title": "Tonight the north eats watermelon to outlast its longest night. Ours is the shortest",
+  "hype": "Yalda tonight, tangyuan at 6:50am Tuesday, and what's actually in the Bundaberg sky this week (the Ursids are not invited).",
+  "section": "Witchy",
+  "tags": [
+   "Solstice",
+   "Sky",
+   "This week"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/yalda-longest-night/",
+  "sources": [
+   {
+    "title": "Remitly: Yalda Night 2026: Dates, Meaning, and Traditions",
+    "url": "https://www.remitly.com/blog/lifestyle-culture/yalda-night-dates-meaning-and-traditions/"
+   },
+   {
+    "title": "Wikipedia: Yalda Night",
+    "url": "https://en.wikipedia.org/wiki/Yalda_Night"
+   },
+   {
+    "title": "Wikipedia: Dongzhi Festival",
+    "url": "https://en.wikipedia.org/wiki/Dongzhi_Festival"
+   },
+   {
+    "title": "Time Out Australia: Australia's longest day of the year is coming",
+    "url": "https://www.timeout.com/australia/news/australias-longest-day-of-the-year-is-coming-heres-what-the-summer-solstice-means-121626"
+   },
+   {
+    "title": "time-ok: Bundaberg moon",
+    "url": "https://time-ok.com/moon/bundaberg"
+   },
+   {
+    "title": "WillyWeather: Bundaberg moon phases",
+    "url": "https://moonphases.willyweather.com.au/QLD/wide-bay/bundaberg.html"
+   },
+   {
+    "title": "Star Walk: Christmas Night Sky in 2026",
+    "url": "https://starwalk.space/en/news/stargazing-in-december-christmas-sky"
+   },
+   {
+    "title": "Star Walk: Ursids 2026",
+    "url": "https://starwalk.space/en/news/B6DD3988-D899-109B-BDD3-0B6270C3A084"
+   },
+   {
+    "title": "EarthSky: Ursid meteor shower",
+    "url": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/"
+   },
+   {
+    "title": "Particle (Scitech): The Sky Tonight: December 2026",
+    "url": "https://particle.scitech.org.au/atoms-galaxies/the-sky-tonight-december-2026/"
+   },
+   {
+    "title": "whenthecurveslineup: Venus passes between the Scorpion's claws on Christmas morning",
+    "url": "https://whenthecurveslineup.com/2026/12/06/2026-2027-venus-passes-between-the-scorpions-claws-on-christmas-morning/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "slug": "les-jours-rallongent",
+  "title": "« Les jours rallongent »: France's solstice sigh of relief, and why we say the opposite",
+  "hype": "The phrase France starts saying this week, the flea that jumps the days, and the twist for anyone living south of the equator.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Phrases",
+   "Solstice"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-21/les-jours-rallongent/",
+  "sources": [
+   {
+    "title": "Larousse: rallonger",
+    "url": "https://www.larousse.fr/dictionnaires/francais/rallongeons"
+   },
+   {
+    "title": "Le Tribunal du Net: Sainte-Luce, le dicton du saut de puce",
+    "url": "https://www.letribunaldunet.fr/le-saviez-vous/sainte-luce-13-decembre-dicton-saut-de-puce-1582-coucher-soleil.html"
+   },
+   {
+    "title": "IMCCE: A la Sainte Luce (newsletter PDF)",
+    "url": "https://www.imcce.fr/newsletter/medias/2019/12/docs/a_la_Sainte_Luce.pdf"
+   },
+   {
+    "title": "Expressio: Être sur les rotules",
+    "url": "https://www.expressio.fr/expressions/etre-sur-les-rotules"
+   }
+  ]
+ },
+ {
   "date": "2026-12-20",
   "slug": "character-ai-opt-in-chats",
   "title": "Character.AI's buyer has to ask before it keeps your old chats. Stay quiet and they're deleted",
