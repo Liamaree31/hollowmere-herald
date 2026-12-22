@@ -1,0 +1,11 @@
+{
+  "edition": "2026-12-22",
+  "expires_utc": "2026-12-24T01:00:00Z",
+  "note": "Signed ElevenLabs download links for the voice-note parts, in play order. They stop working at expires_utc; ask Claude for fresh ones after that.",
+  "urls": [
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/nJbxCQTMYP8Rr75WAg2w/5cwWaLpq0hSklE1PpMWq/content.mp3?Expires=1798074000&KeyName=assets-cdn-key-1&Signature=n30aoGVLE4sRLdUlpShZXWixPlo=",
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/XG0ZmjVDZkSQNf3R1DHT/M7ivUiZ0y2FIERm4yeTB/content.mp3?Expires=1798074000&KeyName=assets-cdn-key-1&Signature=Xj1VwiTxoLBWv16_7fHuuLq6A5I=",
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/ZZBvjxUBVVoXeW7fq9Si/DgXoVLmvEAiSPcEuzNqf/content.mp3?Expires=1798074000&KeyName=assets-cdn-key-1&Signature=B9wmQpdxYVQ31XAc-JCeWl2U9CY=",
+    "https://elevenlabsusercontent.com/database/workspace/1f64839e1cf942c3a861b7c854353ffc/content_generation/3m0yJ6h6563rlwVYOXGD/zuqokCHFfOGZCpyhjFQC/content.mp3?Expires=1798074000&KeyName=assets-cdn-key-1&Signature=kSfX5tImrrBaSdnhN7mtm9FSIS4="
+  ]
+}
