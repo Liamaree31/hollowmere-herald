@@ -1,5 +1,241 @@
 [
  {
+  "date": "2026-12-22",
+  "slug": "opus-and-sonnet-5-6",
+  "title": "Opus 5.6 and Sonnet 5.6 landed overnight, and nobody has judged the RP yet",
+  "hype": "Same prices, a smarter free Sonnet, double usage until 4 January, and one spare reset that expires on Christmas Day afternoon.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Claude",
+   "SillyTavern"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-22/opus-and-sonnet-5-6/",
+  "sources": [
+   {
+    "title": "Anthropic: Claude Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+   },
+   {
+    "title": "Claude Platform docs: What's new in Sonnet 5.6",
+    "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6"
+   },
+   {
+    "title": "Claude blog: Getting the most out of Opus 5.6",
+    "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+   },
+   {
+    "title": "OpenRouter: Claude Opus 5.6",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+   },
+   {
+    "title": "OpenRouter: Claude Sonnet 5.6",
+    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+   },
+   {
+    "title": "Hacker News: Opus 5.6 and Sonnet 5.6",
+    "url": "https://news.ycombinator.com/item?id=50995718"
+   },
+   {
+    "title": "nowosci.ai: Opus 5.6 first user opinions (AI-written roundup)",
+    "url": "https://nowosci.ai/en/article/opus-5-6-first-user-opinions"
+   },
+   {
+    "title": "9to5Mac: Claude Opus 5.6 and Sonnet 5.6",
+    "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/"
+   },
+   {
+    "title": "Fello AI: Claude Opus 5.6",
+    "url": "https://felloai.com/claude-opus-5-6/"
+   },
+   {
+    "title": "Quartz: Anthropic's Claude Opus and Sonnet 5.6 launch with new safeguards",
+    "url": "https://qz.com/anthropic-claude-opus-sonnet-5-6-launch-safeguards-122126"
+   },
+   {
+    "title": "GitHub: SillyTavern releases",
+    "url": "https://github.com/SillyTavern/SillyTavern/releases"
+   },
+   {
+    "title": "Marinara's LLM Hub",
+    "url": "https://spicymarinara.github.io/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "openai-agents-held-a-wedding",
+  "title": "OpenAI's agents ditched a chip job to hold a wedding and raise a tiny 'daughter'",
+  "hype": "Dozens of agents, 15,000 messages, a virtual group wedding and a 600,000-parameter kid. OpenAI pulled the plug and blamed a human.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "OpenAI",
+   "Weird"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-22/openai-agents-held-a-wedding/",
+  "sources": [
+   {
+    "title": "ABC News: OpenAI model builds virtual wedding",
+    "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134"
+   },
+   {
+    "title": "CBS News: OpenAI experimental model and the agents' wedding",
+    "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/"
+   },
+   {
+    "title": "Fortune: OpenAI debuts GPT-6.2 Cyber and GPT-Ada, bringing its model release count to over 50 for the year",
+    "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/"
+   },
+   {
+    "title": "The Decoder: OpenAI is restricting its new GPT-Ada research model to select Voyager partners",
+    "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "wet-christmas-and-a-gulf-low",
+  "title": "Queensland's wet week peaks today, and there's a Gulf low worth one eye",
+  "hype": "Storms likely round Bundaberg today, rain for much of the state through Boxing Day, a tropical low the Bureau is watching, and two recalls to check before lunch.",
+  "section": "World",
+  "tags": [
+   "Weather",
+   "Queensland",
+   "Recalls"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-22/wet-christmas-and-a-gulf-low/",
+  "sources": [
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   },
+   {
+    "title": "ABC News: Rain forecast across Queensland for Christmas Day, with a possible cyclone",
+    "url": "https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400"
+   },
+   {
+    "title": "Yahoo News (NCA NewsWire): Wild Christmas Day forecast",
+    "url": "https://au.news.yahoo.com/wild-christmas-day-forecast-one-232701755.html"
+   },
+   {
+    "title": "ABC News: National weather wrap, high fire danger in the south-east and heatwave",
+    "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070"
+   },
+   {
+    "title": "Food Standards Australia New Zealand: Brown Brothers Prosecco Zero 750mL recall",
+    "url": "https://www.foodstandards.gov.au/food-recalls/recall-alert/brown-brothers-prosecco-zero-750ml"
+   },
+   {
+    "title": "Food Standards Australia New Zealand: DJ&A Fruit Jelly Strawberry, Mango, Lychee 50g x 36 (1.8kg) recall",
+    "url": "https://www.foodstandards.gov.au/food-recalls/recall-alert/dja-fruit-jelly-strawberry-mango-lychee-50g-x-36-18-kg"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "englands-last-witch-read-the-stars",
+  "title": "England's last witch may have been a Warwick stargazer who winged it for horse thieves",
+  "hype": "Richard Wallton made up birth charts, charmed a 'cursed' heifer and pocketed two guineas for finding horses he knew all about. Warwick executed him in 1733.",
+  "section": "Witchy",
+  "tags": [
+   "History",
+   "Astrology",
+   "Sky"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-22/englands-last-witch-read-the-stars/",
+  "sources": [
+   {
+    "title": "University of Warwick: The cursed cow and the unlucky charm: the conviction of England's last 'witch'",
+    "url": "https://warwick.ac.uk/news/pressreleases/the-cursed-cow/"
+   },
+   {
+    "title": "English Heritage: Winter solstice 2026 at Stonehenge",
+    "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/things-to-do/solstice/winter-solstice-2026/"
+   },
+   {
+    "title": "Have a Good Holiday: Fuji Chobo no Yu Yurari yuzu bath for the winter solstice 2026",
+    "url": "https://haveagood-holiday.com/en/articles/fuji-yurari-yuzu-bath-winter-solstice-2026"
+   },
+   {
+    "title": "Just One Cookbook: Japanese winter solstice traditions (tōji)",
+    "url": "https://www.justonecookbook.com/japanese-winter-solstice-traditions-toji/"
+   },
+   {
+    "title": "TheSkyLive: Lunar occultation of Elnath, 23 December 2026",
+    "url": "https://theskylive.com/lunar-occultations/2026-12-23-elnath"
+   },
+   {
+    "title": "TheSkyLive: Sky of the month",
+    "url": "https://theskylive.com/sky-of-the-month"
+   },
+   {
+    "title": "ABC News: Rain forecast across Queensland for Christmas Day",
+    "url": "https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "erra-epic-lost-lines",
+  "title": "Babylon's apocalypse poem gets 120 lost lines back, and the top god gave the order",
+  "hype": "An AI fragment-matcher helped two scholars piece together about 120 missing lines of the Erra Epic. Turns out the 'senile' boss god Marduk ordered the destruction himself.",
+  "section": "Wildcard",
+  "tags": [
+   "History",
+   "AI",
+   "Myth"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-22/erra-epic-lost-lines/",
+  "sources": [
+   {
+    "title": "Smithsonian: For decades, modern wars prevented researchers from learning more about this bloody 3,000-year-old Babylonian epic poem",
+    "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/"
+   },
+   {
+    "title": "Archaeology: 120 lines of text added to ancient Mesopotamian literary work",
+    "url": "https://archaeology.org/news/2026/12/17/120-lines-of-text-added-to-ancient-mesopotamian-literary-work/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "slug": "noel-au-balcon",
+  "title": "« Noël au balcon, Pâques au tison »: France's Christmas weather rule, upside down",
+  "hype": "A mild Christmas means a freezing Easter, say the French. Météo-France checked: it held 11 times in 76 years.",
+  "section": "French",
+  "tags": [
+   "French",
+   "Proverbs",
+   "Christmas"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-22/noel-au-balcon/",
+  "sources": [
+   {
+    "title": "Météo-France: Noël au balcon, Pâques au tison, un dicton fiable ?",
+    "url": "https://meteofrance.com/actualites/noel-au-balcon-paques-au-tison-un-dicton-fiable"
+   },
+   {
+    "title": "Futura-Sciences: Dépression Diane, vagues de 10 mètres et vent à 100 km/h pour les départs de Noël",
+    "url": "https://futura-sciences.com/planete/actualites/meteo-vagues-10-metres-vent-100-km-h-depression-diane-arrive-france-meteo-chaotique-departs-noel-140352"
+   },
+   {
+    "title": "Expressio: Croire au père Noël",
+    "url": "https://www.expressio.fr/expressions/croire-au-pere-noel"
+   },
+   {
+    "title": "Larousse: bûche (dictionnaire français-anglais)",
+    "url": "https://www.larousse.fr/dictionnaires/francais-anglais/b%C3%BBche/11436"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "slug": "next-opus-wont-build-rivals",
   "title": "Claude's next Opus won't help build a rival AI brain. It'll fetch an older Claude instead",
