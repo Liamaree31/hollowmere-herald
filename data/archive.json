@@ -1,5 +1,386 @@
 [
  {
+  "date": "2026-12-27",
+  "slug": "claude-5-6-first-writing-verdicts",
+  "title": "Sonnet 5.6 just tied for roleplay's top spot, and it's the cheap one",
+  "hype": "The first RP scores for Claude 5.6 are in. It's a benchmark, so salt required, but Sonnet 5.6 made the biggest jump the site has ever recorded.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Claude",
+   "SillyTavern",
+   "Roleplay"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/claude-5-6-first-writing-verdicts/",
+  "sources": [
+   {
+    "title": "AI Roleplay Bench: AI Roleplay Benchmark: Best AI Models for Roleplay (Dec 2026)",
+    "url": "https://airoleplaybench.com/"
+   },
+   {
+    "title": "AI Roleplay Bench: Best Claude Model for Roleplay: 6 Models Ranked",
+    "url": "https://airoleplaybench.com/families/claude"
+   },
+   {
+    "title": "AI Roleplay Bench: Claude-Sonnet-5.6 for Roleplay",
+    "url": "https://airoleplaybench.com/models/claude-sonnet-5-6"
+   },
+   {
+    "title": "AI Roleplay Bench: Claude-Opus-5.6 for Roleplay: 92.1/100, #3 of 43",
+    "url": "https://airoleplaybench.com/models/claude-opus-5-6"
+   },
+   {
+    "title": "OpenRouter: Claude Opus 5.6",
+    "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+   },
+   {
+    "title": "OpenRouter: Claude Sonnet 5.6",
+    "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+   },
+   {
+    "title": "Claude Platform Docs: Prompting Claude Opus 5.6",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+   },
+   {
+    "title": "Claude Platform Docs: Prefix checks on thinking blocks",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks"
+   },
+   {
+    "title": "Claude Platform Docs: Fix \"bound to a different conversation\"",
+    "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/fix-bound-to-a-different-conversation"
+   },
+   {
+    "title": "GitHub: SillyTavern releases",
+    "url": "https://github.com/SillyTavern/SillyTavern/releases"
+   },
+   {
+    "title": "Claude Help Center: Why Claude switched models in your conversation with Opus models",
+    "url": "https://support.claude.com/en/articles/16049681"
+   },
+   {
+    "title": "Claude Help Center: Holiday 2026 usage promotion",
+    "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+   },
+   {
+    "title": "Releasebot: OpenAI Release Notes, December 2026",
+    "url": "https://releasebot.io/updates/openai"
+   },
+   {
+    "title": "Ailerondaily: ChatGPT Sound Generation: What It Can and Can't Make",
+    "url": "https://ailerondaily.com/openai-adds-a-dedicated-sound-model-to-chatgpt-and-codex-on-paid-plans-making-effects-instrumental-music-and-speech-but-not-songs-or-cloned-voices/"
+   },
+   {
+    "title": "AI Weekly: AI News December 24, 2026",
+    "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+   },
+   {
+    "title": "Neurohive: GLM-5.4: Z.ai Opens the Weights of a 754B-Parameter Loop Transformer",
+    "url": "https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/"
+   },
+   {
+    "title": "ForkLog: Musk Revises Grok 4.8 Plans, Announces Beta Version",
+    "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+   },
+   {
+    "title": "CEO Economy: Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+    "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr"
+   },
+   {
+    "title": "Claude Code Docs: Changelog",
+    "url": "https://code.claude.com/docs/en/changelog"
+   },
+   {
+    "title": "The Next Web: JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+    "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
+   },
+   {
+    "title": "Crypto Briefing: Around 9,100 malicious AI agent skills on skills.sh push crypto-stealing malware, JFrog says",
+    "url": "https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/"
+   },
+   {
+    "title": "EveryDev: Weekly AI Dev News Digest: December 19 - December 25, 2026",
+    "url": "https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "moon-meets-jupiter-twelve-nights",
+  "title": "The Moon brushes past Jupiter at 2am Monday, and the twelve odd nights are already running",
+  "hype": "Moon and Jupiter come within about a Moon-width and a half from Bundaberg in the small hours, if the storms behave. Plus an Alpine trick: one night for every month of 2027.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "Moon",
+   "Jupiter",
+   "Folklore"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/moon-meets-jupiter-twelve-nights/",
+  "sources": [
+   {
+    "title": "theskylive: Full Moon of January 2027",
+    "url": "https://theskylive.com/full-moon-january-2027"
+   },
+   {
+    "title": "Star Walk: Quadrantids 2027",
+    "url": "https://starwalk.space/en/news/20056067-5690-9270-BC92-E3218DE7E486"
+   },
+   {
+    "title": "BOM: Bundaberg Central Forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   },
+   {
+    "title": "Murnau Tourism: The 12 mystical Rauhnächte",
+    "url": "https://www.tourismus.murnau.de/en/murnau-gschichten/gschichten-im-ueberblick/die-12-mystischen-rauhnaechte"
+   },
+   {
+    "title": "Innsbruck Tourism blog: Smoke, smoke and rosary",
+    "url": "https://www.innsbruck.info/blog/en/art-culture/smoke-smoke-and-rosary/"
+   },
+   {
+    "title": "Austria-Forum: Rauhnächte",
+    "url": "https://austria-forum.org/af/AEIOU/Rauhn%C3%A4chte/Rauhn%C3%A4chte_english"
+   },
+   {
+    "title": "Atlas Obscura: Fearsome Frau Perchta Is an Ancient Alpine Winter Goddess",
+    "url": "https://www.atlasobscura.com/articles/frau-perchta-christmas-witch-winter-goddess"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "owen-cooktown-and-a-stormy-new-year",
+  "title": "Owen takes aim at Cooktown, Bundaberg gets a sticky storm week, and NYE might get wet",
+  "hype": "Tropical low 04U was forecast to become Cyclone Owen on Sunday morning and cross near Cooktown on Monday. Bundaberg gets low 30s, afternoon storm chances and fireworks with a rain asterisk.",
+  "section": "World",
+  "tags": [
+   "Weather",
+   "Cyclone",
+   "New Year",
+   "Scams"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/owen-cooktown-and-a-stormy-new-year/",
+  "sources": [
+   {
+    "title": "Bureau of Meteorology: Severe weather update: Tropical cyclone for far north Queensland",
+    "url": "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland"
+   },
+   {
+    "title": "Head Topics (SMH/Brisbane Times): Tropical Cyclone Owen Expected to Hit Far North Queensland by Monday",
+    "url": "https://au.headtopics.com/news/queensland-braces-for-first-tropical-cyclone-of-season-91047405"
+   },
+   {
+    "title": "Canberra CityNews (AAP): First cyclone of season threatens to make landfall",
+    "url": "https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers"
+   },
+   {
+    "title": "Bureau of Meteorology: Bundaberg Central Forecast",
+    "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+   },
+   {
+    "title": "Bundaberg Regional Council: New Year's Eve Fireworks",
+    "url": "https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks"
+   },
+   {
+    "title": "Visit South Bank: Lord Mayor's New Year's Eve Fireworks",
+    "url": "https://www.visitsouthbank.com.au/events/lord-mayors-new-years-eve-fireworks"
+   },
+   {
+    "title": "Brisbane City Council: The Lord Mayor's New Year's Eve Fireworks",
+    "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816"
+   },
+   {
+    "title": "ASIC: Service availability",
+    "url": "https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability"
+   },
+   {
+    "title": "Ergon Energy: Temporary disruption",
+    "url": "https://www.ergon.com.au/network/temporary-disruption"
+   },
+   {
+    "title": "Mirage News: Banks Warn of Bogus Bargains Ahead of Boxing Day Sales",
+    "url": "https://www.miragenews.com/banks-warn-of-bogus-bargains-ahead-of-boxing-1800150/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "home-assistant-installer-and-ram",
+  "title": "Home Assistant's lovely new installer, silly Boxing Day RAM and a dog-playing robot",
+  "hype": "Installer 1.0 makes Home Assistant nearly painless, as long as it isn't on the PC you use. Plus real Boxing Day prices, CES losing Dreame, and a Starlink deal on its last day (maybe).",
+  "section": "Hardware",
+  "tags": [
+   "Smart home",
+   "Home Assistant",
+   "Prices",
+   "CES"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/home-assistant-installer-and-ram/",
+  "sources": [
+   {
+    "title": "Home Assistant: Meet the Home Assistant Installer",
+    "url": "https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer/"
+   },
+   {
+    "title": "WindowsForum: Home Assistant Installer 1.0: Guided OS Setup and Drive Erasure Warning",
+    "url": "https://windowsforum.com/news/home-assistant-installer-1-0-guided-os-setup-and-drive-erasure-warning.458033/"
+   },
+   {
+    "title": "Local Smart Home Guide: Home Assistant Installer 1.0: mini PC, Proxmox and Raspberry Pi setup",
+    "url": "https://localsmarthomeguide.com/articles/home-assistant-installer-1-0-mini-pc-proxmox-raspberry-pi/"
+   },
+   {
+    "title": "Home Assistant Community: Meet the Home Assistant Installer",
+    "url": "https://community.home-assistant.io/t/meet-the-home-assistant-installer/1040692"
+   },
+   {
+    "title": "Home Assistant: blog feed",
+    "url": "https://www.home-assistant.io/atom.xml"
+   },
+   {
+    "title": "Home Assistant: Windows installation",
+    "url": "https://home-assistant.io/installation/windows"
+   },
+   {
+    "title": "Seoul Economic Daily: Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk",
+    "url": "https://en.sedaily.com/economy/2026/12/21/omdia-sees-409-percent-jump-in-dram-prices-next-year"
+   },
+   {
+    "title": "PLE: Boxing Day sale",
+    "url": "https://www.ple.com.au/BoxingDay"
+   },
+   {
+    "title": "Mwave: Boxing Day sale",
+    "url": "https://www.mwave.com.au/pages/boxing-day"
+   },
+   {
+    "title": "TechRadar: Boxing Day 2026 sales live (Australia)",
+    "url": "https://techradar.com/live/news/boxing-day-2026-sales-deals-australia-1"
+   },
+   {
+    "title": "Homecrux: CES 2027 Preview: Humanoids, Massive TVs, and Major Booth Exits Mark 60th Anniversary",
+    "url": "https://www.homecrux.com/ces-2027-what-to-expect-preview/446532/"
+   },
+   {
+    "title": "AndroidGuys: Dreame withdraws from CES 2027",
+    "url": "https://androidguys.com/news/dreame-withdraws-from-ces-2027/"
+   },
+   {
+    "title": "BigGo Finance: Matic Teases Two-Armed Home Robot, Promises Full Reveal at CES and Spring 2027 Launch",
+    "url": "https://finance.biggo.com/news/751ee828-6033-4788-a9c9-d88d55491172"
+   },
+   {
+    "title": "Finder: Starlink is offering 50% off for 6 months, but you'll need to hurry",
+    "url": "https://www.finder.com.au/news/starlink-50-off-for-6-months-december-2026"
+   },
+   {
+    "title": "Canstar: Starlink half price: time to ditch the NBN?",
+    "url": "https://www.canstar.com.au/news/starlink-half-price-time-to-ditch-the-nbn/"
+   },
+   {
+    "title": "WhistleOut: Starlink is running its best ever deal right now",
+    "url": "https://www.whistleout.com.au/Broadband/News/Starlink-is-running-its-best-ever-deal-right-now"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "worm-dna-dogs-solar-wind",
+  "title": "A worm that bins 61% of its DNA, museum Labradors and a planet with radio auroras",
+  "hype": "A genome that would make Marie Kondo weep, bug-sniffing good dogs in Adelaide, the 1999 day the solar wind nearly vanished, and auroras on a world 64 light-years off (not aliens, sorry).",
+  "section": "Weird",
+  "tags": [
+   "Science",
+   "Animals",
+   "Space",
+   "Weird"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/worm-dna-dogs-solar-wind/",
+  "sources": [
+   {
+    "title": "University of Warwick: Scientists discover a worm that... (press release)",
+    "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a"
+   },
+   {
+    "title": "ScienceDaily: Scientists Discover a Bizarre Worm That Deletes 61% of Its Own DNA",
+    "url": "https://www.sciencedaily.com/news/strange_offbeat/"
+   },
+   {
+    "title": "Lifeboat News: A tiny worm deletes most of its own DNA and we still don't know why",
+    "url": "https://lifeboat.com/blog/2026/12/a-tiny-worm-deletes-most-of-its-own-dna-and-we-still-dont-know-why"
+   },
+   {
+    "title": "Smithsonian Magazine: These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections",
+    "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/"
+   },
+   {
+    "title": "The Art Newspaper: Meet the two Labradors sniffing out pests in Adelaide museum collections",
+    "url": "https://theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections"
+   },
+   {
+    "title": "ScienceAlert: Something Strange Happened Between The Sun And Earth in 1999. We May Finally Know Why.",
+    "url": "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why"
+   },
+   {
+    "title": "ScienceAlert: Astronomers Have Detected Radio Signals Coming Directly From an Exoplanet For The First Time",
+    "url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "la-treve-des-confiseurs",
+  "title": "La trêve des confiseurs: France's holiday truce, and the couch treaty V just signed",
+  "hype": "Between Christmas and New Year, French politics goes quiet and the papers call it the confectioners' truce. Blame a debate that got postponed in December 1874.",
+  "section": "French",
+  "tags": [
+   "Words",
+   "History",
+   "Holidays"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/la-treve-des-confiseurs/",
+  "sources": [
+   {
+    "title": "BnF: L'origine de l'expression « la trêve des confiseurs »",
+    "url": "https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs"
+   },
+   {
+    "title": "Académie française: trêve (9e édition)",
+    "url": "https://dictionnaire-academie.fr/article/A9T2143"
+   },
+   {
+    "title": "Larousse: trêve (français-anglais)",
+    "url": "https://www.larousse.fr/dictionnaires/francais-anglais/tr%C3%AAve/78504"
+   },
+   {
+    "title": "La langue française: trêve des confiseurs",
+    "url": "https://www.lalanguefrancaise.com/dictionnaire/definition/treve-des-confiseurs"
+   },
+   {
+    "title": "Slate.fr: L'histoire politique de la trêve des confiseurs",
+    "url": "https://www.slate.fr/story/132095/treve-des-confiseurs-histoire-politique"
+   },
+   {
+    "title": "Ifop/Libération: La dinde de la discorde (PDF)",
+    "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf"
+   },
+   {
+    "title": "mLyon: Grève TCL : des coupures de métro à Noël",
+    "url": "https://mlyon.fr/news/locales/225484/greve-tcl-coupures-metro-noel-ligne-b-quasiment-arret-samedi"
+   },
+   {
+    "title": "Europe Échecs: Championnat du monde de rapide 2026",
+    "url": "https://europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html"
+   }
+  ]
+ },
+ {
   "date": "2026-12-22",
   "slug": "opus-and-sonnet-5-6",
   "title": "Opus 5.6 and Sonnet 5.6 landed overnight, and nobody has judged the RP yet",

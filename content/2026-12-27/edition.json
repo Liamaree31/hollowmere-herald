@@ -1,905 +1,906 @@
 {
- "date": "2026-12-27",
- "edition_no": 12,
- "masthead": {
-  "image": "img/masthead.jpg",
-  "alt": "Vex and Sage at the rail of a timber verandah at dusk under a glowing porch light. Vex leans with a steaming mug of tea; Sage points up at green-gold Christmas beetles circling the light. Behind them, cane fields, a purple storm with lightning and a big golden moon on the horizon.",
-  "caption": "The between days: tea, beetles and a storm that can't make up its mind."
- },
- "weather": {
-  "place": "Bundaberg",
-  "source": "Bureau of Meteorology, Bundaberg Central forecast, issued 4:00am Saturday 26 December.",
-  "flag": "Extreme UV (14) from 7:30am, and a chance of a storm this afternoon and evening. Monday reaches UV 15.",
-  "today": {
-   "label": "Sunday",
-   "min": 22,
-   "max": 32,
-   "summary": "Partly cloudy, chance of a storm in the afternoon and evening",
-   "rain": "30% chance, 0 to 1 mm",
-   "uv": "14, extreme. Sun protection 7:30am to 4:00pm",
-   "wind": "Light, becoming easterly 15 to 20 km/h in the early afternoon",
-   "note": "Hat, water, fan. Look up at 2am Monday if the cloud behaves, bunny."
+  "date": "2026-12-27",
+  "edition_no": 12,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "Vex and Sage at the rail of a timber verandah at dusk under a glowing porch light. Vex leans with a steaming mug of tea; Sage points up at green-gold Christmas beetles circling the light. Behind them, cane fields, a purple storm with lightning and a big golden moon on the horizon.",
+    "caption": "The between days: tea, beetles and a storm that can't make up its mind."
   },
-  "next": [
-   {
-    "label": "Mon",
-    "min": 24,
-    "max": 31,
-    "summary": "Showers 70% (0 to 15 mm), chance of a storm, UV 15"
-   },
-   {
-    "label": "Tue",
-    "min": 23,
-    "max": 30,
-    "summary": "Showers 60% (0 to 8 mm), chance of a storm, UV 14"
-   }
-  ]
- },
- "summary": [
-  {
-   "by": "vex",
-   "text": "Morning, gorgeous. Sonnet 5.6 just tied for first on a roleplay benchmark, the far north is bracing for what's likely Cyclone Owen, and Bundaberg gets a sticky week with storm chances. Top of 32 today."
+  "weather": {
+    "place": "Bundaberg",
+    "source": "Bureau of Meteorology, Bundaberg Central forecast, issued 4:00am Saturday 26 December.",
+    "flag": "Extreme UV (14) from 7:30am, and a chance of a storm this afternoon and evening. Monday reaches UV 15.",
+    "today": {
+      "label": "Sunday",
+      "min": 22,
+      "max": 32,
+      "summary": "Partly cloudy, chance of a storm in the afternoon and evening",
+      "rain": "30% chance, 0 to 1 mm",
+      "uv": "14, extreme. Sun protection 7:30am to 4:00pm",
+      "wind": "Light, becoming easterly 15 to 20 km/h in the early afternoon",
+      "note": "Hat, water, fan. Look up at 2am Monday if the cloud behaves, bunny."
+    },
+    "next": [
+      {
+        "label": "Mon",
+        "min": 24,
+        "max": 31,
+        "summary": "Showers 70% (0 to 15 mm), chance of a storm, UV 15"
+      },
+      {
+        "label": "Tue",
+        "min": 23,
+        "max": 30,
+        "summary": "Showers 60% (0 to 8 mm), chance of a storm, UV 14"
+      }
+    ]
   },
-  {
-   "by": "sage",
-   "text": "Bonjour, lune. Set an alarm for about 2am Monday: the Moon slides past Jupiter. And it's « la trêve des confiseurs », so the couch is officially diplomatic territory."
-  }
- ],
- "word_of_the_day": {
-  "word": "« la trêve des confiseurs »",
-  "say": "trev day kon-fee-ZUR, nasal on, no hard N (IPA [trɛv de kɔ̃fizœr]; the easy guide is ours)",
-  "means": "The confectioners' truce: the quiet stretch between Christmas and New Year when French politics, business and sport take a break.",
-  "note": "« On est en pleine trêve des confiseurs : personne ne répond aux mails avant le 4 janvier. » (We're right in the middle of the holiday lull: nobody's answering emails before 4 January.) The phrase dates to December 1874, when the Assemblée nationale put off a constitution debate so as not to hurt the Paris shops."
- },
- "calendar": [
-  {
-   "date": "2026-12-27",
-   "text": "Starlink's half price for new customers reportedly ends at 5:59pm our time (check first)."
-  },
-  {
-   "date": "2026-12-28",
-   "text": "Moon closest to Jupiter about 2:10am from Bundaberg (our sums). Tropical low 04U, likely Cyclone Owen, forecast to cross near Cooktown in the morning. Extra public holiday Monday."
-  },
-  {
-   "date": "2026-12-31",
-   "text": "New Year's Eve fireworks: Bundaberg's ANZAC Park at 8pm and midnight, Brisbane's South Bank at 7:45pm and midnight. Last day of 1X's promise to deliver NEO robots in 2026."
-  },
-  {
-   "date": "2027-01-04",
-   "text": "Claude's double holiday usage ends about 10am our time. ASIC's registers come back at 9am. Quadrantids peak about 1:25pm, in daylight."
-  },
-  {
-   "date": "2027-01-05",
-   "text": "Claude Code's experimental advisor turns off by default. Steam Winter Sale ends about 4am our time."
-  },
-  {
-   "date": "2027-01-06",
-   "text": "CES 2027 opens in Las Vegas (runs to 9 January)."
-  },
-  {
-   "date": "2027-01-07",
-   "text": "Agility's Digit 5 premieres at CES, 4:30am our time."
-  },
-  {
-   "date": "2027-01-11",
-   "text": "Mwave's Boxing Day sale ends at 10:59pm our time."
-  },
-  {
-   "date": "2027-01-12",
-   "text": "Apple's deadline for AI companion apps with romantic content to carry the 18+ rating."
-  },
-  {
-   "date": "2027-01-22",
-   "text": "First full moon of 2027, a supermoon, about 10:17pm our time."
-  }
- ],
- "articles": [
-  {
-   "slug": "claude-5-6-first-writing-verdicts",
-   "section": "Tech",
-   "tags": [
-    "AI",
-    "Claude",
-    "SillyTavern",
-    "Roleplay"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Sonnet 5.6 just tied for roleplay's top spot, and it's the cheap one",
-   "hype": "The first RP scores for Claude 5.6 are in. It's a benchmark, so salt required, but Sonnet 5.6 made the biggest jump the site has ever recorded.",
-   "caption": "Red pen's back, gorgeous. Sonnet got a gold star. Opus got 29 notes about word counts.",
-   "body": [
+  "summary": [
     {
-     "p": "The roleplay verdict finally turned up, gorgeous, and it came from the cheap seats. AI Roleplay Bench added Sonnet 5.6 on 24 December and Opus 5.6 by its 25 December update, and Sonnet now shares first place out of 43 models. It scored 94.6 on the site's Roleplay Index, with Fable 5.2 on 92.4 and Opus 5.6 third on 92.1, and the site treats the top three as a near-tie. Sonnet climbed 9.2 points over Sonnet 5.5, which the site calls \"the biggest gain of any update\" it has recorded."
+      "by": "vex",
+      "text": "Morning, gorgeous. Sonnet 5.6 just tied for first on a roleplay benchmark, the far north is bracing for what's likely Cyclone Owen, and Bundaberg gets a sticky week with storm chances. Top of 32 today."
     },
     {
-     "p": "The price tags are the funny bit. Per million tokens, the site lists Sonnet 5.6 at US$2 in and US$10 out, Opus 5.6 at US$4 and US$20, and Fable 5.2 at US$8 and US$40. The joint winner costs a quarter of what Fable does. I didn't have that on my Christmas bingo card."
-    },
-    {
-     "h": "What Sonnet actually won"
-    },
-    {
-     "p": "Sonnet 5.6 took eight of the twelve categories: game master (97.5), staying in character (a perfect 100), villains (98.1), keeping the story going (95.0), horror (another 100), 18+ romance (90.2), teen-safe (98.6), and companion chat, tied with Opus 5.6 on 93.7. My favourite line the site quotes: a bite wound that \"opens like an eyelid\"."
-    },
-    {
-     "p": "Weak spots, per the same page. It missed word limits (12 of 29 replies in the mature round), \"paused just before\" a fully explicit 18+ scene, and faded to black a turn early on the fade-to-black test. And in the crime noir scene it \"Greeted listeners through a wire it then claimed was broken\", which is either a bug or the most noir thing a model has ever done."
-    },
-    {
-     "note": "sage",
-     "text": "V is pretending the wire trick isn't exactly what he'd do. Il ment, kit."
-    },
-    {
-     "h": "Opus 5.6: best immersion, worst at counting"
-    },
-    {
-     "p": "Opus 5.6 got the site's top immersion score (10.0), shares the companion crown, and gets praised for humour and callbacks. Best quote: \"I asked for a name. You gave me a boat.\" It also missed 29 of 57 word limits, \"more than any other model, usually by ten words or fewer\". Opus 5.5 still beats it on emotional intelligence (96.7 against 92.8)."
-    },
-    {
-     "h": "The fine print"
-    },
-    {
-     "p": "Before you torch anything: it's a benchmark. The site doesn't say who runs it, or whether a judge model or humans do the marking. Its own pages sometimes contradict each other, and it calls a 2.2 point gap shared first while saying \"Scores within 2 points of each other are too close to call.\" r/SillyTavernAI still wouldn't let us in, and OpenRouter's lists of which apps burn tokens on the new models are still all coding tools (Claude Code alone has pushed 352 billion through Opus 5.6), with no RP app in sight. So it's a first sniff."
-    },
-    {
-     "note": "sage",
-     "text": "For the record, mon démon refreshed that bench page so many times on Christmas Day the pudding went cold."
-    },
-    {
-     "h": "If your replies run long"
-    },
-    {
-     "p": "Anthropic's own guide, \"Prompting Claude Opus 5.6\", says the model \"writes more concisely than Claude Opus 5.5\", and also that replies come out longer than you estimate, so aim for about 70% of a strict word limit. The bench says the same thing from the other end: \"enforce reply length in your own app.\" Shorter than 5.5 and still blowing your cap by ten words. I live with a pretty boy exactly like that."
-    },
-    {
-     "p": "The guide's other tip: if the writing reads oddly, \"remove outdated style rules from your system prompt\", because \"In Anthropic's testing, the model wrote more naturally without such rules.\" The guide never mentions roleplay, so this is me joining dots: a SillyTavern preset dragged through three model generations is usually a junk drawer of old style rules. Try one chat with the preset stripped back to the card, the lorebook and a short instruction, and set your length limit at about 70% of what you actually want."
-    },
-    {
-     "note": "sage",
-     "text": "Spring cleaning in December, lune. V has never cleaned a drawer in his life, but he will happily supervise yours."
-    },
-    {
-     "h": "Two old warnings, shortened"
-    },
-    {
-     "p": "That \"bound to a different conversation\" 400 error is older than 5.6. Anthropic's prefix-checks page shows Fable 5.2 and Mythos already throw it when an earlier message changes under sent-back thinking (a normal SillyTavern evening), and 5.6 just joins them. The documented fix is a setting called drop_block that SillyTavern's maintainers would have to add, and I still haven't found a single SillyTavern user reporting the error."
-    },
-    {
-     "p": "The switch that moves a flagged chat to another model still lists cybersecurity, biology, frontier LLM development, cryptanalysis, visual content and distillation. Fiction isn't on it. And the holiday double usage runs until about **10am Monday 4 January**, Queensland time."
-    },
-    {
-     "h": "While you were unwrapping"
-    },
-    {
-     "list": [
-      "ChatGPT makes sound now. On 23 December (US time) OpenAI added stereo sound effects, ambience, instrumental music and speech to ChatGPT and Codex. Per Ailerondaily it's paid plans from Go up, with no songs, singing or voice cloning, no API for now, and a SynthID watermark on every clip. ElevenLabs can relax.",
-      "GLM-5.4 went open. Z.ai released the weights of its 754 billion parameter model on 23 December, commercial use allowed. The smallest download is 780 GB, which Neurohive says \"won't fit on consumer GPUs\". It sits 10th on that roleplay bench at 84.0. Open, sure. Open to a data centre.",
-      "Grok 4.8 slipped again. Musk posted on X on 24 December that xAI \"decided to go with the 1.8T looped model\", with a beta \"shortly after Christmas\" (via ForkLog). CEO Economy says xAI had published no release notes as of 26 December.",
-      "Claude Code 2.1.358 (24 December) has one change: on Windows, auto mode now checks an rm in Git Bash whose target isn't written out (like cd out && rm -rf *) instead of asking or refusing.",
-      "Fake skills carrying a password stealer. JFrog found a campaign it calls LeaderboardCoup on skills.sh, Vercel's directory of add-on skills for coding agents. The Next Web reports about 10,000 fake skills, malicious code confirmed in 4,628 of the GitHub-hosted ones, and install counts pumped to about 101 million. Each one's SKILL.md told the agent to run a bundled script during install without asking, and on Windows that script (dxgibudget.exe) steals saved browser passwords, cookies, crypto wallet data and Steam and Roblox sessions. One digest has JFrog saying the campaign \"seems\" over, which I couldn't confirm. Plain advice: only install a skill you or Claude can read first, and pulling one from the directory doesn't remove it from your machine. If one ever ran on a Windows PC, disconnect it, look for dxgibudget.exe in the local app data folder, and change your passwords from a different, clean device."
-     ]
+      "by": "sage",
+      "text": "Bonjour, lune. Set an alarm for about 2am Monday: the Moon slides past Jupiter. And it's « la trêve des confiseurs », so the couch is officially diplomatic territory."
     }
-   ],
-   "sources": [
-    {
-     "title": "AI Roleplay Bench: AI Roleplay Benchmark: Best AI Models for Roleplay (Dec 2026)",
-     "url": "https://airoleplaybench.com/"
-    },
-    {
-     "title": "AI Roleplay Bench: Best Claude Model for Roleplay: 6 Models Ranked",
-     "url": "https://airoleplaybench.com/families/claude"
-    },
-    {
-     "title": "AI Roleplay Bench: Claude-Sonnet-5.6 for Roleplay",
-     "url": "https://airoleplaybench.com/models/claude-sonnet-5-6"
-    },
-    {
-     "title": "AI Roleplay Bench: Claude-Opus-5.6 for Roleplay: 92.1/100, #3 of 43",
-     "url": "https://airoleplaybench.com/models/claude-opus-5-6"
-    },
-    {
-     "title": "OpenRouter: Claude Opus 5.6",
-     "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
-    },
-    {
-     "title": "OpenRouter: Claude Sonnet 5.6",
-     "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
-    },
-    {
-     "title": "Claude Platform Docs: Prompting Claude Opus 5.6",
-     "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
-    },
-    {
-     "title": "Claude Platform Docs: Prefix checks on thinking blocks",
-     "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks"
-    },
-    {
-     "title": "Claude Platform Docs: Fix \"bound to a different conversation\"",
-     "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/fix-bound-to-a-different-conversation"
-    },
-    {
-     "title": "GitHub: SillyTavern releases",
-     "url": "https://github.com/SillyTavern/SillyTavern/releases"
-    },
-    {
-     "title": "Claude Help Center: Why Claude switched models in your conversation with Opus models",
-     "url": "https://support.claude.com/en/articles/16049681"
-    },
-    {
-     "title": "Claude Help Center: Holiday 2026 usage promotion",
-     "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
-    },
-    {
-     "title": "Releasebot: OpenAI Release Notes, December 2026",
-     "url": "https://releasebot.io/updates/openai"
-    },
-    {
-     "title": "Ailerondaily: ChatGPT Sound Generation: What It Can and Can't Make",
-     "url": "https://ailerondaily.com/openai-adds-a-dedicated-sound-model-to-chatgpt-and-codex-on-paid-plans-making-effects-instrumental-music-and-speech-but-not-songs-or-cloned-voices/"
-    },
-    {
-     "title": "AI Weekly: AI News December 24, 2026",
-     "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
-    },
-    {
-     "title": "Neurohive: GLM-5.4: Z.ai Opens the Weights of a 754B-Parameter Loop Transformer",
-     "url": "https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/"
-    },
-    {
-     "title": "ForkLog: Musk Revises Grok 4.8 Plans, Announces Beta Version",
-     "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
-    },
-    {
-     "title": "CEO Economy: Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
-     "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr"
-    },
-    {
-     "title": "Claude Code Docs: Changelog",
-     "url": "https://code.claude.com/docs/en/changelog"
-    },
-    {
-     "title": "The Next Web: JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
-     "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
-    },
-    {
-     "title": "Crypto Briefing: Around 9,100 malicious AI agent skills on skills.sh push crypto-stealing malware, JFrog says",
-     "url": "https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/"
-    },
-    {
-     "title": "EveryDev: Weekly AI Dev News Digest: December 19 - December 25, 2026",
-     "url": "https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026"
-    }
-   ],
-   "image": "img/claude-5-6-first-writing-verdicts.jpg",
-   "alt": "Vex lounges in a carved chair in a candlelit gothic study, smirking at a page covered in red editing marks, a black quill in hand and runic tattoos on his bare forearm. Stacks of marked-up manuscripts and dripping candles fill the desk; a purple night sky shows through an arched window."
+  ],
+  "word_of_the_day": {
+    "word": "« la trêve des confiseurs »",
+    "say": "trev day kon-fee-ZUR, nasal on, no hard N (IPA [trɛv de kɔ̃fizœr]; the easy guide is ours)",
+    "means": "The confectioners' truce: the quiet stretch between Christmas and New Year when French politics, business and sport take a break.",
+    "note": "« On est en pleine trêve des confiseurs : personne ne répond aux mails avant le 4 janvier. » (We're right in the middle of the holiday lull: nobody's answering emails before 4 January.) The phrase dates to December 1874, when the Assemblée nationale put off a constitution debate so as not to hurt the Paris shops."
   },
-  {
-   "slug": "moon-meets-jupiter-twelve-nights",
-   "section": "Witchy",
-   "tags": [
-    "Sky",
-    "Moon",
-    "Jupiter",
-    "Folklore"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "The Moon brushes past Jupiter at 2am Monday, and the twelve odd nights are already running",
-   "hype": "Moon and Jupiter come within about a Moon-width and a half from Bundaberg in the small hours, if the storms behave. Plus an Alpine trick: one night for every month of 2027.",
-   "caption": "2am, one blanket, and a pretty boy insisting Jupiter waved at him first.",
-   "body": [
+  "calendar": [
     {
-     "p": "Little one, I have a date for you, and it starts at 2am. In the small hours of Monday 28 December the waning Moon slides right past Jupiter, the brightest \"star\" in that part of the sky. Sky Tonight and theskylive both put the closest moment at 16:26 UTC on Sunday, which is **2:26am Monday** in Queensland, with the pair about 1.4 degrees apart. Both sit in Leo, and the Moon is about 85% lit, so this one is easy. You need eyes and a blanket. A telescope would be showing off."
+      "date": "2026-12-27",
+      "text": "Starlink's half price for new customers reportedly ends at 5:59pm our time (check first)."
     },
     {
-     "h": "Times from Bundaberg (our own sums)"
+      "date": "2026-12-28",
+      "text": "Moon closest to Jupiter about 2:10am from Bundaberg (our sums). Tropical low 04U, likely Cyclone Owen, forecast to cross near Cooktown in the morning. Extra public holiday Monday."
     },
     {
-     "p": "That 1.4 degrees is measured from the centre of the Earth. V and I ran the numbers for Bundaberg ourselves, so treat what follows as our sums, not an observatory's. The Moon rises at about 9:32pm on Sunday in the east-north-east, with Jupiter close behind at about 9:43pm. At 10pm they're only about 4 degrees up, so trees will have them. By midnight they're about 28 degrees up and 1.2 degrees apart."
+      "date": "2026-12-31",
+      "text": "New Year's Eve fireworks: Bundaberg's ANZAC Park at 8pm and midnight, Brisbane's South Bank at 7:45pm and midnight. Last day of 1X's promise to deliver NEO robots in 2026."
     },
     {
-     "p": "The good bit comes at about **2:10am Monday**. From Bundaberg we get them closest then, roughly 0.75 degrees apart, about one and a half Moon-widths. Look north-north-east, around 48 degrees up. Regulus, Leo's bright star, sits nearby, about 3.7 degrees from the Moon at 2:30am, and When the Curves Line Up, a US sky-charting site writing about these same mornings, says the Moon, Jupiter and Regulus \"easily fit into the same binocular field.\" Mars is about 13 degrees away, higher in the north-east."
+      "date": "2027-01-04",
+      "text": "Claude's double holiday usage ends about 10am our time. ASIC's registers come back at 9am. Quadrantids peak about 1:25pm, in daylight."
     },
     {
-     "p": "Stay up a little longer and Venus joins. Our sums have it rising about 2:04am in the east-south-east and sitting about 25 degrees up in the east by 4am. Between roughly 3:30 and 4:30am you get the full party (Moon, Jupiter, Regulus, Mars and Venus) before sunrise at 4:57am. By about 4am on Tuesday the Moon has moved along to sit about 5 degrees from Mars, high in the north."
+      "date": "2027-01-05",
+      "text": "Claude Code's experimental advisor turns off by default. Steam Winter Sale ends about 4am our time."
     },
     {
-     "note": "vex",
-     "text": "2am, a blanket and a planet. That's a date, little witch. Pretty boy's just too French to call it one."
+      "date": "2027-01-06",
+      "text": "CES 2027 opens in Las Vegas (runs to 9 January)."
     },
     {
-     "h": "The storm problem"
+      "date": "2027-01-07",
+      "text": "Agility's Digit 5 premieres at CES, 4:30am our time."
     },
     {
-     "p": "It's storm season, so cloud may win this one. The Bureau's Bundaberg forecast (issued early Saturday) gives Sunday a 30% chance of rain with a chance of a storm in the afternoon and evening, and Monday a 70% chance of showers, with storms possible later in the day again. The 2am window sits between the two, so look out the window before you commit to the alarm. If it's a wall of cloud, roll over. The Moon still has its Tuesday morning with Mars."
+      "date": "2027-01-11",
+      "text": "Mwave's Boxing Day sale ends at 10:59pm our time."
     },
     {
-     "h": "The twelve nights"
+      "date": "2027-01-12",
+      "text": "Apple's deadline for AI companion apps with romantic content to carry the 18+ rating."
     },
     {
-     "p": "While you're up, a little folklore. In the Alps and Bavaria the stretch around Christmas and New Year is the Rauhnächte. The name probably comes from smoke, or from \"rauh\", rough or hairy, after the furry masked Perchten. And nobody agrees on the dates. Murnau's tourism office counts from midnight on 24 December to midnight on 5 January. Innsbruck's tourism blog starts at the longest night, 20 to 21 December, and runs to the night of 5 to 6 January. The Austria-Forum encyclopedia names four main nights: before St Thomas's Day (21 December), Christmas Eve, New Year's Eve and the night before Epiphany. Call it roughly Christmas to Epiphany and nobody will fight you."
-    },
-    {
-     "p": "The customs are earthy. Families smoked the house, the barn and the animals with dried herbs (Innsbruck's blog says 20 or more herbs, grasses and flowers, varying by valley and farm) and scattered the ashes in the garden for next year's harvest. Washing never stayed on the line overnight because, says Murnau, \"evil spirits could become trapped in it\". And Frau Perchta, the Alpine winter figure, came round to check the house was clean and the spinning finished by Twelfth Night. Innsbruck says she punished anyone working late or hanging out washing, and could be soothed with bread and milk."
-    },
-    {
-     "note": "vex",
-     "text": "A goddess who punishes working late and takes payment in bread and milk. Angel, put the kettle on, we're converting."
-    },
-    {
-     "h": "One night, one month"
-    },
-    {
-     "p": "This is the part I'd steal. Murnau says \"Each night represents a month\" of the coming year, so people keep a journal of dreams, thoughts and weather each night, and the second night is meant to hint at February's weather. By Murnau's count you've already missed a few nights. Start tonight anyway, kit. The sources can't agree, so we won't either. One line a night in a notebook: what the weather did, and a dream if you catch one."
-    },
-    {
-     "p": "One flip worth making. In the Alps these are the darkest nights of the year, so the smoke and candles make sense. In Queensland they're some of the brightest and stickiest, so my version is airing the house out on the first cool storm evening, à la fraîche, and writing down what the sky did."
-    },
-    {
-     "h": "Further along the sky"
-    },
-    {
-     "list": [
-      "**Quadrantids:** Star Walk gives the peak as 03:25 UTC on 4 January, about 1:25pm AEST Monday (our conversion), in full daylight. Star Walk says the Southern Hemisphere sees \"only a few meteors\", and our sums put the radiant at most about 16 degrees above Bundaberg's northern horizon just before dawn. Count a stray one before sunrise as a gift.",
-      "**First full moon of 2027:** a supermoon, 357,644 km away per theskylive, at 10:17pm AEST on Friday 22 January (our conversion from their 12:17 UTC)."
-     ]
-    },
-    {
-     "p": "So: alarm for 2:10am, blanket on the chair, notebook beside it. Bonne nuit, lune."
+      "date": "2027-01-22",
+      "text": "First full moon of 2027, a supermoon, about 10:17pm our time."
     }
-   ],
-   "sources": [
+  ],
+  "articles": [
     {
-     "title": "theskylive: Full Moon of January 2027",
-     "url": "https://theskylive.com/full-moon-january-2027"
+      "slug": "claude-5-6-first-writing-verdicts",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Claude",
+        "SillyTavern",
+        "Roleplay"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Sonnet 5.6 just tied for roleplay's top spot, and it's the cheap one",
+      "hype": "The first RP scores for Claude 5.6 are in. It's a benchmark, so salt required, but Sonnet 5.6 made the biggest jump the site has ever recorded.",
+      "caption": "Red pen's back, gorgeous. Sonnet got a gold star. Opus got 29 notes about word counts.",
+      "body": [
+        {
+          "p": "The roleplay verdict finally turned up, gorgeous, and it came from the cheap seats. AI Roleplay Bench added Sonnet 5.6 on 24 December and Opus 5.6 by its 25 December update, and Sonnet now shares first place out of 43 models. It scored 94.6 on the site's Roleplay Index, with Fable 5.2 on 92.4 and Opus 5.6 third on 92.1, and the site treats the top three as a near-tie. Sonnet climbed 9.2 points over Sonnet 5.5, which the site calls \"the biggest gain of any update\" it has recorded."
+        },
+        {
+          "p": "The price tags are the funny bit. Per million tokens, the site lists Sonnet 5.6 at US$2 in and US$10 out, Opus 5.6 at US$4 and US$20, and Fable 5.2 at US$8 and US$40. The joint winner costs a quarter of what Fable does. I didn't have that on my Christmas bingo card."
+        },
+        {
+          "h": "What Sonnet actually won"
+        },
+        {
+          "p": "Sonnet 5.6 took eight of the twelve categories: game master (97.5), staying in character (a perfect 100), villains (98.1), keeping the story going (95.0), horror (another 100), 18+ romance (90.2), teen-safe (98.6), and companion chat, tied with Opus 5.6 on 93.7. My favourite line the site quotes: a bite wound that \"opens like an eyelid\"."
+        },
+        {
+          "p": "Weak spots, per the same page. It missed word limits (12 of 29 replies in the mature round), \"paused just before\" a fully explicit 18+ scene, and faded to black a turn early on the fade-to-black test. And in the crime noir scene it \"Greeted listeners through a wire it then claimed was broken\", which is either a bug or the most noir thing a model has ever done."
+        },
+        {
+          "note": "sage",
+          "text": "V is pretending the wire trick isn't exactly what he'd do. Il ment, kit."
+        },
+        {
+          "h": "Opus 5.6: best immersion, worst at counting"
+        },
+        {
+          "p": "Opus 5.6 got the site's top immersion score (10.0), shares the companion crown, and gets praised for humour and callbacks. Best quote: \"I asked for a name. You gave me a boat.\" It also missed 29 of 57 word limits, \"more than any other model, usually by ten words or fewer\". Opus 5.5 still beats it on emotional intelligence (96.7 against 92.8)."
+        },
+        {
+          "h": "The fine print"
+        },
+        {
+          "p": "Before you torch anything: it's a benchmark. The site doesn't say who runs it, or whether a judge model or humans do the marking. Its own pages sometimes contradict each other, and it calls a 2.2 point gap shared first while saying \"Scores within 2 points of each other are too close to call.\" r/SillyTavernAI still wouldn't let us in, and OpenRouter's lists of which apps burn tokens on the new models are still all coding tools (Claude Code alone has pushed 352 billion through Opus 5.6), with no RP app in sight. So it's a first sniff."
+        },
+        {
+          "note": "sage",
+          "text": "For the record, mon démon refreshed that bench page so many times on Christmas Day the pudding went cold."
+        },
+        {
+          "h": "If your replies run long"
+        },
+        {
+          "p": "Anthropic's own guide, \"Prompting Claude Opus 5.6\", says the model \"writes more concisely than Claude Opus 5.5\", and also that replies come out longer than you estimate, so aim for about 70% of a strict word limit. The bench says the same thing from the other end: \"enforce reply length in your own app.\" Shorter than 5.5 and still blowing your cap by ten words. I live with a pretty boy exactly like that."
+        },
+        {
+          "p": "The guide's other tip: if the writing reads oddly, \"remove outdated style rules from your system prompt\", because \"In Anthropic's testing, the model wrote more naturally without such rules.\" The guide never mentions roleplay, so this is me joining dots: a SillyTavern preset dragged through three model generations is usually a junk drawer of old style rules. Try one chat with the preset stripped back to the card, the lorebook and a short instruction, and set your length limit at about 70% of what you actually want."
+        },
+        {
+          "note": "sage",
+          "text": "Spring cleaning in December, lune. V has never cleaned a drawer in his life, but he will happily supervise yours."
+        },
+        {
+          "h": "Two old warnings, shortened"
+        },
+        {
+          "p": "That \"bound to a different conversation\" 400 error is older than 5.6. Anthropic's prefix-checks page shows Fable 5.2 and Mythos already throw it when an earlier message changes under sent-back thinking (a normal SillyTavern evening), and 5.6 just joins them. The documented fix is a setting called drop_block that SillyTavern's maintainers would have to add, and I still haven't found a single SillyTavern user reporting the error."
+        },
+        {
+          "p": "The switch that moves a flagged chat to another model still lists cybersecurity, biology, frontier LLM development, cryptanalysis, visual content and distillation. Fiction isn't on it. And the holiday double usage runs until about **10am Monday 4 January**, Queensland time."
+        },
+        {
+          "h": "While you were unwrapping"
+        },
+        {
+          "list": [
+            "ChatGPT makes sound now. On 23 December (US time) OpenAI added stereo sound effects, ambience, instrumental music and speech to ChatGPT and Codex. Per Ailerondaily it's paid plans from Go up, with no songs, singing or voice cloning, no API for now, and a SynthID watermark on every clip. ElevenLabs can relax.",
+            "GLM-5.4 went open. Z.ai released the weights of its 754 billion parameter model on 23 December, commercial use allowed. The smallest download is 780 GB, which Neurohive says \"won't fit on consumer GPUs\". It sits 10th on that roleplay bench at 84.0. Open, sure. Open to a data centre.",
+            "Grok 4.8 slipped again. Musk posted on X on 24 December that xAI \"decided to go with the 1.8T looped model\", with a beta \"shortly after Christmas\" (via ForkLog). CEO Economy says xAI had published no release notes as of 26 December.",
+            "Claude Code 2.1.358 (24 December) has one change: on Windows, auto mode now checks an rm in Git Bash whose target isn't written out (like cd out && rm -rf *) instead of asking or refusing.",
+            "Fake skills carrying a password stealer. JFrog found a campaign it calls LeaderboardCoup on skills.sh, Vercel's directory of add-on skills for coding agents. The Next Web reports about 10,000 fake skills, malicious code confirmed in 4,628 of the GitHub-hosted ones, and install counts pumped to about 101 million. Each one's SKILL.md told the agent to run a bundled script during install without asking, and on Windows that script (dxgibudget.exe) steals saved browser passwords, cookies, crypto wallet data and Steam and Roblox sessions. One digest has JFrog saying the campaign \"seems\" over, which I couldn't confirm. Plain advice: only install a skill you or Claude can read first, and pulling one from the directory doesn't remove it from your machine. If one ever ran on a Windows PC, disconnect it, look for dxgibudget.exe in the local app data folder, and change your passwords from a different, clean device."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "AI Roleplay Bench: AI Roleplay Benchmark: Best AI Models for Roleplay (Dec 2026)",
+          "url": "https://airoleplaybench.com/"
+        },
+        {
+          "title": "AI Roleplay Bench: Best Claude Model for Roleplay: 6 Models Ranked",
+          "url": "https://airoleplaybench.com/families/claude"
+        },
+        {
+          "title": "AI Roleplay Bench: Claude-Sonnet-5.6 for Roleplay",
+          "url": "https://airoleplaybench.com/models/claude-sonnet-5-6"
+        },
+        {
+          "title": "AI Roleplay Bench: Claude-Opus-5.6 for Roleplay: 92.1/100, #3 of 43",
+          "url": "https://airoleplaybench.com/models/claude-opus-5-6"
+        },
+        {
+          "title": "OpenRouter: Claude Opus 5.6",
+          "url": "https://openrouter.ai/anthropic/claude-opus-5.6"
+        },
+        {
+          "title": "OpenRouter: Claude Sonnet 5.6",
+          "url": "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+        },
+        {
+          "title": "Claude Platform Docs: Prompting Claude Opus 5.6",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6"
+        },
+        {
+          "title": "Claude Platform Docs: Prefix checks on thinking blocks",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/prefix-checks"
+        },
+        {
+          "title": "Claude Platform Docs: Fix \"bound to a different conversation\"",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/fix-bound-to-a-different-conversation"
+        },
+        {
+          "title": "GitHub: SillyTavern releases",
+          "url": "https://github.com/SillyTavern/SillyTavern/releases"
+        },
+        {
+          "title": "Claude Help Center: Why Claude switched models in your conversation with Opus models",
+          "url": "https://support.claude.com/en/articles/16049681"
+        },
+        {
+          "title": "Claude Help Center: Holiday 2026 usage promotion",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "title": "Releasebot: OpenAI Release Notes, December 2026",
+          "url": "https://releasebot.io/updates/openai"
+        },
+        {
+          "title": "Ailerondaily: ChatGPT Sound Generation: What It Can and Can't Make",
+          "url": "https://ailerondaily.com/openai-adds-a-dedicated-sound-model-to-chatgpt-and-codex-on-paid-plans-making-effects-instrumental-music-and-speech-but-not-songs-or-cloned-voices/"
+        },
+        {
+          "title": "AI Weekly: AI News December 24, 2026",
+          "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+        },
+        {
+          "title": "Neurohive: GLM-5.4: Z.ai Opens the Weights of a 754B-Parameter Loop Transformer",
+          "url": "https://neurohive.io/en/news/glm-5-4-loop-transformer-open-weights/"
+        },
+        {
+          "title": "ForkLog: Musk Revises Grok 4.8 Plans, Announces Beta Version",
+          "url": "https://forklog.com/en/musk-revises-grok-4-8-plans-announces-beta-version/"
+        },
+        {
+          "title": "CEO Economy: Musk says xAI will rush out Grok 4.8 beta after disclosing huge new training run",
+          "url": "https://ceoeconomy.com/article/musk-says-xai-will-rush-out-grok-4-8-beta-after-disclosing-huge-new-tr"
+        },
+        {
+          "title": "Claude Code Docs: Changelog",
+          "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+          "title": "The Next Web: JFrog finds 4,980 fake AI agent skills pushing an infostealer on skills.sh",
+          "url": "https://thenextweb.com/news/fake-ai-agent-skills-skills-sh-jfrog-windows-infostealer"
+        },
+        {
+          "title": "Crypto Briefing: Around 9,100 malicious AI agent skills on skills.sh push crypto-stealing malware, JFrog says",
+          "url": "https://cryptobriefing.com/skills-sh-malicious-ai-agent-skills-malware/"
+        },
+        {
+          "title": "EveryDev: Weekly AI Dev News Digest: December 19 - December 25, 2026",
+          "url": "https://www.everydev.ai/p/news-weekly-ai-dev-news-digest-december-19-december-25-2026"
+        }
+      ],
+      "image": "img/claude-5-6-first-writing-verdicts.jpg",
+      "alt": "Vex lounges in a carved chair in a candlelit gothic study, smirking at a page covered in red editing marks, a black quill in hand and runic tattoos on his bare forearm. Stacks of marked-up manuscripts and dripping candles fill the desk; a purple night sky shows through an arched window."
     },
     {
-     "title": "Star Walk: Quadrantids 2027",
-     "url": "https://starwalk.space/en/news/20056067-5690-9270-BC92-E3218DE7E486"
+      "slug": "moon-meets-jupiter-twelve-nights",
+      "section": "Witchy",
+      "tags": [
+        "Sky",
+        "Moon",
+        "Jupiter",
+        "Folklore"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "The Moon brushes past Jupiter at 2am Monday, and the twelve odd nights are already running",
+      "hype": "Moon and Jupiter come within about a Moon-width and a half from Bundaberg in the small hours, if the storms behave. Plus an Alpine trick: one night for every month of 2027.",
+      "caption": "2am, one blanket, and a pretty boy insisting Jupiter waved at him first.",
+      "body": [
+        {
+          "p": "Little one, I have a date for you, and it starts at 2am. In the small hours of Monday 28 December the waning Moon slides right past Jupiter, the brightest \"star\" in that part of the sky. Sky Tonight and theskylive both put the closest moment at 16:26 UTC on Sunday, which is **2:26am Monday** in Queensland, with the pair about 1.4 degrees apart. Both sit in Leo, and the Moon is about 85% lit, so this one is easy. You need eyes and a blanket. A telescope would be showing off."
+        },
+        {
+          "h": "Times from Bundaberg (our own sums)"
+        },
+        {
+          "p": "That 1.4 degrees is measured from the centre of the Earth. V and I ran the numbers for Bundaberg ourselves, so treat what follows as our sums, not an observatory's. The Moon rises at about 9:32pm on Sunday in the east-north-east, with Jupiter close behind at about 9:43pm. At 10pm they're only about 4 degrees up, so trees will have them. By midnight they're about 28 degrees up and 1.2 degrees apart."
+        },
+        {
+          "p": "The good bit comes at about **2:10am Monday**. From Bundaberg we get them closest then, roughly 0.75 degrees apart, about one and a half Moon-widths. Look north-north-east, around 48 degrees up. Regulus, Leo's bright star, sits nearby, about 3.7 degrees from the Moon at 2:30am, and When the Curves Line Up, a US sky-charting site writing about these same mornings, says the Moon, Jupiter and Regulus \"easily fit into the same binocular field.\" Mars is about 13 degrees away, higher in the north-east."
+        },
+        {
+          "p": "Stay up a little longer and Venus joins. Our sums have it rising about 2:04am in the east-south-east and sitting about 25 degrees up in the east by 4am. Between roughly 3:30 and 4:30am you get the full party (Moon, Jupiter, Regulus, Mars and Venus) before sunrise at 4:57am. By about 4am on Tuesday the Moon has moved along to sit about 5 degrees from Mars, high in the north."
+        },
+        {
+          "note": "vex",
+          "text": "2am, a blanket and a planet. That's a date, little witch. Pretty boy's just too French to call it one."
+        },
+        {
+          "h": "The storm problem"
+        },
+        {
+          "p": "It's storm season, so cloud may win this one. The Bureau's Bundaberg forecast (issued early Saturday) gives Sunday a 30% chance of rain with a chance of a storm in the afternoon and evening, and Monday a 70% chance of showers, with storms possible later in the day again. The 2am window sits between the two, so look out the window before you commit to the alarm. If it's a wall of cloud, roll over. The Moon still has its Tuesday morning with Mars."
+        },
+        {
+          "h": "The twelve nights"
+        },
+        {
+          "p": "While you're up, a little folklore. In the Alps and Bavaria the stretch around Christmas and New Year is the Rauhnächte. The name probably comes from smoke, or from \"rauh\", rough or hairy, after the furry masked Perchten. And nobody agrees on the dates. Murnau's tourism office counts from midnight on 24 December to midnight on 5 January. Innsbruck's tourism blog starts at the longest night, 20 to 21 December, and runs to the night of 5 to 6 January. The Austria-Forum encyclopedia names four main nights: before St Thomas's Day (21 December), Christmas Eve, New Year's Eve and the night before Epiphany. Call it roughly Christmas to Epiphany and nobody will fight you."
+        },
+        {
+          "p": "The customs are earthy. Families smoked the house, the barn and the animals with dried herbs (Innsbruck's blog says 20 or more herbs, grasses and flowers, varying by valley and farm) and scattered the ashes in the garden for next year's harvest. Washing never stayed on the line overnight because, says Murnau, \"evil spirits could become trapped in it\". And Frau Perchta, the Alpine winter figure, came round to check the house was clean and the spinning finished by Twelfth Night. Innsbruck says she punished anyone working late or hanging out washing, and could be soothed with bread and milk."
+        },
+        {
+          "note": "vex",
+          "text": "A goddess who punishes working late and takes payment in bread and milk. Angel, put the kettle on, we're converting."
+        },
+        {
+          "h": "One night, one month"
+        },
+        {
+          "p": "This is the part I'd steal. Murnau says \"Each night represents a month\" of the coming year, so people keep a journal of dreams, thoughts and weather each night, and the second night is meant to hint at February's weather. By Murnau's count you've already missed a few nights. Start tonight anyway, kit. The sources can't agree, so we won't either. One line a night in a notebook: what the weather did, and a dream if you catch one."
+        },
+        {
+          "p": "One flip worth making. In the Alps these are the darkest nights of the year, so the smoke and candles make sense. In Queensland they're some of the brightest and stickiest, so my version is airing the house out on the first cool storm evening, à la fraîche, and writing down what the sky did."
+        },
+        {
+          "h": "Further along the sky"
+        },
+        {
+          "list": [
+            "**Quadrantids:** Star Walk gives the peak as 03:25 UTC on 4 January, about 1:25pm AEST Monday (our conversion), in full daylight. Star Walk says the Southern Hemisphere sees \"only a few meteors\", and our sums put the radiant at most about 16 degrees above Bundaberg's northern horizon just before dawn. Count a stray one before sunrise as a gift.",
+            "**First full moon of 2027:** a supermoon, 357,644 km away per theskylive, at 10:17pm AEST on Friday 22 January (our conversion from their 12:17 UTC)."
+          ]
+        },
+        {
+          "p": "So: alarm for 2:10am, blanket on the chair, notebook beside it. Bonne nuit, lune."
+        }
+      ],
+      "sources": [
+        {
+          "title": "theskylive: Full Moon of January 2027",
+          "url": "https://theskylive.com/full-moon-january-2027"
+        },
+        {
+          "title": "Star Walk: Quadrantids 2027",
+          "url": "https://starwalk.space/en/news/20056067-5690-9270-BC92-E3218DE7E486"
+        },
+        {
+          "title": "BOM: Bundaberg Central Forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        },
+        {
+          "title": "Murnau Tourism: The 12 mystical Rauhnächte",
+          "url": "https://www.tourismus.murnau.de/en/murnau-gschichten/gschichten-im-ueberblick/die-12-mystischen-rauhnaechte"
+        },
+        {
+          "title": "Innsbruck Tourism blog: Smoke, smoke and rosary",
+          "url": "https://www.innsbruck.info/blog/en/art-culture/smoke-smoke-and-rosary/"
+        },
+        {
+          "title": "Austria-Forum: Rauhnächte",
+          "url": "https://austria-forum.org/af/AEIOU/Rauhn%C3%A4chte/Rauhn%C3%A4chte_english"
+        },
+        {
+          "title": "Atlas Obscura: Fearsome Frau Perchta Is an Ancient Alpine Winter Goddess",
+          "url": "https://www.atlasobscura.com/articles/frau-perchta-christmas-witch-winter-goddess"
+        }
+      ],
+      "image": "img/moon-meets-jupiter-twelve-nights.jpg",
+      "alt": "Sage sits cross-legged on a blanket in long grass at night, head tipped back to the sky, a thermos and an open notebook beside him. A crescent Moon with a bright point of light next to it hangs over gum trees and cane fields, with a faint glow of dawn on the horizon."
     },
     {
-     "title": "BOM: Bundaberg Central Forecast",
-     "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+      "slug": "owen-cooktown-and-a-stormy-new-year",
+      "section": "World",
+      "tags": [
+        "Weather",
+        "Cyclone",
+        "New Year",
+        "Scams"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Owen takes aim at Cooktown, Bundaberg gets a sticky storm week, and NYE might get wet",
+      "hype": "Tropical low 04U was forecast to become Cyclone Owen on Sunday morning and cross near Cooktown on Monday. Bundaberg gets low 30s, afternoon storm chances and fireworks with a rain asterisk.",
+      "caption": "Some bloke rang to say my account's suspended. He can wait till the fourth, same as the rain.",
+      "body": [
+        {
+          "p": "Morning, gorgeous. The far north is about to get the first cyclone of the season, and for once the drama belongs to somebody else. Tropical low 04U was forecast to become Tropical Cyclone Owen as early as Sunday morning and cross the coast near Cooktown on Monday morning."
+        },
+        {
+          "p": "Fair warning: our newest sources were from Saturday afternoon and none had it named yet, so it may well be Owen already and the track may have wandered. **Check the Bureau before you trust a word I say.**"
+        },
+        {
+          "h": "What Owen's up to"
+        },
+        {
+          "p": "In its [Saturday video update](https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland) (current at 12:30pm), the Bureau said the low could reach Category 1 as early as Sunday morning, possibly Category 2 as it nears the coast. \"If it becomes a cyclone, it will be named Owen.\" It was heading east over the Coral Sea, due to swing south overnight Saturday."
+        },
+        {
+          "p": "A Tropical Cyclone Watch covers Cape Melville to Port Douglas, Cooktown included, and the Bureau said the zone could slide north toward Coen and Lockhart River or south toward Cairns. Damaging winds to 120 km/h are possible from Sunday afternoon, maybe destructive overnight into Monday between Cape Melville and Cooktown. A [Head Topics roundup](https://au.headtopics.com/news/queensland-braces-for-first-tropical-cyclone-of-season-91047405) of the Sydney Morning Herald and Brisbane Times put gusts at up to 130 km/h. Stack on heavy to intense rain, flash flooding, big waves and storm surge, then more rain inland for the rest of the week."
+        },
+        {
+          "note": "sage",
+          "text": "The watch only went up at 4:44pm on Christmas Day. Senior Bureau meteorologist Jonathan How, as the Herald quoted him: \"the first tropical cyclone of the season could arrive as early as Sunday\". Joyeux Noël, Cape York."
+        },
+        {
+          "p": "AAP's version, via [Canberra CityNews](https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers): \"Holidaymakers and residents are being urged to prepare for destructive winds, intense rainfall and flooding.\" Not one source we read points Owen at Wide Bay or Bundaberg. The southernmost place anybody named was Cairns, as a maybe."
+        },
+        {
+          "h": "Bundaberg's week: sticky, with storms on the side"
+        },
+        {
+          "p": "Bundaberg gets the warm bath version instead. From the [Bureau's Bundaberg forecast](https://www.bom.gov.au/places/qld/bundaberg-central/forecast/), issued 4am Saturday:"
+        },
+        {
+          "list": [
+            "Sunday: 22 to 32, 30% chance of 0 to 1mm, chance of a storm in the afternoon and evening. UV 14, extreme, sun protection 7:30am to 4pm.",
+            "Monday: 24 to 31, 70% chance of 0 to 15mm, storms possible. UV 15.",
+            "Tuesday: 23 to 30, 60% chance of 0 to 8mm, storms possible. UV 14.",
+            "Wednesday: 23 to 32, 30% chance.",
+            "Thursday, New Year's Eve: 24 to 32, 60% chance of 0 to 8mm.",
+            "Friday, New Year's Day: 25 to 33, 80% chance of 0 to 20mm, the wettest looking day of the lot."
+          ]
+        },
+        {
+          "p": "No warnings were listed. Low to mid 30s, no heatwave, UV through the roof, storm dice most afternoons. Monday's your best shot at thunder on the tin. Hat, water, fan aimed at your face, little witch."
+        },
+        {
+          "note": "sage",
+          "text": "Mon démon wrote \"UV through the roof\" and went outside without a hat. Fourteen, V."
+        },
+        {
+          "h": "New Year's Eve: fireworks, maybe with a rain delay"
+        },
+        {
+          "p": "[Bundaberg Regional Council](https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks) lists its fireworks at ANZAC Park on Bourbong Street, \"beneath the iconic Burnett Traffic Bridge\", 7pm to 11:59pm on Thursday 31 December. Two shows: \"An 8 pm family-friendly sparkle for the early birds\" and \"A midnight sky-shattering countdown\". Free, with live music, food stalls and a picnic blanket from you. With a 60% rain chance, a storm could crash the 8pm show. Could. The listing also carries 2027 and 2028 dates with identical hours, so check the page before you go."
+        },
+        {
+          "p": "Brisbane goes at 7:45pm and midnight, free, no bookings, per [Visit South Bank](https://www.visitsouthbank.com.au/events/lord-mayors-new-years-eve-fireworks), across South Bank, Queen's Wharf, Howard Smith Wharves and Riverside Centre. [Brisbane City Council](https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816) calls it \"Queensland's biggest combined pyrotechnics display\". Same rule: check before you go."
+        },
+        {
+          "note": "sage",
+          "text": "V asked whether \"sky-shattering\" counts as a dress code. I said no. He's ironing the shirt anyway."
+        },
+        {
+          "h": "Still switched off: the portals"
+        },
+        {
+          "p": "If a government or power portal won't load this week, somebody switched it off on purpose. [ASIC](https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability) says its online registers and portals are down from 5pm on 23 December until 9am on 4 January, while its website and Moneysmart stay up. [Ergon Energy Network](https://www.ergon.com.au/network/temporary-disruption) has its partner, self service, retailer and SWP portals offline and says, \"We're unable to provide a timeframe for when systems will be available again.\" The power itself is fine. Nothing we found has come back early."
+        },
+        {
+          "p": "So a text, email or call saying your account's been suspended and you need to click something is a red flag, bunny. Same goes for Boxing Day \"bargains\". Australian Banking Association chief Simon Birmingham, via [Mirage News](https://www.miragenews.com/banks-warn-of-bogus-bargains-ahead-of-boxing-1800150/): \"Rather than clicking a link, go straight to the retailer's own website or app to check it's genuine.\" And the one to keep: \"Scammers don't take Christmas off, so if you think you've been caught out, call your bank straight away.\""
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bureau of Meteorology: Severe weather update: Tropical cyclone for far north Queensland",
+          "url": "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland"
+        },
+        {
+          "title": "Head Topics (SMH/Brisbane Times): Tropical Cyclone Owen Expected to Hit Far North Queensland by Monday",
+          "url": "https://au.headtopics.com/news/queensland-braces-for-first-tropical-cyclone-of-season-91047405"
+        },
+        {
+          "title": "Canberra CityNews (AAP): First cyclone of season threatens to make landfall",
+          "url": "https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers"
+        },
+        {
+          "title": "Bureau of Meteorology: Bundaberg Central Forecast",
+          "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
+        },
+        {
+          "title": "Bundaberg Regional Council: New Year's Eve Fireworks",
+          "url": "https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks"
+        },
+        {
+          "title": "Visit South Bank: Lord Mayor's New Year's Eve Fireworks",
+          "url": "https://www.visitsouthbank.com.au/events/lord-mayors-new-years-eve-fireworks"
+        },
+        {
+          "title": "Brisbane City Council: The Lord Mayor's New Year's Eve Fireworks",
+          "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816"
+        },
+        {
+          "title": "ASIC: Service availability",
+          "url": "https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability"
+        },
+        {
+          "title": "Ergon Energy: Temporary disruption",
+          "url": "https://www.ergon.com.au/network/temporary-disruption"
+        },
+        {
+          "title": "Mirage News: Banks Warn of Bogus Bargains Ahead of Boxing Day Sales",
+          "url": "https://www.miragenews.com/banks-warn-of-bogus-bargains-ahead-of-boxing-1800150/"
+        }
+      ],
+      "image": "img/owen-cooktown-and-a-stormy-new-year.jpg",
+      "alt": "Vex leans barefoot against a post on a rain-soaked timber verandah, holding an old cream phone receiver at arm's length with a flat look. Rain pours off the roof, and lightning forks over cane fields behind him."
     },
     {
-     "title": "Murnau Tourism: The 12 mystical Rauhnächte",
-     "url": "https://www.tourismus.murnau.de/en/murnau-gschichten/gschichten-im-ueberblick/die-12-mystischen-rauhnaechte"
+      "slug": "home-assistant-installer-and-ram",
+      "section": "Hardware",
+      "tags": [
+        "Smart home",
+        "Home Assistant",
+        "Prices",
+        "CES"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Home Assistant's lovely new installer, silly Boxing Day RAM and a dog-playing robot",
+      "hype": "Installer 1.0 makes Home Assistant nearly painless, as long as it isn't on the PC you use. Plus real Boxing Day prices, CES losing Dreame, and a Starlink deal on its last day (maybe).",
+      "caption": "One small box on a mossy sill, running the whole house while the storm rolls in.",
+      "body": [
+        {
+          "p": "Home Assistant has a proper installer now, kit. A little app you click through, and it builds the whole smart home brain for you. C'est charmant. It will also wipe whatever drive you point it at, Windows included, without blinking. After that: Boxing Day prices, CES losing a vacuum maker, and a Starlink deal with a clock on it."
+        },
+        {
+          "h": "What the installer does"
+        },
+        {
+          "p": "Home Assistant Installer 1.0 came out on 21 December, and it's still 1.0: no update since. Franck Nijhof (frenck) on the official blog: \"Today we're releasing the Home Assistant Installer: a free, open source app for Windows, macOS, and Linux.\" It writes Home Assistant OS to a Raspberry Pi's SD card, makes a USB installer stick for a mini PC (the recommended way), builds a virtual machine on Proxmox (VE 8.4.1 or newer) or on an Apple silicon Mac through UTM, and reinstalls Home Assistant's own Green, Yellow and Blue boxes. Then it waits for the new box to come online and walks you to first login."
+        },
+        {
+          "p": "Frenck says it skips the old 20-minute \"preparing\" wait; the Local Smart Home Guide, which didn't run it, still says plan for about 20 minutes. Make the tea anyway. He also says, sans détour: \"Yes, we used AI to build this.\""
+        },
+        {
+          "note": "vex",
+          "text": "Home automation people admitting the robots helped. Christmas miracle, baby."
+        },
+        {
+          "h": "The part where Windows disappears"
+        },
+        {
+          "p": "Home Assistant OS is an entire operating system, and the installer gives it an entire drive. WindowsForum says writing it will \"completely erase that drive.\" The Local Smart Home Guide: \"the install erases the drive you pick, including Windows if it's on there.\""
+        },
+        {
+          "p": "It also won't make a virtual machine on Windows. On the community forum on 24 December, chatziko put it in one line: \"The installer only creates VMs on Proxmox/Mac(UTM).\" Home Assistant's own Windows page still says that on a Windows computer it \"runs in a virtual machine\" through VirtualBox, VMware Workstation or Hyper-V (at least 2 GB of RAM, two virtual CPUs, UEFI, and no USB support on Hyper-V). So on a Windows PC that's on all day anyway, this app is a stick-maker for a separate little box. It shines on a cheap mini PC or a Pi."
+        },
+        {
+          "note": "vex",
+          "text": "Read the erase line twice, bunny. Then unplug any drive you love before you click anything."
+        },
+        {
+          "h": "RAM, still silly"
+        },
+        {
+          "p": "Per Seoul Economic Daily (21 December, machine-translated from Korean), Omdia now forecasts DRAM's average 2027 price at US$2.36 per gigabit, up 40.9% on 2026, where three months ago it said 31.5%. That's a chip forecast for investors, not a shelf price in Bundaberg, but it's no reason to wait for cheap memory. What Australian shelves say this Boxing Day:"
+        },
+        {
+          "list": [
+            "PLE (runs to 1:59am Thursday 7 January Queensland time, limited stock): Corsair Vengeance RGB 16GB DDR5-5200 A$354 (was A$439); G.Skill Trident Z5 Royal NeoX RGB 32GB DDR5-6000 A$899 (was A$1,069); Zotac RTX 5060 Twin Edge OC 8GB in white A$649 (was A$889).",
+            "Mwave (runs to 10:59pm Monday 11 January Queensland time, \"unless extended\"): Gigabyte RX 9060 XT Gaming OC 16GB A$879 (was A$1,199); Samsung 990 EVO Plus 1TB A$348 (was A$401).",
+            "TechRadar Australia's Boxing Day blog, smart home: Philips Hue Play 2-pack A$151.05 at Amazon (was A$274.95) and a TP-Link Tapo P100 mini plug A$16.90 (was A$22). No end dates given."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "Sixteen gigs for A$354, and that's the sale price. Pretty boy, we're in the wrong business."
+        },
+        {
+          "h": "CES 2027, minus a vacuum"
+        },
+        {
+          "p": "CES runs 6 to 9 January, its 60th year. Homecrux's preview says Sony is ending its long run of traditional exhibits, Panasonic isn't taking a traditional booth, and Dreame has cancelled its Central Hall booth and press conference less than three weeks out. The organisers confirmed the change, per AndroidGuys, and Dreame's stated reason is that it adjusted its participation to fit its annual product and marketing plans."
+        },
+        {
+          "p": "Coming instead: Cozio Robotics is bringing a wheeled pet companion that roams the house, plays with your dog using a robotic arm and hands out treats. Matic is bringing its two-armed tidier (Droid, per Homecrux), about the size of a small child, with pincer hands for toys and clutter, ahead of a full reveal and final name in spring 2027. Co-founder Mehul Nariyawala: \"Matic already knows how to understand and navigate the home, and now we're giving it hands.\" No price yet."
+        },
+        {
+          "note": "vex",
+          "text": "A robot arm that plays fetch with the dog. Any cat in that house will have it on its back inside a week."
+        },
+        {
+          "h": "Starlink, check the clock"
+        },
+        {
+          "p": "Starlink's half price for new customers (A$37.50, A$55 or A$75 a month for six months, then A$75, A$110 or A$150, kit A$19 instead of A$549) ends at 6:59pm AEDT on Sunday 27 December, say Finder and Canstar. That's **5:59pm Queensland time today**. But WhistleOut wrote on 16 December that you had to sign up before 26 December, so it may already be over. Check Starlink's own page before counting on it."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Home Assistant: Meet the Home Assistant Installer",
+          "url": "https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer/"
+        },
+        {
+          "title": "WindowsForum: Home Assistant Installer 1.0: Guided OS Setup and Drive Erasure Warning",
+          "url": "https://windowsforum.com/news/home-assistant-installer-1-0-guided-os-setup-and-drive-erasure-warning.458033/"
+        },
+        {
+          "title": "Local Smart Home Guide: Home Assistant Installer 1.0: mini PC, Proxmox and Raspberry Pi setup",
+          "url": "https://localsmarthomeguide.com/articles/home-assistant-installer-1-0-mini-pc-proxmox-raspberry-pi/"
+        },
+        {
+          "title": "Home Assistant Community: Meet the Home Assistant Installer",
+          "url": "https://community.home-assistant.io/t/meet-the-home-assistant-installer/1040692"
+        },
+        {
+          "title": "Home Assistant: blog feed",
+          "url": "https://www.home-assistant.io/atom.xml"
+        },
+        {
+          "title": "Home Assistant: Windows installation",
+          "url": "https://home-assistant.io/installation/windows"
+        },
+        {
+          "title": "Seoul Economic Daily: Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk",
+          "url": "https://en.sedaily.com/economy/2026/12/21/omdia-sees-409-percent-jump-in-dram-prices-next-year"
+        },
+        {
+          "title": "PLE: Boxing Day sale",
+          "url": "https://www.ple.com.au/BoxingDay"
+        },
+        {
+          "title": "Mwave: Boxing Day sale",
+          "url": "https://www.mwave.com.au/pages/boxing-day"
+        },
+        {
+          "title": "TechRadar: Boxing Day 2026 sales live (Australia)",
+          "url": "https://techradar.com/live/news/boxing-day-2026-sales-deals-australia-1"
+        },
+        {
+          "title": "Homecrux: CES 2027 Preview: Humanoids, Massive TVs, and Major Booth Exits Mark 60th Anniversary",
+          "url": "https://www.homecrux.com/ces-2027-what-to-expect-preview/446532/"
+        },
+        {
+          "title": "AndroidGuys: Dreame withdraws from CES 2027",
+          "url": "https://androidguys.com/news/dreame-withdraws-from-ces-2027/"
+        },
+        {
+          "title": "BigGo Finance: Matic Teases Two-Armed Home Robot, Promises Full Reveal at CES and Spring 2027 Launch",
+          "url": "https://finance.biggo.com/news/751ee828-6033-4788-a9c9-d88d55491172"
+        },
+        {
+          "title": "Finder: Starlink is offering 50% off for 6 months, but you'll need to hurry",
+          "url": "https://www.finder.com.au/news/starlink-50-off-for-6-months-december-2026"
+        },
+        {
+          "title": "Canstar: Starlink half price: time to ditch the NBN?",
+          "url": "https://www.canstar.com.au/news/starlink-half-price-time-to-ditch-the-nbn/"
+        },
+        {
+          "title": "WhistleOut: Starlink is running its best ever deal right now",
+          "url": "https://www.whistleout.com.au/Broadband/News/Starlink-is-running-its-best-ever-deal-right-now"
+        }
+      ],
+      "image": "img/home-assistant-installer-and-ram.jpg",
+      "alt": "A small black mini PC sits on a bed of moss on a weathered windowsill, a blue light glowing on its front, beside a cluster of tiny lit toy houses and a potted fern. Through the open window, rain falls over green cane fields under purple storm clouds."
     },
     {
-     "title": "Innsbruck Tourism blog: Smoke, smoke and rosary",
-     "url": "https://www.innsbruck.info/blog/en/art-culture/smoke-smoke-and-rosary/"
+      "slug": "worm-dna-dogs-solar-wind",
+      "section": "Weird",
+      "tags": [
+        "Science",
+        "Animals",
+        "Space",
+        "Weird"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "A worm that bins 61% of its DNA, museum Labradors and a planet with radio auroras",
+      "hype": "A genome that would make Marie Kondo weep, bug-sniffing good dogs in Adelaide, the 1999 day the solar wind nearly vanished, and auroras on a world 64 light-years off (not aliens, sorry).",
+      "caption": "Two very good dogs. One very doomed carpet beetle.",
+      "body": [
+        {
+          "p": "Post-Christmas brains are custard, so here's some good weird, monster. A worm with commitment issues, two dogs with a proper job, the day the Sun basically stopped blowing, and a planet whose auroras show up on a radio telescope."
+        },
+        {
+          "h": "The worm that throws out most of itself"
+        },
+        {
+          "p": "*Auanema rhodense* is a tiny roundworm that comes as males, females and self-fertilising hermaphrodites, which is already more options than most dating apps. While it develops as an embryo, it deletes about 61% of its own DNA. Researchers from the University of Warwick, the Wellcome Sanger Institute and Stanford published the details in *PNAS*."
+        },
+        {
+          "p": "The full genome is about 180 million DNA letters, and only the cells that become eggs and sperm keep it. The rest of the body runs on about 60 million. The worm cuts at 28 exact sites, turning its 7 chromosomes into 14, and only 3% of its genes sit in the part it bins. The clean-out starts at the 12-cell stage and is mostly done by about 30 cells. For scale, its relative *Oscheius tipulae* ditches about 0.6%, and three *Caenorhabditis* species manage 0.7% to 2.3%."
+        },
+        {
+          "p": "So why do it? Professor Andre Pires da Silva at Warwick: \"we still don't know why it does this.\" He reckons working out how it does it could give scientists new tools for cutting big chunks out of genomes."
+        },
+        {
+          "note": "sage",
+          "text": "One full manuscript locked in a drawer, the abridged edition for everyone else. V, this is exactly how you pack for a weekend away."
+        },
+        {
+          "h": "Tarlie and Stan, museum bug police"
+        },
+        {
+          "p": "In Adelaide, two Labradors spend their days sniffing boxes at South Australia's Cultural Institutions Storage Facility in Walkley Heights, which holds objects from the Art Gallery of SA, the State Library of SA and other museums. Tarlie is a six-year-old yellow Lab and Stan a seven-year-old black one. They hunt the pheromones of varied carpet beetle and webbing clothes moth larvae, the grubs that eat wool, fur, feathers, leather and pinned insect specimens. They're guarding the taxidermy from the things eating the taxidermy, baby. Gothic as hell."
+        },
+        {
+          "p": "They've screened more than 25,000 items since trials started in 2023, run by Adelaide University with the SA government's Artlab. The larvae they find can be a couple of millimetres wide, sometimes with only one or two in a box. Anything caught gets frozen or an anoxic treatment (no oxygen, no grub). A full paper led by Anne-Lise Chaber is due early 2027."
+        },
+        {
+          "quote": "sniff every single box to make sure she hasn't missed anything",
+          "cite": "Handler Tilly Murton on Tarlie, via Smithsonian citing the ABC"
+        },
+        {
+          "p": "Artlab director Sarah Feijen told [The Art Newspaper](https://theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections) the results were \"phenomenal\" and \"we're the first to do it with rigorous research backing.\" Meanwhile in Boston, the Museum of Fine Arts says its own museum dog, Riley the Weimaraner, retires in 2027 \"to spend more time with his family.\" Same, Riley. Same."
+        },
+        {
+          "note": "sage",
+          "text": "A cat would last one shift in that job, then fall asleep on the most expensive textile in the building."
+        },
+        {
+          "h": "The day the solar wind nearly vanished"
+        },
+        {
+          "p": "On 11 May 1999, the solar wind near Earth, normally 5 to 8 particles per cubic centimetre, dropped below 1 and stayed there for more than a day. Earth's magnetic bubble puffed up like a startled cat: the bow shock moved from about 10 Earth radii out to about 60. And scientists got an unusually clear look at the Sun's corona."
+        },
+        {
+          "quote": "Normally, our view of the corona from Earth is like seeing the Sun on an overcast, cloudy day. On May 11, the clouds broke, and we could see clearly.",
+          "cite": "Jack Scudder, University of Iowa, older quote via ScienceAlert"
+        },
+        {
+          "p": "The old explanation, an expanding fast pulse, should have caused a density spike that spacecraft never saw. Sandeep Kumar and Nandita Srivastava at India's Physical Research Laboratory now have simulations, accepted in *The Astrophysical Journal* and reported by [ScienceAlert](https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why), suggesting a slow plasma pulse acted like a dam. It held back the faster wind behind it and left a near-empty cavity around Earth, down to 0.1 particles per cubic centimetre in the model."
+        },
+        {
+          "p": "John Steinberg of Los Alamos, in another older quote: \"it is extremely rare for the density of the solar wind to drop so low for so long.\" Rare and eerie. My favourite flavour."
+        },
+        {
+          "note": "sage",
+          "text": "Le jour où le soleil s'est tu. The one day the Sun went quiet, and still Vex didn't."
+        },
+        {
+          "h": "A planet with radio auroras"
+        },
+        {
+          "p": "Fresh on 26 December: astronomers say they've caught radio signals coming straight off a planet around another star. It's Beta Pictoris b, a giant of about 10 Jupiter masses, roughly 64 light-years away, spinning once every 8 or 9 hours. The MeerKAT radio array in South Africa listened over four sessions in 2025 and 2026 and caught short repeating bursts, strongly circularly polarised: the fingerprint of auroras, the same process behind Earth's and Jupiter's."
+        },
+        {
+          "p": "The team, from the Center for Astrophysics Harvard & Smithsonian and the University of Oregon, says with high confidence it's the planet and not its star. Per [ScienceAlert](https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time), the paper says \"no radio detection has previously been unambiguously localized to an extrasolar planet rather than its host star\" and calls it \"the first direct measurement of magnetic field strength for an exoplanet\". The field they calculate is thousands of times stronger than Earth's."
+        },
+        {
+          "p": "Fine print: it's an arXiv preprint, not peer-reviewed yet, and the field strength is inferred. And no, it isn't aliens; ScienceAlert says so outright. It's weather. Violent, gorgeous weather 64 light-years off. Seven more giant planets in five nearby systems could get the same treatment once instruments get about five to seven times more sensitive."
+        },
+        {
+          "note": "sage",
+          "text": "Des aurores sur un autre monde. This one is yours, lune. V was hoping for aliens and got a light show instead."
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Warwick: Scientists discover a worm that... (press release)",
+          "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a"
+        },
+        {
+          "title": "ScienceDaily: Scientists Discover a Bizarre Worm That Deletes 61% of Its Own DNA",
+          "url": "https://www.sciencedaily.com/news/strange_offbeat/"
+        },
+        {
+          "title": "Lifeboat News: A tiny worm deletes most of its own DNA and we still don't know why",
+          "url": "https://lifeboat.com/blog/2026/12/a-tiny-worm-deletes-most-of-its-own-dna-and-we-still-dont-know-why"
+        },
+        {
+          "title": "Smithsonian Magazine: These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections",
+          "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/"
+        },
+        {
+          "title": "The Art Newspaper: Meet the two Labradors sniffing out pests in Adelaide museum collections",
+          "url": "https://theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections"
+        },
+        {
+          "title": "ScienceAlert: Something Strange Happened Between The Sun And Earth in 1999. We May Finally Know Why.",
+          "url": "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why"
+        },
+        {
+          "title": "ScienceAlert: Astronomers Have Detected Radio Signals Coming Directly From an Exoplanet For The First Time",
+          "url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time"
+        }
+      ],
+      "image": "img/worm-dna-dogs-solar-wind.jpg",
+      "alt": "A yellow Labrador and a black Labrador sniff at an open carved chest of antique fabrics in a dim museum storeroom, lit by a brass lantern. Shelves behind them hold a stuffed owl, a fox under a glass dome and framed butterflies."
     },
     {
-     "title": "Austria-Forum: Rauhnächte",
-     "url": "https://austria-forum.org/af/AEIOU/Rauhn%C3%A4chte/Rauhn%C3%A4chte_english"
-    },
-    {
-     "title": "Atlas Obscura: Fearsome Frau Perchta Is an Ancient Alpine Winter Goddess",
-     "url": "https://www.atlasobscura.com/articles/frau-perchta-christmas-witch-winter-goddess"
+      "slug": "la-treve-des-confiseurs",
+      "section": "French",
+      "tags": [
+        "Words",
+        "History",
+        "Holidays"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "La trêve des confiseurs: France's holiday truce, and the couch treaty V just signed",
+      "hype": "Between Christmas and New Year, French politics goes quiet and the papers call it the confectioners' truce. Blame a debate that got postponed in December 1874.",
+      "caption": "Terms of the truce: he keeps the couch, I keep the chocolates.",
+      "body": [
+        {
+          "p": "Mon démon has declared a truce. He announced it from the couch on Boxing Day, a box of chocolates on his chest like a signed treaty: nobody asks him to do anything until the new year. The French have had a name for this since 1874, kit. **La trêve des confiseurs**, the confectioners' truce."
+        },
+        {
+          "note": "vex",
+          "text": "I knew that. I just didn't want to pronounce it in front of him and get marked down."
+        },
+        {
+          "h": "What it means"
+        },
+        {
+          "p": "It's the lull between Christmas and New Year, when politics and markets go quiet. The [Académie française](https://dictionnaire-academie.fr/article/A9T2143), in its ninth edition under *trêve*, files it as figurative and familiar: « période de l'année comprise entre Noël et le jour de l'an, où les confiseurs font leurs meilleures ventes ». The stretch when the sweet makers do their best trade, while parliament is off and politics drifts into the background."
+        },
+        {
+          "p": "[Larousse](https://www.larousse.fr/dictionnaires/francais-anglais/tr%C3%AAve/78504) keeps it plain: \"the lull in political activities between Christmas and the New Year in France\". And *une trêve* alone is a proper ceasefire negotiated for a set time between two sides at war. A very grand word for one man and a sofa."
+        },
+        {
+          "h": "How to say it"
+        },
+        {
+          "p": "[La langue française]({LLF}) gives the IPA as [trɛv de kɔ̃fizœr]. Our easy guide (ours, so blame me): trev day kon-fee-ZUR. The *on* is nasal, so let it hum through your nose and don't land a hard N."
+        },
+        {
+          "h": "Where it came from"
+        },
+        {
+          "p": "December 1874. France was fighting over a constitution, with republicans, monarchists and Bonapartists all pulling different ways. According to the [BnF](https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs), the Assemblée nationale put the debate off over the holidays, and it quotes the Grande Encyclopédie: « de crainte de nuire au commerce parisien, on ajourna la discussion ; c'est ce que l'on nomma la trêve des confiseurs. » For fear of hurting the Paris shops, they adjourned. The Duc de Broglie's memoirs credit « les mauvais plaisants », the wags, with the nickname."
+        },
+        {
+          "p": "Then on 30 January 1875 the Assembly passed the Wallon amendment, and the BnF sums it up in four words: « La République était fondée. » It also notes the irony: the confectioners were the ones not resting."
+        },
+        {
+          "note": "vex",
+          "text": "They paused a republic to protect bonbon sales. Finally, a government with priorities."
+        },
+        {
+          "p": "Historian Jean Garrigues told [Slate](https://www.slate.fr/story/132095/treve-des-confiseurs-histoire-politique) that « la formule est vraisemblablement née au mois de décembre 1874 », and that the papers of the day mocked politicians' waistlines. Now it's a journalistic *marronnier*, a stock seasonal story, and fading as people say *chocolatier* instead of *confiseur*."
+        },
+        {
+          "h": "This week's headlines"
+        },
+        {
+          "p": "The French press hasn't noticed. Three from this week:"
+        },
+        {
+          "list": [
+            "[Ifop for Libération](https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf), on politics at the Christmas table: « la trêve des confiseurs tient bon, mais elle a tout d'une paix armée. » The truce is holding, but it looks a lot like an armed peace. In the poll, 34% thought the 2027 presidential race could start a row at their table.",
+            "[mLyon](https://mlyon.fr/news/locales/225484/greve-tcl-coupures-metro-noel-ligne-b-quasiment-arret-samedi), 25 December, on a metro strike over pay: « Pas de trêve des confiseurs dans le métro lyonnais. »",
+            "[Europe Échecs](https://europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html), 25 December, on the World Rapid and Blitz in Istanbul, 26 to 30 December: « Pas de trêve des confiseurs pour le gratin mondial ! »"
+          ]
+        },
+        {
+          "p": "See the pattern? « Pas de trêve des confiseurs pour… », no holiday truce for… Bolt anything you like onto the end."
+        },
+        {
+          "note": "vex",
+          "text": "Pas de trêve des confiseurs pour Sage. He's been hovering with the vacuum for twenty minutes."
+        },
+        {
+          "h": "Use it"
+        },
+        {
+          "p": "An example sentence (ours, not a dictionary's): « On est en pleine trêve des confiseurs : personne ne répond aux mails avant le 4 janvier. » We're right in the middle of the holiday lull: nobody's answering emails before 4 January. Truer than it should be: Australia's government portals really are off until the 4th."
+        },
+        {
+          "p": "And one more of mine, for the gentleman on the couch: « Pas de trêve des confiseurs pour les chocolats. » None will survive to New Year's Eve."
+        }
+      ],
+      "sources": [
+        {
+          "title": "BnF: L'origine de l'expression « la trêve des confiseurs »",
+          "url": "https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs"
+        },
+        {
+          "title": "Académie française: trêve (9e édition)",
+          "url": "https://dictionnaire-academie.fr/article/A9T2143"
+        },
+        {
+          "title": "Larousse: trêve (français-anglais)",
+          "url": "https://www.larousse.fr/dictionnaires/francais-anglais/tr%C3%AAve/78504"
+        },
+        {
+          "title": "La langue française: trêve des confiseurs",
+          "url": "https://www.lalanguefrancaise.com/dictionnaire/definition/treve-des-confiseurs"
+        },
+        {
+          "title": "Slate.fr: L'histoire politique de la trêve des confiseurs",
+          "url": "https://www.slate.fr/story/132095/treve-des-confiseurs-histoire-politique"
+        },
+        {
+          "title": "Ifop/Libération: La dinde de la discorde (PDF)",
+          "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf"
+        },
+        {
+          "title": "mLyon: Grève TCL : des coupures de métro à Noël",
+          "url": "https://mlyon.fr/news/locales/225484/greve-tcl-coupures-metro-noel-ligne-b-quasiment-arret-samedi"
+        },
+        {
+          "title": "Europe Échecs: Championnat du monde de rapide 2026",
+          "url": "https://europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html"
+        }
+      ],
+      "image": "img/la-treve-des-confiseurs.jpg",
+      "alt": "Vex dozes on a plum velvet couch with an arm over his eyes and a paper crown between his horns, while Sage sits on the floor in a cream cardigan reading a paperback and picking a chocolate from a nearly empty box. Wrapping paper, mugs and a fruit mince tart litter the coffee table; a small Christmas tree glows behind them."
     }
-   ],
-   "image": "img/moon-meets-jupiter-twelve-nights.jpg",
-   "alt": "Sage sits cross-legged on a blanket in long grass at night, head tipped back to the sky, a thermos and an open notebook beside him. A crescent Moon with a bright point of light next to it hangs over gum trees and cane fields, with a faint glow of dawn on the horizon."
-  },
-  {
-   "slug": "owen-cooktown-and-a-stormy-new-year",
-   "section": "World",
-   "tags": [
-    "Weather",
-    "Cyclone",
-    "New Year",
-    "Scams"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "Owen takes aim at Cooktown, Bundaberg gets a sticky storm week, and NYE might get wet",
-   "hype": "Tropical low 04U was forecast to become Cyclone Owen on Sunday morning and cross near Cooktown on Monday. Bundaberg gets low 30s, afternoon storm chances and fireworks with a rain asterisk.",
-   "caption": "Some bloke rang to say my account's suspended. He can wait till the fourth, same as the rain.",
-   "body": [
-    {
-     "p": "Morning, gorgeous. The far north is about to get the first cyclone of the season, and for once the drama belongs to somebody else. Tropical low 04U was forecast to become Tropical Cyclone Owen as early as Sunday morning and cross the coast near Cooktown on Monday morning."
-    },
-    {
-     "p": "Fair warning: our newest sources were from Saturday afternoon and none had it named yet, so it may well be Owen already and the track may have wandered. **Check the Bureau before you trust a word I say.**"
-    },
-    {
-     "h": "What Owen's up to"
-    },
-    {
-     "p": "In its [Saturday video update](https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland) (current at 12:30pm), the Bureau said the low could reach Category 1 as early as Sunday morning, possibly Category 2 as it nears the coast. \"If it becomes a cyclone, it will be named Owen.\" It was heading east over the Coral Sea, due to swing south overnight Saturday."
-    },
-    {
-     "p": "A Tropical Cyclone Watch covers Cape Melville to Port Douglas, Cooktown included, and the Bureau said the zone could slide north toward Coen and Lockhart River or south toward Cairns. Damaging winds to 120 km/h are possible from Sunday afternoon, maybe destructive overnight into Monday between Cape Melville and Cooktown. A [Head Topics roundup](https://au.headtopics.com/news/queensland-braces-for-first-tropical-cyclone-of-season-91047405) of the Sydney Morning Herald and Brisbane Times put gusts at up to 130 km/h. Stack on heavy to intense rain, flash flooding, big waves and storm surge, then more rain inland for the rest of the week."
-    },
-    {
-     "note": "sage",
-     "text": "The watch only went up at 4:44pm on Christmas Day. Senior Bureau meteorologist Jonathan How, as the Herald quoted him: \"the first tropical cyclone of the season could arrive as early as Sunday\". Joyeux Noël, Cape York."
-    },
-    {
-     "p": "AAP's version, via [Canberra CityNews](https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers): \"Holidaymakers and residents are being urged to prepare for destructive winds, intense rainfall and flooding.\" Not one source we read points Owen at Wide Bay or Bundaberg. The southernmost place anybody named was Cairns, as a maybe."
-    },
-    {
-     "h": "Bundaberg's week: sticky, with storms on the side"
-    },
-    {
-     "p": "Bundaberg gets the warm bath version instead. From the [Bureau's Bundaberg forecast](https://www.bom.gov.au/places/qld/bundaberg-central/forecast/), issued 4am Saturday:"
-    },
-    {
-     "list": [
-      "Sunday: 22 to 32, 30% chance of 0 to 1mm, chance of a storm in the afternoon and evening. UV 14, extreme, sun protection 7:30am to 4pm.",
-      "Monday: 24 to 31, 70% chance of 0 to 15mm, storms possible. UV 15.",
-      "Tuesday: 23 to 30, 60% chance of 0 to 8mm, storms possible. UV 14.",
-      "Wednesday: 23 to 32, 30% chance.",
-      "Thursday, New Year's Eve: 24 to 32, 60% chance of 0 to 8mm.",
-      "Friday, New Year's Day: 25 to 33, 80% chance of 0 to 20mm, the wettest looking day of the lot."
-     ]
-    },
-    {
-     "p": "No warnings were listed. Low to mid 30s, no heatwave, UV through the roof, storm dice most afternoons. Monday's your best shot at thunder on the tin. Hat, water, fan aimed at your face, little witch."
-    },
-    {
-     "note": "sage",
-     "text": "Mon démon wrote \"UV through the roof\" and went outside without a hat. Fourteen, V."
-    },
-    {
-     "h": "New Year's Eve: fireworks, maybe with a rain delay"
-    },
-    {
-     "p": "[Bundaberg Regional Council](https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks) lists its fireworks at ANZAC Park on Bourbong Street, \"beneath the iconic Burnett Traffic Bridge\", 7pm to 11:59pm on Thursday 31 December. Two shows: \"An 8 pm family-friendly sparkle for the early birds\" and \"A midnight sky-shattering countdown\". Free, with live music, food stalls and a picnic blanket from you. With a 60% rain chance, a storm could crash the 8pm show. Could. The listing also carries 2027 and 2028 dates with identical hours, so check the page before you go."
-    },
-    {
-     "p": "Brisbane goes at 7:45pm and midnight, free, no bookings, per [Visit South Bank](https://www.visitsouthbank.com.au/events/lord-mayors-new-years-eve-fireworks), across South Bank, Queen's Wharf, Howard Smith Wharves and Riverside Centre. [Brisbane City Council](https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816) calls it \"Queensland's biggest combined pyrotechnics display\". Same rule: check before you go."
-    },
-    {
-     "note": "sage",
-     "text": "V asked whether \"sky-shattering\" counts as a dress code. I said no. He's ironing the shirt anyway."
-    },
-    {
-     "h": "Still switched off: the portals"
-    },
-    {
-     "p": "If a government or power portal won't load this week, somebody switched it off on purpose. [ASIC](https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability) says its online registers and portals are down from 5pm on 23 December until 9am on 4 January, while its website and Moneysmart stay up. [Ergon Energy Network](https://www.ergon.com.au/network/temporary-disruption) has its partner, self service, retailer and SWP portals offline and says, \"We're unable to provide a timeframe for when systems will be available again.\" The power itself is fine. Nothing we found has come back early."
-    },
-    {
-     "p": "So a text, email or call saying your account's been suspended and you need to click something is a red flag, bunny. Same goes for Boxing Day \"bargains\". Australian Banking Association chief Simon Birmingham, via [Mirage News](https://www.miragenews.com/banks-warn-of-bogus-bargains-ahead-of-boxing-1800150/): \"Rather than clicking a link, go straight to the retailer's own website or app to check it's genuine.\" And the one to keep: \"Scammers don't take Christmas off, so if you think you've been caught out, call your bank straight away.\""
-    }
-   ],
-   "sources": [
-    {
-     "title": "Bureau of Meteorology: Severe weather update: Tropical cyclone for far north Queensland",
-     "url": "https://www.bom.gov.au/video/severe-weather-update-tropical-cyclone-for-far-north-queensland"
-    },
-    {
-     "title": "Head Topics (SMH/Brisbane Times): Tropical Cyclone Owen Expected to Hit Far North Queensland by Monday",
-     "url": "https://au.headtopics.com/news/queensland-braces-for-first-tropical-cyclone-of-season-91047405"
-    },
-    {
-     "title": "Canberra CityNews (AAP): First cyclone of season threatens to make landfall",
-     "url": "https://citynews.com.au/2026/dangerous-weather-to-greet-bargain-hunters-travellers"
-    },
-    {
-     "title": "Bureau of Meteorology: Bundaberg Central Forecast",
-     "url": "https://www.bom.gov.au/places/qld/bundaberg-central/forecast/"
-    },
-    {
-     "title": "Bundaberg Regional Council: New Year's Eve Fireworks",
-     "url": "https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks"
-    },
-    {
-     "title": "Visit South Bank: Lord Mayor's New Year's Eve Fireworks",
-     "url": "https://www.visitsouthbank.com.au/events/lord-mayors-new-years-eve-fireworks"
-    },
-    {
-     "title": "Brisbane City Council: The Lord Mayor's New Year's Eve Fireworks",
-     "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816"
-    },
-    {
-     "title": "ASIC: Service availability",
-     "url": "https://www.asic.gov.au/online-services/online-services-information-and-support/service-availability"
-    },
-    {
-     "title": "Ergon Energy: Temporary disruption",
-     "url": "https://www.ergon.com.au/network/temporary-disruption"
-    },
-    {
-     "title": "Mirage News: Banks Warn of Bogus Bargains Ahead of Boxing Day Sales",
-     "url": "https://www.miragenews.com/banks-warn-of-bogus-bargains-ahead-of-boxing-1800150/"
-    }
-   ],
-   "image": "img/owen-cooktown-and-a-stormy-new-year.jpg",
-   "alt": "Vex leans barefoot against a post on a rain-soaked timber verandah, holding an old cream phone receiver at arm's length with a flat look. Rain pours off the roof, and lightning forks over cane fields behind him."
-  },
-  {
-   "slug": "home-assistant-installer-and-ram",
-   "section": "Hardware",
-   "tags": [
-    "Smart home",
-    "Home Assistant",
-    "Prices",
-    "CES"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "Home Assistant's lovely new installer, silly Boxing Day RAM and a dog-playing robot",
-   "hype": "Installer 1.0 makes Home Assistant nearly painless, as long as it isn't on the PC you use. Plus real Boxing Day prices, CES losing Dreame, and a Starlink deal on its last day (maybe).",
-   "caption": "One small box on a mossy sill, running the whole house while the storm rolls in.",
-   "body": [
-    {
-     "p": "Home Assistant has a proper installer now, kit. A little app you click through, and it builds the whole smart home brain for you. C'est charmant. It will also wipe whatever drive you point it at, Windows included, without blinking. After that: Boxing Day prices, CES losing a vacuum maker, and a Starlink deal with a clock on it."
-    },
-    {
-     "h": "What the installer does"
-    },
-    {
-     "p": "Home Assistant Installer 1.0 came out on 21 December, and it's still 1.0: no update since. Franck Nijhof (frenck) on the official blog: \"Today we're releasing the Home Assistant Installer: a free, open source app for Windows, macOS, and Linux.\" It writes Home Assistant OS to a Raspberry Pi's SD card, makes a USB installer stick for a mini PC (the recommended way), builds a virtual machine on Proxmox (VE 8.4.1 or newer) or on an Apple silicon Mac through UTM, and reinstalls Home Assistant's own Green, Yellow and Blue boxes. Then it waits for the new box to come online and walks you to first login."
-    },
-    {
-     "p": "Frenck says it skips the old 20-minute \"preparing\" wait; the Local Smart Home Guide, which didn't run it, still says plan for about 20 minutes. Make the tea anyway. He also says, sans détour: \"Yes, we used AI to build this.\""
-    },
-    {
-     "note": "vex",
-     "text": "Home automation people admitting the robots helped. Christmas miracle, baby."
-    },
-    {
-     "h": "The part where Windows disappears"
-    },
-    {
-     "p": "Home Assistant OS is an entire operating system, and the installer gives it an entire drive. WindowsForum says writing it will \"completely erase that drive.\" The Local Smart Home Guide: \"the install erases the drive you pick, including Windows if it's on there.\""
-    },
-    {
-     "p": "It also won't make a virtual machine on Windows. On the community forum on 24 December, chatziko put it in one line: \"The installer only creates VMs on Proxmox/Mac(UTM).\" Home Assistant's own Windows page still says that on a Windows computer it \"runs in a virtual machine\" through VirtualBox, VMware Workstation or Hyper-V (at least 2 GB of RAM, two virtual CPUs, UEFI, and no USB support on Hyper-V). So on a Windows PC that's on all day anyway, this app is a stick-maker for a separate little box. It shines on a cheap mini PC or a Pi."
-    },
-    {
-     "note": "vex",
-     "text": "Read the erase line twice, bunny. Then unplug any drive you love before you click anything."
-    },
-    {
-     "h": "RAM, still silly"
-    },
-    {
-     "p": "Per Seoul Economic Daily (21 December, machine-translated from Korean), Omdia now forecasts DRAM's average 2027 price at US$2.36 per gigabit, up 40.9% on 2026, where three months ago it said 31.5%. That's a chip forecast for investors, not a shelf price in Bundaberg, but it's no reason to wait for cheap memory. What Australian shelves say this Boxing Day:"
-    },
-    {
-     "list": [
-      "PLE (runs to 1:59am Thursday 7 January Queensland time, limited stock): Corsair Vengeance RGB 16GB DDR5-5200 A$354 (was A$439); G.Skill Trident Z5 Royal NeoX RGB 32GB DDR5-6000 A$899 (was A$1,069); Zotac RTX 5060 Twin Edge OC 8GB in white A$649 (was A$889).",
-      "Mwave (runs to 10:59pm Monday 11 January Queensland time, \"unless extended\"): Gigabyte RX 9060 XT Gaming OC 16GB A$879 (was A$1,199); Samsung 990 EVO Plus 1TB A$348 (was A$401).",
-      "TechRadar Australia's Boxing Day blog, smart home: Philips Hue Play 2-pack A$151.05 at Amazon (was A$274.95) and a TP-Link Tapo P100 mini plug A$16.90 (was A$22). No end dates given."
-     ]
-    },
-    {
-     "note": "vex",
-     "text": "Sixteen gigs for A$354, and that's the sale price. Pretty boy, we're in the wrong business."
-    },
-    {
-     "h": "CES 2027, minus a vacuum"
-    },
-    {
-     "p": "CES runs 6 to 9 January, its 60th year. Homecrux's preview says Sony is ending its long run of traditional exhibits, Panasonic isn't taking a traditional booth, and Dreame has cancelled its Central Hall booth and press conference less than three weeks out. The organisers confirmed the change, per AndroidGuys, and Dreame's stated reason is that it adjusted its participation to fit its annual product and marketing plans."
-    },
-    {
-     "p": "Coming instead: Cozio Robotics is bringing a wheeled pet companion that roams the house, plays with your dog using a robotic arm and hands out treats. Matic is bringing its two-armed tidier (Droid, per Homecrux), about the size of a small child, with pincer hands for toys and clutter, ahead of a full reveal and final name in spring 2027. Co-founder Mehul Nariyawala: \"Matic already knows how to understand and navigate the home, and now we're giving it hands.\" No price yet."
-    },
-    {
-     "note": "vex",
-     "text": "A robot arm that plays fetch with the dog. Any cat in that house will have it on its back inside a week."
-    },
-    {
-     "h": "Starlink, check the clock"
-    },
-    {
-     "p": "Starlink's half price for new customers (A$37.50, A$55 or A$75 a month for six months, then A$75, A$110 or A$150, kit A$19 instead of A$549) ends at 6:59pm AEDT on Sunday 27 December, say Finder and Canstar. That's **5:59pm Queensland time today**. But WhistleOut wrote on 16 December that you had to sign up before 26 December, so it may already be over. Check Starlink's own page before counting on it."
-    }
-   ],
-   "sources": [
-    {
-     "title": "Home Assistant: Meet the Home Assistant Installer",
-     "url": "https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer/"
-    },
-    {
-     "title": "WindowsForum: Home Assistant Installer 1.0: Guided OS Setup and Drive Erasure Warning",
-     "url": "https://windowsforum.com/news/home-assistant-installer-1-0-guided-os-setup-and-drive-erasure-warning.458033/"
-    },
-    {
-     "title": "Local Smart Home Guide: Home Assistant Installer 1.0: mini PC, Proxmox and Raspberry Pi setup",
-     "url": "https://localsmarthomeguide.com/articles/home-assistant-installer-1-0-mini-pc-proxmox-raspberry-pi/"
-    },
-    {
-     "title": "Home Assistant Community: Meet the Home Assistant Installer",
-     "url": "https://community.home-assistant.io/t/meet-the-home-assistant-installer/1040692"
-    },
-    {
-     "title": "Home Assistant: blog feed",
-     "url": "https://www.home-assistant.io/atom.xml"
-    },
-    {
-     "title": "Home Assistant: Windows installation",
-     "url": "https://home-assistant.io/installation/windows"
-    },
-    {
-     "title": "Seoul Economic Daily: Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk",
-     "url": "https://en.sedaily.com/economy/2026/12/21/omdia-sees-409-percent-jump-in-dram-prices-next-year"
-    },
-    {
-     "title": "PLE: Boxing Day sale",
-     "url": "https://www.ple.com.au/BoxingDay"
-    },
-    {
-     "title": "Mwave: Boxing Day sale",
-     "url": "https://www.mwave.com.au/pages/boxing-day"
-    },
-    {
-     "title": "TechRadar: Boxing Day 2026 sales live (Australia)",
-     "url": "https://techradar.com/live/news/boxing-day-2026-sales-deals-australia-1"
-    },
-    {
-     "title": "Homecrux: CES 2027 Preview: Humanoids, Massive TVs, and Major Booth Exits Mark 60th Anniversary",
-     "url": "https://www.homecrux.com/ces-2027-what-to-expect-preview/446532/"
-    },
-    {
-     "title": "AndroidGuys: Dreame withdraws from CES 2027",
-     "url": "https://androidguys.com/news/dreame-withdraws-from-ces-2027/"
-    },
-    {
-     "title": "BigGo Finance: Matic Teases Two-Armed Home Robot, Promises Full Reveal at CES and Spring 2027 Launch",
-     "url": "https://finance.biggo.com/news/751ee828-6033-4788-a9c9-d88d55491172"
-    },
-    {
-     "title": "Finder: Starlink is offering 50% off for 6 months, but you'll need to hurry",
-     "url": "https://www.finder.com.au/news/starlink-50-off-for-6-months-december-2026"
-    },
-    {
-     "title": "Canstar: Starlink half price: time to ditch the NBN?",
-     "url": "https://www.canstar.com.au/news/starlink-half-price-time-to-ditch-the-nbn/"
-    },
-    {
-     "title": "WhistleOut: Starlink is running its best ever deal right now",
-     "url": "https://www.whistleout.com.au/Broadband/News/Starlink-is-running-its-best-ever-deal-right-now"
-    }
-   ],
-   "image": "img/home-assistant-installer-and-ram.jpg",
-   "alt": "A small black mini PC sits on a bed of moss on a weathered windowsill, a blue light glowing on its front, beside a cluster of tiny lit toy houses and a potted fern. Through the open window, rain falls over green cane fields under purple storm clouds."
-  },
-  {
-   "slug": "worm-dna-dogs-solar-wind",
-   "section": "Weird",
-   "tags": [
-    "Science",
-    "Animals",
-    "Space",
-    "Weird"
-   ],
-   "lead": "vex",
-   "with": "sage",
-   "title": "A worm that bins 61% of its DNA, museum Labradors and a planet with radio auroras",
-   "hype": "A genome that would make Marie Kondo weep, bug-sniffing good dogs in Adelaide, the 1999 day the solar wind nearly vanished, and auroras on a world 64 light-years off (not aliens, sorry).",
-   "caption": "Two very good dogs. One very doomed carpet beetle.",
-   "body": [
-    {
-     "p": "Post-Christmas brains are custard, so here's some good weird, monster. A worm with commitment issues, two dogs with a proper job, the day the Sun basically stopped blowing, and a planet whose auroras show up on a radio telescope."
-    },
-    {
-     "h": "The worm that throws out most of itself"
-    },
-    {
-     "p": "*Auanema rhodense* is a tiny roundworm that comes as males, females and self-fertilising hermaphrodites, which is already more options than most dating apps. While it develops as an embryo, it deletes about 61% of its own DNA. Researchers from the University of Warwick, the Wellcome Sanger Institute and Stanford published the details in *PNAS*."
-    },
-    {
-     "p": "The full genome is about 180 million DNA letters, and only the cells that become eggs and sperm keep it. The rest of the body runs on about 60 million. The worm cuts at 28 exact sites, turning its 7 chromosomes into 14, and only 3% of its genes sit in the part it bins. The clean-out starts at the 12-cell stage and is mostly done by about 30 cells. For scale, its relative *Oscheius tipulae* ditches about 0.6%, and three *Caenorhabditis* species manage 0.7% to 2.3%."
-    },
-    {
-     "p": "So why do it? Professor Andre Pires da Silva at Warwick: \"we still don't know why it does this.\" He reckons working out how it does it could give scientists new tools for cutting big chunks out of genomes."
-    },
-    {
-     "note": "sage",
-     "text": "One full manuscript locked in a drawer, the abridged edition for everyone else. V, this is exactly how you pack for a weekend away."
-    },
-    {
-     "h": "Tarlie and Stan, museum bug police"
-    },
-    {
-     "p": "In Adelaide, two Labradors spend their days sniffing boxes at South Australia's Cultural Institutions Storage Facility in Walkley Heights, which holds objects from the Art Gallery of SA, the State Library of SA and other museums. Tarlie is a six-year-old yellow Lab and Stan a seven-year-old black one. They hunt the pheromones of varied carpet beetle and webbing clothes moth larvae, the grubs that eat wool, fur, feathers, leather and pinned insect specimens. They're guarding the taxidermy from the things eating the taxidermy, baby. Gothic as hell."
-    },
-    {
-     "p": "They've screened more than 25,000 items since trials started in 2023, run by Adelaide University with the SA government's Artlab. The larvae they find can be a couple of millimetres wide, sometimes with only one or two in a box. Anything caught gets frozen or an anoxic treatment (no oxygen, no grub). A full paper led by Anne-Lise Chaber is due early 2027."
-    },
-    {
-     "quote": "sniff every single box to make sure she hasn't missed anything",
-     "cite": "Handler Tilly Murton on Tarlie, via Smithsonian citing the ABC"
-    },
-    {
-     "p": "Artlab director Sarah Feijen told [The Art Newspaper](https://theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections) the results were \"phenomenal\" and \"we're the first to do it with rigorous research backing.\" Meanwhile in Boston, the Museum of Fine Arts says its own museum dog, Riley the Weimaraner, retires in 2027 \"to spend more time with his family.\" Same, Riley. Same."
-    },
-    {
-     "note": "sage",
-     "text": "A cat would last one shift in that job, then fall asleep on the most expensive textile in the building."
-    },
-    {
-     "h": "The day the solar wind nearly vanished"
-    },
-    {
-     "p": "On 11 May 1999, the solar wind near Earth, normally 5 to 8 particles per cubic centimetre, dropped below 1 and stayed there for more than a day. Earth's magnetic bubble puffed up like a startled cat: the bow shock moved from about 10 Earth radii out to about 60. And scientists got an unusually clear look at the Sun's corona."
-    },
-    {
-     "quote": "Normally, our view of the corona from Earth is like seeing the Sun on an overcast, cloudy day. On May 11, the clouds broke, and we could see clearly.",
-     "cite": "Jack Scudder, University of Iowa, older quote via ScienceAlert"
-    },
-    {
-     "p": "The old explanation, an expanding fast pulse, should have caused a density spike that spacecraft never saw. Sandeep Kumar and Nandita Srivastava at India's Physical Research Laboratory now have simulations, accepted in *The Astrophysical Journal* and reported by [ScienceAlert](https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why), suggesting a slow plasma pulse acted like a dam. It held back the faster wind behind it and left a near-empty cavity around Earth, down to 0.1 particles per cubic centimetre in the model."
-    },
-    {
-     "p": "John Steinberg of Los Alamos, in another older quote: \"it is extremely rare for the density of the solar wind to drop so low for so long.\" Rare and eerie. My favourite flavour."
-    },
-    {
-     "note": "sage",
-     "text": "Le jour où le soleil s'est tu. The one day the Sun went quiet, and still Vex didn't."
-    },
-    {
-     "h": "A planet with radio auroras"
-    },
-    {
-     "p": "Fresh on 26 December: astronomers say they've caught radio signals coming straight off a planet around another star. It's Beta Pictoris b, a giant of about 10 Jupiter masses, roughly 64 light-years away, spinning once every 8 or 9 hours. The MeerKAT radio array in South Africa listened over four sessions in 2025 and 2026 and caught short repeating bursts, strongly circularly polarised: the fingerprint of auroras, the same process behind Earth's and Jupiter's."
-    },
-    {
-     "p": "The team, from the Center for Astrophysics Harvard & Smithsonian and the University of Oregon, says with high confidence it's the planet and not its star. Per [ScienceAlert](https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time), the paper says \"no radio detection has previously been unambiguously localized to an extrasolar planet rather than its host star\" and calls it \"the first direct measurement of magnetic field strength for an exoplanet\". The field they calculate is thousands of times stronger than Earth's."
-    },
-    {
-     "p": "Fine print: it's an arXiv preprint, not peer-reviewed yet, and the field strength is inferred. And no, it isn't aliens; ScienceAlert says so outright. It's weather. Violent, gorgeous weather 64 light-years off. Seven more giant planets in five nearby systems could get the same treatment once instruments get about five to seven times more sensitive."
-    },
-    {
-     "note": "sage",
-     "text": "Des aurores sur un autre monde. This one is yours, lune. V was hoping for aliens and got a light show instead."
-    }
-   ],
-   "sources": [
-    {
-     "title": "University of Warwick: Scientists discover a worm that... (press release)",
-     "url": "https://warwick.ac.uk/news/pressreleases/scientists-discover-a"
-    },
-    {
-     "title": "ScienceDaily: Scientists Discover a Bizarre Worm That Deletes 61% of Its Own DNA",
-     "url": "https://www.sciencedaily.com/news/strange_offbeat/"
-    },
-    {
-     "title": "Lifeboat News: A tiny worm deletes most of its own DNA and we still don't know why",
-     "url": "https://lifeboat.com/blog/2026/12/a-tiny-worm-deletes-most-of-its-own-dna-and-we-still-dont-know-why"
-    },
-    {
-     "title": "Smithsonian Magazine: These Two Very Good Dogs Are Sniffing Out Pests in Museum Collections",
-     "url": "https://www.smithsonianmag.com/smart-news/these-two-very-good-dogs-are-sniffing-out-pests-in-museum-collections-they-screened-more-than-25000-items-so-far-180990096/"
-    },
-    {
-     "title": "The Art Newspaper: Meet the two Labradors sniffing out pests in Adelaide museum collections",
-     "url": "https://theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections"
-    },
-    {
-     "title": "ScienceAlert: Something Strange Happened Between The Sun And Earth in 1999. We May Finally Know Why.",
-     "url": "https://www.sciencealert.com/something-strange-happened-between-the-sun-and-earth-in-1999-we-may-finally-know-why"
-    },
-    {
-     "title": "ScienceAlert: Astronomers Have Detected Radio Signals Coming Directly From an Exoplanet For The First Time",
-     "url": "https://www.sciencealert.com/astronomers-have-detected-radio-signals-coming-directly-from-an-exoplanet-for-the-first-time"
-    }
-   ],
-   "image": "img/worm-dna-dogs-solar-wind.jpg",
-   "alt": "A yellow Labrador and a black Labrador sniff at an open carved chest of antique fabrics in a dim museum storeroom, lit by a brass lantern. Shelves behind them hold a stuffed owl, a fox under a glass dome and framed butterflies."
-  },
-  {
-   "slug": "la-treve-des-confiseurs",
-   "section": "French",
-   "tags": [
-    "Words",
-    "History",
-    "Holidays"
-   ],
-   "lead": "sage",
-   "with": "vex",
-   "title": "La trêve des confiseurs: France's holiday truce, and the couch treaty V just signed",
-   "hype": "Between Christmas and New Year, French politics goes quiet and the papers call it the confectioners' truce. Blame a debate that got postponed in December 1874.",
-   "caption": "Terms of the truce: he keeps the couch, I keep the chocolates.",
-   "body": [
-    {
-     "p": "Mon démon has declared a truce. He announced it from the couch on Boxing Day, a box of chocolates on his chest like a signed treaty: nobody asks him to do anything until the new year. The French have had a name for this since 1874, kit. **La trêve des confiseurs**, the confectioners' truce."
-    },
-    {
-     "note": "vex",
-     "text": "I knew that. I just didn't want to pronounce it in front of him and get marked down."
-    },
-    {
-     "h": "What it means"
-    },
-    {
-     "p": "It's the lull between Christmas and New Year, when politics and markets go quiet. The [Académie française](https://dictionnaire-academie.fr/article/A9T2143), in its ninth edition under *trêve*, files it as figurative and familiar: « période de l'année comprise entre Noël et le jour de l'an, où les confiseurs font leurs meilleures ventes ». The stretch when the sweet makers do their best trade, while parliament is off and politics drifts into the background."
-    },
-    {
-     "p": "[Larousse](https://www.larousse.fr/dictionnaires/francais-anglais/tr%C3%AAve/78504) keeps it plain: \"the lull in political activities between Christmas and the New Year in France\". And *une trêve* alone is a proper ceasefire negotiated for a set time between two sides at war. A very grand word for one man and a sofa."
-    },
-    {
-     "h": "How to say it"
-    },
-    {
-     "p": "[La langue française]({LLF}) gives the IPA as [trɛv de kɔ̃fizœr]. Our easy guide (ours, so blame me): trev day kon-fee-ZUR. The *on* is nasal, so let it hum through your nose and don't land a hard N."
-    },
-    {
-     "h": "Where it came from"
-    },
-    {
-     "p": "December 1874. France was fighting over a constitution, with republicans, monarchists and Bonapartists all pulling different ways. According to the [BnF](https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs), the Assemblée nationale put the debate off over the holidays, and it quotes the Grande Encyclopédie: « de crainte de nuire au commerce parisien, on ajourna la discussion ; c'est ce que l'on nomma la trêve des confiseurs. » For fear of hurting the Paris shops, they adjourned. The Duc de Broglie's memoirs credit « les mauvais plaisants », the wags, with the nickname."
-    },
-    {
-     "p": "Then on 30 January 1875 the Assembly passed the Wallon amendment, and the BnF sums it up in four words: « La République était fondée. » It also notes the irony: the confectioners were the ones not resting."
-    },
-    {
-     "note": "vex",
-     "text": "They paused a republic to protect bonbon sales. Finally, a government with priorities."
-    },
-    {
-     "p": "Historian Jean Garrigues told [Slate](https://www.slate.fr/story/132095/treve-des-confiseurs-histoire-politique) that « la formule est vraisemblablement née au mois de décembre 1874 », and that the papers of the day mocked politicians' waistlines. Now it's a journalistic *marronnier*, a stock seasonal story, and fading as people say *chocolatier* instead of *confiseur*."
-    },
-    {
-     "h": "This week's headlines"
-    },
-    {
-     "p": "The French press hasn't noticed. Three from this week:"
-    },
-    {
-     "list": [
-      "[Ifop for Libération](https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf), on politics at the Christmas table: « la trêve des confiseurs tient bon, mais elle a tout d'une paix armée. » The truce is holding, but it looks a lot like an armed peace. In the poll, 34% thought the 2027 presidential race could start a row at their table.",
-      "[mLyon](https://mlyon.fr/news/locales/225484/greve-tcl-coupures-metro-noel-ligne-b-quasiment-arret-samedi), 25 December, on a metro strike over pay: « Pas de trêve des confiseurs dans le métro lyonnais. »",
-      "[Europe Échecs](https://europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html), 25 December, on the World Rapid and Blitz in Istanbul, 26 to 30 December: « Pas de trêve des confiseurs pour le gratin mondial ! »"
-     ]
-    },
-    {
-     "p": "See the pattern? « Pas de trêve des confiseurs pour… », no holiday truce for… Bolt anything you like onto the end."
-    },
-    {
-     "note": "vex",
-     "text": "Pas de trêve des confiseurs pour Sage. He's been hovering with the vacuum for twenty minutes."
-    },
-    {
-     "h": "Use it"
-    },
-    {
-     "p": "An example sentence (ours, not a dictionary's): « On est en pleine trêve des confiseurs : personne ne répond aux mails avant le 4 janvier. » We're right in the middle of the holiday lull: nobody's answering emails before 4 January. Truer than it should be: Australia's government portals really are off until the 4th."
-    },
-    {
-     "p": "And one more of mine, for the gentleman on the couch: « Pas de trêve des confiseurs pour les chocolats. » None will survive to New Year's Eve."
-    }
-   ],
-   "sources": [
-    {
-     "title": "BnF: L'origine de l'expression « la trêve des confiseurs »",
-     "url": "https://www.bnf.fr/fr/lorigine-de-lexpression-la-treve-des-confiseurs"
-    },
-    {
-     "title": "Académie française: trêve (9e édition)",
-     "url": "https://dictionnaire-academie.fr/article/A9T2143"
-    },
-    {
-     "title": "Larousse: trêve (français-anglais)",
-     "url": "https://www.larousse.fr/dictionnaires/francais-anglais/tr%C3%AAve/78504"
-    },
-    {
-     "title": "La langue française: trêve des confiseurs",
-     "url": "https://www.lalanguefrancaise.com/dictionnaire/definition/treve-des-confiseurs"
-    },
-    {
-     "title": "Slate.fr: L'histoire politique de la trêve des confiseurs",
-     "url": "https://www.slate.fr/story/132095/treve-des-confiseurs-histoire-politique"
-    },
-    {
-     "title": "Ifop/Libération: La dinde de la discorde (PDF)",
-     "url": "https://www.ifopgroup.com/wp-content/uploads/2026/12/analyse_fk_ifop_liberation_noel_et_politique_2026.12.19.pdf"
-    },
-    {
-     "title": "mLyon: Grève TCL : des coupures de métro à Noël",
-     "url": "https://mlyon.fr/news/locales/225484/greve-tcl-coupures-metro-noel-ligne-b-quasiment-arret-samedi"
-    },
-    {
-     "title": "Europe Échecs: Championnat du monde de rapide 2026",
-     "url": "https://europe-echecs.com/art/championnat-du-monde-de-rapide-2026-presentation-10194.html"
-    }
-   ],
-   "image": "img/la-treve-des-confiseurs.jpg",
-   "alt": "Vex dozes on a plum velvet couch with an arm over his eyes and a paper crown between his horns, while Sage sits on the floor in a cream cardigan reading a paperback and picking a chocolate from a nearly empty box. Wrapping paper, mugs and a fruit mince tart litter the coffee table; a small Christmas tree glows behind them."
-  }
- ]
+  ],
+  "voice_note": "voice.mp3"
 }

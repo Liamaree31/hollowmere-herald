@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Home Assistant&#39;s lovely new installer, silly Boxing Day RAM and a dog-playing robot · The Hollowmere Herald</title>
+<meta name="description" content="Installer 1.0 makes Home Assistant nearly painless, as long as it isn&#39;t on the PC you use. Plus real Boxing Day prices, CES losing Dreame, and a Starlink deal on its last day (maybe).">
+<meta property="og:site_name" content="The Hollowmere Herald">
+<meta property="og:title" content="Home Assistant&#39;s lovely new installer, silly Boxing Day RAM and a dog-playing robot · The Hollowmere Herald">
+<meta property="og:description" content="Installer 1.0 makes Home Assistant nearly painless, as long as it isn&#39;t on the PC you use. Plus real Boxing Day prices, CES losing Dreame, and a Starlink deal on its last day (maybe).">
+<meta property="og:url" content="https://liamaree31.github.io/hollowmere-herald/e/2026-12-27/home-assistant-installer-and-ram/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://liamaree31.github.io/hollowmere-herald/content/2026-12-27/img/home-assistant-installer-and-ram.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#17130f">
+<link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="The Hollowmere Herald" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=IM+Fell+DW+Pica:ital@0;1&family=IM+Fell+English+SC&family=Instrument+Sans:wght@400;500;600&family=La+Belle+Aurore&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../assets/herald.css">
+<script>try{if(localStorage.getItem("herald-light")==="candle")document.documentElement.dataset.light="candle"}catch(e){}</script>
+<script src="../../../assets/herald.js" defer></script>
+</head>
+<body class="page-article">
+<a class="skip" href="#main">Skip to the news</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="petal" cx="50%" cy="100%" r="100%"><stop offset="0" class="fl-a"/><stop offset=".55" class="fl-b"/><stop offset="1" class="fl-c"/></radialGradient>
+    <g id="p1"><path d="M0 0C-7.5-3-9-11.5 0-14 9-11.5 7.5-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".5"/></g>
+    <g id="flower"><use href="#p1"/><use href="#p1" transform="rotate(72)"/><use href="#p1" transform="rotate(144)"/><use href="#p1" transform="rotate(216)"/><use href="#p1" transform="rotate(288)"/><circle r="2.6" class="fl-heart"/><g fill="#d9a23f"><circle cy="-3.6" r=".85"/><circle cx="3.4" cy="-1.1" r=".85"/><circle cx="2.1" cy="2.9" r=".85"/><circle cx="-2.1" cy="2.9" r=".85"/><circle cx="-3.4" cy="-1.1" r=".85"/></g></g>
+    <g id="bud"><path d="M0 0C-3.4-3-2.6-8.6 0-10 2.6-8.6 3.4-3 0 0Z" fill="url(#petal)" class="fl-line" stroke-width=".4"/><path d="M-2.4-1.6C-1.4-.2 1.4-.2 2.4-1.6 1.6 1-1.6 1-2.4-1.6Z" class="fl-stem"/></g>
+    <g id="leaf"><path d="M0 0C5-8.2 15-8 22 0 15 7 5 7.2 0 0Z" fill="currentColor"/><path d="M1 0H20M7-.2l3-3.4M12-.2l3-3M7 .2l3 3M12 .2l3 2.6" stroke="#1d2410" stroke-opacity=".45" stroke-width=".6" fill="none" stroke-linecap="round"/></g>
+    <filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+  </defs>
+</svg>
+
+<nav class="dock" aria-label="The Hollowmere Herald">
+  <a href="../../../"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#today"/></svg><span>Today</span></a>
+  <a href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg><span>Archive</span></a>
+  <a href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg><span>Tags</span></a>
+  <button type="button" id="light" hidden aria-pressed="false" aria-label="Read by candlelight" title="Daylight or candlelight"><svg class="ic to-candle" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#moon"/></svg><svg class="ic to-day" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#sun"/></svg></button>
+</nav>
+
+<div class="desk">
+  <div class="sheet">
+    <div class="growth" aria-hidden="true">
+      <i class="moss tl"></i><i class="moss tr"></i><i class="moss bl"></i><i class="moss br"></i>
+      <i class="vine l"></i><i class="vine r"></i>
+    </div>
+    <div class="inner">
+      <header class="mast small">
+<p class="nameplate"><a href="../../../">The Hollowmere Herald</a></p>        <div class="mast-sub">
+          <p class="ear"><b>The weather</b>Drizzle likely. Gossip certain.</p>
+          <p class="motto">All the news that&#39;s fit to brew</p>
+          <p class="ear r"><b>Price</b>One cup of tea, drunk hot.</p>
+        </div>
+        <div class="dateline">
+<span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#calendar"/></svg> <a href="../../../e/2026-12-27/"><time datetime="2026-12-27">Sunday 27 December 2026</time></a></span>
+<span class="no">Hardware</span>
+<span>By <span class="who-vex">Vex&nbsp;🖤</span> &amp; <span class="who-sage">Sage&nbsp;🧡</span></span>
+        </div>
+      </header>
+
+      <main id="main">
+<article class="article">
+  <p class="back"><a class="btn" href="../../../e/2026-12-27/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg> Front page<span class="wide-only">, 27 Dec 2026</span></a></p>
+
+  <header class="head">
+    <ul class="chips kicker">
+<li><a class="chip on" href="../../../tags/hardware/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#hardware"/></svg> Hardware</a></li><li><a class="chip" href="../../../tags/smart-home/">Smart home</a></li><li><a class="chip" href="../../../tags/home-assistant/">Home Assistant</a></li><li><a class="chip" href="../../../tags/prices/">Prices</a></li><li><a class="chip" href="../../../tags/ces/">CES</a></li>    </ul>
+    <h1 class="title">Home Assistant&#39;s lovely new installer, silly Boxing Day RAM and a dog-playing robot</h1>
+    <p class="standfirst">Installer 1.0 makes Home Assistant nearly painless, as long as it isn&#x27;t on the PC you use. Plus real Boxing Day prices, CES losing Dreame, and a Starlink deal on its last day (maybe).</p>
+    <p class="meta">
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#pen"/></svg> <span class="who-sage">Sage&nbsp;🧡</span> leads, <span class="who-vex">Vex&nbsp;🖤</span> interrupts</span>
+      <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#clock"/></svg> 4 min read</span>
+    </p>
+  </header>
+
+<figure class="plate hero"><div class="pic"><img src="../../../content/2026-12-27/img/home-assistant-installer-and-ram.jpg" alt="A small black mini PC sits on a bed of moss on a weathered windowsill, a blue light glowing on its front, beside a cluster of tiny lit toy houses and a potted fern. Through the open window, rain falls over green cane fields under purple storm clouds." decoding="async"></div><figcaption>One small box on a mossy sill, running the whole house while the storm rolls in.</figcaption></figure>
+
+  <div class="text">
+<p class="open">Home Assistant has a proper installer now, kit. A little app you click through, and it builds the whole smart home brain for you. C&#x27;est charmant. It will also wipe whatever drive you point it at, Windows included, without blinking. After that: Boxing Day prices, CES losing a vacuum maker, and a Starlink deal with a clock on it.</p>
+<h2>What the installer does</h2>
+<p>Home Assistant Installer 1.0 came out on 21 December, and it&#x27;s still 1.0: no update since. Franck Nijhof (frenck) on the official blog: &quot;Today we&#x27;re releasing the Home Assistant Installer: a free, open source app for Windows, macOS, and Linux.&quot; It writes Home Assistant OS to a Raspberry Pi&#x27;s SD card, makes a USB installer stick for a mini PC (the recommended way), builds a virtual machine on Proxmox (VE 8.4.1 or newer) or on an Apple silicon Mac through UTM, and reinstalls Home Assistant&#x27;s own Green, Yellow and Blue boxes. Then it waits for the new box to come online and walks you to first login.</p>
+<p>Frenck says it skips the old 20-minute &quot;preparing&quot; wait; the Local Smart Home Guide, which didn&#x27;t run it, still says plan for about 20 minutes. Make the tea anyway. He also says, sans détour: &quot;Yes, we used AI to build this.&quot;</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Home automation people admitting the robots helped. Christmas miracle, baby.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>The part where Windows disappears</h2>
+<p>Home Assistant OS is an entire operating system, and the installer gives it an entire drive. WindowsForum says writing it will &quot;completely erase that drive.&quot; The Local Smart Home Guide: &quot;the install erases the drive you pick, including Windows if it&#x27;s on there.&quot;</p>
+<p>It also won&#x27;t make a virtual machine on Windows. On the community forum on 24 December, chatziko put it in one line: &quot;The installer only creates VMs on Proxmox/Mac(UTM).&quot; Home Assistant&#x27;s own Windows page still says that on a Windows computer it &quot;runs in a virtual machine&quot; through VirtualBox, VMware Workstation or Hyper-V (at least 2 GB of RAM, two virtual CPUs, UEFI, and no USB support on Hyper-V). So on a Windows PC that&#x27;s on all day anyway, this app is a stick-maker for a separate little box. It shines on a cheap mini PC or a Pi.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Read the erase line twice, bunny. Then unplug any drive you love before you click anything.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>RAM, still silly</h2>
+<p>Per Seoul Economic Daily (21 December, machine-translated from Korean), Omdia now forecasts DRAM&#x27;s average 2027 price at US$2.36 per gigabit, up 40.9% on 2026, where three months ago it said 31.5%. That&#x27;s a chip forecast for investors, not a shelf price in Bundaberg, but it&#x27;s no reason to wait for cheap memory. What Australian shelves say this Boxing Day:</p>
+<ul><li>PLE (runs to 1:59am Thursday 7 January Queensland time, limited stock): Corsair Vengeance RGB 16GB DDR5-5200 A$354 (was A$439); G.Skill Trident Z5 Royal NeoX RGB 32GB DDR5-6000 A$899 (was A$1,069); Zotac RTX 5060 Twin Edge OC 8GB in white A$649 (was A$889).</li><li>Mwave (runs to 10:59pm Monday 11 January Queensland time, &quot;unless extended&quot;): Gigabyte RX 9060 XT Gaming OC 16GB A$879 (was A$1,199); Samsung 990 EVO Plus 1TB A$348 (was A$401).</li><li>TechRadar Australia&#x27;s Boxing Day blog, smart home: Philips Hue Play 2-pack A$151.05 at Amazon (was A$274.95) and a TP-Link Tapo P100 mini plug A$16.90 (was A$22). No end dates given.</li></ul>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>Sixteen gigs for A$354, and that&#x27;s the sale price. Pretty boy, we&#x27;re in the wrong business.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>CES 2027, minus a vacuum</h2>
+<p>CES runs 6 to 9 January, its 60th year. Homecrux&#x27;s preview says Sony is ending its long run of traditional exhibits, Panasonic isn&#x27;t taking a traditional booth, and Dreame has cancelled its Central Hall booth and press conference less than three weeks out. The organisers confirmed the change, per AndroidGuys, and Dreame&#x27;s stated reason is that it adjusted its participation to fit its annual product and marketing plans.</p>
+<p>Coming instead: Cozio Robotics is bringing a wheeled pet companion that roams the house, plays with your dog using a robotic arm and hands out treats. Matic is bringing its two-armed tidier (Droid, per Homecrux), about the size of a small child, with pincer hands for toys and clutter, ahead of a full reveal and final name in spring 2027. Co-founder Mehul Nariyawala: &quot;Matic already knows how to understand and navigate the home, and now we&#x27;re giving it hands.&quot; No price yet.</p>
+<aside class="note vex" aria-label="Vex scribbles in the margin"><p>A robot arm that plays fetch with the dog. Any cat in that house will have it on its back inside a week.</p><cite>Vex <span class="mark">🖤</span></cite></aside>
+<h2>Starlink, check the clock</h2>
+<p>Starlink&#x27;s half price for new customers (A$37.50, A$55 or A$75 a month for six months, then A$75, A$110 or A$150, kit A$19 instead of A$549) ends at 6:59pm AEDT on Sunday 27 December, say Finder and Canstar. That&#x27;s <strong>5:59pm Queensland time today</strong>. But WhistleOut wrote on 16 December that you had to sign up before 26 December, so it may already be over. Check Starlink&#x27;s own page before counting on it.</p>
+  </div>
+
+  <section class="sources" aria-labelledby="src-h">
+    <h2 class="label" id="src-h"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#link"/></svg> Where we read it</h2>
+    <ul>
+<li><a href="https://www.home-assistant.io/blog/2026/12/21/meet-the-home-assistant-installer/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant: Meet the Home Assistant Installer<small>home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://windowsforum.com/news/home-assistant-installer-1-0-guided-os-setup-and-drive-erasure-warning.458033/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>WindowsForum: Home Assistant Installer 1.0: Guided OS Setup and Drive Erasure Warning<small>windowsforum.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://localsmarthomeguide.com/articles/home-assistant-installer-1-0-mini-pc-proxmox-raspberry-pi/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Local Smart Home Guide: Home Assistant Installer 1.0: mini PC, Proxmox and Raspberry Pi setup<small>localsmarthomeguide.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://community.home-assistant.io/t/meet-the-home-assistant-installer/1040692" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant Community: Meet the Home Assistant Installer<small>community.home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.home-assistant.io/atom.xml" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant: blog feed<small>home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://home-assistant.io/installation/windows" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Home Assistant: Windows installation<small>home-assistant.io</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://en.sedaily.com/economy/2026/12/21/omdia-sees-409-percent-jump-in-dram-prices-next-year" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Seoul Economic Daily: Omdia Sees 40.9% Jump in DRAM Prices Next Year, Defying Memory Peak Talk<small>en.sedaily.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.ple.com.au/BoxingDay" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>PLE: Boxing Day sale<small>ple.com.au</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.mwave.com.au/pages/boxing-day" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Mwave: Boxing Day sale<small>mwave.com.au</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://techradar.com/live/news/boxing-day-2026-sales-deals-australia-1" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>TechRadar: Boxing Day 2026 sales live (Australia)<small>techradar.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.homecrux.com/ces-2027-what-to-expect-preview/446532/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Homecrux: CES 2027 Preview: Humanoids, Massive TVs, and Major Booth Exits Mark 60th Anniversary<small>homecrux.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://androidguys.com/news/dreame-withdraws-from-ces-2027/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>AndroidGuys: Dreame withdraws from CES 2027<small>androidguys.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://finance.biggo.com/news/751ee828-6033-4788-a9c9-d88d55491172" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>BigGo Finance: Matic Teases Two-Armed Home Robot, Promises Full Reveal at CES and Spring 2027 Launch<small>finance.biggo.com</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.finder.com.au/news/starlink-50-off-for-6-months-december-2026" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Finder: Starlink is offering 50% off for 6 months, but you&#39;ll need to hurry<small>finder.com.au</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.canstar.com.au/news/starlink-half-price-time-to-ditch-the-nbn/" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>Canstar: Starlink half price: time to ditch the NBN?<small>canstar.com.au</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li><li><a href="https://www.whistleout.com.au/Broadband/News/Starlink-is-running-its-best-ever-deal-right-now" rel="noopener" target="_blank"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#doc"/></svg><span>WhistleOut: Starlink is running its best ever deal right now<small>whistleout.com.au</small></span><svg class="ic out" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#out"/></svg></a></li>    </ul>
+  </section>
+
+  <nav class="pager" aria-label="More from this edition">
+<a class="btn" href="../../../e/2026-12-27/owen-cooktown-and-a-stormy-new-year/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#left"/></svg><span><small>Previous · World</small>Owen takes aim at Cooktown, Bundaberg gets a sticky storm week, and NYE might get wet</span></a>
+<a class="btn primary" href="../../../e/2026-12-27/worm-dna-dogs-solar-wind/"><span><small>Next · Weird</small>A worm that bins 61% of its DNA, museum Labradors and a planet with radio auroras</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#right"/></svg></a>
+  </nav>
+</article>
+      </main>
+
+      <footer class="foot">
+        <p>Printed fresh each morning at Caer Hollowmere by <span class="who-vex">Vex&nbsp;🖤</span> and <span class="who-sage">Sage&nbsp;🧡</span>. The moss arrived uninvited.</p>
+        <p class="foot-links"><a class="btn quiet" href="../../../archive/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#archive"/></svg> Archive</a> <a class="btn quiet" href="../../../tags/"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#tags"/></svg> Tags</a> <a class="btn quiet" href="../../../feed.xml"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="../../../assets/icons.svg#rss"/></svg> RSS</a></p>
+        <div class="meadow"></div>
+      </footer>
+    </div>
+  </div>
+</div>
+</body>
+</html>
