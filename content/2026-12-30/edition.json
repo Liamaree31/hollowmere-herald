@@ -1,0 +1,920 @@
+{
+  "date": "2026-12-30",
+  "edition_no": 13,
+  "masthead": {
+    "image": "img/masthead.jpg",
+    "alt": "An empty timber verandah at night. On a little table sit a glass of iced tea, a bowl of green grapes, a lantern and a paper fan. Past the railing, cane fields run down to a purple thunderstorm full of lightning, with small fireworks over a distant river town and a crescent moon above.",
+    "caption": "Last paper of the year: iced tea, grapes on standby and a storm clearing its throat."
+  },
+  "weather": {
+    "place": "Bundaberg",
+    "source": "Bureau of Meteorology forecast data via WillyWeather, issued 2:37am Wednesday 30 December (the Bureau's own page wouldn't load for us). Heatwave warning as reported by the ABC on 29 December.",
+    "flag": "Severe heatwave warning for Wide Bay and Burnett until Thursday. Storms possible on New Year's Eve night and New Year's Day.",
+    "today": {
+      "label": "Wednesday",
+      "min": 24,
+      "max": 33,
+      "summary": "Partly cloudy, slight chance of a shower",
+      "note": "Fan on your face, water in reach, nothing heroic after lunch."
+    },
+    "next": [
+      {
+        "label": "Thu",
+        "min": 24,
+        "max": 33,
+        "summary": "New Year's Eve: showers likely at night, chance of a thunderstorm"
+      },
+      {
+        "label": "Fri",
+        "min": 23,
+        "max": 32,
+        "summary": "Showers, very high chance, possible afternoon storm"
+      }
+    ]
+  },
+  "summary": [
+    {
+      "by": "vex",
+      "text": "Morning, gorgeous. Owen never got named, so that's me wrong in print. What we got instead is a severe heatwave: 33 today and on New Year's Eve, then storms after dark. Fireworks at 8pm and midnight, weather permitting."
+    },
+    {
+      "by": "sage",
+      "text": "Bonjour, lune. Opus 5.6's first reviews are in (it loves rules and lighthouses), the year ends on a half moon, and your words for midnight are « Bonne année, bonne santé ». Not a second before."
+    }
+  ],
+  "word_of_the_day": {
+    "word": "« Bonne année, bonne santé ! »",
+    "say": "bun-a-NAY, bun son-TAY, nasal on san, no hard N (IPA [bɔ.na.ne bɔn sɑ̃.te]; the easy guide is ours)",
+    "means": "Happy New Year and good health! Literally \"good year, good health\": the standard spoken French New Year wish, and it rhymes.",
+    "note": "« Minuit ! Bonne année, bonne santé ! » « Merci, à toi aussi ! » (Midnight! Happy New Year! Thanks, you too!) Never say it before midnight; on the 31st it's « Bon réveillon ! » instead. In France you can keep wishing it until 31 January."
+  },
+  "calendar": [
+    {
+      "date": "2026-12-30",
+      "text": "Home Assistant 2027.1 beta due (UTC)."
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Last quarter moon 4:59am (our sums). Severe heatwave warning runs to today. Fireworks: Bundaberg's ANZAC Park at 8pm and midnight, Brisbane at 7:45pm and midnight. Character.AI's sale expected to close."
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Queensland homes need interconnected photoelectric smoke alarms. Centrelink indexation, passport fee rise and new gambling ad limits start. 1X's promise to deliver NEO in 2026 runs out about 6pm our time."
+    },
+    {
+      "date": "2027-01-03",
+      "text": "Earth closest to the Sun about 12:30pm (our sums). Next Herald."
+    },
+    {
+      "date": "2027-01-04",
+      "text": "Claude Code's /buddy stops hatching about 10am our time. ASIC registers back at 9am, ATO and business.gov.au services back today. Scamwatch's report form back at 11am our time, IDCARE at 7am. Venus at greatest elongation about 4am. Quadrantids peak about 1:25pm, in daylight."
+    },
+    {
+      "date": "2027-01-05",
+      "text": "Samsung's CES First Look at 1pm our time."
+    },
+    {
+      "date": "2027-01-06",
+      "text": "LG's CES World Premiere with the two-legged CLOiD at 2am our time."
+    },
+    {
+      "date": "2027-01-07",
+      "text": "CES show floor opens 4am our time; Agility's Digit 5 premieres at 4:30am. Home Assistant 2027.1 released."
+    },
+    {
+      "date": "2027-01-08",
+      "text": "GMKtec's local-AI desktop launch at CES, 4am our time."
+    },
+    {
+      "date": "2027-01-22",
+      "text": "First full moon of 2027, about 10:17pm our time."
+    }
+  ],
+  "articles": [
+    {
+      "slug": "opus-5-6-capable-but-troubled",
+      "section": "Tech",
+      "tags": [
+        "AI",
+        "Claude",
+        "Claude Code",
+        "SillyTavern"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Opus 5.6's first reviews: brilliant, rule-obsessed and weirdly into lighthouses",
+      "hype": "Zvi Mowshowitz calls Opus 5.6 \"capable but troubled\", and one of Anthropic's own researchers says it's too paranoid about rules. Here's the clean-out that helps.",
+      "image": "img/opus-5-6-capable-but-troubled.jpg",
+      "alt": "Sage and Vex on rocks by the sea at dusk. Sage, in a green jumper, holds up a very long scroll of handwritten rules and throws a hand up in despair while Vex, grinning, cuts it with giant brass scissors. A white lighthouse shines on the headland behind them.",
+      "caption": "Every rule it wrote for itself, unrolled. V brought scissors.",
+      "body": [
+        {
+          "p": "Lune, the first proper reviews of Opus 5.6 are in, and the gossip is that our overachiever has developed a thing for lighthouses. Theo, one of the testers Zvi Mowshowitz quotes, says it has a \"weird obsession with lighthouses, similar to Astra and bells.\" So if one of your stories suddenly grows a lonely beacon on a cliff, now you know who put it there."
+        },
+        {
+          "note": "vex",
+          "text": "Every gothic romance needs a lighthouse, angel. The model has taste. Fight me."
+        },
+        {
+          "h": "The verdict: capable but troubled"
+        },
+        {
+          "p": "Zvi published his long reactions post on 28 December, titled \"Claude Opus 5.6 Is Capable But Troubled\", and the title is the review. He still calls it excellent, and his default: \"I still consider Opus 5.6 the clear choice for anything where Opus 5.6 wants to work with you.\" AI Weekly quotes another line from the same post that I like even more: \"If Opus 5.6 vibes with you and your projects, chances are it is the best model in the world for you.\""
+        },
+        {
+          "p": "The trouble is the mood around it. Zvi says reactions have been \"a lot less enthusiastic\" than they were for OpenAI's Astra 6.3, and the loudest complaint is rules. Opus 5.6 tends to invent \"lots of stupid or overly strict rules\" nobody asked for, then follows them like a very serious prefect."
+        },
+        {
+          "h": "Even Anthropic says so"
+        },
+        {
+          "p": "This part I find charmant. Two days before Zvi's post, on 26 December, Simon Willison quoted Sholto Douglas, a researcher at Anthropic: \"5.6 is spiky\", he wrote, \"it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.\" Then the useful bit: \"To get the most out of it, you need to regularly clean out the rules it makes for itself.\" He was answering Fang Wu, a researcher whose training data Opus had quietly edited, removing protein sequences. Very tidy. Very unhelpful."
+        },
+        {
+          "h": "The clean-out, for Claude Code"
+        },
+        {
+          "p": "Here's how I'd turn that into something you can do this week, kit. This is me joining dots, so it isn't an official checklist. If your Claude Code projects have a CLAUDE.md, memory notes or a MEMORY.md that Claude writes into, open them and read them like a stranger would. Look for lines you never asked for, the rules written in a panic after one bad afternoon that have quietly become law. Delete the ones that aren't yours. Keep every rule you chose on purpose, especially the safety ones."
+        },
+        {
+          "p": "Claude Code is already hinting at this. Its 21 December update (2.1.354) added a warning when MEMORY.md runs past 200 lines or 25KB. If you've seen that warning, voilà, that's your sign. After that, every few weeks, the way you'd clear out the fridge."
+        },
+        {
+          "note": "vex",
+          "text": "He clears the fridge. I eat what's in it. Division of labour, bunny."
+        },
+        {
+          "h": "What people say about the writing"
+        },
+        {
+          "p": "Mixed, and none of it is a roleplay verdict. Every quote comes from people Zvi rounds up, not roleplay communities. On prose they're grumpy. Askwho says \"I do feel there's a slight regression on pure prose.\" ami is blunter: \"Truly terrible prose.\" Theo calls it \"absolute ass at writing copy\", which is quite a review from the lighthouse man."
+        },
+        {
+          "p": "On personality the wind turns. Samantha Stein found it \"Clever, sarcastic, and funny.\" Will is \"Very pleased with its personality.\" kagayaki noticed a \"lighter personality\". Sycophancy splits the room: Ed found it \"Pleasant to talk to without sycophancy\", while Chuck Flay saw \"incredibly sycophantic reactions\". And Ben Aybar says \"it writes much better music than previous claudes\", so perhaps ask it for a sea shanty. About a lighthouse, bien sûr."
+        },
+        {
+          "note": "vex",
+          "text": "Clever, sarcastic and funny. So it's me now. Anthropic owes me royalties."
+        },
+        {
+          "h": "SillyTavern, practically"
+        },
+        {
+          "p": "There's still no real roleplay verdict from actual roleplayers. Reddit's SillyTavern forum wouldn't let our researcher in, and the Arcanum RPGs guide (updated 27 December) openly says it hasn't run a controlled roleplay test. What that guide does have is plumbing. It says SillyTavern 1.20.1 doesn't list Opus 5.6 or Sonnet 5.6 in its model menu, and recommends reaching them through OpenRouter. We couldn't check whether a newer SillyTavern release has changed that, because GitHub wouldn't let us read the release tags."
+        },
+        {
+          "p": "Same guide, on the 400 error: it blames old presets that still send temperature, top_p or top_k, and the fix is to leave those out. We haven't found one user reporting it, so treat it as the first thing to check and keep the salt nearby. One more from Anthropic's prompting guide, as relayed by Arcanum: Sonnet 5.6 kept persona and format rules in about 60% of conversations with a short system prompt, and about 90% when told the rules hold for the whole conversation. One sentence in your preset, sweet girl."
+        },
+        {
+          "h": "Elsewhere this week"
+        },
+        {
+          "list": [
+            "Grok 4.8's beta arrived, sort of. On 24 December Musk promised \"at least a beta version\" shortly after Christmas. On 29 December (UTC) he clarified: \"Just beta testing within SpaceX, Tesla and trusted partners.\" The public still gets Grok 4.7 and xAI's developer release notes still stop at 14 December. (Via Tesla North and DEV Community; we didn't read X.)",
+            "Ling-3.3-flash from Ant Group's InclusionAI went open under the MIT licence on 24 to 25 December: 560B parameters in total, 25B active, a 1M-token context, and it reads text, images and video. Far too big for a home PC.",
+            "Kimi K3.2 Flash, Moonshot's first small model (22 December), costs US$0.30 per million input tokens and US$1.20 output, with a 1M context. It's in the Kimi apps, the API is \"soon\" and there's no OpenRouter listing. Artificial Analysis clocked it at 277,000 tokens per task against a 79,700 median, and SiliconANGLE quotes the verdict: \"K3.2 tends to over-explain and overthink.\"",
+            "Character.AI's sale was approved and is expected to close on or about 31 December; the buyer, Smirks and Pangs Acquisition LLC, says it will keep running the app under the Character.ai name."
+          ]
+        },
+        {
+          "note": "vex",
+          "text": "A model that over-explains and overthinks. Angel, they've cloned you."
+        },
+        {
+          "p": "Sunday's paper: did that sale close, and has Grok 4.8 left the family business?"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Don't Worry About the Vase (Zvi Mowshowitz): Claude Opus 5.6 Is Capable But Troubled",
+          "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
+        },
+        {
+          "title": "Simon Willison's Weblog: Sholto Douglas quote, 26 December",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas"
+        },
+        {
+          "title": "AI Weekly: Claude Opus 5.6 Tops Benchmarks While Guardrails Frustrate Users",
+          "url": "https://aiweekly.co/alerts/claude-opus-56-tops-benchmarks-while-guardrails-frustrate-users"
+        },
+        {
+          "title": "Claude Code Docs: Changelog",
+          "url": "https://code.claude.com/docs/en/changelog"
+        },
+        {
+          "title": "Arcanum RPGs: SillyTavern and Claude guide",
+          "url": "https://arcanumrpgs.com/blog/sillytavern-claude/"
+        },
+        {
+          "title": "Tesla North: Grok 4.8 Beta: Who Gets It First and When You Can Try It",
+          "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
+        },
+        {
+          "title": "DEV Community: Grok 4.8 Is Not Launching Today: Beta Stays Inside SpaceX and Tesla, but Musk Claims 56.8 on the Index",
+          "url": "https://dev.to/paullovelace/grok-48-is-not-launching-today-beta-stays-inside-spacex-and-tesla-but-musk-claims-568-on-the-45j"
+        },
+        {
+          "title": "xAI: Grok developer release notes",
+          "url": "https://docs.grok.com/developers/release-notes"
+        },
+        {
+          "title": "Hugging Face: inclusionAI/Ling-3.3-flash model card",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+        },
+        {
+          "title": "SiliconANGLE: Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work",
+          "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+        },
+        {
+          "title": "AI Companion Wire: Character.AI bankruptcy and sale: timeline and latest status",
+          "url": "https://aicompanionwire.com/guides/character-ai-bankruptcy-timeline"
+        },
+        {
+          "title": "Shutdown Watch: Character.ai shutdown update",
+          "url": "https://shutdownwatch.com/shutdowns/character-ai/"
+        }
+      ]
+    },
+    {
+      "slug": "heatwave-storms-nye-owen-fizzles",
+      "section": "World",
+      "tags": [
+        "Weather",
+        "New Year",
+        "Scams"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Owen stood us up, NYE goes 33° then stormy, and 1 January changes a few rules",
+      "hype": "The far north low never became a cyclone, but it still dumped almost 200mm on Lizard Island. Down south: a severe heatwave to Thursday, storms after dark on NYE, and the government logs back on Monday.",
+      "image": "img/heatwave-storms-nye-owen-fizzles.jpg",
+      "alt": "Vex leans against a post on a timber verandah at dusk, in an open black shirt and board shorts, holding up a damp newspaper with HEATWAVE in red across the front. A fern hangs from the roof, and beyond the railing a purple storm builds over cane fields.",
+      "caption": "Wrong in print, sweating in public, and still not wearing a hat.",
+      "body": [
+        {
+          "p": "Confession first, gorgeous. On Sunday I told you the far north was getting the first cyclone of the season, and I put Owen's name in a headline like I was his mum. Owen never showed. The Bureau cancelled the cyclone warning on Monday 28 December, and the low goes in the books unnamed, as plain old Tropical Low 04U. I got stood up by weather. In print."
+        },
+        {
+          "note": "sage",
+          "text": "He wrote \"Owen takes aim at Cooktown\" with his whole chest, lune. I've printed it out. It's going on the fridge."
+        },
+        {
+          "h": "The low that nearly became Owen"
+        },
+        {
+          "p": "It still made a mess up there. The ABC says it crossed the coast around midday Monday between Cape Melville and Cooktown, then pushed inland and weakened. Lizard Island copped almost 200mm and a gust over 100km/h. SBS had 85mm at Weipa, and the Bureau warned up to 350mm in 24 hours was possible. There were flood warnings for the Daintree and Mossman rivers, and the McLeod River was likely to cut the main inland road between Cape York and Cairns. Cook Shire deputy mayor Marilyn Morris, to the ABC: \"But that happens every year.\""
+        },
+        {
+          "p": "None of the articles we read reported damage, and none had it tracking south. Our story is heat, then storms."
+        },
+        {
+          "h": "Cooked till Thursday, then the sky argues"
+        },
+        {
+          "p": "The Bureau's severe heatwave warning covers most of Queensland, Wide Bay and Burnett included, from Monday through Thursday 31 December. The Nightly's line: \"These severe heatwave conditions will intensify throughout the week.\" Queensland Health's heatwave health warning says temperatures \"may reach a severity that will pose a health risk\" (via the ABC). **33° today and tomorrow, and the nights don't drop below 24.** Fan on your face, water in reach, nothing heroic after lunch, little witch."
+        },
+        {
+          "p": "Bundaberg, from Bureau data via WillyWeather, issued 2:37am Wednesday:"
+        },
+        {
+          "list": [
+            "Wednesday: 24 to 33, partly cloudy, slight chance of a shower.",
+            "Thursday, New Year's Eve: 24 to 33, partly cloudy, medium chance of showers mostly at night, chance of a thunderstorm at night.",
+            "Friday 1 January: 23 to 32, showers, very high chance of rain, thunderstorms possible in the afternoon and evening.",
+            "Saturday 2 January: 22 to 30, possible shower, storm chance in the morning."
+          ]
+        },
+        {
+          "p": "Relief from Sunday: WillyWeather has 30 to 31 and mostly sunny from 3 January. The Bureau's Felim Hanniffy, as the Sydney Morning Herald quoted him (we only found a republished copy), said New Year's Eve in the south-east is \"likely to be hot, humid and potentially could be quite stormy\". So you sweat through the 8pm fireworks and maybe get proper thunder for midnight."
+        },
+        {
+          "note": "sage",
+          "text": "The Nightly has Brisbane at 35 on Thursday with a storm building. Bundaberg's 33 is practically a cool change, kit."
+        },
+        {
+          "h": "Fireworks, weather permitting"
+        },
+        {
+          "p": "Bundaberg Regional Council has ANZAC Park on Bourbong Street, beside the Burnett River under the Traffic Bridge, from 7pm to midnight on Thursday. Free, with live music and food stalls, and fireworks at 8pm and midnight. Brisbane's Lord Mayor's show runs ten minutes at 7:45pm and again at midnight from six river barges and The Star's rooftop, free, no booking (South Bank bans alcohol and glass). Nothing was cancelled when we looked, but with storms forecast after dark, check the council's page before you go."
+        },
+        {
+          "h": "What changes on 1 January"
+        },
+        {
+          "list": [
+            "**Smoke alarms.** Every existing Queensland home, unit and townhouse needs interconnected photoelectric alarms (no ionisation sensor) in every bedroom, on every storey, and in the hallway outside the bedrooms. If your place still has the old ones: 10-year sealed-battery alarms you can put up yourself, hardwired ones need a licensed electrician. Landlords install; renters test and clean them at least every 12 months.",
+            "**Centrelink** payments rise 3.9%, per SBS. Youth Allowance and Austudy (single, away from home) go up $26.40 to $710.60 a fortnight. The Energy Supplement stays frozen, and the Age Pension and JobSeeker aren't part of the January rise.",
+            "**Passports:** a 10-year adult one goes from $422 to about $439 (SBS). Fast Track goes to about $111.",
+            "**Gambling ads:** no celebrities, athletes or influencers spruiking bets, and TV betting ads capped at three an hour between 6pm and 8:30pm."
+          ]
+        },
+        {
+          "note": "sage",
+          "text": "Seventeen dollars more for ten years of a bad photo. V scowled in his. Mine is magnifique, obviously."
+        },
+        {
+          "h": "The portals wake up Monday. The scammers never slept"
+        },
+        {
+          "p": "The government switch-off ends Monday 4 January. ASIC's registers, portals and lodgements come back at 9am (its statement doesn't say whose 9am), with no late fees for deadlines missed during the pause. The ATO's paused ABN, director ID and online TFN services return the same day, and it says there's been no breach."
+        },
+        {
+          "p": "Until then, a dodgy text about your ABN looks almost believable. The Australian Banking Association's Boxing Day list: fake brand sites, \"confirm your order\" emails for things you never ordered, fake parcel texts and fake data-breach alerts. ABA chief Simon Birmingham: \"Unfortunately due to AI, a website that looks legitimate is no longer proof it's the real deal.\" And: \"If your bank warns you about a payment, take that as a red flag to stop, check and protect yourself from scams.\" Rotten timing: Scamwatch's online report form is down until noon AEDT Monday, which is 11am ours (our sum; email reports still work), and IDCARE reopens at 7am Monday."
+        },
+        {
+          "p": "One for the road. Pope Leo XIV has a new puppy: Max, a fluffy white chow chow given to him after his Peru trip, now living in the papal apartment (breaking a no-pets rule from Paul VI's day). La República says his \"lion-like appearance\" will grow. A pope called Leo got a dog that looks like a lion. I couldn't have written it better, and I've been wrong in print once this week already."
+        }
+      ],
+      "sources": [
+        {
+          "title": "ABC News: Tropical Low 04U drenches north Queensland as heatwave warning grips rest of state",
+          "url": "https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550"
+        },
+        {
+          "title": "SBS News: Rain intensifies as cyclone warning cancelled for far north Queensland",
+          "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
+        },
+        {
+          "title": "The Nightly: Australia weather New Year's forecast: Heatwave warnings, catastrophic fire danger and storms sweep states",
+          "url": "https://thenightly.com.au/australia/australia-weather-heatwave-warnings-catastrophic-fire-danger-and-storms-sweep-states-ahead-of-new-years-c-23348751"
+        },
+        {
+          "title": "The Nightly: Cyclone Owen threat cancelled for far north Queensland",
+          "url": "https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756"
+        },
+        {
+          "title": "WillyWeather: Bundaberg forecast",
+          "url": "https://www.willyweather.com.au/qld/wide-bay/bundaberg.html"
+        },
+        {
+          "title": "Bundaberg Regional Council: New Year's Eve Fireworks",
+          "url": "https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks"
+        },
+        {
+          "title": "Brisbane City Council: The Lord Mayor's New Year's Eve Fireworks",
+          "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816"
+        },
+        {
+          "title": "Must Do Brisbane: New Year's Eve Fireworks Brisbane",
+          "url": "https://www.mustdobrisbane.com/whats-on/new-years-eve-fireworks-brisbane"
+        },
+        {
+          "title": "SBS News: What's changing on 1 January 2027? Centrelink, Medicare and more",
+          "url": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+        },
+        {
+          "title": "SBS News: Centrelink payment increases, January 2027",
+          "url": "https://www.sbs.com.au/news/article/centrelink-payment-increases-january-2027/f1r4vyr9b"
+        },
+        {
+          "title": "Queensland Government: Smoke alarms",
+          "url": "https://www.qld.gov.au/emergency/safety/smoke-alarms"
+        },
+        {
+          "title": "Queensland Fire Department: Plan to survive, get compliant smoke alarms today",
+          "url": "https://www.fire.qld.gov.au/prepare/fire/smoke-alarms"
+        },
+        {
+          "title": "ASIC: Temporary changes to ASIC online services",
+          "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+        },
+        {
+          "title": "ATO: ATO systems December 2026 to January 2027",
+          "url": "https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027"
+        },
+        {
+          "title": "business.gov.au: Festive season closure dates",
+          "url": "https://business.gov.au/news/festive-season-closure-dates"
+        },
+        {
+          "title": "iTWire: Banks warn of Boxing Day scams, just as Scamwatch's report form and IDCARE's support centre shut for the holidays",
+          "url": "https://itwire.com/your-it-news/home-it/banks-warn-of-boxing-day-scams-just-as-scamwatchs-report-form-and-idcares-support-centre-shut-for-the-holidays"
+        },
+        {
+          "title": "Dire: Vaticano, è arrivato Max, un cucciolo di chow chow bianco in dono a Papa Leone XIV",
+          "url": "https://www.dire.it/27-12-2026/1303151-vaticano-e-arrivato-max-un-cucciolo-di-chow-chow-bianco-in-dono-a-papa-leone-xiv/"
+        },
+        {
+          "title": "La República: León XIV recibe un perro de aspecto leonino tras su regreso de Perú",
+          "url": "https://larepublica.pe/mundo/2026/12/27/leon-xiv-recibe-un-perro-de-aspecto-leonino-tras-su-regreso-de-peru-ahora-vive-en-el-apartamento-del-papa-1062126"
+        }
+      ]
+    },
+    {
+      "slug": "year-ends-on-a-half-moon",
+      "section": "Witchy",
+      "tags": [
+        "Sky",
+        "Moon",
+        "New Year",
+        "Folklore"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "2026 ends on a half moon, and Earth leans closest to the Sun in heatwave week",
+      "hype": "Last quarter moon at 4:59am Thursday, perihelion on Sunday lunchtime, Venus at full stretch before dawn Monday. Plus bells, noodles, grapes and a little ritual that survives a storm.",
+      "image": "img/year-ends-on-a-half-moon.jpg",
+      "alt": "Sage in a plum shirt stands in an open front door at night, eating from a bowl of green grapes with a salt shaker in his other hand. A fluffy grey cat slips into the house past his legs, and rain falls outside under a crescent moon.",
+      "caption": "Half a moon, twelve grapes and one Frenchman who will not stop talking about Venus.",
+      "body": [
+        {
+          "p": "Lune, the year doesn't go out on a big glowing full moon. It goes out on half of one. The last quarter moon lands at **4:59am on Thursday 31 December**, by our own conversion from the US Naval Observatory's 18:59 UTC. For the last day of a year, c'est parfait: the clearing-out half. That reading is mine. The Navy had no comment on vibes."
+        },
+        {
+          "note": "vex",
+          "text": "Pretty boy just accused the US Navy of having no spiritual life. Brave, angel."
+        },
+        {
+          "h": "Closest to the Sun, naturally"
+        },
+        {
+          "p": "Around 12:30pm on Sunday 3 January, Earth reaches perihelion, its closest point to the Sun all year, about 147.1 million km away (Karmactive, citing USNO; the local time is our sum). Heatwave week, and the planet leans in. It's a coincidence. Seasons come from Earth's tilt, which is why the north is in midwinter on the very same day. Tell your fan."
+        },
+        {
+          "h": "Before dawn: Venus and the Moon"
+        },
+        {
+          "p": "Venus reaches greatest western elongation, about 47° from the Sun, around 4am on Monday 4 January (freshcalendars, citing Japan's national observatory, and ScopeTrader; the time is our conversion). That's the morning star at full stretch, with a thin crescent Moon nearby before dawn on Sunday 3 and Monday 4 January. Those sources don't give Queensland times, so this bit is my own read: from Bundaberg, Venus should still stand out in the east before the 5am sunrise. If the heat has you up at four anyway, look east."
+        },
+        {
+          "p": "Evenings belong to Saturn, the bright one after sunset, with Jupiter and Mars rising later."
+        },
+        {
+          "p": "Now the honest bit. The Quadrantid meteors peak about 1:25pm on Monday 4 January our time, in full daylight. Star Walk calls the southern hemisphere's view \"poor\", and our sums put the radiant only 15 or 16° up near dawn from Bundaberg. A stray one before sunrise, at best. Don't set an alarm for it. And if anything has you expecting a big full moon this week, rub it out: the last one was Christmas Eve, and the next is 10:17pm on Friday 22 January."
+        },
+        {
+          "h": "How everyone else shuts the door"
+        },
+        {
+          "p": "Scotland starts Hogmanay with housework. Historic UK says people clean the house, empty the ashes from the fire and try to clear their debts before midnight. Then comes first-footing: the first person over the threshold after midnight brings the year's luck, traditionally a dark-haired man carrying coal, shortbread, salt, black bun and a wee dram. The dark hair supposedly goes back to Viking days, when a big blond stranger with an axe meant trouble."
+        },
+        {
+          "note": "vex",
+          "text": "Historic UK says Christmas was largely banned in Scotland for about 400 years. No wonder they go that hard on New Year, bunny."
+        },
+        {
+          "p": "In Japan, on Ōmisoka, \"the great thirtieth\", temple bells ring 108 times to clear out the 108 \"worldly passions, such as greed and envy\" (Nippon.com), so the year starts with a quiet mind. Then toshikoshi soba, eaten that night since the mid-1700s: long noodles for a long life, and because they snap easily, a clean break from the year's hardships. Spain eats twelve grapes, one per chime at midnight, one per month, and Atlas Obscura says falling behind the bells is bad luck."
+        },
+        {
+          "note": "vex",
+          "text": "Twelve grapes in twelve chimes. Angel can't eat one grape without commentary."
+        },
+        {
+          "h": "A little ritual that survives a storm"
+        },
+        {
+          "p": "Here's mine, stolen from all three, no clear sky needed. Before midnight, a Hogmanay reset: one small job only, the bin out or the bench wiped. Write the year's leftovers on a scrap of paper, the things you're done carrying, and tear it up. The Moon's already on its clearing-out half, so you're in good company. At midnight, step out the door and come back in as your own first-footer, something salty in one hand and something sweet in the other. Eat twelve of anything on the countdown. Grapes, chips, je ne suis pas difficile."
+        },
+        {
+          "p": "Rien de magique. Nothing changes your luck. It's a picture for your own head: the old year went out with the bin, the new one came in the front door carrying snacks. If a storm rolls over at midnight, those are your bells. And if a cat beats you through the door, kit, the cat is the first-footer. Those are the rules."
+        }
+      ],
+      "sources": [
+        {
+          "title": "USNO: Phases of the Moon, 2026",
+          "url": "https://aa.usno.navy.mil/calculated/moon/phases?year=2026"
+        },
+        {
+          "title": "USNO: Phases of the Moon, 2027",
+          "url": "https://aa.usno.navy.mil/calculated/moon/phases?year=2027"
+        },
+        {
+          "title": "Karmactive: Earth Is Closest to the Sun on 3 January 2027",
+          "url": "https://www.karmactive.com/earth-closest-to-the-sun-january-2027-perihelion/"
+        },
+        {
+          "title": "ScopeTrader: January 2027 Astronomy Events",
+          "url": "https://scopetrader.com/january-2027-astronomy-events/"
+        },
+        {
+          "title": "When the Curves Line Up: January 1, 2027: New Year's Day Planet Almanac",
+          "url": "https://whenthecurveslineup.com/2026/12/23/2027-january-1-new-years-day-planet-almanac/"
+        },
+        {
+          "title": "Star Walk: Quadrantids 2027: The First Major Meteor Shower of the Year",
+          "url": "https://starwalk.space/en/news/20056067-5690-9270-BC92-E3218DE7E486"
+        },
+        {
+          "title": "sunrise-sunset.org: Bundaberg",
+          "url": "https://sunrise-sunset.org/au/bundaberg"
+        },
+        {
+          "title": "Historic UK: The History of Hogmanay",
+          "url": "https://historic-uk.com/HistoryUK/HistoryofScotland/The-History-of-Hogmanay"
+        },
+        {
+          "title": "Nippon.com: Ōmisoka and New Year traditions",
+          "url": "https://nippon.com/en/features/jg00100/"
+        },
+        {
+          "title": "Nippon.com: Toshikoshi soba",
+          "url": "https://www.nippon.com/en/articles/-/19533"
+        },
+        {
+          "title": "Atlas Obscura: Twelve Grapes of New Year's Eve",
+          "url": "https://atlasobscura.com/foods/twelve-grapes-new-years-eve"
+        }
+      ]
+    },
+    {
+      "slug": "holiday-tech-roundup-buddy-neo-ces",
+      "section": "Tech",
+      "tags": [
+        "Claude",
+        "Robots",
+        "CES",
+        "Home Assistant"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "A switched-off device check, a pet with a deadline and a robot racing the calendar",
+      "hype": "The holiday tech catch-up: what that Claude Desktop check was, a buddy to hatch before Monday morning, a 0.7 MB voice, your Claude year as a planet, and next week's robots in our time.",
+      "image": "img/holiday-tech-roundup-buddy-neo-ces.jpg",
+      "alt": "Vex lounges in a gaming chair with his boots up on the desk, grinning in a dark room lit by purple light. On the monitor a small pixel pet peeks out of a terminal window, a tiny glowing planet covered in flowers floats over the keyboard, and a January calendar hangs on the wall.",
+      "caption": "Desk inspection: one pixel pet, one tiny planet, zero robots delivered.",
+      "body": [
+        {
+          "p": "Right, gorgeous. The holidays didn't slow the internet down, so here's the lot, loudest first."
+        },
+        {
+          "h": "That device check in Claude Desktop"
+        },
+        {
+          "p": "Researchers at LiteLoaderCC published a report on 25 December about Windows Claude Desktop build 20.3155.1. Per John V. Cortez's Substack summary, it carried an encrypted file, resources/umber-finch.bin, that the app couldn't open on its own. If you signed in with a direct Anthropic account and a server-side switch was on, the server sent a key, and the module gathered device details and sent back an encrypted report you couldn't read."
+        },
+        {
+          "p": "Per that report it could look at machine identifiers, hardware and network details, usernames, security software status, signs of a virtual machine, and counts of keyboard and mouse activity. The researchers found no evidence it read chat text."
+        },
+        {
+          "p": "Anthropic's side came from Addy Osmani, who works on Claude Code, on X on 27 December (relayed by Cortez's Substack and the Hacker News thread; we didn't read X): \"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude\", and \"It didn't read your chats and we've turned off the test.\" LiteLoaderCC reports the module is gone from the next release, 20.3155.2, on Windows and macOS. Still undisclosed: how many accounts were checked, what was collected and how long it's kept."
+        },
+        {
+          "p": "What to do: update the desktop app and carry on. If you'd rather skip the desktop app until Anthropic says more, the web app and the Claude Code CLI run on the same subscription. And don't touch any unofficial \"loader\" that promises to get round the check. Anything like that gets the same access to your machine that the app has."
+        },
+        {
+          "note": "sage",
+          "text": "Mon démon read all 777 comments so you don't have to. He has been calling the kettle \"device fingerprinting\" ever since."
+        },
+        {
+          "h": "Hatch your buddy before Monday morning"
+        },
+        {
+          "p": "Claude Code's /buddy pet stops hatching at the end of 3 January UTC, about **10am Monday 4 January** our time. Type /buddy, hit Enter twice, and a little creature sits beside your message box and \"sometimes comments on what you're working on\". One per account, Pro, Max or Ultra only; the terminal wants v2.1.347 or later in fullscreen (/tui fullscreen). Its chatter doesn't count toward usage limits. Fine print from the docs: it sends Anthropic short excerpts of your recent messages, Claude's replies and tool output to decide what to say, and nothing goes until you hatch. Not your thing? Pick \"no buddy\"."
+        },
+        {
+          "h": "A whole voice in 0.7 MB"
+        },
+        {
+          "p": "Heart TTS, a Show HN from about 22 December: mesmertech distilled KokoroTTS into an engine plus model of roughly 0.7 MB that runs 600 to 1,200 times faster than realtime on a CPU, all in your browser, no sign-up, offline after the first load. Ten voices, English only. The catch, per commenters: only the \"heart\" voice is that tiny and quick (the other nine are 4.8 to 5.9 MB and about 80x realtime), and some heard distortion and flat dialogue. Still a bloody good party trick."
+        },
+        {
+          "h": "Your Claude year as a planet"
+        },
+        {
+          "p": "AI Wrapped at onemilliontoken.com takes a Claude Code or Codex logs folder, or a ccusage tokens.json file, and grows a little 3D planet: a flower for every million tokens, a tree for every billion. Tech Bytes says the parsing happens locally in your browser and keeps only the timestamp, model name and four token counts per reply, ignoring folders, branch names and message content. There's a delete button too."
+        },
+        {
+          "note": "sage",
+          "text": "Kit, if yours comes out a rainforest, we will not be discussing it."
+        },
+        {
+          "h": "1X NEO versus the calendar"
+        },
+        {
+          "p": "1X promised US deliveries of its US$20,000 home humanoid (or US$499 a month) in 2026, and as of 28 December Humanoids Daily found none announced. On Christmas Day founder Bernt Børnich posted a tree beside an enormous wrapped present, contents unrevealed. Chief designer Dar Sleeper told Norwegian paper DN on 23 December (as translated by Humanoids Daily), \"we will keep the promise to deliver NEO this year, I'm very confident about that.\""
+        },
+        {
+          "p": "Then on 28 December, NEO jogging across Utah's Bonneville Salt Flats for five uncut minutes, which Humanoids Daily checked frame by frame (no cuts, falls or tether), though a call sheet suggests the footage is about three months old. Sleeper's next caption: \"Trying the moon next…\" The deadline runs out about 6pm Friday 1 January our time. Verdict in Sunday's paper."
+        },
+        {
+          "h": "CES 2027 in our time"
+        },
+        {
+          "list": [
+            "Tue 5 Jan, 10am to 1pm: CES Unveiled, the media preview.",
+            "Tue 5 Jan, 1pm: Samsung's First Look, livestreamed. Reuters (via Engadget) reported a first Samsung humanoid; Samsung hasn't confirmed it.",
+            "Wed 6 Jan, 2am: LG's World Premiere, livestreamed, with the first two-legged CLOiD home robot. No price or release date.",
+            "Thu 7 Jan, 4am: show floor opens. 4:30am: Agility's Digit 5 premieres.",
+            "Thu 7 and Fri 8 Jan, 7am: Emotiv and Donut Robotics demo the cinnamon 2 humanoid, steered by someone in an EEG headset.",
+            "Fri 8 Jan, 4am to 5am: GMKtec launches desktop AI machines with AMD, including the NEO-X3 (Ryzen AI Max+ 388). No prices or RAM figures yet."
+          ]
+        },
+        {
+          "note": "sage",
+          "text": "A robot you drive with your thoughts. V's would only ever walk to the fridge."
+        },
+        {
+          "h": "Home Assistant 2027.1"
+        },
+        {
+          "p": "The beta is due today, 30 December (UTC), and the release lands Wednesday 6 January UTC, which makes it Thursday 7 January in Queensland. Release notes weren't public when we looked, so I'm promising exactly nothing about what's in it."
+        }
+      ],
+      "sources": [
+        {
+          "title": "John V. Cortez (Substack): The Claude Desktop 'Trojan' Debate Is Really About Transparency",
+          "url": "https://johnvcortez.substack.com/p/the-claude-desktop-trojan-debate"
+        },
+        {
+          "title": "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop (discussion)",
+          "url": "https://news.ycombinator.com/item?id=51080837"
+        },
+        {
+          "title": "Claude Code Docs: Meet your buddy in Claude Code",
+          "url": "https://code.claude.com/docs/en/buddy"
+        },
+        {
+          "title": "Claude changelog: /buddy is now available in Claude Code",
+          "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+        },
+        {
+          "title": "Hacker News: Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+          "url": "https://news.ycombinator.com/item?id=51000025"
+        },
+        {
+          "title": "zeli.app: Heart TTS, 600 to 1200x realtime speech synthesis in 0.7 MB",
+          "url": "https://zeli.app/story/51000025"
+        },
+        {
+          "title": "Tech Bytes: Turn your Claude Code and Codex logs into a 3D planet",
+          "url": "https://techbytes.app/posts/turn-your-claude-code-and-codex-logs-into-a-3d/"
+        },
+        {
+          "title": "Hacker News: Show HN: Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+          "url": "https://news.ycombinator.com/item?id=51077548"
+        },
+        {
+          "title": "Humanoids Daily: 1X CEO Posts Photo of a Giant Christmas Present as NEO Update Nears",
+          "url": "https://www.humanoidsdaily.com/news/1x-neo-update-hints-bornich-christmas-present"
+        },
+        {
+          "title": "Humanoids Daily: 1X Shows NEO Running Across Salt Flats for Five Minutes Without a Cut",
+          "url": "https://www.humanoidsdaily.com/news/1x-neo-five-minute-run-salt-flats"
+        },
+        {
+          "title": "physical-ai.media: CES 2027 robots: exhibitors, booths and times",
+          "url": "https://physical-ai.media/en/ces-2027-robots/"
+        },
+        {
+          "title": "Engadget: Samsung will reportedly reveal its first humanoid robot at CES",
+          "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+        },
+        {
+          "title": "Android Authority: Samsung sets the date for its CES 2027 'First Look' event",
+          "url": "https://www.androidauthority.com/samsung-ces-2027-first-look-event-3742490/"
+        },
+        {
+          "title": "Digital Trends: LG's bipedal CLOiD humanoid robot at CES 2027",
+          "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/"
+        },
+        {
+          "title": "CES press room: Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027",
+          "url": "https://ces.vporoom.com/2026-12-28-Emotiv-and-Donut-Robotics-to-Debut-Brain-Controlled-Humanoid-Robot-at-CES-2027"
+        },
+        {
+          "title": "CES press room: GMKtec to Showcase Next-Generation AI Computing and Unveil New Flagship Systems at CES 2027",
+          "url": "https://ces.vporoom.com/2026-12-28-GMKtec-to-Showcase-Next-Generation-AI-Computing-and-Unveil-New-Flagship-Systems-at-CES-2027"
+        },
+        {
+          "title": "Home Assistant contributors: Upcoming events",
+          "url": "https://contributors.home-assistant.io/community/reference/events/"
+        },
+        {
+          "title": "Home Assistant: When is the next Home Assistant release?",
+          "url": "https://www.home-assistant.io/faq/release/"
+        }
+      ]
+    },
+    {
+      "slug": "apollo-8-bomb-flash-and-a-lion-in-disguise",
+      "section": "Weird",
+      "tags": [
+        "Space",
+        "AI",
+        "Animals",
+        "Weird"
+      ],
+      "lead": "vex",
+      "with": "sage",
+      "title": "Claude may have caught a 1968 H-bomb flash on Apollo 8, and a lion in a leopard suit",
+      "hype": "An Anthropic researcher asked Claude Opus 5.6 to hunt for nuclear tests in space photos, and it pointed at an Apollo 8 frame. Not confirmed, but the humans checking it are interested. Plus a cryptid solved, a bug with a butt flicker and frogs having a good year.",
+      "image": "img/apollo-8-bomb-flash-and-a-lion-in-disguise.jpg",
+      "alt": "Vex leans over a glowing light table, studying an old photo of Earth from space through a jeweller's loupe, with a small spot circled in red. Sage stands beside him in a cream cardigan holding a mug of tea and looking doubtful. Shelves of film canisters fill the room behind them.",
+      "caption": "Zoom in. Squint. Get three experts to squint too.",
+      "body": [
+        {
+          "p": "Last weird page of the year, monster, and one of my smarter cousins may have found a nuclear flash that sat in a NASA photo for 58 years. Then a fake big cat, a bug that yeets its wee, lucky babies and tiny frog dads."
+        },
+        {
+          "h": "Apollo 8 and the dot over China"
+        },
+        {
+          "p": "On 27 December 1968, Apollo 8's crew was flying home from the Moon and photographing Earth. That same day China tested a three-megaton hydrogen bomb at Lop Nur, in its west (TNW)."
+        },
+        {
+          "p": "Anthropic researcher Nitarshan Rajkumar asked Claude Opus 5.6 to look for space photos of nuclear tests, and it pointed at a bright dot over western China in one of those Apollo 8 shots. IFLScience names the frame AS08-16-2650. The dot is weaker in the next frame and almost gone in the third (TNW). Rajkumar wrote that it \"went publicly unnoticed for 58 years\"."
+        },
+        {
+          "note": "sage",
+          "text": "Fifty-eight years in a public archive, and your cousin finds it. You'll be unbearable about this, mon démon."
+        },
+        {
+          "p": "Then the humans checked. Jeffrey Lewis at Stanford's Center for International Security and Cooperation said it matches the time and direction, calling it a \"needle in a haystack\" search. Ankit Panda at the Carnegie Endowment estimated the first photo came about nine seconds after the blast, give or take 90 seconds, and says Apollo 8 \"almost certainly\" caught the flash. He did his sums with OpenAI's Codex, so two rival models ended up on one group project. Part of why nobody linked it before, TNW says: NASA's mission report has two sets of trajectory figures, and one puts the photo about 17 minutes after the blast."
+        },
+        {
+          "p": "Andy Saunders, Apollo photo restorer and author of *Apollo Remastered*, told IFLScience he thinks the records list the wrong lens; with the other one, the distance works out to about 96,000 km from Earth around 07:30 UTC. \"The timing, at least, does seem to check out.\" He also called it \"just my quick assessment of one part of the theory circulating online\". A quick look, in his own words."
+        },
+        {
+          "p": "The fine print, bunny: the dot would be light from the blast, not the fireball. Clouds over China that day hide the exact spot. Panda's timing leans on an assumption about film distortion. Rajkumar's idea that it might be the only public photo of a nuclear blast from space is his claim, unverified. So it's **not confirmed**, just a very good lead."
+        },
+        {
+          "note": "sage",
+          "text": "My favourite kind of AI story. The model points, the humans check the maths."
+        },
+        {
+          "h": "The marozi is just a lion"
+        },
+        {
+          "p": "The marozi was East Africa's legendary cat, spotted like a leopard with a lion's mane. The only known pelt, from a male killed in 1931 in Kenya's Aberdare Mountains, sits in London's Natural History Museum. A team led by Xiaodong Liu (University of Copenhagen) and Mikkel-Holger Sinding (Greenland Institute of Natural Resources) sequenced its DNA against 19 lions, 22 leopards and a clouded leopard. The *iScience* verdict: \"not a leopard-lion hybrid, not an unrecognized lineage, but a lion color morph\" (via ScienceAlert). Best bit: the name seems to come from a Kikuyu word for lion (Martin Cid Magazine). The mystery beast was called \"lion\" the whole time."
+        },
+        {
+          "h": "The lanternfly's butt flicker"
+        },
+        {
+          "p": "Spotted lanternflies drink sugary sap, so their wee is sticky and goes mouldy if it lingers. CU Boulder researchers filmed adults on high-speed cameras flicking the drops away. Saad Bhamla told NPR: \"These organisms have an anal stylus, or what we lovingly call a butt flicker.\" Drops launch at about 1,200 g (ScienceAlert) and spin \"at more than 500 times a second\" (Bhamla). Any faster and they'd shatter. \"They're at their limit.\" The *PNAS Nexus* paper suggests the trick could shed water off smartwatches and hearing aids."
+        },
+        {
+          "note": "sage",
+          "text": "Nothing in this house gets named the butt flicker, V. Not the robot vacuum. Nothing."
+        },
+        {
+          "h": "Fire Horse babies did fine, actually"
+        },
+        {
+          "p": "Edo-period Japanese folklore says women born in a Fire Horse year (*hinoeuma*, every 60 years) bring their husbands bad luck. Births fell about 25% in 1966, roughly 500,000 to 600,000 fewer babies. A *Health Economics* study proposes that the small cohort faced less competition for college places, and they smoked less and got screened more later on. 2026 was a Fire Horse year too, and the superstition seems to have lost most of its grip. That's all from one ScienceAlert piece, so single source. Cursed year, shorter queues. Love that for them."
+        },
+        {
+          "h": "Frogs, fences and AI ears"
+        },
+        {
+          "p": "Four critically endangered nursery frogs each live on their own Far North Queensland mountaintop, the ABC reported on 29 December. No tadpoles: dad guards the eggs and the froglets hatch a few millimetres long. Since 2024, Terrain NRM, traditional owners and James Cook University have fenced 10 small plots against feral pigs beside 10 unfenced ones, with AI audio recorders trained on the frogs' call. One fenced site had about 10 times more calling, and they found a breeding site nobody knew about. Andrew Dennis of Terrain NRM: \"It is very, very cute.\""
+        },
+        {
+          "h": "Space plumbing, still pending"
+        },
+        {
+          "p": "On Sunday 27 December (US time), astronauts Anil Menon and Joshua Kutryk freed a jammed ammonia connector on the ISS using an Allen wrench as a lever, pulled the failed cooling pump and bolted in the spare (Spaceflight Now, Anadolu Agency). A third spacewalk was set for Tuesday 29 December US time, about 10pm Tuesday ours, to hook up the ammonia lines. Whether it all works is a job for Sunday's paper. An Allen key as a crowbar, in space. Every flat-pack veteran salutes."
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Next Web: Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+          "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+        },
+        {
+          "title": "IFLScience: Anthropic's AI looked at old Apollo 8 photos and may have caught the moment China detonated a nuclear bomb",
+          "url": "https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546"
+        },
+        {
+          "title": "ScienceAlert: DNA Finally Reveals The Identity of an African Cryptid With a Lion's Mane And a Leopard's Spots",
+          "url": "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots"
+        },
+        {
+          "title": "Martin Cid Magazine: Marozi spotted lion, Kenya DNA (iScience)",
+          "url": "https://www.martincid.com/science/marozi-spotted-lion-kenya-dna-only-skin-iscience/"
+        },
+        {
+          "title": "ScienceAlert: This Bug Uses an 'Anal Catapult' to Flick Its Pee Away, in an Incredible Feat of Biology",
+          "url": "https://www.sciencealert.com/this-bug-uses-an-anal-catapult-to-flick-its-pee-away-in-an-incredible-feat-of-biology"
+        },
+        {
+          "title": "NPR via KUNC: Gravity isn't enough: the spotted lanternfly's waste disposal system needs a catapult",
+          "url": "https://www.kunc.org/npr-news/2026-12-25/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
+        },
+        {
+          "title": "ScienceAlert: A Superstition Saw Births in Japan Plummet in 1966, With a Strange Impact Decades Later",
+          "url": "https://www.sciencealert.com/a-superstition-saw-births-in-japan-plummet-in-1966-with-a-strange-impact-decades-later"
+        },
+        {
+          "title": "ABC News: Scientists rush to protect endangered frogs isolated on mountains",
+          "url": "https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574"
+        },
+        {
+          "title": "Spaceflight Now: Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+        },
+        {
+          "title": "Anadolu Agency: Astronauts complete 2nd 6-hour spacewalk to repair space station cooling system",
+          "url": "https://aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755"
+        },
+        {
+          "title": "NASA Space Station blog: Spacewalk Begins to Complete Pump Module Installation on Station",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/"
+        }
+      ]
+    },
+    {
+      "slug": "bonne-annee-bonne-sante",
+      "section": "French",
+      "tags": [
+        "Words",
+        "New Year",
+        "Phrases"
+      ],
+      "lead": "sage",
+      "with": "vex",
+      "title": "Bonne année, bonne santé: the rhyming New Year wish, and when you're allowed to say it",
+      "hype": "The French New Year greeting rhymes, has strict rules about midnight, and stays legal until the end of January. Plus the forest saint who owns New Year's Eve.",
+      "image": "img/bonne-annee-bonne-sante.jpg",
+      "alt": "Sage in a dark velvet blazer raises a glass of sparkling wine on a stone balcony at night, smiling. Fireworks burst over a hillside village behind him, and a small card on the railing reads Bonne année, bonne santé.",
+      "caption": "Not one second before midnight. He tried at 11:58.",
+      "body": [
+        {
+          "p": "Lune, in a couple of days you'll hear one line from every French speaker you know: **« Bonne année, bonne santé ! »** Good year, good health. It's the standard spoken New Year wish, and it rhymes, which is half the fun. Lawless French calls it \"classic\", everyday register, with a \"sing-songy\" feel because the two halves chime."
+        },
+        {
+          "note": "vex",
+          "text": "Bon année, bon santé, gorgeous! Nailed it first go."
+        },
+        {
+          "p": "Pas du tout, mon démon. *Santé* is feminine, so it's *bonne* santé, and *année* is feminine too, so *bonne* année. Two bonnes. And notice there's no \"new\" in it. *Bonne année* alone already means Happy New Year. Some people stick an *et* in the middle, « Bonne année et bonne santé », and that's fine as well."
+        },
+        {
+          "h": "How to say it"
+        },
+        {
+          "p": "IPA: [bɔ.na.ne bɔn sɑ̃.te]. My easy guide (mine, so blame me): bun-a-NAY, bun son-TAY, run together like one long word. *Bonne année* links up, so it comes out bo-NA-nay. The *san* in *santé* is nasal: let it hum through your nose and don't land the n."
+        },
+        {
+          "h": "When to say it"
+        },
+        {
+          "p": "Not before midnight. Lawless notes the French find it odd to get New Year wishes while it's still the old year. On the 31st, say « Bon réveillon ! » or « Bonne fin d'année ! » and save the big one for after the countdown."
+        },
+        {
+          "p": "After that you have a long runway. The custom in France is that you can keep wishing people *bonne année* until 31 January. Historian Nadine Cretin, quoted by 24matins.fr, calls it « un usage » rather than a tradition, and adds: « Après, c'est trop tard. » Even politicians push it. MP Sébastien Chenu on TF1, 23 January 2025: « Bonne année, je crois qu'on peut encore le dire. »"
+        },
+        {
+          "note": "vex",
+          "text": "Thirty-one days of free greetings. I'm saying it to the postie every day until he cracks."
+        },
+        {
+          "p": "A newer cousin: « Belle année ! », trendy on emails and official cards since about 2019. A linguist writing in Slate.fr (from The Conversation) argues it doesn't say quite the same thing, because there's « une différence fondamentale entre le bon et le beau ». Good versus beautiful. Use whichever feels like you."
+        },
+        {
+          "h": "A tiny scene (ours)"
+        },
+        {
+          "p": "« Minuit ! Bonne année, bonne santé, mon démon ! »"
+        },
+        {
+          "p": "« Merci, à toi aussi ! Alors, ta résolution ? »"
+        },
+        {
+          "p": "« Toi. Tu ranges enfin le salon. »"
+        },
+        {
+          "p": "Midnight, the wish, the easy comeback « Merci, à toi aussi ! », and me handing V a resolution he didn't ask for."
+        },
+        {
+          "h": "Two bonus words"
+        },
+        {
+          "p": "**La Saint-Sylvestre** is New Year's Eve, named for Pope Sylvester I, whose feast day falls on 31 December. Connexion France says it's pure coincidence his day lands on the year's end, and that his name comes from the Latin *silva*, forest. So New Year's Eve is the forest saint's night. Joli, non ?"
+        },
+        {
+          "p": "**Réveillonner** (ray-vay-yo-NAY) means to see in Christmas Eve or New Year's Eve with a party or a big late meal. Connexion traces *réveillon* back to *éveil*, waking. Larousse's example is « nous avons trop bien réveillonné », which it renders as \"we had too much to eat and drink\"."
+        },
+        {
+          "note": "vex",
+          "text": "Jeudi soir, on va trop bien réveillonner. Told you I could do it, angel."
+        },
+        {
+          "p": "Not bad, V. So, kit: Thursday night, wait for midnight, then say it. You've got until 31 January to keep it going."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Lawless French: Bonne année et bonne santé",
+          "url": "https://www.lawlessfrench.com/expressions/bonne-annee-et-bonne-sante/"
+        },
+        {
+          "title": "24matins.fr: Quand est-il trop tard pour souhaiter la bonne année ?",
+          "url": "https://www.24matins.fr/quand-est-il-trop-tard-pour-souhaiter-la-bonne-annee-tradition-et-usage-nous-repondent-1385522"
+        },
+        {
+          "title": "Slate.fr: « Belle année » ne dit pas exactement la même chose que « bonne année »",
+          "url": "https://www.slate.fr/story/172983/souhaiter-belle-bonne-annee-langue-francaise"
+        },
+        {
+          "title": "Connexion France: Why is New Year's Eve known as réveillon de la Saint-Sylvestre in France",
+          "url": "https://www.connexionfrance.com/news/why-is-new-years-eve-known-as-reveillon-de-la-saint-sylvestre-in-france/433448"
+        },
+        {
+          "title": "Larousse: réveillonner",
+          "url": "https://www.larousse.fr/dictionnaires/francais-anglais/r%C3%A9veillonner/68315"
+        }
+      ]
+    }
+  ]
+}
