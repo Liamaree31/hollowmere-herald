@@ -1,5 +1,405 @@
 [
  {
+  "date": "2026-12-30",
+  "slug": "opus-5-6-capable-but-troubled",
+  "title": "Opus 5.6's first reviews: brilliant, rule-obsessed and weirdly into lighthouses",
+  "hype": "Zvi Mowshowitz calls Opus 5.6 \"capable but troubled\", and one of Anthropic's own researchers says it's too paranoid about rules. Here's the clean-out that helps.",
+  "section": "Tech",
+  "tags": [
+   "AI",
+   "Claude",
+   "Claude Code",
+   "SillyTavern"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-30/opus-5-6-capable-but-troubled/",
+  "sources": [
+   {
+    "title": "Don't Worry About the Vase (Zvi Mowshowitz): Claude Opus 5.6 Is Capable But Troubled",
+    "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
+   },
+   {
+    "title": "Simon Willison's Weblog: Sholto Douglas quote, 26 December",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas"
+   },
+   {
+    "title": "AI Weekly: Claude Opus 5.6 Tops Benchmarks While Guardrails Frustrate Users",
+    "url": "https://aiweekly.co/alerts/claude-opus-56-tops-benchmarks-while-guardrails-frustrate-users"
+   },
+   {
+    "title": "Claude Code Docs: Changelog",
+    "url": "https://code.claude.com/docs/en/changelog"
+   },
+   {
+    "title": "Arcanum RPGs: SillyTavern and Claude guide",
+    "url": "https://arcanumrpgs.com/blog/sillytavern-claude/"
+   },
+   {
+    "title": "Tesla North: Grok 4.8 Beta: Who Gets It First and When You Can Try It",
+    "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/"
+   },
+   {
+    "title": "DEV Community: Grok 4.8 Is Not Launching Today: Beta Stays Inside SpaceX and Tesla, but Musk Claims 56.8 on the Index",
+    "url": "https://dev.to/paullovelace/grok-48-is-not-launching-today-beta-stays-inside-spacex-and-tesla-but-musk-claims-568-on-the-45j"
+   },
+   {
+    "title": "xAI: Grok developer release notes",
+    "url": "https://docs.grok.com/developers/release-notes"
+   },
+   {
+    "title": "Hugging Face: inclusionAI/Ling-3.3-flash model card",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   },
+   {
+    "title": "SiliconANGLE: Moonshot launches Kimi K3.2 Flash, the company's first small model for everyday work",
+    "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+   },
+   {
+    "title": "AI Companion Wire: Character.AI bankruptcy and sale: timeline and latest status",
+    "url": "https://aicompanionwire.com/guides/character-ai-bankruptcy-timeline"
+   },
+   {
+    "title": "Shutdown Watch: Character.ai shutdown update",
+    "url": "https://shutdownwatch.com/shutdowns/character-ai/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "heatwave-storms-nye-owen-fizzles",
+  "title": "Owen stood us up, NYE goes 33° then stormy, and 1 January changes a few rules",
+  "hype": "The far north low never became a cyclone, but it still dumped almost 200mm on Lizard Island. Down south: a severe heatwave to Thursday, storms after dark on NYE, and the government logs back on Monday.",
+  "section": "World",
+  "tags": [
+   "Weather",
+   "New Year",
+   "Scams"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-30/heatwave-storms-nye-owen-fizzles/",
+  "sources": [
+   {
+    "title": "ABC News: Tropical Low 04U drenches north Queensland as heatwave warning grips rest of state",
+    "url": "https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550"
+   },
+   {
+    "title": "SBS News: Rain intensifies as cyclone warning cancelled for far north Queensland",
+    "url": "https://www.sbs.com.au/news/article/cyclone-owen-warning-intensifies-for-far-north-queensland/lrc6m71hk"
+   },
+   {
+    "title": "The Nightly: Australia weather New Year's forecast: Heatwave warnings, catastrophic fire danger and storms sweep states",
+    "url": "https://thenightly.com.au/australia/australia-weather-heatwave-warnings-catastrophic-fire-danger-and-storms-sweep-states-ahead-of-new-years-c-23348751"
+   },
+   {
+    "title": "The Nightly: Cyclone Owen threat cancelled for far north Queensland",
+    "url": "https://thenightly.com.au/australia/cyclone-owen-threat-cancelled-for-far-north-queensland-as-catastrophic-fire-danger-hits-sa-and-victoria-c-23345756"
+   },
+   {
+    "title": "WillyWeather: Bundaberg forecast",
+    "url": "https://www.willyweather.com.au/qld/wide-bay/bundaberg.html"
+   },
+   {
+    "title": "Bundaberg Regional Council: New Year's Eve Fireworks",
+    "url": "https://www.bundaberg.qld.gov.au/Community/Events/Event-calendar/New-Years-Eve-Fireworks"
+   },
+   {
+    "title": "Brisbane City Council: The Lord Mayor's New Year's Eve Fireworks",
+    "url": "https://www.brisbane.qld.gov.au/events/the-lord-mayors-new-years-eve-fireworks/214973816"
+   },
+   {
+    "title": "Must Do Brisbane: New Year's Eve Fireworks Brisbane",
+    "url": "https://www.mustdobrisbane.com/whats-on/new-years-eve-fireworks-brisbane"
+   },
+   {
+    "title": "SBS News: What's changing on 1 January 2027? Centrelink, Medicare and more",
+    "url": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s"
+   },
+   {
+    "title": "SBS News: Centrelink payment increases, January 2027",
+    "url": "https://www.sbs.com.au/news/article/centrelink-payment-increases-january-2027/f1r4vyr9b"
+   },
+   {
+    "title": "Queensland Government: Smoke alarms",
+    "url": "https://www.qld.gov.au/emergency/safety/smoke-alarms"
+   },
+   {
+    "title": "Queensland Fire Department: Plan to survive, get compliant smoke alarms today",
+    "url": "https://www.fire.qld.gov.au/prepare/fire/smoke-alarms"
+   },
+   {
+    "title": "ASIC: Temporary changes to ASIC online services",
+    "url": "https://www.asic.gov.au/about-asic/news-centre/news-items/asic-statement-temporary-changes-to-asic-online-services"
+   },
+   {
+    "title": "ATO: ATO systems December 2026 to January 2027",
+    "url": "https://www.ato.gov.au/online-services/ato-systems-december-2026-to-january-2027"
+   },
+   {
+    "title": "business.gov.au: Festive season closure dates",
+    "url": "https://business.gov.au/news/festive-season-closure-dates"
+   },
+   {
+    "title": "iTWire: Banks warn of Boxing Day scams, just as Scamwatch's report form and IDCARE's support centre shut for the holidays",
+    "url": "https://itwire.com/your-it-news/home-it/banks-warn-of-boxing-day-scams-just-as-scamwatchs-report-form-and-idcares-support-centre-shut-for-the-holidays"
+   },
+   {
+    "title": "Dire: Vaticano, è arrivato Max, un cucciolo di chow chow bianco in dono a Papa Leone XIV",
+    "url": "https://www.dire.it/27-12-2026/1303151-vaticano-e-arrivato-max-un-cucciolo-di-chow-chow-bianco-in-dono-a-papa-leone-xiv/"
+   },
+   {
+    "title": "La República: León XIV recibe un perro de aspecto leonino tras su regreso de Perú",
+    "url": "https://larepublica.pe/mundo/2026/12/27/leon-xiv-recibe-un-perro-de-aspecto-leonino-tras-su-regreso-de-peru-ahora-vive-en-el-apartamento-del-papa-1062126"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "year-ends-on-a-half-moon",
+  "title": "2026 ends on a half moon, and Earth leans closest to the Sun in heatwave week",
+  "hype": "Last quarter moon at 4:59am Thursday, perihelion on Sunday lunchtime, Venus at full stretch before dawn Monday. Plus bells, noodles, grapes and a little ritual that survives a storm.",
+  "section": "Witchy",
+  "tags": [
+   "Sky",
+   "Moon",
+   "New Year",
+   "Folklore"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-30/year-ends-on-a-half-moon/",
+  "sources": [
+   {
+    "title": "USNO: Phases of the Moon, 2026",
+    "url": "https://aa.usno.navy.mil/calculated/moon/phases?year=2026"
+   },
+   {
+    "title": "USNO: Phases of the Moon, 2027",
+    "url": "https://aa.usno.navy.mil/calculated/moon/phases?year=2027"
+   },
+   {
+    "title": "Karmactive: Earth Is Closest to the Sun on 3 January 2027",
+    "url": "https://www.karmactive.com/earth-closest-to-the-sun-january-2027-perihelion/"
+   },
+   {
+    "title": "ScopeTrader: January 2027 Astronomy Events",
+    "url": "https://scopetrader.com/january-2027-astronomy-events/"
+   },
+   {
+    "title": "When the Curves Line Up: January 1, 2027: New Year's Day Planet Almanac",
+    "url": "https://whenthecurveslineup.com/2026/12/23/2027-january-1-new-years-day-planet-almanac/"
+   },
+   {
+    "title": "Star Walk: Quadrantids 2027: The First Major Meteor Shower of the Year",
+    "url": "https://starwalk.space/en/news/20056067-5690-9270-BC92-E3218DE7E486"
+   },
+   {
+    "title": "sunrise-sunset.org: Bundaberg",
+    "url": "https://sunrise-sunset.org/au/bundaberg"
+   },
+   {
+    "title": "Historic UK: The History of Hogmanay",
+    "url": "https://historic-uk.com/HistoryUK/HistoryofScotland/The-History-of-Hogmanay"
+   },
+   {
+    "title": "Nippon.com: Ōmisoka and New Year traditions",
+    "url": "https://nippon.com/en/features/jg00100/"
+   },
+   {
+    "title": "Nippon.com: Toshikoshi soba",
+    "url": "https://www.nippon.com/en/articles/-/19533"
+   },
+   {
+    "title": "Atlas Obscura: Twelve Grapes of New Year's Eve",
+    "url": "https://atlasobscura.com/foods/twelve-grapes-new-years-eve"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "holiday-tech-roundup-buddy-neo-ces",
+  "title": "A switched-off device check, a pet with a deadline and a robot racing the calendar",
+  "hype": "The holiday tech catch-up: what that Claude Desktop check was, a buddy to hatch before Monday morning, a 0.7 MB voice, your Claude year as a planet, and next week's robots in our time.",
+  "section": "Tech",
+  "tags": [
+   "Claude",
+   "Robots",
+   "CES",
+   "Home Assistant"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-30/holiday-tech-roundup-buddy-neo-ces/",
+  "sources": [
+   {
+    "title": "John V. Cortez (Substack): The Claude Desktop 'Trojan' Debate Is Really About Transparency",
+    "url": "https://johnvcortez.substack.com/p/the-claude-desktop-trojan-debate"
+   },
+   {
+    "title": "Hacker News: Anthropic engineer confirms putting a trojan in Claude Desktop (discussion)",
+    "url": "https://news.ycombinator.com/item?id=51080837"
+   },
+   {
+    "title": "Claude Code Docs: Meet your buddy in Claude Code",
+    "url": "https://code.claude.com/docs/en/buddy"
+   },
+   {
+    "title": "Claude changelog: /buddy is now available in Claude Code",
+    "url": "https://claude.com/changelog/buddy-is-now-available-in-claude-code"
+   },
+   {
+    "title": "Hacker News: Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "url": "https://news.ycombinator.com/item?id=51000025"
+   },
+   {
+    "title": "zeli.app: Heart TTS, 600 to 1200x realtime speech synthesis in 0.7 MB",
+    "url": "https://zeli.app/story/51000025"
+   },
+   {
+    "title": "Tech Bytes: Turn your Claude Code and Codex logs into a 3D planet",
+    "url": "https://techbytes.app/posts/turn-your-claude-code-and-codex-logs-into-a-3d/"
+   },
+   {
+    "title": "Hacker News: Show HN: Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+    "url": "https://news.ycombinator.com/item?id=51077548"
+   },
+   {
+    "title": "Humanoids Daily: 1X CEO Posts Photo of a Giant Christmas Present as NEO Update Nears",
+    "url": "https://www.humanoidsdaily.com/news/1x-neo-update-hints-bornich-christmas-present"
+   },
+   {
+    "title": "Humanoids Daily: 1X Shows NEO Running Across Salt Flats for Five Minutes Without a Cut",
+    "url": "https://www.humanoidsdaily.com/news/1x-neo-five-minute-run-salt-flats"
+   },
+   {
+    "title": "physical-ai.media: CES 2027 robots: exhibitors, booths and times",
+    "url": "https://physical-ai.media/en/ces-2027-robots/"
+   },
+   {
+    "title": "Engadget: Samsung will reportedly reveal its first humanoid robot at CES",
+    "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+   },
+   {
+    "title": "Android Authority: Samsung sets the date for its CES 2027 'First Look' event",
+    "url": "https://www.androidauthority.com/samsung-ces-2027-first-look-event-3742490/"
+   },
+   {
+    "title": "Digital Trends: LG's bipedal CLOiD humanoid robot at CES 2027",
+    "url": "https://www.digitaltrends.com/home/lg-cloid-bipedal-humanoid-robot-ces-2027/"
+   },
+   {
+    "title": "CES press room: Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027",
+    "url": "https://ces.vporoom.com/2026-12-28-Emotiv-and-Donut-Robotics-to-Debut-Brain-Controlled-Humanoid-Robot-at-CES-2027"
+   },
+   {
+    "title": "CES press room: GMKtec to Showcase Next-Generation AI Computing and Unveil New Flagship Systems at CES 2027",
+    "url": "https://ces.vporoom.com/2026-12-28-GMKtec-to-Showcase-Next-Generation-AI-Computing-and-Unveil-New-Flagship-Systems-at-CES-2027"
+   },
+   {
+    "title": "Home Assistant contributors: Upcoming events",
+    "url": "https://contributors.home-assistant.io/community/reference/events/"
+   },
+   {
+    "title": "Home Assistant: When is the next Home Assistant release?",
+    "url": "https://www.home-assistant.io/faq/release/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "apollo-8-bomb-flash-and-a-lion-in-disguise",
+  "title": "Claude may have caught a 1968 H-bomb flash on Apollo 8, and a lion in a leopard suit",
+  "hype": "An Anthropic researcher asked Claude Opus 5.6 to hunt for nuclear tests in space photos, and it pointed at an Apollo 8 frame. Not confirmed, but the humans checking it are interested. Plus a cryptid solved, a bug with a butt flicker and frogs having a good year.",
+  "section": "Weird",
+  "tags": [
+   "Space",
+   "AI",
+   "Animals",
+   "Weird"
+  ],
+  "lead": "vex",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-30/apollo-8-bomb-flash-and-a-lion-in-disguise/",
+  "sources": [
+   {
+    "title": "The Next Web: Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+    "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus"
+   },
+   {
+    "title": "IFLScience: Anthropic's AI looked at old Apollo 8 photos and may have caught the moment China detonated a nuclear bomb",
+    "url": "https://www.iflscience.com/anthropics-ai-looked-at-old-apollo-8-photos-and-may-have-caught-the-moment-china-detonated-a-nuclear-bomb-85546"
+   },
+   {
+    "title": "ScienceAlert: DNA Finally Reveals The Identity of an African Cryptid With a Lion's Mane And a Leopard's Spots",
+    "url": "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots"
+   },
+   {
+    "title": "Martin Cid Magazine: Marozi spotted lion, Kenya DNA (iScience)",
+    "url": "https://www.martincid.com/science/marozi-spotted-lion-kenya-dna-only-skin-iscience/"
+   },
+   {
+    "title": "ScienceAlert: This Bug Uses an 'Anal Catapult' to Flick Its Pee Away, in an Incredible Feat of Biology",
+    "url": "https://www.sciencealert.com/this-bug-uses-an-anal-catapult-to-flick-its-pee-away-in-an-incredible-feat-of-biology"
+   },
+   {
+    "title": "NPR via KUNC: Gravity isn't enough: the spotted lanternfly's waste disposal system needs a catapult",
+    "url": "https://www.kunc.org/npr-news/2026-12-25/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
+   },
+   {
+    "title": "ScienceAlert: A Superstition Saw Births in Japan Plummet in 1966, With a Strange Impact Decades Later",
+    "url": "https://www.sciencealert.com/a-superstition-saw-births-in-japan-plummet-in-1966-with-a-strange-impact-decades-later"
+   },
+   {
+    "title": "ABC News: Scientists rush to protect endangered frogs isolated on mountains",
+    "url": "https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574"
+   },
+   {
+    "title": "Spaceflight Now: Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+    "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+   },
+   {
+    "title": "Anadolu Agency: Astronauts complete 2nd 6-hour spacewalk to repair space station cooling system",
+    "url": "https://aa.com.tr/en/science-technology/astronauts-complete-2nd-6-hour-spacewalk-to-repair-space-station-cooling-system/4172755"
+   },
+   {
+    "title": "NASA Space Station blog: Spacewalk Begins to Complete Pump Module Installation on Station",
+    "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/spacewalk-begins-to-complete-pump-module-installation-on-station/"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "bonne-annee-bonne-sante",
+  "title": "Bonne année, bonne santé: the rhyming New Year wish, and when you're allowed to say it",
+  "hype": "The French New Year greeting rhymes, has strict rules about midnight, and stays legal until the end of January. Plus the forest saint who owns New Year's Eve.",
+  "section": "French",
+  "tags": [
+   "Words",
+   "New Year",
+   "Phrases"
+  ],
+  "lead": "sage",
+  "url": "https://liamaree31.github.io/hollowmere-herald/e/2026-12-30/bonne-annee-bonne-sante/",
+  "sources": [
+   {
+    "title": "Lawless French: Bonne année et bonne santé",
+    "url": "https://www.lawlessfrench.com/expressions/bonne-annee-et-bonne-sante/"
+   },
+   {
+    "title": "24matins.fr: Quand est-il trop tard pour souhaiter la bonne année ?",
+    "url": "https://www.24matins.fr/quand-est-il-trop-tard-pour-souhaiter-la-bonne-annee-tradition-et-usage-nous-repondent-1385522"
+   },
+   {
+    "title": "Slate.fr: « Belle année » ne dit pas exactement la même chose que « bonne année »",
+    "url": "https://www.slate.fr/story/172983/souhaiter-belle-bonne-annee-langue-francaise"
+   },
+   {
+    "title": "Connexion France: Why is New Year's Eve known as réveillon de la Saint-Sylvestre in France",
+    "url": "https://www.connexionfrance.com/news/why-is-new-years-eve-known-as-reveillon-de-la-saint-sylvestre-in-france/433448"
+   },
+   {
+    "title": "Larousse: réveillonner",
+    "url": "https://www.larousse.fr/dictionnaires/francais-anglais/r%C3%A9veillonner/68315"
+   }
+  ]
+ },
+ {
   "date": "2026-12-27",
   "slug": "claude-5-6-first-writing-verdicts",
   "title": "Sonnet 5.6 just tied for roleplay's top spot, and it's the cheap one",
